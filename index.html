@@ -1,57 +1,57 @@
-  <script>
-    const USERNAME = "upscanthro";
-    const REPO = "webaps";
-    const FOLDER_NAME = "jsonquzes";
-    const CACHE_KEY = `gh_folder_${USERNAME}_${REPO}_${FOLDER_NAME}`;
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UPSC Study Hub - WebApps</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1f2328; }
+    h1 { border-bottom: 2px solid #d0d7de; padding-bottom: 10px; }
+    h2 { margin-top: 32px; color: #24292f; font-size: 1.3rem; border-bottom: 1px solid #eaeef2; padding-bottom: 6px; }
+    ul { list-style: none; padding: 0; }
+    li { margin: 10px 0; }
+    a { text-decoration: none; color: #0969da; font-size: 1.05rem; }
+    a:hover { text-decoration: underline; }
+    .badge { display: inline-block; font-size: 0.75rem; background: #eff1f3; color: #57606a; padding: 2px 6px; border-radius: 4px; margin-left: 8px; vertical-align: middle; }
+    details { margin-top: 32px; border: 1px solid #d0d7de; border-radius: 6px; padding: 12px 16px; background: #f6f8fa; }
+    summary { font-size: 1.2rem; font-weight: 600; cursor: pointer; color: #24292f; }
+    details ul { margin-top: 12px; padding-top: 8px; border-top: 1px solid #d0d7de; }
+  </style>
+</head>
+<body>
+  <h1>UPSC Prelims &amp; Mains Resources</h1>
 
-    function renderFiles(files, listEl) {
-      if (!files || files.length === 0) {
-        listEl.innerHTML = "<li>No files in this folder yet.</li>";
-        return;
-      }
-      listEl.innerHTML = files.map(file => {
-        const ext = file.name.includes('.') ? file.name.split('.').pop().toUpperCase() : "FILE";
-        return `<li><a href="${FOLDER_NAME}/${encodeURIComponent(file.name)}">${file.name}</a><span class="badge">${ext}</span></li>`;
-      }).join("");
-    }
+  <h2>Practice Quizzes (HTML)</h2>
+  <ul>
+    <li><a href="Consti_art_1933_clean.html">Constitution Articles (1933 Clean)</a></li>
+    <li><a href="IND_geography.html">Indian Geography</a></li>
+    <li><a href="Physical_Geography_728_MCQs_expanded.html">Physical Geography (728 MCQs)</a></li>
+    <li><a href="UDAAN_Ancient_India_1491_Clean_Quiz.html">UDAAN Ancient India (1,491 Quiz)</a></li>
+    <li><a href="UDAAN_Medieval_801_Formatted_quiz.html">UDAAN Medieval India (801 Quiz)</a></li>
+    <li><a href="UDAAN_Modern_India_1527_MCQs_clean.html">UDAAN Modern India (1,527 MCQs)</a></li>
+    <li><a href="udaan_art_culture_1256_neat_quiz.html">UDAAN Art &amp; Culture (1,256 Quiz)</a></li>
+    <li><a href="UDAAN_Economy_1617_Quiz_Formatted.html">UDAAN Economy (1,617 Quiz)</a></li>
+    <li><a href="UDAAN_Environment_2274_MCQs_Formatted.html">UDAAN Environment (2,274 MCQs)</a></li>
+    <li><a href="upsc_monthly_quiz_local_file.html">UPSC Monthly Quiz</a></li>
+    <li><a href="theme_localcode_run.html">Theme Localcode Run</a></li>
+  </ul>
 
-    let loaded = false;
-    document.getElementById("folder-section").addEventListener("toggle", async function () {
-      if (!this.open || loaded) return;
-      const listEl = document.getElementById("auto-file-list");
+  <h2>Syllabus &amp; Micro-Themes (Notes)</h2>
+  <ul>
+    <li><a href="UPSC-GS1-Final-Micro-Themes.txt">UPSC GS1 Final Micro-Themes</a><span class="badge">TXT</span></li>
+    <li><a href="UPSC-GS2-Syllabus-Ordered-Points.txt">UPSC GS2 Syllabus Ordered Points</a><span class="badge">TXT</span></li>
+    <li><a href="UPSC-GS3-Mains-Answer-Enriched-Micro-Themes.txt">UPSC GS3 Mains Answer Enriched Micro-Themes</a><span class="badge">TXT</span></li>
+  </ul>
 
-      // 1. Check 10-minute browser cache first to avoid GitHub's 60/hr rate limit
-      const cached = JSON.parse(localStorage.getItem(CACHE_KEY) || "null");
-      if (cached && (Date.now() - cached.time < 10 * 60 * 1000)) {
-        renderFiles(cached.files, listEl);
-        loaded = true;
-        return;
-      }
-
-      // 2. Fetch fresh list from https://github.com
-      try {
-        const host = ["api", "github", "com"].join(".");
-        const url = `https://${host}/repos/${USERNAME}/${REPO}/contents/${FOLDER_NAME}`;
-        const res = await fetch(url, { headers: { "Accept": "application/vnd.github.v3+json" } });
-
-        if (!res.ok) {
-          throw new Error(res.status === 403 ? "GitHub API rate limit reached (try again in 1 hour)" : `HTTP ${res.status}`);
-        }
-
-        const items = await res.json();
-        const files = items.filter(item => item.type === "file");
-
-        localStorage.setItem(CACHE_KEY, JSON.stringify({ time: Date.now(), files }));
-        renderFiles(files, listEl);
-        loaded = true;
-      } catch (err) {
-        // 3. Fallback to expired cache if network/rate-limit fails
-        if (cached && cached.files) {
-          renderFiles(cached.files, listEl);
-          loaded = true;
-        } else {
-          listEl.innerHTML = `<li>Could not load folder contents: ${err.message}</li>`;
-        }
-      }
-    });
-  </script>
+  <details>
+    <summary>📁 jsonquzes (Click to expand)</summary>
+    <ul>
+      <li><a href="jsonquzes/insights_upsc_quiz_2026-01-01_to_2026-07-07.json">Insights UPSC Quiz (01-01-2026 to 07-07-2026)</a><span class="badge">JSON</span></li>
+      <li><a href="jsonquzes/insightsias_7_7__15_11_2026.json">InsightsIAS Quiz (07-07-2026 to 15-11-2026)</a><span class="badge">JSON</span></li>
+      <li><a href="jsonquzes/insightsias_16_11__10_12_2026.json">InsightsIAS Quiz (16-11-2026 to 10-12-2026)</a><span class="badge">JSON</span></li>
+      <li><a href="jsonquzes/vajiram_upsc_quiz_2026.json">Vajiram UPSC Quiz 2026</a><span class="badge">JSON</span></li>
+      <li><a href="jsonquzes/readme.md">readme.md</a><span class="badge">MD</span></li>
+    </ul>
+  </details>
+</body>
+</html>

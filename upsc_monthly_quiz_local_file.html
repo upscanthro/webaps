@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UPSC Monthly Quiz — JSON URL Loader</title>
+<style>
+:root{color-scheme:light dark;font-family:system-ui,sans-serif;line-height:1.5}
+*{box-sizing:border-box}body{max-width:850px;margin:0 auto;padding:16px}
+header,section,article{border:1px solid #8886;border-radius:12px;padding:16px;margin:12px 0}
+h1,h2,h3,p{margin:0 0 12px}button,select,input{font:inherit;padding:9px 12px;border:1px solid #888;border-radius:8px}
+button{cursor:pointer}button:disabled{cursor:default;opacity:.55}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #3981e6}
+.primary{background:#205eab;color:white;border-color:#205eab}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.spread{justify-content:space-between}
+label{display:block;margin:8px 0}input[type=radio]{margin:0 9px 0 0;flex:none}
+.option{display:flex;align-items:flex-start;border:1px solid #8887;border-radius:8px;padding:12px;white-space:pre-wrap;cursor:pointer}
+.option:has(input:checked){outline:2px solid #3981e6}
+#stem,#passage,.pre{white-space:pre-wrap;overflow-wrap:anywhere}
+#passage{border-left:4px solid #888;padding:12px;background:#8881;margin-bottom:15px}
+.muted{opacity:.75;font-size:.9rem}.clock{font-variant-numeric:tabular-nums;font-weight:700}
+#palette{display:grid;grid-template-columns:repeat(auto-fill,minmax(43px,1fr));gap:5px;max-height:160px;overflow:auto;margin:12px 0}
+#palette button{padding:5px}#palette .done{background:#266d4a;color:white}#palette .current{outline:3px solid #3981e6}#palette .marked{border:3px solid #d58a16}
+.good{border-left:4px solid #269057}.bad{border-left:4px solid #c54e40}.skip{border-left:4px solid #888}
+progress{width:100%;height:9px} [hidden]{display:none!important}
+#chapter,#topic,#sourceFilter,#month,#date{max-width:100%;width:100%}.scope-controls{border:1px solid #8885;border-radius:10px;padding:12px;margin:12px 0}.scope-controls label{margin:8px 0}.scope-controls select{max-width:100%}.source-corner{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin:0 0 12px}.source-pages{font-size:.85rem;line-height:1.35;text-align:right;max-width:65%;overflow-wrap:anywhere;border:1px solid #8886;border-radius:8px;padding:5px 8px}.source-chapter{font-size:.85rem;opacity:.8;overflow-wrap:anywhere}#available{font-weight:600}
+
+/* Reading layout: questions and choices share the same typography. */
+#stem, #passage, .option, #review .pre:not(h3) {
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: normal;
+  overflow-wrap: anywhere;
+}
+#stem { margin: 0 0 18px; white-space: pre-wrap; }
+#passage { margin: 0 0 18px; padding: 12px 14px; border-radius: 0 6px 6px 0; }
+#options { display: grid; gap: 9px; }
+#options .option { margin: 0; padding: 10px 12px; gap: 10px; align-items: flex-start; }
+#options .option input[type=radio] { margin: .46em 0 0; flex: 0 0 auto; }
+#options .option span { min-width: 0; flex: 1; white-space: pre-wrap; overflow-wrap: anywhere; }
+#test article { padding: 18px; margin: 14px 0 16px; }
+#review .pre { margin-bottom: 12px; }
+#review h3 { font-size: .95rem; line-height: 1.45; font-weight: 600; }
+@media (max-width: 540px) {
+  body { padding: 10px; }
+  header, section, article { padding: 12px; }
+  #test article { padding: 12px; }
+  #options .option { padding: 9px 10px; }
+  #stem, #passage, .option { font-size: 1rem; }
+}
+</style>
+</head>
+<body>
+<header><h1>UPSC • Monthly practice</h1><p id="source" class="muted">Choose JSON files from your Mac or paste web URLs. Imported questions are saved in this browser for offline practice.</p></header>
+<section id="setup">
+  <h2>1. Load your question bank</h2>
+  <p class="muted">Load JSON files directly from your Mac (no server required), or optionally paste direct web URLs. Multiple datasets are merged into one bank.</p>
+  <label for="jsonFiles">Choose JSON files from your Mac</label>
+  <input id="jsonFiles" type="file" accept=".json,application/json" multiple style="display:block;width:100%;margin:8px 0 12px">
+  <div class="row"><button class="primary" id="loadFiles">Import selected JSON files</button></div>
+  <hr>
+  <label for="urlList">Optional: JSON URLs (one per line)</label>
+  <textarea id="urlList" rows="4" style="width:100%;font:inherit;padding:10px;border:1px solid #888;border-radius:8px" placeholder="https://example.com/insightsias-2026.json&#10;https://example.com/vajiram-2026.json"></textarea>
+  <div class="row"><button class="primary" id="loadUrls">Load JSON URLs</button><button id="refreshUrls">Reload URLs</button><button id="clearBank">Clear saved bank</button></div>
+  <p id="loadMessage" role="status" class="muted"></p>
+  <p id="available" aria-live="polite"></p>
+  <hr>
+  <h2>2. Configure test</h2>
+  <label>Source <select id="sourceFilter"><option value="all">All sources</option></select></label>
+  <label>Month <select id="month"><option value="all">All months</option></select></label>
+  <label>Date <select id="date"><option value="all">All dates</option></select></label>
+  <label>Difficulty <select id="difficulty"><option value="all">All (mixed)</option><option value="prelims">Prelims</option><option value="advanced">Advanced</option><option value="extreme">Extreme</option></select></label>
+  <label>Topic <select id="topic"><option value="all">All topics</option></select></label>
+  <label>Question count <select id="count"><option>25</option><option selected>50</option><option>100</option><option>200</option><option value="all">All available</option></select></label>
+  <label>Time allowance per question (seconds) <input type="number" id="seconds" value="60" min="15" max="300"></label>
+  <label><input type="checkbox" id="shuffle" checked> Shuffle question order</label>
+  <p class="muted">Scoring: +2 / −2⁄3 / 0. Answers are shown only after submission. Imported JSON is cached in this browser; local file import works without a server or internet; URL imports require internet access and browser CORS permission.</p>
+  <button class="primary" id="start" disabled>Start test</button>
+  <button id="resume" hidden>Resume saved test</button>
+  <p id="setupMessage" role="status"></p>
+</section>
+<section id="test" hidden>
+  <div class="row spread"><strong id="position"></strong><span class="clock" id="overall"></span><span class="clock" id="questionTime"></span></div>
+  <progress id="progress" max="1" value="0"></progress>
+  <p id="status" class="muted"></p>
+  <article><div class="source-corner"><span class="source-chapter" id="questionSource"></span><span class="source-pages" id="questionDate"></span></div><div id="passage" hidden></div><div id="parts" class="pre" hidden></div><h2 id="stem"></h2><p id="prompt" class="pre" hidden></p><div id="options" role="radiogroup" aria-label="Answer choices"></div></article>
+  <div class="row"><button id="prev">Previous</button><button id="clear">Clear answer</button><button id="mark">Mark for review</button><button id="next" class="primary">Next</button></div>
+  <div class="row"><label>Jump to question <input type="number" id="jump" min="1" step="1" style="width:100px"></label><button id="go">Go</button></div>
+  <div id="palette" aria-label="Question navigation (current group of 100)"></div>
+  <button class="primary" id="submit">Submit entire test</button>
+</section>
+<section id="results" hidden>
+  <h2>Results</h2><p id="summary"></p><p id="analysis" class="pre"></p>
+  <div class="row"><button id="retry">Retry wrong / skipped</button><button id="restart">New test</button>
+  <label>Review <select id="reviewFilter"><option value="all">All</option><option value="wrong">Wrong</option><option value="skip">Skipped</option><option value="correct">Correct</option></select></label></div>
+  <div id="review"></div>
+</section>
+
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const show = (id, yes) => $(id).hidden = !yes;
+const txt = (el, value) => el.textContent = value == null ? "" : String(value);
+const fmt = n => {n=Math.max(0,Math.floor(n));return [Math.floor(n/3600),Math.floor(n/60)%60,n%60].map(x=>String(x).padStart(2,"0")).join(":")};
+const DB_NAME="upsc-json-quiz-db", STORE="datasets", DB_VERSION=1;
+let bank=[], byId=new Map(), state=null, timer=null, visitStart=0, sourceTitles=[];
+let dbPromise;
+function db(){if(!dbPromise)dbPromise=new Promise((resolve,reject)=>{const r=indexedDB.open(DB_NAME,DB_VERSION);r.onupgradeneeded=()=>r.result.createObjectStore(STORE,{keyPath:"key"});r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)});return dbPromise}
+async function dbGetAll(){const d=await db();return new Promise((resolve,reject)=>{const r=d.transaction(STORE).objectStore(STORE).getAll();r.onsuccess=()=>resolve(r.result||[]);r.onerror=()=>reject(r.error)})}
+async function dbPut(item){const d=await db();return new Promise((resolve,reject)=>{const r=d.transaction(STORE,"readwrite").objectStore(STORE).put(item);r.onsuccess=()=>resolve();r.onerror=()=>reject(r.error)})}
+async function dbClear(){const d=await db();return new Promise((resolve,reject)=>{const r=d.transaction(STORE,"readwrite").objectStore(STORE).clear();r.onsuccess=()=>resolve();r.onerror=()=>reject(r.error)})}
+function normSource(s){s=String(s||"Unknown source").trim();if(/insights\s*ias/i.test(s))return "InsightsIAS";if(/vajiram/i.test(s))return "Vajiram";return s}
+function answerIndex(q){if(Number.isInteger(q.answer)&&q.answer>=0&&q.answer<=(q.options||[]).length-1)return q.answer;const label=String(q.answer_label||q.answer||"").trim().toUpperCase();const i="ABCD".indexOf(label[0]);if(i>=0&&i<(q.options||[]).length)return i;const val=String(q.answer_text||"").trim();if(val){const j=(q.options||[]).findIndex(o=>String(o).trim()===val);if(j>=0)return j}return -1}
+function normalizeDataset(raw, origin){
+  if(Array.isArray(raw))raw={questions:raw};
+  if(!raw||!Array.isArray(raw.questions))throw new Error("JSON must contain a top-level questions array (or be an array of questions).");
+  const datasetSource=normSource(raw.source||raw.title||origin||"Unknown source");
+  return raw.questions.map((q,i)=>{
+    const source=normSource(q.source||datasetSource), date=String(q.date||q.published_date||q.quiz_date||"").slice(0,10);
+    const options=Array.isArray(q.options)?q.options.map(x=>typeof x==="string"?x:(x?.text??JSON.stringify(x))):[];
+    const answer=answerIndex({...q,options});
+    const id=String(q.id??q.source_question_id??`${source}-${date}-${i+1}`);
+    return {id:`${source}::${id}::${i}`,source,date,month:date.length>=7?date.slice(0,7):"Undated",stem:String(q.stem??q.question??q.title??""),passage:String(q.passage??""),parts:Array.isArray(q.parts)?q.parts.map(x=>typeof x==="string"?x:(x?.text??JSON.stringify(x))):[],prompt:String(q.prompt??""),options,answer,rationales:Array.isArray(q.rationales)?q.rationales.map(x=>String(x??"")):[],explanation:String(q.explanation??q.explanation_text??""),trap:String(q.trap??""),basis:String(q.basis??""),evidence:Array.isArray(q.evidence)?q.evidence:[],topic:String(q.topic??"Uncategorised"),difficulty:String(q.difficulty??"unspecified").toLowerCase(),sourceUrl:String(q.source_url||raw.source_url||origin||""),accuracy:q.accuracy??null};
+  }).filter(q=>q.stem&&q.options.length>=2);
+}
+function rebuildBank(datasets){const merged=[];for(const d of datasets)merged.push(...d.questions);const seen=new Set();bank=merged.filter(q=>{const k=q.source+"|"+q.date+"|"+q.id;if(seen.has(k))return false;seen.add(k);return true});byId=new Map(bank.map(q=>[q.id,q]));sourceTitles=datasets.map(d=>d.title).filter(Boolean);refreshFilters();updateAvailable();}
+function refreshFilters(){const setOptions=(id,values,firstLabel)=>{const el=$(id),old=el.value;el.replaceChildren();const all=document.createElement("option");all.value="all";txt(all,firstLabel);el.append(all);[...values].sort().forEach(v=>{const o=document.createElement("option");o.value=v;txt(o,v);el.append(o)});if([...values].includes(old))el.value=old};
+  setOptions("sourceFilter",new Set(bank.map(q=>q.source)),"All sources");setOptions("month",new Set(bank.map(q=>q.month)),"All months");setOptions("topic",new Set(bank.map(q=>q.topic)),"All topics");refreshDates();}
+function refreshDates(){const m=$("month").value;const dates=new Set(bank.filter(q=>(m==="all"||q.month===m)&&q.date).map(q=>q.date));const el=$("date"),old=el.value;el.replaceChildren();const all=document.createElement("option");all.value="all";txt(all,"All dates");el.append(all);[...dates].sort().forEach(d=>{const o=document.createElement("option");o.value=d;txt(o,d);el.append(o)});if(dates.has(old))el.value=old;}
+function eligible(){return bank.filter(q=>($("sourceFilter").value==="all"||q.source===$("sourceFilter").value)&&($("month").value==="all"||q.month===$("month").value)&&($("date").value==="all"||q.date===$("date").value)&&($("difficulty").value==="all"||q.difficulty===$("difficulty").value)&&($("topic").value==="all"||q.topic===$("topic").value))}
+function updateAvailable(){const n=eligible().length;txt($("available"),`${n.toLocaleString()} available / ${bank.length.toLocaleString()} total questions`);$("start").disabled=n===0;txt($("setupMessage"),n?"":"No questions match these filters. Load JSON URLs or change the filters.")}
+function loadSavedTest(){try{const s=JSON.parse(localStorage.getItem("upsc-monthly-quiz-state"));if(s&&!s.finished&&Array.isArray(s.ids)&&s.ids.length&&s.ids.every(id=>byId.has(id))&&Array.isArray(s.answers)&&s.answers.length===s.ids.length&&Number.isFinite(s.deadline)&&Number.isInteger(s.index)&&s.index>=0&&s.index<s.ids.length)return s}catch(e){}return null}
+function save(){if(state&&!state.finished)try{localStorage.setItem("upsc-monthly-quiz-state",JSON.stringify(state))}catch(e){}}
+function removeSave(){try{localStorage.removeItem("upsc-monthly-quiz-state")}catch(e){}}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function start(ids,seconds){if(!ids.length)return;state={ids,seconds,index:0,answers:ids.map(()=>null),times:ids.map(()=>0),marked:ids.map(()=>false),deadline:Date.now()+ids.length*seconds*1000,finished:false};openTest()}
+function openTest(){clearInterval(timer);visitStart=Date.now();show("setup",false);show("results",false);show("test",true);render();tick();timer=setInterval(tick,250);save()}
+function accrue(){if(!state||state.finished)return;const now=Date.now();state.times[state.index]+=Math.max(0,Math.min(now,state.deadline)-Math.min(visitStart,state.deadline))/1000;visitStart=now}
+function tick(){if(!state||state.finished)return;const left=(state.deadline-Date.now())/1000;txt($("overall"),"Remaining "+fmt(Math.ceil(left)));txt($("questionTime"),"Q time "+fmt(state.times[state.index]+Math.max(0,Math.min(Date.now(),state.deadline)-Math.min(visitStart,state.deadline))/1000)+" / "+fmt(state.seconds));if(left<=0)finish()}
+function nav(i){if(!state||state.finished)return;if(Date.now()>=state.deadline){finish();return}accrue();state.index=i;render();save();tick()}
+function updateStatus(){const answered=state.answers.filter(a=>a!==null).length;$("progress").value=answered/state.ids.length;txt($("status"),answered+" answered · "+state.marked.filter(Boolean).length+" marked");[...$("palette").children].forEach(b=>{const i=Number(b.dataset.index);b.className=[state.answers[i]!==null?"done":"",state.marked[i]?"marked":"",state.index===i?"current":""].join(" ")});txt($("mark"),state.marked[state.index]?"Unmark":"Mark for review")}
+function render(){const i=state.index,q=byId.get(state.ids[i]);txt($("position"),`Question ${i+1} / ${state.ids.length}`);txt($("questionSource"),q.source);txt($("questionDate"),q.date||"Date unavailable");txt($("passage"),q.passage);show("passage",!!q.passage);txt($("parts"),q.parts.map((v,j)=>`${j+1}. ${v}`).join("\n"));show("parts",q.parts.length>0);txt($("stem"),q.stem);txt($("prompt"),q.prompt);show("prompt",!!q.prompt);$("options").replaceChildren();q.options.forEach((o,j)=>{const l=document.createElement("label"),r=document.createElement("input"),sp=document.createElement("span");l.className="option";r.type="radio";r.name="choice";r.checked=state.answers[i]===j;r.addEventListener("change",()=>{if(Date.now()>=state.deadline){finish();return}state.answers[i]=j;updateStatus();save()});txt(sp,"ABCD"[j]+". "+o);l.append(r,sp);$("options").append(l)});$("prev").disabled=i===0;$("next").disabled=i===state.ids.length-1;$("palette").replaceChildren();const first=Math.floor(i/100)*100;for(let j=first;j<Math.min(first+100,state.ids.length);j++){const b=document.createElement("button");b.dataset.index=j;txt(b,j+1);b.addEventListener("click",()=>nav(j));$("palette").append(b)}$("jump").max=state.ids.length;$("jump").value=i+1;updateStatus()}
+function outcome(i){const a=state.answers[i],q=byId.get(state.ids[i]);return a===null?"skip":a===q.answer?"correct":"wrong"}
+function finish(){if(!state||state.finished)return;accrue();state.finished=true;clearInterval(timer);removeSave();show("test",false);show("results",true);let c=0,w=0,s=0;state.ids.forEach((id,i)=>{const o=outcome(i);if(o==="correct")c++;else if(o==="wrong")w++;else s++});const n=state.ids.length;txt($("summary"),`Score ${(2*c-2*w/3).toFixed(2)} / ${2*n} · Correct ${c} · Wrong ${w} · Skipped ${s} · Accuracy ${c+w?(100*c/(c+w)).toFixed(1)+"%":"—"} · Time ${fmt(state.times.reduce((a,b)=>a+b,0))}`);txt($("analysis"),`By source: ${[...new Set(state.ids.map(id=>byId.get(id).source))].map(src=>{const ix=state.ids.map((id,i)=>({q:byId.get(id),i})).filter(x=>x.q.source===src);return src+" — "+ix.filter(x=>outcome(x.i)==="correct").length+" correct / "+ix.filter(x=>outcome(x.i)==="wrong").length+" wrong / "+ix.filter(x=>outcome(x.i)==="skip").length+" skipped"}).join("\n")}`);$("retry").disabled=w+s===0;$("reviewFilter").value="all";review()}
+function review(){const filter=$("reviewFilter").value;$("review").replaceChildren();const list=state.ids.map((id,i)=>({q:byId.get(id),i})).filter(x=>filter==="all"||outcome(x.i)===filter);let offset=0;const more=document.createElement("button");txt(more,"Show 50 more");function add(){more.remove();for(const {q,i} of list.slice(offset,offset+50)){const a=document.createElement("article"),o=outcome(i);a.className=o==="correct"?"good":o==="wrong"?"bad":"skip";const p=(v,tag="p")=>{const e=document.createElement(tag);e.className="pre";txt(e,v);a.append(e)};p(`Q${i+1} · ${o.toUpperCase()} · ${q.source} · ${q.date}` ,"h3");if(q.passage)p(q.passage);if(q.parts.length)p(q.parts.map((v,j)=>`${j+1}. ${v}`).join("\n"));p(q.stem);if(q.prompt)p(q.prompt);q.options.forEach((v,j)=>p("ABCD"[j]+". "+v+(q.answer===j?" ✓":"")+(state.answers[i]===j?" [your choice]":"")+(q.rationales[j]?"\n"+q.rationales[j]:"")));p("Correct: "+(q.answer>=0?"ABCD"[q.answer]:"Not provided")+"\n"+q.explanation);if(q.trap)p("Trap: "+q.trap);if(q.basis||q.evidence.length)p("Basis: "+q.basis+"\n"+q.evidence.map(e=>`Page ${e.page??"?"}: ${e.quote??""}`).join("\n"));$("review").append(a)}offset+=50;if(offset<list.length)$("review").append(more)}more.addEventListener("click",add);add()}
+async function loadFiles(){
+  const files=[...($("jsonFiles").files||[])];
+  if(!files.length){txt($("loadMessage"),"Choose at least one .json file from your Mac first.");return}
+  $("loadFiles").disabled=true;txt($("loadMessage"),"Reading "+files.length+" local JSON file(s)…");
+  try{
+    let existing=await dbGetAll(),ok=0,errors=[];
+    for(const file of files){
+      try{
+        const raw=JSON.parse(await file.text());
+        const questions=normalizeDataset(raw,file.name);
+        if(!questions.length)throw new Error("No usable questions found");
+        const key="local-file:"+file.name+":"+file.lastModified;
+        const item={key,title:String(raw.title||file.name),source:String(raw.source||""),importedAt:Date.now(),questions};
+        await dbPut(item);existing=existing.filter(d=>d.key!==key);existing.push(item);ok++;
+      }catch(e){errors.push(file.name+" — "+e.message)}
+    }
+    rebuildBank(existing);txt($("loadMessage"),`${ok} local file(s) imported. ${errors.length?"Errors:\n"+errors.join("\n"):"Question bank saved in this browser; no server or internet required."}`);show("resume",!!loadSavedTest());
+  }catch(e){txt($("loadMessage"),"Could not access browser storage: "+e.message)}finally{$("loadFiles").disabled=false}
+}
+async function loadUrls(replace=false){const urls=$("urlList").value.split(/\s+/).map(x=>x.trim()).filter(Boolean);if(!urls.length){txt($("loadMessage"),"Paste at least one direct JSON URL.");return}$("loadUrls").disabled=true;txt($("loadMessage"),"Loading "+urls.length+" URL(s)…");try{let existing=replace?[]:await dbGetAll(),ok=0,errors=[];for(const url of urls){try{const response=await fetch(url,{cache:"no-store"});if(!response.ok)throw new Error("HTTP "+response.status);const raw=await response.json();const questions=normalizeDataset(raw,url);if(!questions.length)throw new Error("No usable questions found");const key=url;const item={key,title:String(raw.title||url),source:String(raw.source||""),importedAt:Date.now(),questions};await dbPut(item);existing=existing.filter(d=>d.key!==key);existing.push(item);ok++}catch(e){errors.push(url+" — "+e.message)}}rebuildBank(existing);txt($("loadMessage"),`${ok} URL(s) loaded. ${errors.length?"Errors:\n"+errors.join("\n"):"Question bank saved in this browser."}`);show("resume",!!loadSavedTest())}catch(e){txt($("loadMessage"),"Could not access browser storage: "+e.message)}finally{$("loadUrls").disabled=false}}
+async function restoreBank(){try{const ds=await dbGetAll();rebuildBank(ds);show("resume",!!loadSavedTest());txt($("loadMessage"),ds.length?`Restored ${ds.length} saved dataset(s) from this browser. You can practise offline.`:"No saved datasets yet. Choose local JSON files above or paste JSON URLs.")}catch(e){txt($("loadMessage"),"Browser storage is unavailable: "+e.message)}}
+$("loadFiles").addEventListener("click",loadFiles);$("loadUrls").addEventListener("click",()=>loadUrls(false));$("refreshUrls").addEventListener("click",()=>loadUrls(false));$("clearBank").addEventListener("click",async()=>{if(!confirm("Delete all imported datasets saved in this browser?"))return;await dbClear();bank=[];byId.clear();refreshFilters();updateAvailable();removeSave();show("resume",false);txt($("loadMessage"),"Saved question bank cleared.")});
+$("month").addEventListener("change",()=>{refreshDates();updateAvailable()});for(const id of ["sourceFilter","date","difficulty","topic","count"])$(id).addEventListener("change",updateAvailable);
+$("start").addEventListener("click",()=>{if(loadSavedTest()&&!confirm("Replace the saved unfinished test?"))return;const selected=eligible();let ids=selected.map(q=>q.id);if($("shuffle").checked)shuffle(ids);else ids.sort((a,b)=>{const x=byId.get(a),y=byId.get(b);return x.date.localeCompare(y.date)||x.source.localeCompare(y.source)});if($("count").value!=="all")ids=ids.slice(0,Number($("count").value));const sec=Number($("seconds").value);if(!Number.isFinite(sec)||sec<15||sec>300){txt($("setupMessage"),"Choose 15–300 seconds.");return}start(ids,sec)});
+$("resume").addEventListener("click",()=>{const s=loadSavedTest();if(s){state=s;openTest()}});$("go").addEventListener("click",()=>{const n=Number($("jump").value);if(Number.isInteger(n)&&n>=1&&n<=state.ids.length)nav(n-1)});$("prev").addEventListener("click",()=>nav(state.index-1));$("next").addEventListener("click",()=>nav(state.index+1));$("clear").addEventListener("click",()=>{if(Date.now()>=state.deadline){finish();return}state.answers[state.index]=null;render();save()});$("mark").addEventListener("click",()=>{state.marked[state.index]=!state.marked[state.index];updateStatus();save()});$("submit").addEventListener("click",()=>{if(confirm("Submit? Answers will be revealed and this test will end."))finish()});$("reviewFilter").addEventListener("change",review);$("retry").addEventListener("click",()=>{const ids=state.ids.filter((_,i)=>outcome(i)!=="correct"),sec=state.seconds;start(ids,sec)});$("restart").addEventListener("click",()=>{show("results",false);show("setup",true);show("resume",!!loadSavedTest())});document.addEventListener("visibilitychange",()=>{if(state&&!state.finished){accrue();save();tick()}});window.addEventListener("pagehide",()=>{if(state&&!state.finished){accrue();save()}});
+restoreBank();
+</script>
+</body>
+</html>

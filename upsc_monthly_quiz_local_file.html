@@ -110,18 +110,37 @@ function db(){if(!dbPromise)dbPromise=new Promise((resolve,reject)=>{const r=ind
 async function dbGetAll(){const d=await db();return new Promise((resolve,reject)=>{const r=d.transaction(STORE).objectStore(STORE).getAll();r.onsuccess=()=>resolve(r.result||[]);r.onerror=()=>reject(r.error)})}
 async function dbPut(item){const d=await db();return new Promise((resolve,reject)=>{const r=d.transaction(STORE,"readwrite").objectStore(STORE).put(item);r.onsuccess=()=>resolve();r.onerror=()=>reject(r.error)})}
 async function dbClear(){const d=await db();return new Promise((resolve,reject)=>{const r=d.transaction(STORE,"readwrite").objectStore(STORE).clear();r.onsuccess=()=>resolve();r.onerror=()=>reject(r.error)})}
-function normSource(s){s=String(s||"Unknown source").trim();if(/insights\s*ias/i.test(s))return "InsightsIAS";if(/vajiram/i.test(s))return "Vajiram";return s}
-function answerIndex(q){if(Number.isInteger(q.answer)&&q.answer>=0&&q.answer<=(q.options||[]).length-1)return q.answer;const label=String(q.answer_label||q.answer||"").trim().toUpperCase();const i="ABCD".indexOf(label[0]);if(i>=0&&i<(q.options||[]).length)return i;const val=String(q.answer_text||"").trim();if(val){const j=(q.options||[]).findIndex(o=>String(o).trim()===val);if(j>=0)return j}return -1}
+function normSource(s){s=String(s||"Unknown source").trim();if(/insights\s*ias|insights\s+on\s+india/i.test(s))return "InsightsIAS";if(/vajiram/i.test(s))return "Vajiram";return s}
+function answerIndex(q){
+  const opts=q.options||[];
+  if(Number.isInteger(q.answer)&&q.answer>=0&&q.answer<opts.length)return q.answer;
+  const correct=q.correct_answer;
+  const label=String(q.answer_label??(correct&&typeof correct==="object"?correct.label:"")??(typeof q.answer==="string"?q.answer:"")).trim().toUpperCase();
+  if(label){let i=opts.findIndex(o=>String(o?.label??"").trim().toUpperCase()===label);if(i<0)i="ABCD".indexOf(label[0]);if(i>=0&&i<opts.length)return i;}
+  const val=String(q.answer_text??(correct&&typeof correct==="object"?correct.text:"")??(typeof q.answer==="string"?q.answer:"")).trim();
+  if(val){const j=opts.findIndex(o=>String(typeof o==="string"?o:o?.text??"").trim()===val);if(j>=0)return j}
+  return -1;
+}
 function normalizeDataset(raw, origin){
   if(Array.isArray(raw))raw={questions:raw};
-  if(!raw||!Array.isArray(raw.questions))throw new Error("JSON must contain a top-level questions array (or be an array of questions).");
+  if(!raw||typeof raw!=="object")throw new Error("JSON root must be an object or an array.");
   const datasetSource=normSource(raw.source||raw.title||origin||"Unknown source");
-  return raw.questions.map((q,i)=>{
-    const source=normSource(q.source||datasetSource), date=String(q.date||q.published_date||q.quiz_date||"").slice(0,10);
-    const options=Array.isArray(q.options)?q.options.map(x=>typeof x==="string"?x:(x?.text??JSON.stringify(x))):[];
-    const answer=answerIndex({...q,options});
-    const id=String(q.id??q.source_question_id??`${source}-${date}-${i+1}`);
-    return {id:`${source}::${id}::${i}`,source,date,month:date.length>=7?date.slice(0,7):"Undated",stem:String(q.stem??q.question??q.title??""),passage:String(q.passage??""),parts:Array.isArray(q.parts)?q.parts.map(x=>typeof x==="string"?x:(x?.text??JSON.stringify(x))):[],prompt:String(q.prompt??""),options,answer,rationales:Array.isArray(q.rationales)?q.rationales.map(x=>String(x??"")):[],explanation:String(q.explanation??q.explanation_text??""),trap:String(q.trap??""),basis:String(q.basis??""),evidence:Array.isArray(q.evidence)?q.evidence:[],topic:String(q.topic??"Uncategorised"),difficulty:String(q.difficulty??"unspecified").toLowerCase(),sourceUrl:String(q.source_url||raw.source_url||origin||""),accuracy:q.accuracy??null};
+  // Insights on India export: quizzes[] contains dated quiz objects, each with its own questions[].
+  let inputQuestions=[];
+  if(Array.isArray(raw.questions)) inputQuestions=raw.questions.map((q,i)=>({q,quizDate:"",quizUrl:"",index:i}));
+  else if(Array.isArray(raw.quizzes)){
+    for(const quiz of raw.quizzes){
+      if(!Array.isArray(quiz.questions))continue;
+      quiz.questions.forEach((q,i)=>inputQuestions.push({q,quizDate:quiz.date||"",quizUrl:quiz.url||"",index:inputQuestions.length}));
+    }
+  } else throw new Error("No questions[] or quizzes[].questions[] found in this JSON.");
+  return inputQuestions.map(({q,quizDate,quizUrl,index:i})=>{
+    const source=normSource(q.source||datasetSource), date=String(q.date||quizDate||q.published_date||q.quiz_date||"").slice(0,10);
+    const rawOptions=Array.isArray(q.options)?q.options:[];
+    const options=rawOptions.map(x=>typeof x==="string"?x:(x?.text??x?.value??JSON.stringify(x)));
+    const answer=answerIndex({...q,options:rawOptions});
+    const id=String(q.id??q.source_question_id??q.question_id??`${source}-${date}-${q.number??i+1}`);
+    return {id:`${source}::${id}::${i}`,source,date,month:date.length>=7?date.slice(0,7):"Undated",stem:String(q.stem??q.question??q.title??""),passage:String(q.passage??""),parts:Array.isArray(q.parts)?q.parts.map(x=>typeof x==="string"?x:(x?.text??JSON.stringify(x))):[],prompt:String(q.prompt??""),options,answer,rationales:Array.isArray(q.rationales)?q.rationales.map(x=>String(x??"")):[],explanation:String(q.explanation??q.explanation_text??""),trap:String(q.trap??""),basis:String(q.basis??""),evidence:Array.isArray(q.evidence)?q.evidence:[],topic:String(q.topic??"Uncategorised"),difficulty:String(q.difficulty??"unspecified").toLowerCase(),sourceUrl:String(q.source_url||quizUrl||raw.source_url||origin||""),accuracy:q.accuracy??null};
   }).filter(q=>q.stem&&q.options.length>=2);
 }
 function rebuildBank(datasets){const merged=[];for(const d of datasets)merged.push(...d.questions);const seen=new Set();bank=merged.filter(q=>{const k=q.source+"|"+q.date+"|"+q.id;if(seen.has(k))return false;seen.add(k);return true});byId=new Map(bank.map(q=>[q.id,q]));sourceTitles=datasets.map(d=>d.title).filter(Boolean);refreshFilters();updateAvailable();}
@@ -156,14 +175,14 @@ async function loadFiles(){
         const questions=normalizeDataset(raw,file.name);
         if(!questions.length)throw new Error("No usable questions found");
         const key="local-file:"+file.name+":"+file.lastModified;
-        const item={key,title:String(raw.title||file.name),source:String(raw.source||""),importedAt:Date.now(),questions};
+        const item={key,title:String(raw.title||raw.source||file.name),source:String(raw.source||""),importedAt:Date.now(),questions};
         await dbPut(item);existing=existing.filter(d=>d.key!==key);existing.push(item);ok++;
       }catch(e){errors.push(file.name+" — "+e.message)}
     }
     rebuildBank(existing);txt($("loadMessage"),`${ok} local file(s) imported. ${errors.length?"Errors:\n"+errors.join("\n"):"Question bank saved in this browser; no server or internet required."}`);show("resume",!!loadSavedTest());
   }catch(e){txt($("loadMessage"),"Could not access browser storage: "+e.message)}finally{$("loadFiles").disabled=false}
 }
-async function loadUrls(replace=false){const urls=$("urlList").value.split(/\s+/).map(x=>x.trim()).filter(Boolean);if(!urls.length){txt($("loadMessage"),"Paste at least one direct JSON URL.");return}$("loadUrls").disabled=true;txt($("loadMessage"),"Loading "+urls.length+" URL(s)…");try{let existing=replace?[]:await dbGetAll(),ok=0,errors=[];for(const url of urls){try{const response=await fetch(url,{cache:"no-store"});if(!response.ok)throw new Error("HTTP "+response.status);const raw=await response.json();const questions=normalizeDataset(raw,url);if(!questions.length)throw new Error("No usable questions found");const key=url;const item={key,title:String(raw.title||url),source:String(raw.source||""),importedAt:Date.now(),questions};await dbPut(item);existing=existing.filter(d=>d.key!==key);existing.push(item);ok++}catch(e){errors.push(url+" — "+e.message)}}rebuildBank(existing);txt($("loadMessage"),`${ok} URL(s) loaded. ${errors.length?"Errors:\n"+errors.join("\n"):"Question bank saved in this browser."}`);show("resume",!!loadSavedTest())}catch(e){txt($("loadMessage"),"Could not access browser storage: "+e.message)}finally{$("loadUrls").disabled=false}}
+async function loadUrls(replace=false){const urls=$("urlList").value.split(/\s+/).map(x=>x.trim()).filter(Boolean);if(!urls.length){txt($("loadMessage"),"Paste at least one direct JSON URL.");return}$("loadUrls").disabled=true;txt($("loadMessage"),"Loading "+urls.length+" URL(s)…");try{let existing=replace?[]:await dbGetAll(),ok=0,errors=[];for(const url of urls){try{const response=await fetch(url,{cache:"no-store"});if(!response.ok)throw new Error("HTTP "+response.status);const raw=await response.json();const questions=normalizeDataset(raw,url);if(!questions.length)throw new Error("No usable questions found");const key=url;const item={key,title:String(raw.title||raw.source||url),source:String(raw.source||""),importedAt:Date.now(),questions};await dbPut(item);existing=existing.filter(d=>d.key!==key);existing.push(item);ok++}catch(e){errors.push(url+" — "+e.message)}}rebuildBank(existing);txt($("loadMessage"),`${ok} URL(s) loaded. ${errors.length?"Errors:\n"+errors.join("\n"):"Question bank saved in this browser."}`);show("resume",!!loadSavedTest())}catch(e){txt($("loadMessage"),"Could not access browser storage: "+e.message)}finally{$("loadUrls").disabled=false}}
 async function restoreBank(){try{const ds=await dbGetAll();rebuildBank(ds);show("resume",!!loadSavedTest());txt($("loadMessage"),ds.length?`Restored ${ds.length} saved dataset(s) from this browser. You can practise offline.`:"No saved datasets yet. Choose local JSON files above or paste JSON URLs.")}catch(e){txt($("loadMessage"),"Browser storage is unavailable: "+e.message)}}
 $("loadFiles").addEventListener("click",loadFiles);$("loadUrls").addEventListener("click",()=>loadUrls(false));$("refreshUrls").addEventListener("click",()=>loadUrls(false));$("clearBank").addEventListener("click",async()=>{if(!confirm("Delete all imported datasets saved in this browser?"))return;await dbClear();bank=[];byId.clear();refreshFilters();updateAvailable();removeSave();show("resume",false);txt($("loadMessage"),"Saved question bank cleared.")});
 $("month").addEventListener("change",()=>{refreshDates();updateAvailable()});for(const id of ["sourceFilter","date","difficulty","topic","count"])$(id).addEventListener("change",updateAvailable);

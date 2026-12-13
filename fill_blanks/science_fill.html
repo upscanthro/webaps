@@ -1,0 +1,2396 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stitch Reader Ultimate: Master Edition</title>
+
+<style>
+:root {
+    --bg: #0a0a0a;
+    --text: #a0a0a0;
+    --header: #ffffff;
+    --border: #222;
+    --pill-bg: #151515;
+    --pill-border: #333;
+    --reveal-border: rgba(255,255,255,0.12);
+    --sidebar-w: 260px;
+}
+
+[data-theme="light"] {
+    --bg: #fcfcfc;
+    --text: #333;
+    --header: #000;
+    --border: #e0e0e0;
+    --pill-bg: #f0f0f0;
+    --pill-border: #d0d0d0;
+    --reveal-border: rgba(0,0,0,0.1);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+
+body {
+    background:var(--bg);
+    color:var(--text);
+    font-family:"JetBrains Mono","Cascadia Code","Fira Code",monospace;
+    font-size:13px;
+    line-height:1.3;
+    transition:background .2s,color .2s;
+    overflow-x:hidden;
+}
+
+/* HAMBURGER */
+#menu-toggle {
+    position:fixed;
+    top:15px;
+    right:15px;
+    z-index:1100;
+    background:var(--bg);
+    border:1px solid var(--border);
+    color:var(--text);
+    width:35px;
+    height:35px;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:18px;
+    border-radius:4px;
+    box-shadow:0 4px 10px rgba(0,0,0,.3);
+}
+
+/* SIDEBAR */
+#sidebar {
+    position:fixed;
+    right:-280px;
+    top:0;
+    bottom:0;
+    width:var(--sidebar-w);
+    background:var(--bg);
+    border-left:1px solid var(--border);
+    z-index:1050;
+    transition:right .2s ease;
+    display:flex;
+    flex-direction:column;
+    padding:60px 15px 20px;
+}
+
+#sidebar.open { right:0; }
+
+.sidebar-controls {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:4px;
+    margin-bottom:20px;
+}
+
+.sidebar-controls button {
+    background:var(--pill-bg);
+    border:1px solid var(--pill-border);
+    color:var(--text);
+    padding:6px;
+    font-family:inherit;
+    font-size:9px;
+    cursor:pointer;
+    text-transform:uppercase;
+    font-weight:bold;
+}
+
+.sidebar-controls button:hover {
+    background:var(--border);
+    color:var(--header);
+}
+
+.sidebar-controls .full-width {
+    grid-column:span 2;
+}
+
+#toc {
+    flex-grow:1;
+    overflow-y:auto;
+    border-top:1px solid var(--border);
+    padding-top:10px;
+}
+
+.toc-link {
+    display:block;
+    padding:4px 0;
+    color:var(--text);
+    text-decoration:none;
+    font-size:11px;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    border-bottom:1px solid transparent;
+}
+
+.toc-link:hover {
+    color:var(--header);
+    border-bottom-color:var(--border);
+}
+
+/* READER */
+#reader-frame {
+    padding:60px 20px;
+    width:100%;
+    max-width:100%;
+}
+
+.section-block {
+    margin-bottom:25px;
+    scroll-margin-top:20px;
+}
+
+h1 {
+    font-size:1.4rem;
+    color:var(--header);
+    margin-bottom:6px;
+    border-bottom:1px solid var(--border);
+    padding-bottom:4px;
+}
+
+h2 {
+    font-size:1.1rem;
+    color:var(--header);
+    margin-top:10px;
+    margin-bottom:4px;
+}
+
+ul { list-style:none; }
+
+li {
+    position:relative;
+    padding-left:18px;
+    margin-bottom:2px;
+}
+
+li::before {
+    content:"*";
+    position:absolute;
+    left:0;
+    opacity:.5;
+}
+
+p { margin-bottom:6px; }
+
+hr {
+    border:0;
+    border-top:1px dashed var(--border);
+    margin:20px 0;
+}
+
+/* MASKED TEXT */
+.mask-pill {
+    display:inline;
+    background:var(--pill-bg);
+    border:1px solid var(--pill-border);
+    padding:0 3px;
+    border-radius:2px;
+    cursor:pointer;
+    user-select:none;
+}
+
+.mask-content {
+    filter:blur(14px);
+    opacity:0;
+    pointer-events:none;
+}
+
+.mask-pill.revealed {
+    background:transparent;
+    border:1px solid var(--reveal-border);
+}
+
+.mask-pill.revealed > .mask-content {
+    filter:blur(0);
+    opacity:1;
+    pointer-events:auto;
+    font-style:italic;
+}
+
+.mask-pill:not(.revealed)::after {
+    content:'...';
+    font-size:10px;
+    opacity:.4;
+    margin-left:2px;
+}
+
+.hidden { display:none !important; }
+</style>
+</head>
+
+<body data-theme="dark">
+
+<!-- ==========================================
+     YOUR CONTENT GOES HERE
+     Replace the sample text with your TXT content.
+     Keep the textarea opening and closing tags.
+=========================================== -->
+
+<textarea id="embedded-text" class="hidden">
+///
+/// PASTE HERE
+///
+
+# Science & Technology - Layered Active Recall
+
+
+---
+
+
+## 1. Space Technology
+
+| Topic | Key Fact |
+|-----------|--------------|
+| Space Economy Global {{2035}} | ${{1.8}} trillion |
+| Global Space Economy {{2023}} | ${{630}} billion |
+| India's Space Economy {{2024}} | ${{8.4}} billion (~{{2-3%}} global) |
+| India Target {{2033}} | ${{44}} billion |
+| Commercial Share Global {{2023}} | {{78%}} |
+| ISRO Launch {{104}} Satellites Cost | ${{15}} million |
+| SpaceX Single Satellite Cost | ${{60}} million |
+| ISRO Budget {{2025-26}} | ₹{{13,416.20}} crore (${{1.6B}}) |
+| {{NASA}} Budget Same Period | ${{25}} billion |
+| Space Tourism Market {{2034}} | ${{5.27}} billion |
+| Space Tourism {{CAGR}} | {{16.20%}} |
+| {{Blue Origin}} Seat Cost | ${{150,000}} minimum |
+| {{Artemis Accords}} Launched | {{2020}} by {{NASA}} & US State Department |
+| {{Artemis I}} Launch | {{December 2022}} |
+| ISRO {{Cyberattacks}} Daily | {{100+}} |
+| Space {{Debris}} Objects Tracked | {{40,000+}} |
+| ISRO's {{IS4OM}} Full Form | System for {{Safe}} and {{Sustainable}} Space Operations Management |
+| Space Debris Guidelines Compliance | {{30%}} |
+| ISRO {{PSLV-C58}} Left | {{Zero}} debris |
+| {{Gaganyaan}} Mission Cost | ${{2.32}} billion |
+| Gaganyaan Crew | {{3}} astronauts |
+| {{Bharatiya Antariksh Station}} First Module Launch | {{2028}} |
+| BAS Full Operationalization | {{2035}} |
+| BAS Crewed {{Lunar}} Mission | {{2040}} |
+| {{Chandrayaan-3}} Landing Site | {{South Pole}} |
+| {{Aditya-L1}} Position | {{L1}} Lagrange Point |
+| {{LIGO-India}} Location | {{Hingoli, Maharashtra}} |
+| {{CE20}} Cryogenic Engine Thrust | {{20}} tonnes (enhanced {{22}} tonnes) |
+| CE20 Fuel | Liquid {{Hydrogen}} (-{{253}}°C) + {{LOX}} (-{{183}}°C) |
+| {{NavIC}} Accuracy Civilian | {{20 meters}} |
+| NavIC Accuracy Military | Less than {{10}} meters |
+| NavIC Satellites | {{7}} satellites |
+| {{NVS-02}} Launch Date | {{January 29, 2025}} |
+| NVS-02 Mission Number | {{100th}} launch from {{SDSC}} |
+
+---
+
+
+## 2. Biotechnology
+
+| Topic | Key Fact |
+|-----------|--------------|
+| India Biotech Rank | {{12th}} largest |
+| India Global Share | {{3%}} |
+| Bioeconomy GDP Contribution {{2021-22}} | {{2.6%}} |
+| Biotech Startups Growth | {{50}} to {{5,300}} (10+ years) |
+| Startup Projection {{2025}} | {{10,000+}} |
+| BioE3 Policy Target | ${{300}} billion by {{2030}} |
+| First {{GMO}} Created | {{1973}} |
+| CRISPR-Cas9 Stands For | {{Clustered Regularly Interspaced Short Palindromic Repeats}}-CRISPR-associated protein {{9}} |
+| CRISPR Called | {{Genetic scissors}} |
+| {{Genome India Project}} Launch | {{2020}} |
+| Genomes Sequenced | {{10,000}} |
+| First GM Crop Commercialized | {{1996}} |
+| GM Crops Grown Worldwide | {{200+}} |
+| Countries Growing GM Crops | {{25+}} |
+| {{Bt Cotton}} Cry Gene | {{Cry1Ac}} from {{Bacillus thuringiensis}} |
+| {{GEAC}} Full Form | {{Genetic Engineering Appraisal Committee}} |
+| {{CAR-T Cells}} Known As | Living Drugs |
+| {{mRNA}} Vaccine Example | {{Pfizer}}, {{Moderna}} |
+| mRNA Storage Temp | -{{70}}°C to -{{20}}°C |
+| India mRNA {{Omicron}} Vaccine | {{GEMCOVAC-OM}} |
+| {{MDT}} Baby Technique | {{Mitochondrial}} Donation Treatment |
+
+---
+
+## 3. Nanotechnology
+
+| Topic | Key Fact |
+|-----------|--------------|
+| Nanotech Scale | {{1-100}} nanometers |
+| {{Nano Mission}} Launch (DST) | {{2001}} |
+| {{NSTI}} Full Form | {{Nano Science and Technology Initiative}} |
+| Tata Chemicals Energy Storage | {{10x}} more than traditional |
+| {{CeNSE}} Location | {{IISc Bangalore}} |
+
+
+---
+
+
+## 4. Computers & Robotics
+
+| Topic | Key Fact |
+|-----------|--------------|
+| AI Global GDP Increase by {{2030}} | {{14%}} / ${{15.7}} trillion |
+| AI Growth India by {{2035}} | {{1.3%}} annual rate |
+| {{MIT}} Productivity Study | {{14%}} increase |
+| {{GPAI}} Joined | {{2020}} with {{15}} countries |
+| {{AIRAWAT}} Full Form | AI Research, Analytics and Knowledge {{Assimilation}} Platform |
+| {{INDIAai}} Mission Launch | {{2025}} |
+| {{S.A.R.A.H.}} Full Form | Smart AI Resource Assistant for {{Health}} |
+| {{iOncology.ai}} Developed By | {{AIIMS Delhi}} + {{C-DAC Pune}} |
+| AI Healthcare Guidelines By | {{ICMR}} |
+| India Animation Market {{2024}} | ${{2.4}} billion |
+| India Animation Market {{2030}} | ${{14.69}} billion |
+| Animation {{CAGR}} | {{35.04%}} |
+| {{Blockchain}} Global GDP {{2025}} | {{10%}} |
+| {{WEF}} Presidio Principles | {{Blockchain bill of rights}} |
+| {{Vishvasya}} Full Form | National {{Blockchain}} Technology Stack |
+| {{Praamaanik}} Purpose | Verify origin of {{mobile applications}} |
+| {{NBFLite}} Purpose | Rapid {{prototyping}} for startups |
+| {{Quantum Year}} UN | {{2025}} - {{100}} years since Heisenberg |
+| {{Heisenberg}} Paper Year | {{1925}} |
+| Google {{Sycamore}} Speed | {{200x}} faster than conventional |
+| {{NQM}} Target Qubits | {{50-1000}} physical qubits |
+| NQM Quantum Communication Range | {{2000}} km |
+| {{T-Hubs}} Number | {{4}} Thematic Hubs |
+| {{NQCO}} Full Form | National Quantum {{Coordination}} Office |
+| NQM Launch | {{2023}} |
+| {{6G}} Data Rates | {{1}} Tbps |
+| {{Bharat 6G Alliance}} Objective | Global leadership in {{6G}} |
+| {{Wi-Fi 7}} Speed | {{330}} Gbps per access point |
+| Wi-Fi 7 vs Wi-Fi 6 | {{4x}} bandwidth |
+| Cloud Breach India {{2024}} | {{37%}} organizations |
+| Cloud Users India | {{98%}} organizations |
+| Multi-Cloud Organizations | {{79%}} |
+| {{FASTag}} Technology | {{RFID}} |
+| RFID Full Form | {{Radio Frequency Identification}} |
+
+---
+
+## 5. Intellectual Property Rights
+
+| Topic | Key Fact |
+|-----------|--------------|
+| Patent {{Evergreening}} Example | Novartis {{Glivec}} |
+| {{Section 3(d)}} Purpose | Prevents minor modifications without {{efficacy}} improvement |
+| Supreme Court {{Novartis}} Year | {{2013}} |
+| Female Inventors Patent Share | {{10.2%}} |
+| Patent Filings FY {{2023-24}} | {{90,000+}} |
+| Patents Granted FY 2023-24 | {{1,03,000+}} |
+| Patent Examination Time | {{53}} months |
+| Domestic Filings | {{50%+}} |
+| {{IPAB}} Full Form | Intellectual Property {{Appellate}} Board |
+| {{NIPAM}} Full Form | National Intellectual Property {{Awareness}} Mission |
+| {{WIPO GRATK}} Treaty | {{2024}} |
+| GRATK Full Form | {{Genetic Resources}} and {{Traditional Knowledge}} |
+
+
+---
+
+
+## 6. Alternative Energy Technology
+
+| Topic | Key Fact |
+|-----------|--------------|
+| Nuclear Reactors India | {{25}} reactors |
+| Nuclear Plants | {{8}} plants |
+| Installed Capacity | {{8,880}} MW |
+| Nuclear Share FY {{2023-24}} | {{3.1%}} |
+| Nuclear Generation 2023-24 | {{44,646}} GWh |
+| Target {{2032}} | {{20}} GW |
+| Target {{2047}} | {{100}} GW |
+| Reactors Under Construction | {{11}} ({{8,700}} MW) |
+| {{PHWR}} Full Form | {{Pressurised Heavy Water}} Reactor |
+| {{PFBR}} Full Form | {{Pulsed Fast Breeder}} Reactor |
+| {{FBR}} Fuel | {{Plutonium}} |
+| {{CLND}} Act | Civil {{Liability}} for Nuclear Damage |
+| Three-Stage Visionary | {{Homi Bhabha}} |
+| India Tokamak | {{ADITYA}} |
+| China Tokamak Duration | {{1,000+}} seconds |
+| {{ITER}} Location | {{France}} |
+| Nuclear Mission Target | {{100}} GW by {{2047}} |
+| {{SMR}} Capacity | Up to {{300}} MW |
+| SMR Target by {{2033}} | {{5}} reactors |
+| {{BSR}} Full Form | {{Bharat Small Reactors}} |
+| BSR Capacity | {{220}} MW |
+| {{NGHM}} Launch | {{2023}} |
+| Green {{H2}} Target | {{5}} MMT per annum |
+| Renewable Capacity Addition | {{125}} GW |
+| NGHM Investment Target | ₹{{8}} lakh crore |
+| NGHM Jobs | {{6}} lakh |
+| NGHM Import Reduction | ₹{{1}} lakh crore |
+| NGHM Emission Abatement | {{50}} MT annually |
+| {{SIGHT}} Full Form | {{Strategic Interventions}} for Green Hydrogen Transition Programme |
+| {{SHIP}} Full Form | {{Strategic Hydrogen Innovation Partnership}} |
+| Ethanol Blending Started | {{2003}} |
+| Ethanol Target | {{20%}} by {{2025}} |
+| Lithium-ion Market {{2024}} | ${{3.9}} billion |
+| Lithium-ion Market {{2033}} | ${{26}} billion |
+| Lithium-ion {{CAGR}} | {{22.2%}} |
+
+---
+
+## 7. Health
+
+| Topic | Key Fact |
+|-----------|--------------|
+| {{CDSCO}} Full Form | Central Drugs {{Standard Control}} Organisation |
+| WHO-{{GMP}} Compliant Units | {{2,000}} of 10,500 |
+| {{API}} Import Source | {{China}} & {{Taiwan}} |
+| Pharma Market {{2030}} | ${{130}} billion |
+| {{Biobanks}} in India | {{19}} recognized |
+| {{Genome India}} Populations | {{99}} ethnic groups |
+| {{Phenome India}} Samples | {{10,000}} |
+| {{PRaGeD}} Full Form | {{Paediatric Rare Genetic Disorders}} |
+| Rare Disease Policy | {{NPRD 2021}} |
+| Rare Diseases Listed | {{63}} |
+| Rare Disease Burden India | {{33%}} global |
+| Rare Disease Budget {{2023-24}} | ₹{{93}} crore |
+| National Fund Rare Diseases | ₹{{974}} crore ({{2024-26}}) |
+| Tobacco Deaths India | {{1.3}} million annually |
+| Tobacco Economic Cost | ₹{{1.77}} lakh crore ({{1%}} GDP) |
+| {{ENDS}} Full Form | Electronic {{Nicotine}} Delivery Systems |
+| {{EVALI}} Full Form | E-Cigarette or {{Vaping}} Use-Associated Lung Injury |
+| {{PECA}} Full Form | Prohibition of {{Electronic Cigarettes}} Act |
+| PECA Year | {{2019}} |
+| {{AMR}} Deaths Global {{2050}} | {{2}} million annually (projected) |
+| AMR GDP Loss Global | ${{3.4}} trillion |
+| AMR Deaths India | {{4.95}} million annually |
+| AMR Spike {{2017-2022}} | {{4.5x}} |
+| {{AMR Capital}} | India |
+| ICMR {{E. coli}} Share | {{33%}} |
+| {{NAP-AMR}} Duration | {{2017-2021}} |
+| {{Red Line}} Campaign | {{Antibiotics}} marked with red vertical line |
+| WHO AMR Deaths Reduction Target | {{10%}} by {{2030}} |
+| {{NCDs}} Global Deaths | {{74%}} all deaths |
+| NCDs India Deaths | {{60%+}} |
+| NCDs Economic Loss India | ₹{{280}} lakh crore by {{2030}} |
+| Hypertension Indians {{30-49}} | {{28%}} |
+| {{Diabetes}} Prevalence | {{11.3%}} |
+| {{NTDs}} Require Treatment | {{1.6}} billion globally |
+| NTD Investment Return | ${{25}} per $1 invested |
+| WHO NTDs Certified India | {{Guinea Worm}} Free (2000), {{Yaws}} Free (2016) |
+| {{Trans Fat}} Limit India | {{2%}} by mass of total fat |
+| Trans Fat Label Requirement | {{0.5g}} per 100g |
+| {{AYUSH}} Ministry Established | {{2014}} |
+| AYUSH From | Dept. of {{ISM & Homeopathy}} (1995) |
+| AYUSH Practitioners | {{7.5}} lakh |
+| AYUSH Colleges Undergraduate | {{886}} |
+| AYUSH Colleges Postgraduate | {{251}} |
+| AYUSH Market {{2014}} | ${{2.85}} billion |
+| AYUSH Market {{2023}} | ${{43.4}} billion |
+| International {{Yoga}} Participants 2024 | {{24}} crore |
+| {{FDC}} Full Form | {{Fixed Dose Combination}} |
+| FDC Rule | Rule {{122-E}} |
+---
+---
+
+## 8. Indian S&T Achievers
+
+| Scientist | Key Contribution |
+|---------------|----------------------|
+| {{Dr MS Swaminathan}} | Father of {{Green Revolution}} |
+| {{Norman Borlaug}} | Collaborated with {{Swaminathan}} |
+| {{Mexican Dwarf Wheat}} | Crossbred with {{Japanese}} varieties |
+| {{MSP}} Recommendation | {{50%}} above weighted average cost |
+| {{Jagadish Chandra Bose}} | {{Crescograph}} - plant growth measurement |
+| {{JCB}} Wireless Detection | {{1895}} |
+| {{CV Raman}} Discovery | {{February 28, 1928}} |
+| {{Raman Effect}} | Light deflection changes {{wavelength/frequency}} |
+| Raman Nobel Prize | {{1930}} Physics |
+| Raman First | First {{Asian/non-white}} Nobel in sciences |
+| Sea Water Color | Not {{Rayleigh}} scattering |
+| Raman Bharat Ratna | {{1954}} |
+| {{Visvesvaraya}} Born-Died | {{1861-1962}} |
+| MV Known As | Sir {{MV}} |
+| MV Diwan of | {{Mysore}} |
+| {{KRS Dam}} River | {{Cauvery}} |
+| MV Engineered College | {{Bangalore}} |
+| MV KCIE | {{1915}} |
+| MV Bharat Ratna | {{1955}} |
+| {{Engineers Day}} | {{September 15}} |
+| {{SN Bose}} Year | {{1924}} paper to Einstein |
+| {{Bose-Einstein Statistics}} | {{1924}} |
+| {{BEC}} Temperature | Near {{absolute zero}} (~0 Kelvin) |
+| BEC Properties | {{Superfluidity}}, {{Superconductivity}}, Quantum Coherence |
+| Bose Particles Called | {{Bosons}} |
+| Boson {{Spins}} | {{Integer}} (0, 1, 2...) |
+| Bose Padma | Padma {{Vibhushan}} (1954) |
+| Bose Institution | S.N. Bose National Centre for Basic Sciences, {{Kolkata}} |
+
+
+---
+
+
+## 9. Miscellaneous
+
+| Topic | Key Fact |
+|-----------|--------------|
+| {{Drone}} Weight Categories | {{Nano, Micro, Small, Medium, Large}} |
+| {{DGCA}} Full Form | Directorate General of {{Civil Aviation}} |
+| {{SVAMITVA}} Scheme | Drone use for {{mapping}} |
+| {{Kisan Drone}} | {{Insecticides/nutrients}} spray |
+| {{MQ-9B}} Drones From | {{US}} |
+| {{BMD}} Phase I Range | {{2,000}} km |
+| BMD Phase II Range | {{5,000}} km |
+| {{PAD}} Full Form | {{Prithvi Air Defence}} |
+| {{AAD}} Full Form | {{Advanced Air Defence}} |
+| {{AD-1}} Purpose | {{Endo}} and low {{exo-atmospheric}} |
+| {{AD-2}} Purpose | Intermediate range ({{3,000-5,500}} km) |
+| {{Project Kusha}} | Indigenous {{missile}} |
+| {{NFU}} Full Form | No {{First Use}} policy |
+| {{ADAS}} Full Form | Advanced {{Driver Assistance}} Systems |
+| {{NHAI}} Full Form | National Highways Authority of India |
+| {{FASTag}} Mandatory | {{February 2021}} |
+| FASTag Technology | {{RFID}} |
+| {{GPS Toll}} Technology | {{GPS}} |
+| {{Vigyan Dhara}} Launch | {{January 2025}} |
+| Vigyan Dhara Period | {{2021-22}} to {{2025-26}} |
+| Vigyan Dhara Outlay | ₹{{10,579.84}} crore |
+| FY 2025-26 Allocation | ₹{{1,425}} crore |
+| {{ANRF}} Full Form | {{Anusandhan}} National Research Foundation |
+| {{AIM}} Full Form | {{Atal Innovation Mission}} |
+| India {{Publications}} Rank | {{3rd}} globally |
+| India {{Patents}} 2022 | {{6th}} |
+| {{GII 2024}} Rank | {{39th}} |
+| {{R&D Spending}} India | Less than {{1%}} GDP |
+| {{PhD Enrollment}} 2021-22 | {{2.12}} lakh |
+| Colleges with PhD Programs | {{2.7%}} |
+| {{MATSYA 6000}} Depth | {{6,000}} meters |
+| {{Samudrayaan}} Project | {{Manned submersible}} |
+| MATSYA 6000 Crew | {{3}} humans |
+| Sixth Country Capability | India after {{US, Russia, Japan, France, China}} |
+| {{Blue Economy}} Focus | {{Cobalt, Nickel, Rare Earth Elements}} |
+| {{IPOI}} Full Form | {{Indo-Pacific Oceans' Initiative}} |
+| IPOI Pillars | {{Maritime Ecology, Resources, Capacity Building, S&T}} |
+
+---
+---
+
+## Key Organizations & Abbreviations
+
+| Abbreviation | Full Form |
+|------------------|---------------|
+| ISRO | Indian {{Space Research}} Organisation |
+| IN-SPACe | Indian National Space {{Promotion and Authorisation}} Centre |
+| ISAC | Indian Space {{Applications}} Centre |
+| ISERC | Indian Space {{Education and Research}} Centre |
+| SBS | {{Space-Based}} Surveillance |
+| NavIC | Navigation with {{Indian Constellation}} |
+| LVM3 | {{Launch Vehicle}} Mark-3 |
+| RLV-TD | {{Reusable}} Launch Vehicle – {{Technology Demonstrator}} |
+| SSA | Space {{Situational Awareness}} |
+| NETRA | Network for {{Space Objects Tracking}} and Analysis |
+| LIGO | {{Laser Interferometer}} Gravitational-wave Observatory |
+| CRISPR | {{Clustered Regularly}} Interspaced {{Short Palindromic}} Repeats |
+| CAR-T | {{Chimeric Antigen}} Receptor T-cell |
+| MDT | {{Mitochondrial Donation}} Treatment |
+| FRT | {{Facial Recognition}} Technology |
+| VPN | Virtual {{Private}} Network |
+| BaaS | {{Blockchain}} as a Service |
+| NBF | National {{Blockchain}} Framework |
+| NQM | National {{Quantum}} Mission |
+| NQCO | National Quantum {{Coordination}} Office |
+| NQI | National Quantum {{Infrastructure}} |
+| B6GA | {{Bharat 6G}} Alliance |
+| MIMO | {{Multiple-Input Multiple-Output}} |
+| URLLC | {{Ultra-Reliable Low Latency}} Communication |
+| THz | {{Terahertz}} |
+| AMR | {{Antimicrobial}} Resistance |
+| NCD | {{Non-Communicable}} Disease |
+| NTD | {{Neglected Tropical}} Disease |
+| AYUSH | {{Ayurveda, Yoga, Naturopathy, Unani, Siddha, Homeopathy}} |
+| NAM | National {{AYUSH}} Mission |
+| NPRD | National Policy for {{Rare Diseases}} |
+| PECA | {{Prohibition of Electronic Cigarettes}} Act |
+| FSSAI | {{Food Safety}} and {{Standards Authority}} of India |
+| CDSCO | Central Drugs {{Standard Control}} Organisation |
+| SDRA | State Drug {{Regulatory}} Authority |
+| WHO | World {{Health}} Organization |
+| ICMR | Indian Council of {{Medical Research}} |
+| GEAC | {{Genetic Engineering Appraisal}} Committee |
+| GM | {{Genetically Modified}} |
+| GMO | Genetically Modified {{Organism}} |
+| IPR | {{Intellectual Property}} Rights |
+| TRIPS | {{Trade-Related Aspects}} of Intellectual Property Rights |
+| WIPO | World {{Intellectual Property}} Organization |
+| NGHM | National {{Green Hydrogen}} Mission |
+| SIGHT | {{Strategic Interventions}} for Green Hydrogen Transition Programme |
+| SHIP | {{Strategic Hydrogen Innovation}} Partnership |
+| SMR | {{Small Modular}} Reactor |
+| BSR | {{Bharat Small}} Reactor |
+| PFBR | {{Prototype Fast Breeder}} Reactor |
+| PHWR | {{Pressurised Heavy Water}} Reactor |
+| CLND | Civil {{Liability}} for Nuclear Damage |
+| ITER | International {{Thermonuclear Experimental}} Reactor |
+| FDI | {{Foreign Direct}} Investment |
+| WEF | World {{Economic}} Forum |
+| OECD | Organisation for {{Economic Co-operation}} and Development |
+| QUAD | {{Quadrilateral Security}} Dialogue |
+| NASA | National {{Aeronautics}} and Space Administration |
+| ESA | {{European Space}} Agency |
+| ISDB | International Space {{Debris Committee}} |
+| ITU | International {{Telecommunication}} Union |
+| UNOOSA | United Nations Office for {{Outer Space Affairs}} |
+| COPUOS | Committee on the {{Peaceful Uses}} of Outer Space |
+| DPI | {{Digital Public}} Infrastructure |
+| GPAI | {{Global Partnership}} on Artificial Intelligence |
+| LLM | {{Large Language}} Model |
+| NLP | {{Natural Language}} Processing |
+| NLU | Natural Language {{Understanding}} |
+| NLG | Natural Language {{Generation}} |
+| AR | {{Augmented}} Reality |
+| VR | {{Virtual}} Reality |
+| XR | {{Extended}} Reality |
+| MR | {{Mixed}} Reality |
+| IoT | {{Internet of Things}} |
+| AI | {{Artificial Intelligence}} |
+| DST | Department of {{Science and Technology}} |
+| DBT | Department of {{Biotechnology}} |
+| BIRAC | {{Biotechnology Industry}} Research Assistance Council |
+| NAP-AMR | National {{Action Plan}} on Antimicrobial Resistance |
+| GLASS | Global {{Antimicrobial Resistance}} and Use Surveillance System |
+| WASH | {{Water, Sanitation and Hygiene}} |
+| NLM | National {{Livestock}} Mission |
+| ETT | {{Embryo Transfer}} Technology |
+| IVF | {{In-Vitro}} Fertilization |
+| AI | Artificial {{Insemination}} |
+
+
+---
+
+
+## Critical Dates & Years
+
+| {{Event}} | {{Year}} |
+|-----------|----------|
+| Space Economy $1.8T | {{2035}} |
+| Artemis Accords | {{2020}} |
+| Artemis I | {{2022}} |
+| National Space Day | {{August 23}} |
+| Gaganyaan Target | {{2025-2026}} |
+| BAS First Module | {{2028}} |
+| BAS Operational | {{2035}} |
+| India $44B Space | {{2033}} |
+| ISRO 100th Mission | {{2024}} |
+| GPS Spoofing Advisory | {{2025}} |
+| BioE3 Policy | {{2025}} |
+| Bioeconomy $300B | {{2030}} |
+| Genome India Project | {{2020}} |
+| CRISPR Discovery | {{2012}} |
+| First GM Crop | {{1996}} |
+| Bt Cotton Approval | {{2002}} |
+| Nano Mission (DST) | {{2001}} |
+| Quantum Year | {{2025}} |
+| Heisenberg Paper | {{1925}} |
+| NQM Launch | {{2023}} |
+| Bharat 6G Alliance | {{2024}} |
+| Wi-Fi 7 Introduction | {{2024}} |
+| Quantum Treaty | {{2025}} |
+| IPR NIPAM | {{2016}} |
+| NGHM Launch | {{2023}} |
+| Ethanol Blending | {{2003}} (target 20% by 2025) |
+| Nuclear Mission | {{2025-26}} |
+| SMR Target | {{2033}} |
+| Nuclear 100 GW | {{2047}} |
+| PECA Act | {{2019}} |
+| NAP-AMR | {{2017-2021}} |
+| WHO Pandemic Treaty | {{April 2025}} |
+| NTD WHO Report | {{2024}} |
+| Trans Fat Limit | {{2%}} (2021) |
+| AYUSH Ministry | {{2014}} |
+| NPRD Policy | {{2021}} |
+| National Fund Rare | {{₹974 crore}} (2024-26) |
+| Vigyan Dhara | {{January 2025}} |
+| MATSYA 6000 | {{2026}} target |
+| Quantum Mission | {{2023}} |
+| NVS-02 Launch | {{January 2025}} |
+
+
+---
+
+
+## UPSC Previous Year Questions (Last 10 Years)
+
+| {{Year}} | {{Question Topic}} |
+|----------|-------------------|
+| {{2024}} | Asteroids threat and prevention strategies |
+| {{2024}} | Electronic toll collection technology |
+| {{2024}} | RFID technology |
+| {{2024}} | IPR life materials |
+| {{2023}} | Chandrayaan-3 subsystems |
+| {{2023}} | AI in healthcare |
+| {{2023}} | Gaganyaan Mission |
+| {{2022}} | James Webb Space Telescope |
+| {{2022}} | Vaccine development principles |
+| {{2021}} | Biotechnology achievements |
+| {{2020}} | GM Crops |
+| {{2020}} | Nanotechnology in health |
+| {{2020}} | Solar energy vs conventional |
+| {{2019}} | Bharatiya Antariksh Station |
+| {{2019}} | Dr MS Swaminathan |
+| {{2019}} | Sir MV contributions |
+| {{2019}} | Traditional knowledge protection |
+| {{2018}} | Nuclear energy pros/cons |
+| {{2018}} | Biotechnology in pharma |
+| {{2018}} | Bose-Einstein Statistics |
+| {{2017}} | Stem cell therapy |
+| {{2017}} | Nuclear science in India |
+| {{2017}} | Fast breeder reactor |
+| {{2016}} | Space S&T achievements |
+| {{2015}} | Standard Positioning Systems / IRNSS |
+| {{2015}} | Robots in labour |
+| {{2015}} | Cloud hosting servers |
+| {{2015}} | TKDL |
+| {{2014}} | AMR |
+| {{2014}} | Copyrights, patents, trade secrets |
+| {{2013}} | Section 3(d) / Novartis |
+| {{2013}} | Fixed Dose Combinations |
+
+
+---
+
+
+## Critical Percentages & Numbers
+
+| Statistic | Value |
+|----------------|-----------|
+| Space Economy India | {{2-3%}} global |
+| Commercial Share Space | {{78%}} |
+| Bioeconomy GDP India | {{2.6%}} |
+| Biotech Global Share | {{3%}} |
+| India Biotech Rank | {{12th}} |
+| Genome India Groups | {{99}} ethnic |
+| Biobanks India | {{19}} |
+| Rare Disease Burden | {{33%}} global |
+| NCDs India Deaths | {{60%+}} |
+| NCDs Global Deaths | {{74%}} |
+| NTD Investment Return | ${{25}} per ${{1}} |
+| Trans Fat Limit | {{2%}} |
+| AYUSH Growth | ${{2.85B}} to ${{43.4B}} |
+| WHO-GMP Compliant | ~{{19%}} |
+| API Market Global | {{8%}} |
+| R&D Spending India | <{{1%}} GDP |
+| Female Patent Inventors | {{10.2%}} |
+| GII 2024 Rank | {{39th}} |
+| Publications Rank | {{3rd}} global |
+| PhD Colleges | {{2.7%}} |
+| Cloud Breach Organizations | {{37%}} |
+| Multi-Cloud | {{79%}} |
+| CRISPR Off-Target Risk | {{Variable}} |
+| mRNA Storage | -{{70}}°C to -{{20}}°C |
+| Quantum Year | {{2025}} |
+| 6G Speed | {{1}} Tbps |
+| Wi-Fi 7 vs 6 | {{4x}} bandwidth |
+| Animation Growth | {{35.04%}} CAGR |
+| Lithium Market CAGR | {{22.2%}} |
+| Space Tourism CAGR | {{16.20%}} |
+
+---
+
+
+## Important Comparisons
+
+| Factor | Option 1 | Option 2 |
+|-------------|--------------|--------------|
+| ISRO vs SpaceX Cost | ISRO: ${{15}}M ({{104}} sats) | SpaceX: ${{60}}M ({{1}} sat) |
+| NavIC vs GPS Accuracy | NavIC: {{5m}} | GPS: {{20m}} |
+| NavIC vs GPS Coverage | NavIC: {{Regional}} (India + {{1500km}}) | GPS: {{Global}} |
+| NavIC vs GPS Satellites | NavIC: {{7}} | GPS: {{31}} |
+| FASTag vs GPS Toll | FASTag: {{RFID}} | GPS: {{GPS}} tracking |
+| CRISPR vs Traditional | CRISPR: {{Precise}} | Traditional: {{Random}} |
+| mRNA vs Traditional | mRNA: {{No live virus}} | Traditional: {{Live/attenuated}} |
+| Blockchain vs Traditional | Blockchain: {{Decentralized}} | Traditional: {{Centralized}} |
+| 5G vs 6G Speed | 5G: {{Gbps}} | 6G: {{Tbps}} |
+| Nuclear Fission vs Fusion | Fission: {{Split}} heavy atoms | Fusion: {{Combine}} light atoms |
+| Bharat 6G vs 5G | 6G: {{THz}} frequencies | 5G: {{mmWave/sub-6GHz}} |
+| Grey vs Green H2 | Grey: {{Natural gas}} | Green: {{Renewable electrolysis}} |
+| Trans Fat Types | Natural: {{Animal}} products | Industrial: {{Hydrogenated}} oils |
+| AMR Deaths India vs Global | India: {{4.95M}} annually | Global: {{4.95M}} (cited) |
+| India R&D vs US | India: <{{1%}} GDP | US: {{2.8%}} GDP |
+| India R&D vs Israel | India: <{{1%}} GDP | Israel: {{4.3%}} GDP |
+| Bt Cotton vs HTBt | Bt: {{Pest}} resistant | HTBt: {{Herbicide}} tolerant |
+| Autologous vs Allogeneic | Autologous: {{Own}} cells | Allogeneic: {{Donor}} cells |
+| PAD vs AAD | PAD: {{Exo}}-atmospheric | AAD: {{Endo}}-atmospheric |
+| PHWR vs PFBR | PHWR: {{Natural uranium}} | PFBR: {{Breeds}} fuel |
+
+---
+
+
+## Important Locations
+
+| Place | Significance |
+|-----------|------------------|
+| Hingoli, Maharashtra | {{LIGO-India}} site |
+| Satish Dhawan Space Centre | {{ISRO launches}} ({{100th}} mission) |
+| Sriharikota | {{SHAR}} launch site |
+| Valiamala, Kerala | {{LPSC}} - {{CE20 engine}} |
+| IISc Bangalore | {{CeNSE}} nanotech |
+| AIIMS Delhi + C-DAC Pune | {{iOncology.ai}} |
+| Kakrapar | {{PHWR}} unit |
+| Kalpakkam | {{PFBR}} location |
+| Bhitara, West Bengal | {{Rare disease}} hotspot |
+| Cauvery River, Mandya | {{KRS Dam}} |
+| Khadakwasla, Pune | {{Automatic floodgates}} |
+| Bhadravati, Karnataka | {{Iron and Steel}} Works |
+| Bangalore | First {{Engineering College}} (MV) |
+| Kolkata | {{S.N. Bose Centre}} |
+
+---
+---
+
+## Important People Associations
+
+| Person | Association |
+|------------|----------------|
+| {{Dr MS Swaminathan}} | Father of Green Revolution |
+| {{Norman Borlaug}} | Collaborated with Swaminathan |
+| {{Homi Bhabha}} | Three-stage nuclear vision |
+| {{Dr Vikram Sarabhai}} | Father of Indian Space Program |
+| {{Jagadish Chandra Bose}} | Wireless telegraphy pioneer |
+| {{CV Raman}} | Raman Effect discovery |
+| {{Sir Mokshagundam Visvesvaraya}} | 19th Diwan of Mysore |
+| {{Satyendra Nath Bose}} | Bose-Einstein Statistics |
+| {{Albert Einstein}} | Extended Bose's theory |
+| {{Werner Heisenberg}} | Quantum mechanics paper 1925 |
+| {{ISRO Founder}} | Dr Vikram Sarabhai |
+| {{CRISPR Pioneers}} | Jennifer Doudna, Emmanuelle Charpentier |
+
+
+---
+
+
+## Key Diagrams Reference
+
+| Diagram Type | Topics |
+|------------------|------------|
+| Hub and Spoke | {{Space Sustainability}}, {{CRISPR}}, {{AI Healthcare}}, {{RLV-TD}}, {{Extended Reality}} |
+| Pillar | {{Space Economy}}, {{National Quantum Mission}}, {{BioE3}}, {{Traditional Medicines}}, {{IPR}} |
+| Pyramid | {{Evolution of Printing}}, {{Industrial Revolutions}} |
+| Hierarchy | {{BioE3 Applications}} |
+| Circular | {{Strategic Cryptocurrency Reserve}} |
+| Venn | {{NLP/NLU/NLG relationship}} |
+| Input-Process-Output | {{VPN}}, {{Cloud Computing}} |
+| Comparison Table | {{Cryogenic engines}}, {{Space policy gaps}}, {{Nuclear reactors}} |
+| SWOT | {{MATSYA 6000}}, {{Nanotechnology}} |
+| Table | {{Multiple topics}} |
+
+---
+
+# Section 1: Space Technology
+
+---
+
+## Space Economy in India
+• Global space economy projected to reach {{$1.8 trillion}} by 2035, currently at {{$630 billion (2023)}}
+• India's space economy valued at {{$8.4 billion}} in 2024, representing {{2-3% of global market}}
+• India's target for space economy by 2033 is {{$44 billion}} requiring 5x growth
+• Commercial share of global space economy is {{78%}} dominated by private sector
+• ISRO's cost efficiency: launching 104 satellites for {{$15 million}} vs SpaceX's {{$60 million}} per satellite
+• ISRO budget 2025-26 is {{₹13,416.20 crore ($1.6 billion)}} compared to NASA's {{$25 billion}}
+
+---
+
+## Space Tourism
+• Space tourism market projected at {{$5.27 billion}} by 2034 with {{16.20% CAGR}}
+• Blue Origin charges {{minimum $150,000}} per seat for suborbital flights
+• {{2025-2030 timeframe}} expected to see democratization of space access
+• Current space tourism involves {{suborbital, orbital, and lunar tourism}} categories
+
+---
+
+## Outer Space Governance
+• Outer Space Treaty {{1967}} establishes space as {{province of all mankind}}
+• COPUOS {{(Committee on Peaceful Uses of Outer Space)}} is {{UN's primary body}} for space governance
+• UNOOSA {{(United Nations Office for Outer Space Affairs)}} promotes {{cooperative space governance}}
+• Artemis Accords launched in {{2020}} by NASA and US State Department for {{bilateral space cooperation}}
+• ITU (International Telecommunication Union) manages {{radio frequency spectrum allocation}} for satellites
+• Space law includes {{liability for damage caused by space objects}} under Outer Space Treaty
+• Outer Space Treaty established: {{1967}}
+• Artemis Accords launched: {{2020}} by NASA and US State Department
+• Founding members of Artemis Accords: {{Australia, Canada, Italy, Japan, Luxembourg, UAE, UK}} (7 countries)
+• India signed Artemis Accords in {{2020}}
+• India ratified Outer Space Treaty in {{1982}}
+• UN COPUOS established: {{1958}}
+• UNOOSA maintains: {{UN Registry of Objects Launched into Outer Space}}
+• Key treaties: Rescue Agreement ({{1968}}), Liability Convention ({{1972}}), Registration Convention ({{1976}}), Moon Agreement ({{1979}})
+• India ratified {{four of five}} UN space treaties (not Moon Agreement)
+• ESA estimates over {{130 million}} objects of space debris larger than 1mm
+
+---
+
+## Space Sustainability
+• IS4OM (System for Safe and Sustainable Space Operations Management) is {{ISRO's sustainability framework}}
+• {{40,000+ space debris objects}} currently tracked in Earth's orbit
+• Only {{30% of space actors}} comply with debris mitigation guidelines
+• Debris includes {{defunct satellites, spent rocket stages, and fragments from collisions}}
+• Space sustainability focuses on {{active debris removal, design standards, and orbital slot management}}
+• Space debris objects being tracked: approximately {{40,000}} (ESA, April 2025)
+• Voluntary debris deorbit guideline: {{25 years}} (UN COPUOS)
+• Actual compliance with debris guidelines: approximately {{30%}}
+• ISRO's IS4OM full form: {{System for Safe and Sustainable Space Operations Management}}
+
+• ESA aims for Zero Debris Approach by: {{2030}}
+
+
+---
+
+## Space Debris
+• Kessler Syndrome describes {{cascading collisions creating more debris}} making orbits unusable
+• ISRO's NETRA (Network for Space Objects Tracking and Analysis) monitors {{space debris and collision avoidance}}
+• ISRO {{PSLV-C58}} mission left {{zero debris}} demonstrating sustainable launch practices
+• ISRO faces {{100+ cyberattacks daily}} on its space infrastructure
+• Debris mitigation measures include {{passivation, deorbit, and design for demise}}
+
+---
+## Asteroids (UPSC 2024)
+• Asteroids formed approximately: {{4.6 billion years ago}}
+• Asteroid belt location: {{between Mars and Jupiter}}
+• NEOs full form: {{Near-Earth Objects}}
+• {{Chicxulub}} Impact: {{66 million years ago}} causing dinosaur extinction
+• {{Tunguska}} event: {{1908}}, flattened {{2,000 sq km}} of Siberian forest
+• {{Chelyabinsk}} event: {{2013}}, airburst injured {{1,500 people}} in Russia
+• {{DART}} mission: {{2022}} kinetic impactor test on asteroid Dimorphos
+• NASA PDCO full form: {{Planetary Defense Coordination Office}}
+• {{NEO Surveyor}} launching: approximately {{2027}}  will improve detection
+• IAWN full form: {{International Asteroid Warning Network}}
+• SMPAG full form: {{Space Missions Planning Advisory Group}}
+
+---
+## Indian Space Policy 2023
+• Indian Space Policy 2023 opens {{private sector participation}} in space activities
+• IN-SPACe (Indian National Space Promotion and Authorisation Centre) authorizes {{private space missions}}
+• ISAC (Indian Space Applications Centre) focuses on {{space-based applications development}}
+• ISERC (Indian Space Education and Research Centre) promotes {{space science education}}
+• New policy enables {{FDI}} in space sector up to {{74%}} for satellites
+National Space Day observed on: {{August 23}} (Chandrayaan-3 landing anniversary)
+
+---
+
+## National Geospatial Policy
+• Geospatial data policy liberalized to enable {{ease of doing business}} in spatial data sector
+• High-resolution mapping allowed for {{infrastructure planning and disaster management}}
+• DPI (Digital Public Infrastructure) approach used for {{geospatial data sharing platforms}}
+
+---
+
+## Space-Based Surveillance (SBS)
+• SBS provides {{earth observation and reconnaissance capabilities}} for security purposes
+• SSA (Space Situational Awareness) monitors {{orbital positions and potential collisions}}
+• India's SBS capabilities include {{ocean surveillance, border monitoring, and agricultural assessment}}
+• SBS-3 approved by: {{Cabinet Committee on Security (CCS)}}
+• SBS-3 integrates: {{52 satellites}} in LEO and GEO
+• SBS-1 launched: {{2001}}
+• SBS-1 satellites: {{Cartosat-2A, Cartosat-2B, RISAT-2, Eros-B}}
+• SBS-2 launched: {{2013}}
+• SBS-2 satellites: {{Cartosat-2C, Cartosat-2D, Microsat-1, RISAT-2A}}
+• EMISAT satellite used for: {{space-based electronic signal intelligence}}
+• Mission Shakti: {{2019}} anti-satellite test
+• US Space Force established: {{2019}}
+
+---
+
+## Gaganyaan Mission - UPSC 2023
+• Gaganyaan mission cost is {{$2.32 billion}} with {{3 astronauts}} to be trained
+• Mission target launch is {{2025-2026}} with crewed orbital flight
+• India will become {{the 4th nation}} after USSR, USA, and China to send humans to space
+• RVD {{(Re-entry, Rescue and Recovery Vehicle)}} being developed for {{crew safe return}}
+• Launch vehicle: {{Launch Vehicle Mark-3 (LVM3)}}
+• Crew Module (CM) and Service Module (SM) comprise: {{Orbital Module}}
+• Modified LVM3 called: {{human-rated launch vehicle}}
+• Crew Escape System (CES): {{for astronaut safety during abort scenarios}}
+• Astronaut health risks: {{increased radiation levels}}
+
+---
+
+## Bharatiya Antariksh Station (BAS) - UPSC 2019
+• BAS first module launch planned for {{2028}} with full operationalization by {{2035}}
+• Crewed lunar mission targeted for {{2040}} under long-term space program
+• BAS will enable {{microgravity research, astronomy, and technology demonstration}}
+• India's space station will weigh approximately {{20 tonnes}} and orbit at {{400 km altitude}}
+• ISS scheduled end of lifetime: {{2030}}
+• ISS construction completed: {{1998 to 2011}}
+• ISS partner countries: {{Europe, United States, Russia, Canada, Japan}}
+
+---
+
+## Chandrayaan-3 - UPSC 2023
+• Chandrayaan-3 achieved {{soft landing at South Pole}} of the Moon on {{August 23, 2023}}
+• {{National Space Day}} celebrated on {{August 23}} to commemorate this achievement
+• Mission included {{Vikram Lander and Pragyan Rover}} for lunar surface exploration
+• South Pole landing significant for {{water ice deposits}} confirmed by Chandrayaan-1
+• Rover studied {{lunar soil composition and searched for water ice}}
+
+
+
+**1. Propulsion Module:**
+• Payload: {{SHAPE (Spectro-polarimetry of Habitable Planet Earth)}}
+• Function: studies Earth's spectral and polarimetric signatures from lunar orbit to identify Earth-like exoplanets
+
+**2. Lander Module – Vikram:**
+• Named after: {{Dr. Vikram Sarabhai, father of India's space program}}
+• Payloads:
+  - ChaSTE full form: {{Chandra's Surface Thermophysical Experiment}} - measures thermal conductivity and temperature
+  - ILSA full form: {{Instrument for Lunar Seismic Activity}} - detects moonquakes
+  - LP full form: {{Langmuir Probe}} - assesses plasma density
+  - LRA full form: {{Laser Retroreflector Array}} - passive payload for lunar laser ranging
+
+**3. Rover Module – Pragyan:**
+• Weight: {{26 kg}}
+• Payloads:
+  - APXS full form: {{Alpha Particle X-ray Spectrometer}} - identifies elemental composition
+  - LIBS full form: {{Laser-Induced Breakdown Spectroscopy}} - analyzes elemental composition
+• ChaSTE confirmed South Pole surface temperature: approximately {{50°C}} at few centimeters depth
+• Confirmed presence of: {{sulfur and oxygen}} using LIBS
+
+### Chandrayaan-1 Achievements:
+• Launched: {{October 2008}}
+• Discovery: {{water molecules on lunar surface}}
+• Mapped: {{over 95%}} of Moon's surface
+• Created: {{India's first high-resolution 3D lunar atlas}}
+
+### Chandrayaan-4 (Upcoming):
+• Aim: {{land on Moon, collect surface/sub-surface material, return to Earth}}
+• Rover weight: {{350 kg}} (vs Chandrayaan-3's 26 kg Pragyan)
+• Targeting: {{rim region}} of Moon (unexplored, scientifically valuable)
+• Mission design involves: {{complex docking operations in lunar orbit}}
+• Similar to: {{China's Chang'e 5}}
+
+---
+
+## Aditya-L1 Mission
+• Aditya-L1 positioned at {{L1 Lagrange Point}} (1.5 million km from Earth)
+• L1 enables {{continuous solar observation}} without Earth occultation
+• Mission studies {{solar corona, chromosphere, and solar wind}}
+• Payloads include {{Visible Emission Line Coronagraph (VELC) and Solar Ultraviolet Imaging Telescope (SUIT)}}
+• L1 orbit saves {{propellant requirements}} for continuous monitoring
+• Study {{solar upper atmospheric (chromosphere and corona) dynamics}}
+• Study {{chromospheric and coronal heating}}
+• Study {{physics of partially ionized plasma}}
+• Study {{initiation of Coronal Mass Ejections (CME)}}
+• Study {{Solar Flares}}
+• Observe {{in-situ particle and plasma environment}}
+• Diagnostics of {{coronal and coronal loops plasma: Temperature, Velocity, Density}}
+
+### Remote Sensing Payloads:
+1. VELC full form: {{Visible Emission Line Coronagraph}} - Corona/Imaging & Spectroscopy
+2. SUIT full form: {{Solar Ultraviolet Imaging Telescope}} - Photosphere and Chromosphere Imaging
+3. SoLEXS full form: {{Solar Low Energy X-ray Spectrometer}} - Soft X-ray spectrometer
+4. HEL1OS full form: {{High Energy L1 Orbiting X-ray Spectrometer}} - Hard X-ray spectrometer
+
+### In-situ Payloads:
+1. ASPEX full form: {{Aditya Solar wind Particle Experiment}} - Solar wind/Particle Analyzer
+2. PAPA full form: {{Plasma Analyser Package For Aditya}} - Solar wind/Particle Analyzer
+3. {{Advanced Tri-axial High Resolution Digital Magnetometers}} - In-situ magnetic field (Bx, By, Bz)
+
+### Lagrange Points:
+• L1 located: {{1.5 million km from Earth towards Sun}}
+• Lagrange points discovered by: {{Joseph-Louis Lagrange}}
+
+### Solar Storms:
+• May 2024 Earth experienced: {{G5-class solar storm}} (most intense in over two decades)
+• Solar Maximum cycle: {{11 years}}
+• Impacts: damage to {{satellites}}, {{power grid}} disruption, {{radio/GPS communication}} disruption, {{ionospheric}} disturbances, {{ auroras}}}}
+• Parker Solar Probe launched: {{2018}} by NASA
+• SOHO launched: {{1995}} by NASA/ESA
+• IRIS launched: {{NASA's Interface Region Imaging Spectrograph}}
+ STEREO Mission {{(NASA)}}: Twin spacecraft to provide a s{{tereoscopic view of solar activity and CMEs}}
+ Japan’s {{Hinode}} (2006): Studies solar {{magnetic fields, flares, and sunspots}}
+ China’s {{ASO-S}} (2022): Studies flares, {{CMEs}}, and {{magnetic fields}} to assess {{Earth impacts}}
+
+
+---
+
+## LIGO-India
+• LIGO-India (Laser Interferometer Gravitational-wave Observatory) located at {{Hingoli, Maharashtra}}
+• Vacuum chambers: {{two 4-km-long perpendicular chambers}}
+• LIGO gravitational wave detection: {{2015}} (Nobel Prize 2017)
+• Source of first detection: {{merger of two black holes (29 and 36 solar masses)}} 1.3 billion years ago
+• Gravitational waves predicted by: {{Einstein's General Theory of Relativity in 1915}}
+• Gravitational waves travel at: {{speed of light}}
+• Project approved in {{2020}} with construction starting 2024, operational by {{2030}}
+• LIGO-India will be {{the 4th gravitational wave observatory}} after US (two) and Italy
+• Interferometer arms are {{3 km long}} housed in vacuum tunnels
+• Enables {{triangulation of gravitational wave sources}} improving source localization
+
+---
+
+## LISA
+• LISA full form: {{Laser Interferometer Space Antenna}} (NASA-ESA mission)
+• eLISA: {{ESA's follow-up mission}}
+• LISA Pathfinder launched: {{2015}} by ESA
+• India became {{2nd country}} after US to send XPoSat (X-Ray Polarimeter Satellite)
+• NASA IXPE launched: {{2021}}
+
+---
+
+
+## Developments Related to ISRO
+• ISRO's 100th mission was {{NVS-02 launch on January 29, 2025}} from SDSC (Satish Dhawan Space Centre)
+• LVM3 (Launch Vehicle Mark-3) is {{India's heaviest rocket}} for GTO missions
+• GSLV (Geosynchronous Satellite Launch Vehicle) uses {{cryogenic upper stage}} for heavy payloads
+• SSLV (Small Satellite Launch Vehicle) designed for {{flexible launch of small satellites}}
+• India achieved {{record 104 satellites in single launch}} through PSLV in 2017
+
+### CE20 Cryogenic Engine:
+• Developed by: {{LPSC (Liquid Propulsion Systems Centre), Valiamala, Kerala}}
+• Engine type: {{Cryogenic, used in upper stage of LVM3 (GSLV Mk III)}}
+• Standard thrust level: {{20 tonnes}}
+• Enhanced thrust level: {{22 tonnes}} (for future C32 upper stage)
+• Fuel: {{Liquid Hydrogen (LH2) at -253°C}}
+• Oxidizer: {{Liquid Oxygen (LOX) at -183°C}}
+• Specific impulse: approximately {{450 seconds}}
+• Uses: {{Chandrayaan-2, Chandrayaan-3, Commercial OneWeb launches}}
+• Advantages: {{High }}efficiency, {{fuel }}economy,{{eco}}-friendly ({{water vapor}} exhaust), heavy {{payload capability}}
+
+### Scramjet Engine:
+• Full form: {{Supersonic Combusting Ramjet}}
+• Operates at: {{Mach 6+ speeds}}
+• Relies on: {{atmospheric oxygen}} (not carrying oxidizer)
+• Working: rocket-assisted takeoff → air intake at {{supersonic}} speed → {{compression}} → {{combustion}} → thrust
+* {{The difficulty of maintaining combustion at high airspeeds is often compared to {{"keeping a candle lit in a hurricane"}}}}.
+* {{Scramjets require {{rocket-assisted takeoff}} because they cannot function until they reach supersonic speeds}}.
+* {{Compression in a Scramjet is achieved via the {{aircraft’s velocity}} rather than a mechanical compressor}}.
+* {{This technology is a critical component for ISRO's reusable launch vehicle project named {{AVATAR}}}}.
+
+---
+
+
+---
+# TOPIC: PROPULSION COMPARISON
+
+| Feature |  Cryogenic  |  Liquid {{(Vikas) }} |  Solid Propellant  |
+| :--- | :--- | :--- | :--- |
+| **Temperature** | {{Ultra-low (-253°C)}} | {{Normal liquid}} | {{Ambient solid}} |
+| **Efficiency (Isp)** | {{ ~450 sec }} | {{ ~290-320 sec }} | {{ ~260 sec }} |
+| **Thrust Control** | {{Throttleable}} | {{Throttleable}} | {{Not throttleable}} |
+| **Complexity** | {{Very High}} | {{Moderate}} | {{Low}} |
+| **Reusability** | {{Potentially reusable}} | {{Limited}} | {{Not reusable}} |
+| **Eco-friendliness**| {{High (Water Vapor)}} | {{Medium (CO2)}} | {{Low (Toxic Gases)}} |
+
+---
+
+
+---
+
+## RLV-TD (Reusable Launch Vehicle)
+• RLV-TD is {{technology demonstrator for fully reusable launch vehicle}}
+• Successfully tested {{hypersonic flight, autonomous landing, and air-breathing propulsion}}
+• Successful test: {{RLV LEX-03 (Landing Experiment)}} for Pushpak vehicle
+• Potential cost reduction: up to {{80%}} per kg of payload
+• Advantages: {{multiple reuse, increased mission frequency, environmental benefits, indigenous capability}}
+• Foundation for: {{Two-Stage To Orbit (TSTO) reusable space plane}}
+
+• India's RLV program follows {{SpaceX's Falcon 9 model}} for cost reduction
+
+---
+
+## India's Navigation System (NavIC)
+• NavIC (Navigation with Indian Constellation) has {{7 satellites (3 in GEO + 4 in GSO)}} providing regional coverage
+• Civilian accuracy is {{20 meters}} with military accuracy {{less than 10 meters}}
+• Coverage area is {{India and 1500 km beyond}} borders and ocean regions
+• NavIC uses {{L5 and S-band frequencies}} resistant to signal interference
+• NVS-02 launched {{January 29, 2025}} with enhanced atomic clocks
+• {{BS-III and BS-VI vehicles}} mandated to have NavIC-compatible systems
+• Uses: {{rubidium }} atomic clocks for precision
+
+### Comparison with GPS:
+| Feature | NavIC | GPS |
+|---------|-------|-----|
+| Accuracy | ~{{5 m}} | ~{{20 m}} |
+| Coverage | Regional ({{India + 1,500 km}}) | Global |
+| Satellites | {{7}} | {{31}} |
+| Developer | {{ISRO (India)}} | {{US Department of Defense}} |
+---
+
+## GPS Spoofing
+• GPS spoofing advisory issued in {{2025}} warning of {{jamming and deception threats}}
+• Spoofing involves {{transmitting false GPS signals}} to mislead navigation systems
+• Aviation and maritime sectors most vulnerable to {{position manipulation}}
+• Mitigation includes {{multi-constellation receivers and encrypted military GPS signals}}
+
+---
+
+# Section 2: Biotechnology
+
+---
+
+## Biotechnology Overview
+• India ranks {{12th globally}} in biotechnology with {{3% global share}}
+• India holds: {{2nd highest number of plants}} approved by USFDA
+• Bioeconomy contributes {{2.6% to India's GDP}} in 2021-22
+• Biotech startups grew from {{50 to 5,300}} in over {{10 years}}, targeting {{10,000+ by 2025}}
+• BioE3  {{Biotechnology for Economy, Environment, and Employment}} policy targets {{$300 billion by 2030}}
+
+### Branches of Biotechnology:
+• Red Biotechnology: {{vaccines and medications}}
+• Green Biotechnology: {{agricultural development}}
+• White Biotechnology: {{industrial manufacturing}}
+• Blue Biotechnology: {{marine and aquatic application}}
+
+
+---
+
+## Genetic Engineering
+• First GMO created in {{1973}} using {{recombinant DNA technology}}
+• Genetic engineering enables {{modifying organisms by altering their genetic material}}
+• Applications include {{medicine, agriculture, and industrial biotechnology}}
+• GEAC (Genetic Engineering Appraisal Committee) is {{India's regulatory body}} for GM organisms
+• Recombinant DNA Technology: {{manipulates DNA molecules to create new genetic combinations}}
+• Gene editing techniques: {{SDN (Site-Directed Nuclease Technology)}}
+• CRISPR full form: {{Clustered Regularly Interspaced Short Palindromic Repeats}}
+• ZFNs full form: {{Zinc Finger Nucleases}}
+• TALENs full form: {{Transcription activator-like effector nucleases}}
+• Gene Drives: {{designed to spread genes rapidly through populations}}
+• Synthetic Biology: {{redesigns biological organisms or creates new life forms}}
+
+
+---
+
+## CRISPR-Cas9
+• CRISPR-Cas9 stands for {{Clustered Regularly Interspaced Short Palindromic Repeats-CRISPR-associated protein 9}}
+• CRISPR is called {{Genetic Scissors}} for its precision in gene editing
+• Pioneers are {{Jennifer Doudna and Emmanuelle Charpentier}} who won {{2020 Nobel Prize}}
+• Process compared to: {{"cut-copy-paste" in computer programs}}
+• Off-target effects: {{unintended edits at wrong genome locations}}
+• Sickle Cell Anemia research: {{Delhi scientists using gene editing}}
+• Banana genome editing: {{for nutrition and disease resistance}}
+• Alternative Cas9: {{Francisella novicida}} to reduce off-target effects
+• CRISPR applications include {{disease treatment, crop improvement, and gene drive development}}
+• Off-target effects remain a {{challenge}} requiring precise editing optimization
+
+---
+
+## Genome Sequencing
+• Genome sequencing determines {{complete DNA sequence}} of an organism
+• Genome India Project launched in {{2020}} by Department of {{Biotechnology (DBT)}} to sequence {{10,000 Indian genomes}}
+• Collaboration: {{20 institutions}}
+• Human genome contains {{approximately 3 billion base pairs}} with {{20,000-25,000 genes}}
+• Reduced sequencing costs enable {{personalized medicine and disease prediction}}
+• Data stored at: {{Indian Biological Data Centre (IBDC)}} (India's first life science data repository)
+• Genome Surveillance: {{collects and analyzes genetic data to track disease spread}}
+• NCDIR full form: {{National Centre for Disease Informatics and Research}}
+
+---
+
+## GM Crops - UPSC 2020
+• First GM crop commercially grown worldwide was {{1996 (Bt Cotton)}}
+• {{200+ GM crops}} grown globally in {{25+ countries}}
+• Bt Cotton contains {{Cry1Ac gene}} from {{Bacillus thuringiensis}} for pest resistance
+• HTBt cotton combines {{herbicide tolerance with pest resistance}}
+• GM crops approved in India include {{Bt Cotton (2002) and Dhara Mustard (2022)}}
+• GEAC (Genetic Engineering Appraisal Committee) approves {{field trials and commercial cultivation}}
+• HTBt cotton: {{Herbicide Tolerant Bt cotton}} (not approved)
+• GEAC full form: {{Genetic Engineering Appraisal Committee}}
+• Functions under: {{Ministry of Environment, Forest and Climate Change (MoEF&CC)}}
+• GEAC constituted under: {{"Rules for the Manufacture, Use/Import/Export and Storage of Hazardous Microorganisms/Genetically Engineered Organisms or Cells (Rules, 1989)"}} under Environment (Protection) Act, 1986
+
+
+### Gene Transfer Methods:
+• Recombinant DNA Technology: {{uses enzymes to cut and paste genes}}
+• Gene Gun: {{coats heavy metal particles with gene, fired into cells}}
+• Agrobacterium-mediated: {{bacterium transfers genes at non-specific locations}}
+
+### Government Initiatives:
+• Rashtriya Gokul Mission: {{2014}} for indigenous cattle conservation
+• IndiGau: {{India's first cattle genomic chip}} for Gir, Sahiwal, Ongole breeds
+• NLM full form: {{National Livestock Mission}}
+• AI full form: {{Artificial Insemination}}
+• IVF full form: {{In-Vitro Fertilization}}
+• ETT full form: {{Embryo Transfer Technology}}
+
+---
+
+## Cloning
+• Cloning creates {{genetically identical organisms}} from a single parent
+• Dolly the sheep was {{first mammal cloned}} in {{1996}} from adult somatic cells
+• Therapeutic cloning produces {{embryonic stem cells}} for disease treatment
+• Reproductive cloning raises {{ethical concerns}} regarding human application
+• Somatic cell nuclear transfer (SCNT): {{nucleus transferred to egg cell with removed nucleus}}
+• Dire Wolf Revival Project: {{3 pups born, extinct for 10,000+ years}}
+
+---
+
+## Stem Cell Therapy - UPSC 2017
+• Stem cells can {{differentiate into various cell types}} with self-renewal capability
+• Types include {{embryonic, adult, and induced pluripotent stem cells (iPSCs)}}
+• Applications: {{regenerative medicine, blood disorders, and immune system rebuilding}} {{Leukemia, Lymphoma, Myeloma, Aplastic anemia, Sickle cell disease}}
+• Stem cell tourism involves {{unproven therapies}} marketed in unregulated clinics
+• Autologous transplant: {{patient's own stem cells}}
+• Allogeneic transplant: {{donated stem cells from matched donor}}
+• Graft-versus-host disease: {{donor's stem cells attack patient's body}}
+
+
+---
+
+## CAR-T Cell Therapy
+• CAR-T cells are {{Chimeric Antigen Receptor T-cell}} therapy, called {{Living Drugs}}
+• Extracts: T cells from patient's ((blood}}
+• Engineered cells target {{cancer antigens}} with patient-specific treatment
+• Kymriah and Yescarta are {{FDA-approved CAR-T therapies}} for blood cancers
+• Cytokine-Release Syndrome (CRS): {{excessive immune activation causing fever, organ damage, shock}}
+• Neurotoxicity effects: {{confusion, seizures, cerebral edema, coma}}
+• Antigen escape: {{tumors evade by down-regulating target antigen}}
+• IIT Bombay's CAR-T development is {{advancing affordable options}} for Indian patients
+
+---
+
+## Vaccines - UPSC 2022
+• Vaccine types: {{live attenuated, inactivated, mRNA, and subunit vaccines}}
+• mRNA vaccines (Pfizer, Moderna) use {{messenger RNA to produce antigens}} inside cells
+• mRNA does: {{not enter nucleus}} and {{does not alter DNA}}
+• mRNA storage requires {{-70°C to -20°C}} temperatures
+• India's GEMCOVAC-OM is {{indigenous mRNA vaccine}} for Omicron variant
+• Vaccine development principles include {{antigen identification, immune response stimulation, and safety testing}}
+• mRNA vaccine advantages: {{rapid development, flexibility, safety, high effectiveness, no genetic risk}}
+• COVID-19 vaccine types: {{live attenuated, inactivated, mRNA, subunit vaccines}}
+
+---
+
+## Three Parent Baby
+• Three Parent Baby technique called {{Mitochondrial Donation Treatment (MDT)}}
+• Replaces {{defective mitochondrial DNA}} from mother with healthy donor mitochondria
+• Child has {{DNA from two parents and mitochondrial DNA from donor}}
+• UK approved in {{2015}} for preventing mitochondrial diseases
+• Status in India: {{not currently allowed}}
+
+---
+
+# Section 3: Nanotechnology
+
+---
+
+## Nanotechnology Overview
+• Nanotechnology operates at {{1-100 nanometers}} scale (1 nm = 10⁻⁹ meters)
+• Nano Mission launched by {{DST}} in {{2001}} as India's flagship nanotechnology program
+• NSTI {{(Nano Science and Technology Initiative)}} promoted {{research and commercialization}}
+• Properties at nanoscale: {{enhanced reactivity, conductivity, and strength}}
+• Applications span {{medicine, electronics, energy, and materials science}}
+• CeNSE full form: {{Centre for Nano Science and Engineering}} at {{IISc Bangalore}}
+• Tata Chemicals energy storage: {{10x more}} than traditional batteries
+• NanoSail-D2 mission: {{NASA's solar sail demonstration}}
+
+---
+
+## Nanotechnology in Agriculture
+• Nanofertilizers provide {{controlled nutrient release}} improving fertilizer efficiency
+• Nano-pesticides reduce {{chemical usage and environmental impact}}
+• Nanosensors detect {{soil nutrients, moisture, and crop diseases}}
+• IFFCO nano fertilizers: {{Nano Zinc, Nano Copper, Nano Urea, Nano DAP}}
+• Nano Urea sprayed: {{on plants, not on ground}}
+• Nanofertilizers benefit: {{controlled nutrient release, reduced environmental impact}}
+• Carbon nanotube sensors detect: {{ethylene gas}} from ripening fruits
+• Chitosan nanoparticles: {{deliver DNA or agrochemicals for genetic modification}}
+• Silver nanoparticle coatings: {{prevent microbial buildup on greenhouse films}}
+
+
+
+---
+
+## Nanotechnology in Health - UPSC 2020
+• Drug delivery uses {{nanoparticles to target specific cells}} reducing side effects
+• Nanodiagnostics enable {{early disease detection through biosensors}}
+• Cancer treatment uses {{gold nanoparticles for targeted therapy and imaging}}
+• Nano-based wound dressings promote {{faster healing with antimicrobial properties}}
+• Blood purification uses {{magnetic nanoparticles to remove toxins}}
+• Quantum dots: {{used in medical imaging for precise diagnostics}}
+• Gold nanoparticles: {{used in rapid COVID-19 test kits}}
+• Abraxane: {{for breast and lung cancer treatment}}
+• Smart pills: {{embedded sensors for real-time monitoring and drug release}}
+• Nanorobots: {{targeted drug delivery and surgery at cellular level}}
+• Nanofibres in wound dressings: {{silver nanoparticle-infused for burn wounds and diabetic foot ulcers}}
+• Nanocurcumin: {{nano-formulation of turmeric}}
+
+
+---
+
+
+# Section 4: Computers & Robotic Technology
+
+---
+
+## Fourth Industrial Revolution & AI
+• The Fourth Industrial Revolution represents a convergence of {{physical, digital, and biological technologies}} characterized by automation, connectivity, and data-driven decision-making
+• AI is projected to contribute {{$15.7 trillion}} to the global economy by 2030, representing a {{14% increase}} in global GDP
+• India's AI adoption is expected to grow at {{1.3% annually}} by 2035 - Niti Aayog , with AI adoption showing a {{14% productivity increase}} in MIT studies
+• {{The Global Partnership on Artificial Intelligence}} (GPAI) was established in {{2020}} with {{15 founding countries}} to ensure responsible AI development
+• GPAI operates as a {{multistakeholder initiative}} with India as a founding member working on AI safety and ethics frameworks
+• AIRAWAT (AI Research, Analytics and Knowledge Assimilation Platform) serves as {{India's national AI research infrastructure}} enabling large-scale AI model development
+• INDIAai portal was launched in {{2025}} as a {{central hub}} for AI resources, research, and industry collaboration
+
+## AI in Healthcare (UPSC 2023)
+
+• WHO launched S.A.R.A.H. {{Smart AI Resource Assistant for Health}} is being developed as {{an AI-powered healthcare assistant}} for patient interaction and preliminary diagnosis
+• {{iOncology.}} was jointly developed by {{AIIMS Delhi and C-DAC Pune}} for AI-assisted  breast and ovarian cancer detection and treatment planning
+• ICMR has issued comprehensive {{AI healthcare guidelines}} to regulate AI deployment in medical research and clinical practice
+• ICMR released: {{Ethical Guidelines for AI in Biomedical Research and Healthcare}}
+• WHO principles: protect {{human autonomy}}, promote {{well-being}}, ensure {{transparency and explainability}}
+
+
+### AI in Governance:
+• GSTN uses AI to: {{detect tax fraud and improve compliance}}
+• MyGov portal uses AI for: {{customized scheme suggestions}}
+• IMD uses AI for: {{cyclone prediction and early warnings}}
+• PMAY uses dashboards to: {{track housing targets}}
+• DPI (Digital Public Infrastructure) enables {{inclusive service delivery}} with Aadhaar, UPI, DigiLocker
+• Rural internet penetration is {{37%}} {{TRAI}} 2023 highlighting digital divide
+
+
+
+---
+
+## Generative AI & Deep Learning
+• Generative AI (GenAI) enables machines to create {{new content including text, images, audio, and code}} by learning patterns from existing data
+• Large Language Models (LLMs) are trained on massive text datasets enabling {{natural language understanding, generation, and reasoning capabilities}}
+• Deep Learning uses {{artificial neural networks with multiple layers}} to learn hierarchical representations of data for pattern recognition
+• Deep Fakes represent {{AI-generated synthetic media}} that can manipulate faces, voices, and actions creating significant misinformation risks
+• The animation industry in India was valued at {{$2.4 billion}} in 2024 with projections to reach {{$14.69 billion}} by 2030 at a {{35.04% CAGR}}
+
+• NLP {{Natural Language Processing}} → NLU {{Understanding}} → NLG {{Generation}} relationship
+
+• India urgently needs {{India-specific LLM}} tailored to Indian languages
+
+## Deep Learning
+
+• Deep learning uses {{artificial neural networks (ANN)}} with multiple layers
+
+• CNNs (Convolutional Neural Networks) designed for {{image recognition}} learning spatial relationships
+
+• RNNs (Recurrent Neural Networks) capture {{temporal relationships}} for sequence prediction
+
+• Deep neural networks can learn {{intricate data patterns}} beyond shallow networks
+
+
+## Deep Fakes
+• Deep fakes are: {{digital media (video, audio, images) edited using AI}} {{hyper-realistic digital falsification}}
+• Over {{96%}} of deepfakes are: {{pornographic videos targeting women}}
+• Liar's Dividend: {{dismissal of genuine information as fake}}
+• IT Act 2000 Section 66E: penalties up to {{3 years imprisonment or ₹2 lakh fine}}
+
+• IT Act 2000 Section 66D: {{cheating by impersonation}} using communication devices
+
+## Extended Reality
+
+• XR umbrella term: {{Augmented Reality (AR), Mixed Reality (MR), Virtual Reality (VR)}}
+
+• AR overlays {{digital content on real world}} using smartphones, tablets, smart glasses
+
+• VR creates {{fully immersive virtual environment}} isolating users from real world
+
+• MR combines {{virtual environment with real world}} using Microsoft HoloLens
+
+• India Animation Market: {{$2.4 billion (2024)}} to {{$14.69 billion (2030)}} at {{35.04% CAGR}}
+
+
+---
+
+## Blockchain Technology
+• Blockchain technology provides {{decentralized, immutable, and transparent ledger systems}} for secure transaction recording without intermediaries
+• The World Economic Forum's Presidio Principles established {{a blockchain bill of rights}} ensuring user sovereignty and transparency in decentralized systems
+• Blockchain is projected to contribute {{10% of global GDP}} by 2025, transforming finance, supply chain, and governance sectors
+• Vishvasya is India's {{National Blockchain Technology Stack}} providing standardized infrastructure for government and enterprise blockchain applications
+• The National Blockchain Framework (NBF) offers {{Blockchain as a Service (BaaS)}} enabling rapid deployment of blockchain solutions
+• Praamaanik is {{a blockchain-based solution}} to verify the origin and authenticity of mobile applications on app stores
+• NBFLite serves {{startups and SMEs}} with rapid prototyping capabilities for developing blockchain-based applications
+
+## Strategic Cryptocurrency Reserve (SCR)
+
+• Cryptocurrency is {{digital/virtual currency}} secured by cryptography on decentralized networks
+
+• Bitcoin (BTC), Ethereum (ETH), Ripple (XRP), Cardano (ADA) are major examples
+
+• SBR/SCR established by US through {{executive order}} for strategic reserves
+
+• India arguments FOR: diversification, {{hedge against dollar volatility}}, reduction in {{remittance costs (~6.4% to <1%)}}
+
+• India arguments AGAINST: high volatility, RBI favors {{CBDC over private crypto}}, cybersecurity threats
+
+• Bybit Exchange theft: {{$1.5 billion}} in February 2025
+
+---
+
+## Quantum Technology
+• {{2025}} has been designated as {{Quantum Year}} by the United Nations, marking 100 years since Heisenberg's groundbreaking quantum mechanics paper
+• The {{Heisenberg uncertainty principle}}, published in {{1925}}, fundamentally changed our understanding of measurement at {{atomic}} scales
+
+• Qubits combine {{states of 0 and 1}} unlike binary bits in classical computing
+
+• Superposition: {{quantum particle in multiple states}} until measured
+
+• Entanglement: {{linked quantum particles}} impossible to describe independently
+• Google's {{Sycamore}} quantum processor demonstrated {{quantum supremacy}} by performing calculations {{200 times faster}} than conventional supercomputers
+• Quantum computers can solve complex problems in {{cryptography, drug discovery, financial modeling, and climate simulation}} that are intractable for classical computers
+• The {{National Quantum Mission}} (NQM) aims to develop {{50 to 1000 physical qubits}} capability in India over the next decade
+• NQM's quantum communication network will span {{2000 km}} enabling secure quantum key distribution across major cities
+• The {{National Quantum Coordination Office}} (NQCO) was established in {{2023}} to coordinate quantum research across ministries and institutions
+• T-Hubs serve as {{Thematic Hubs for quantum technology development}} established at premier research institutions across India
+• Quantum Technology offers {{unbreakable encryption}} through quantum key distribution (QKD) ensuring absolute communication security
+
+---
+
+## 6G and Bharat 6G
+• 6G technology promises data rates of {{1 Tbps (terabytes per second)}} representing a 1000x improvement over 5G's gigabit speeds
+• 6G will operate on {{Terahertz (THz) frequencies}} enabling ultra-high bandwidth and extremely low latency communications
+• URLLC: {{Ultra-reliable Low Latency Communication}} ensuring very low latency
+
+
+• {{2 testbeds approved}}: 6G Terahertz Testbed and Advanced Optical Communication Testbed
+
+• India needs {{fiber connectivity for <30% telecom towers}} currently
+• The Bharat 6G Alliance was launched in {{2024}} with the objective of achieving {{global leadership in 6G technology}} and standards
+• 6G networks will enable {{holographic communication, brain-computer interfaces, and autonomous systems}} with sub-millisecond latency
+• Wi-Fi 7 achieves speeds of {{330 Gbps per access point}} offering {{4 times the bandwidth}} of Wi-Fi 6 through advanced MIMO techniques
+• Key 6G technologies include {{AI-native networking, intelligent reflecting surfaces, and visible light communication}} for comprehensive connectivity
+• The ITU has initiated {{6G vision standardization}} with India actively participating in developing global standards through Bharat 6G Alliance
+
+
+## Satellite Internet in India
+
+• Satellite internet provides {{broadband via orbiting satellites}} for regions lacking infrastructure
+
+• {{18,000+ Indian villages}} lack mobile coverage (Registrar General 2024)
+
+• Disaster-resilient: maintains connectivity when {{ground networks fail}} (Ukraine 2022 example)
+
+• Hilly terrain fiber cost: {{₹10-15 lakh per km}} making satellites cost-effective
+
+• Market projected: {{$18.59 billion by 2030}} (Allied Market Research)
+
+• Starlink has {{7,000+ satellites}} in orbit as of 2024
+---
+
+## Cloud Computing 
+• Cloud computing enables {{on-demand access to computing resources}} including servers, storage, databases, networking, and software over the internet
+• SaaS (Software as Service): third-party hosts applications online ({{Salesforce, NetSuite}})
+
+• PaaS (Platform as Service): {{application development platforms}} on provider infrastructure
+
+• IaaS (Infrastructure as Service): {{servers, storage, virtualized resources}} online
+
+• {{98%}} of Indian organizations have adopted cloud services (up from 91% in 2020) , with {{79% using multi-cloud strategies}} to avoid vendor lock-in
+• {{37%}} of Indian organizations experienced a cloud {{security}} breach in 2024, highlighting vulnerabilities in cloud infrastructure
+• Multi-cloud adoption involves using {{multiple cloud service providers simultaneously}} for redundancy, performance optimization, and cost efficiency
+
+## VPN (Virtual Private Network)
+• Virtual Private Networks (VPNs) create {{encrypted tunnels for secure internet browsing}} protecting user privacy and data from interception
+
+• Remote Access VPN: {{securely connect to private network}} remotely
+
+• Site-to-Site VPN: {{secure connections between different networks}} (branch offices)
+
+• SSL/TLS VPN: operates through {{web browser using SSL/TLS protocols}}
+
+• VPNs are particularly important for {{remote work, sensitive communications, and accessing geo-restricted content}} securely
+• Disadvantages: {{slower internet speed, legal restrictions, potential for misuse}}
+
+---
+
+## Facial Recognition Technology (FRT)
+• Facial Recognition Technology uses {{biometric algorithms to identify or verify individuals}} from digital images or video frames to  map facial landmarks into {{faceprint}}
+• Computer algorithms map {{cheekbones, contours of lips}} into numerical code
+
+• FRT systems analyze {{facial features, geometry, and landmarks}} creating unique templates stored in databases for matching
+• India's {{National Automated Facial Recognition System (NAFRS)}} is being developed by NCRB for criminal identification and surveillance
+
+• Digi Yatra: {{digital processing of passengers}} at airports using facial recognition
+
+• {{Aadha-based PDS}} uses FRT for food grain distribution verification
+
+• FRT raises concerns regarding {{privacy violations}}, {{mass surveillance}}, {{algorithmic bias}}, and {{lack of consent}}
+• UIDAI uses {{Aadhaar-based facial recognition}} for authentication combining face match with iris and fingerprint scans
+• FRT accuracy varies significantly across {{demographics, lighting conditions, and image quality}} leading to potential discrimination
+
+---
+
+## RFID Technology
+• Radio Frequency Identification (RFID) uses {{electromagnetic fields}} to automatically identify and track {{tags}} attached to objects
+• RFID tags contain {{electronically stored information}} that can be read remotely without line-of-sight contact
+• FASTag, mandatory since {{February 2021}}, uses {{RFID technology}} for electronic toll collection on Indian highways
+• RFID applications include {{supply chain management, inventory tracking, access control, and animal identification}}
+• RFID offers advantages over barcodes including {{read range}}, simultaneous {{multiple}} reads, and {{durability}} in harsh environments
+• Electronic-Know Your Customer (e-KYC) uses {{RFID-enabled Aadhaar verification}} for instant identity authentication
+
+• Army Asset Tracking: {{enhanced management and control}} of military equipment inventory
+
+• Munitions India Limited and Ordnance Factories Board use RFID for {{asset tracking}}
+
+• Benefits: {{enhanced tracking, increased safety, streamlined operations, cost reduction}}
+
+• Challenges: {{high initial costs, signal interference, privacy concerns, standardization issues}}
+
+
+---
+
+## 4D Printing
+• 4D Printing creates {{objects that transform over time}} when exposed to external stimuli like heat, water, or light
+• The fourth dimension represents {{self-assembly, shape-memory, or structural changes}} occurring after manufacturing
+• 4D printing applications include {{medical implants, self-healing materials, aerospace components, and smart textiles}}
+• Healthcare applications include {{biodegradable stents, drug delivery systems, and tissue engineering scaffolds}} that adapt to body conditions
+
+---
+
+# Section 5: Intellectual Property Rights
+
+---
+
+## Types of IPR
+
+• Patents: {{exclusive rights to inventors}} for inventions (products/processes)
+
+• Copyright: {{protection for creators}} of original literary, artistic, musical works
+
+• Trademarks: {{protect symbols, names, logos}} used in trade
+
+• Geographical Indications (GIs): {{protect products from specific geographical region}}
+
+• Designs: {{protect aesthetic design}} of products
+
+---
+## Patent Challenges in India
+
+• Patent Evergreening: {{minor modifications}} to extend patent protection beyond original term
+
+• Novartis {{Glivec (imatinib mesylate)}} exemplifies evergreening controversy
+
+• Section 3(d) prevents patenting {{minor modifications without efficacy improvement}}
+
+• Supreme Court in Novartis case ({{2013}}) upheld Section 3(d) protection
+
+• High patent backlog: {{53 months average examination time}} vs target 12-18 months
+
+• FY 2023-24: {{90,000+ filings}}, {{1,03,000+ patents granted}}
+
+• Domestic filings: {{>50% of total}} applications
+
+• Female inventors share: {{10.2%}} of patent filings (2019-2021)
+
+• USTR placed India on {{Priority Watch List 2025}} for IP enforcement
+
+## IP Appellate Board & WIPO
+• IPAB (Intellectual Property Appellate Board) serves as {{the appellate authority for patents, trademarks, and Geographical Indications}} decisions
+• IPAB was established to provide {{specialized judicial forum}} for IP disputes with technical expertise in IP matters
+• WIPO (World Intellectual Property Organization) is {{a specialized UN agency}} headquartered in Geneva for global IP cooperation
+• WIPO administers {{26 international treaties}} including the Patent Cooperation Treaty (PCT) for international patent filings
+• The Global Innovation Index (GII) 2024 ranked India at {{39th position}} out of 133 economies, showing improvement in innovation inputs
+• India ranks {{3rd globally in scientific publications}} but {{6th in patents}} indicating need for better research commercialization
+
+• NIPAM trained {{50,000+ students and faculty}} through awareness workshops
+
+• WIPO GRATK Treaty ({{2024}}): {{Genetic Resources and Traditional Knowledge}} disclosure mandatory
+
+• Section 3(d) of Indian Patents Act prevents {{patent extension without efficacy gain}}
+
+## IPR for Life Materials (UPSC 2024)
+
+• TRIPS Agreement under WTO sets {{minimum IPR standards}} including life materials
+
+• GRATK Treaty ({{2024}}): patent applicants must {{disclose origin of genetic resources}}
+
+• WIPO adopted measures against {{biopiracy}} ensuring fair benefit-sharing
+
+• Myriad Genetics BRCA1 gene patenting {{limited patient access}} to genetic testing
+
+• India ranks {{second globally}} in patent filings for life materials
+
+• Commercialization rate low due to {{limited industry-academia collaboration}}
+
+---
+
+## Traditional Knowledge Protection
+• Traditional Knowledge Digital Library (TKDL) serves {{to protect India's traditional medicine knowledge}} from international patent theft
+• TKDL has documented {{over 30 million pages}} of traditional knowledge in five international languages for prior art documentation
+• Geographical Indications (GIs) protect {{products with specific geographical origin and unique characteristics}} like Darjeeling Tea and Basmati Rice
+• India's GI registry has registered {{over 400 GIs}} protecting regional products and traditional craftsmanship
+• Plant Breeders' Rights protect {{new plant varieties}} developed by plant breeders with certain exemptions for farmers' rights
+
+---
+
+## IPR Awareness & Enforcement
+• NIPAM (National Intellectual Property Awareness Mission) was launched in {{2016}} to create IP awareness across educational institutions
+• NIPAM has trained {{over 50,000 students and faculty}} through IP awareness workshops and certification programs
+• India's R&D spending remains below {{1% of GDP}} compared to {{2.8% in the US and 4.3% in Israel}}, constraining innovation output
+• The GRATK Treaty (Genetic Resources and Traditional Knowledge) adopted in {{2024}} establishes {{mandatory disclosure requirements}} for genetic resources in patent applications
+• Patent prosecution involves {{filing, examination, publication, opposition, and grant}} stages requiring approximately 4-5 years in India
+• Compulsory licensing allows {{government to authorize use of patented inventions}} without patent holder consent in national emergencies
+
+---
+
+# Section 6: Alternative Energy Technology
+
+---
+
+## Nuclear Energy Overview
+• India operates {{25 nuclear reactors}} across {{8 nuclear plants}} with a total installed capacity of {{8,880 MW}}
+• Nuclear energy contributed {{3.1% of India's electricity}} in FY 2023-24, generating {{44,646 GWh}} of electricity
+• India's nuclear power targets include {{20 GW by 2032}} and an ambitious {{100 GW by 2047}} to meet climate commitments
+• {{11 reactors (8,700 MW)}} are currently under construction, representing the largest nuclear expansion program in India's history
+• PHWR (Pressurised Heavy Water Reactors) use {{natural uranium as fuel}} with heavy water as moderator and coolant
+• PFBR (Prototype Fast Breeder Reactor) at Kalpakkam uses {{plutonium as fuel}} and breeds more fuel than it consumes
+• The {{Civil Liability for Nuclear Damage}} (CLND) Act, 2010 establishes {{strict liability}} of operators for nuclear accidents
+
+---
+
+## Three-Stage Nuclear Program
+• The Three-Stage Nuclear Program was envisioned by {{Homi Bhabha}} as India's strategic approach to nuclear self-reliance
+• Stage 1 uses {{PHWRs burning natural uranium}} producing plutonium as byproduct for Stage 2
+• Stage 2 involves {{Fast Breeder Reactors (FBRs)}} using plutonium to breed U-233 from thorium
+• Stage 3 aims to utilize {{thorium reserves (about 25% of global supply)}} for sustainable nuclear energy production
+• India has abundant {{thorium deposits}} in Kerala, Tamil Nadu, and Andhra Pradesh ensuring long-term nuclear fuel security
+• India's tokamak named {{ADITYA}} at Institute for Plasma Research conducts fusion research for future energy needs
+• China's EAST tokamak achieved {{1,000+ seconds of sustained plasma}} operation, setting world records in fusion research
+• ITER (International Thermonuclear Experimental Reactor) located in {{France}} is a {{35-nation collaboration}} building the world's largest fusion reactor
+
+---
+
+## Nuclear Fusion Developments
+• Nuclear fusion combines {{light atomic nuclei (hydrogen isotopes)}} releasing massive energy through the mass-energy equivalence principle
+• Fusion reactions produce {{4 million times more energy per unit mass}} than chemical reactions like burning fossil fuels
+• ITER aims to demonstrate {{500 MW fusion power}} from 50 MW input, achieving Q>10 (ten times energy amplification)
+• Challenges in fusion include {{achieving and maintaining 150 million°C temperatures hotter than the sun's core}}
+• India's contribution to ITER includes {{key components like cryostats, blanket modules, and heating systems}} worth over ₹4,000 crore
+• DEMO reactor planned after ITER will be {{the first commercial fusion power plant}} demonstrating net electricity generation
+
+---
+
+## Small Modular Reactors (SMRs)
+• Small Modular Reactors (SMRs) are nuclear reactors with {{capacity up to 300 MW}} designed for factory fabrication and modular deployment
+• SMR advantages include {{lower capital cost, shorter construction time, enhanced safety features, and flexible siting options}}
+• India targets deployment of {{5 SMRs by 2033}} under the Nuclear Mission launched with ₹{{2.05 lakh}} crore outlay for 2025-26
+• {{Bharat Small Reactors}} (BSRs) are {{indigenous 220 MW SMR designs}} being developed leveraging India's PHWR technology
+• Legislative amendments: {{Atomic Energy Act 1962}}, {{CLND Act 2010}} for private participation
+
+
+• SMRs can serve {{remote areas, industrial complexes, and coastal regions}} with limited grid infrastructure
+
+---
+
+## National Green Hydrogen Mission
+• The National Green Hydrogen Mission (NGHM) was launched in {{2023}} with a target to produce {{5 MMT}} of green hydrogen annually by 2030
+• Green hydrogen is produced by {{electrolysis of water using renewable electricity}} splitting water into hydrogen and oxygen
+• NGHM aims to achieve {{₹8 lakh crore}} investment and add {{125 GW of renewable capacity}} dedicated to hydrogen production
+• The mission targets creation of {{6 lakh jobs}} in the green hydrogen economy by 2030
+• NGHM will reduce India's fossil fuel import bill by approximately {{₹1 lakh crore}} annually through domestic hydrogen production
+• Green hydrogen adoption will abatemitigate {{50 MT of CO2 emissions annually}} contributing to India's net-zero targets
+• SIGHT (Strategic Interventions for Green Hydrogen Transition Programme) provides {{₹4,000 crore}} for electrolyzer manufacturing and deployment
+• SHIP (Strategic Hydrogen Innovation Partnership) supports {{research and development}} in next-generation hydrogen technologies
+
+---
+
+## Green Hydrogen Economy
+• Green hydrogen can be used directly as {{fuel for transport, industry feedstock, and power generation}} without carbon emissions
+• India's electrolyzer manufacturing capacity target is {{10 GW by 2030}} to achieve self-reliance in hydrogen technology
+• Hydrogen fuel cell vehicles offer {{zero-emission transportation}} with refueling times comparable to conventional vehicles
+• Industrial applications include {{steel, cement, and fertilizer production}} where hydrogen replaces fossil fuel feedstock
+• Pipeline transportation of hydrogen requires {{specialized infrastructure}} due to hydrogen embrittlement of conventional steel
+• Storage challenges include {{hydrogen's low energy density by volume}} requiring high-pressure tanks or liquid hydrogen systems
+
+## Green Hydrogen Types
+
+• Grey Hydrogen: {{steam reforming from natural gas}} (most common)
+
+• Blue Hydrogen: {{steam reforming with carbon capture}}
+
+• Green Hydrogen: {{electrolysis using renewable energy}} (target production)
+
+• Yellow Hydrogen: {{electrolysis using solar energy}}
+
+• Brown Hydrogen: {{gasification from coal}}
+
+---
+
+## Lithium-ion Batteries
+• The global lithium-ion battery market was valued at {{$3.9 billion}} in 2024 with projections to reach {{$26 billion}} by 2033 at {{22.2% CAGR}}
+• Lithium-ion batteries power {{electric vehicles, consumer electronics, grid storage, and portable devices}} with high energy density
+• India imports {{over 70% of its lithium-ion battery requirements}} primarily from China, creating strategic supply chain vulnerabilities
+• Lithium reserves are concentrated in {{the Lithium Triangle (Chile, Argentina, Bolivia)}} with Australia being the largest producer
+• Battery recycling is crucial as {{lithium, cobalt, and nickel}} are finite resources requiring sustainable circular economy approaches
+• Solid-state batteries represent {{next-generation technology}} offering higher energy density, faster charging, and improved safety
+
+• Lithium: {{soft, silvery metal with lowest density}} reacting vigorously with water
+
+• Applications: {{smartphones, laptops, EVs, energy storage systems}}
+
+• Benefits: {{high energy}} density, {{longer}} lifespan, {{fast charging}}, lightweight}}
+
+• Challenges: {{finite}} energy density, high {{cost,}} {{aging degradation}}, {{environmental concerns}}
+
+---
+
+## Electric Vehicles & Ethanol Blending
+• Electric vehicle adoption is accelerated by {{FAME II subsidies}} of ₹10,000 per kWh for EVs under the Production Linked Incentive scheme
+• India's EV market targets {{30% electric vehicle penetration}} by 2030 for four-wheelers under the National Electric Mobility Mission Plan
+• Flex Fuel Vehicles (FFVs) can run on {{up to 85% ethanol blended petrol}} offering immediate emissions reduction using existing infrastructure
+• Ethanol blending program started in {{2003}} with the target of achieving {{20% ethanol blending in petrol by 2025}}
+• Ethanol is produced from {{sugarcane, maize, and agricultural waste}} providing additional income to farmers and reducing oil imports
+• India achieved {{12% ethanol blending}} in 2023-24 and is on track to reach the 20% target reducing crude oil imports by ₹40,000 crore annually
+• Flex fuel technology reduces {{tailpipe CO2 emissions by up to 25%}} compared to conventional petrol vehicles
+
+---
+
+# Section 7: Health
+
+---
+
+## Drug Quality in India
+• CDSCO (Central Drugs Standard Control Organisation) is India's {{regulatory body for drugs and medical devices}}
+• Only {{2,000 of 10,500}} pharmaceutical manufacturing units are {{WHO-GMP}} compliant in India
+• Active Pharmaceutical Ingredients (APIs) are primarily imported from {{China and Taiwan}} creating supply chain vulnerabilities
+
+• India's pharmaceutical market is projected to reach {{$130 billion}} ((EY FICCI report)) by 2030, making it the third largest globally
+• {{8% of global API production}} comes from India, but domestic API manufacturing capacity needs scaling up
+• FSSAI (Food Safety and Standards Authority of India) ensures {{food safety standards}} across the food value chain
+• {{Pharmacy of the World}}: supplies {{>50% global vaccine demand}}, {{40% US generic demand}}
+
+• Spurious drugs: claim to be {{from different manufacturer}} or imitate brands
+
+• NSQ (Not of Standard Quality): fail Indian {{Pharmacopoeia standards}}
+
+---
+
+## Precision Medicine & Biobanks
+• Precision medicine tailors treatment based on {{individual genetic profiles, lifestyle, and environmental factors}}
+• {{Shift from "one-size-fits-all"}} to personalized healthcare model
+• Biobank: {{structured repository}} collecting {{DNA, blood, tissues, cells, health data}}
+
+• India has {{19 recognized biobanks}} (ICMR, DBT, AIIMS support)
+
+• Genome India Project aims to sequence {{10,000 genomes}} from {{99 ethnic groups}} to understand genetic diversity
+• Phenome India initiative has collected samples from {{10,000 individuals}} for population health research
+• PRaGeD (Paediatric Rare Genetic Disorders) focuses on {{identifying and treating rare genetic diseases in children}}
+• Rare diseases affect {{33% of the global population}} with India having significant rare disease burden
+• National Policy for Rare Diseases (NPRD) was announced in {{2021}} with {{₹974 crore}} national fund for 2024-26
+• Loopholes allow {{external pharma firms}} to use Indian samples without fair compensation
+
+
+---
+
+## AMR (Antimicrobial Resistance) - UPSC 2014
+• Antimicrobial Resistance (AMR) occurs when {{microorganisms evolve to resist the effects of antimicrobial drugs}}
+• AMR deaths in India reach {{4.95 million annually}}, making it the AMR capital of the world
+• AMR cases spiked {{4.5x}} between 2017-2022, with {{33% of E. coli infections}} showing resistance to multiple drugs
+• Global AMR deaths projected to reach {{2 million annually}} by 2050 with {{$3.4 trillion GDP loss}}
+• NAP-AMR (National Action Plan on Antimicrobial Resistance) was implemented from {{2017 to 2021}}
+• Red Line Campaign marks {{antibiotics with red vertical line}} to distinguish prescription-only drugs
+• WHO targets {{10% reduction in AMR deaths}} by 2030 through its GLASS surveillance system
+• WASH ({{Water, Sanitation, and Hygiene}}) interventions reduce {{antibiotic-resistant infections}} by preventing transmission
+
+---
+
+## WHO's Pandemic Treaty
+• WHO's Pandemic Treaty aims for {{early warning, equitable access to medical countermeasures, and global health equity}}
+• The treaty was adopted in {{April 2025}} following negotiations started during COVID-19 pandemic
+• Key provisions include {{Pathogen Access and Benefit-Sharing System (PABS)}} for fair distribution of pandemic products like {{vaccine}}
+• Proposed {{Global Medical Countermeasures Platform}} ensures rapid deployment of vaccines and therapeutics during pandemics
+
+---
+
+## Non-Communicable Diseases (NCDs)
+• NCDs: {{long-duration chronic illnesses not infectious or transmissible}}
+
+• Major types: {{cardiovascular diseases, cancers, diabetes, chronic respiratory diseases}}
+
+• NCDs cause {{74% of global deaths}} and {{60%+ of deaths in India}}
+• Economic loss from NCDs in India estimated at {{₹280 lakh crore}} by 2030 due to healthcare costs and productivity loss
+• {{28% of Indians aged 30-49}} suffer from hypertension, a major NCD risk factor
+• Diabetes prevalence in India stands at {{11.3%}} of adult population
+
+• NCD prevention focuses on {{tobacco control, physical activity, healthy diet, and alcohol moderation}}
+
+• NP-NCD: {{National Programme for Prevention and Control of NCDs}} subsumed under NHM
+
+---
+
+## Neglected Tropical Diseases (NTDs)
+
+
+• NTDs: {{20+ diseases}} caused by viruses, bacteria, parasites affecting {{1.6 billion globally}}
+
+• India burden: {{largest globally for 10 major NTDs}} (hookworm, dengue, lymphatic filariasis, leprosy, etc.)
+
+• NTD investment return is {{$25 per $1 invested}} in treatment and prevention programs
+• India has been certified {{Guinea Worm Free (2000) and Yaws Free (2016)}} by WHO
+• WHO's NTD roadmap 2021-2030 targets {{90% reduction in NTD burden}} through integrated interventions
+• Mass Drug Administration (MDA) distributes {{preventive chemotherapy}} for diseases like lymphatic filariasis
+
+
+## Rare Diseases in India
+
+• NPRD ({{2021}}): {{63 rare diseases}} categorized into 3 groups
+
+• India burden: {{~33% of global rare disease cases}}
+
+• Budget 2023-24: {{₹93 crore}} with {{₹974 crore National Fund (2024-26)}}
+
+• {{<0.1% of global clinical trials}} represent Indian population
+
+• {{CDSCO approved}} India's first anti-complement therapy for rare diseases
+
+---
+
+## Traditional Medicines
+• AYUSH Ministry was established in {{2014}} from the former Department of ISM & Homeopathy ({{1995}})
+• India has {{7.5 lakh AYUSH practitioners}} with {{886 undergraduate and 251 postgraduate colleges}}
+• AYUSH market grew from {{$2.85 billion (2014)}} to {{$43.4 billion (2023)}}, a 15x increase
+• NAM (National AYUSH Mission) provides {{financial support}} for AYUSH healthcare services and education
+• {{24 crore participants}} from around the world joined International Yoga Day celebrations in 2024
+• Traditional medicine systems include {{Ayurveda, Yoga, Naturopathy, Unani, Siddha, and Homeopathy}}
+
+---
+
+## Trans Fat
+• Trans fats are of two types: {{natural (in animal products) and industrial (partially hydrogenated oils)}}
+• India mandated {{2% trans fat limit}} by mass of total fat in oils and fats from 2021
+• FSSAI requires {{0.5g per 100g}} trans fat labeling for packaged food products
+• Artificial trans fats are associated with {{heart disease, stroke, and diabetes}} risks
+• WHO called for {{global elimination of industrial trans fats}} by 2023 through its REPLACE initiative
+
+## FDC (Fixed Dose Combination)
+
+• FDC: {{two+ active ingredients}} combined in fixed ratio per {{Rule 122-E}}
+
+• Benefits: {{convenience, improved compliance, reduced medication errors}}
+
+• Concerns: {{accelerates {{AMR}} through unapproved antibiotic FDCs}}, regulatory failures
+
+
+---
+
+# Section 8: Achievements of Indians in S&T
+
+---
+
+## Dr MS Swaminathan - UPSC 2019
+• Dr MS Swaminathan is known as {{Father of Green Revolution}} in India
+• He collaborated with {{Norman Borlaug}} who developed Mexican {{Dwarf Wheat}} varieties
+• Crossbreeding used {{Japanese dwarf varieties}} with Indian wheat strains for high-yield varieties
+• MSP recommendation of {{50% above weighted average cost}} was a key contribution ensuring farmer profitability
+• His work transformed India from {{food importer to food self-sufficient nation}} in the 1960s-70s
+
+---
+
+## Jagadish Chandra Bose
+• J.C. Bose invented the {{Crescograph}} for measuring plant growth and response to stimuli
+• He demonstrated {{wireless telegraphy}} transmission in {{1895}} before Marconi's patent
+• Bose proved {{plant sensitivity to environmental stimuli}} through scientific experimentation
+• He was among {{first to generate and detect millimeter wavelength electromagnetic waves}}
+• His contributions established {{India's place in early wireless communication research}}
+
+---
+
+## Chandrashekhar Venkat Raman
+• CV Raman discovered {{Raman Effect on February 28, 1928}}, observing light deflection changing wavelength and frequency
+• Raman won {{Nobel Prize in Physics in 1930}} as {{first Asian and first non-white scientist}} to receive Nobel in sciences
+• Sea water's blue color is due to {{Raman scattering}} not Rayleigh scattering as previously believed
+• Raman was awarded {{Bharat Ratna in 1954}} for his outstanding contributions to science
+
+---
+
+## Mokshagundam Visvesvaraya - UPSC 2019
+• Sir MV ({{1861-1962}}) was known as {{Engineer of the Nation}} and served as Diwan of {{Mysore}}
+• He engineered the {{KRS Dam (Krishnarajasagara Dam)}} on the {{Cauvery River}} in {{Mandya, Karnataka}}
+• He established {{Sri Jayachamarajendra Polytechnic College}} in {{Bangalore}} (now part of UVCE)
+• MV received {{KCIE (Knight Commander of the Indian Empire) in 1915}} and {{Bharat Ratna in 1955}}
+• Engineers' Day is celebrated on {{September 15}} in honor of his birth anniversary
+
+---
+
+## Satyendra Nath Bose
+• S.N. Bose sent his {{1924 paper on quantum statistics}} directly to {{Albert Einstein}}
+• Together they developed {{Bose-Einstein Statistics}} explaining behavior of identical particles
+• BEC (Bose-Einstein Condensate) forms at {{near absolute zero (~0 Kelvin)}} showing {{superfluidity, superconductivity, and quantum coherence}}
+• Particles following Bose-Einstein statistics are called {{Bosons}} with {{integer spins (0, 1, 2...)}}
+• Bose received {{Padma Vibhushan in 1954}} and {{S.N. Bose National Centre for Basic Sciences}} was established in {{Kolkata}}
+
+---
+
+# Section 9: Miscellaneous
+
+---
+
+## Drones
+• DGCA (Directorate General of Civil Aviation) regulates {{drone operations in India}}
+• Drone weight categories: {{Nano (<250g), Micro (250g-2kg), Small (2-25kg), Medium (25-150kg), Large (>150kg)}}
+• SVAMITVA Scheme uses {{drones for property mapping and surveying}} in rural areas
+• Kisan Drones are deployed for {{spraying insecticides and nutrients}} in agricultural fields
+• MQ-9B drones are imported from the {{United States}} for strategic surveillance missions
+
+---
+
+## Ballistic Missile Defence (BMD)
+• BMD Phase I provides {{endo-atmospheric defense}} with range interception capability up to {{2,000 km}}
+• BMD Phase II offers {{exo-atmospheric interception}} extending range to {{5,000 km}}
+• PAD {{(Prithvi Air Defence)}} performs endo-atmospheric interception against {{ballistic}} missiles
+• AAD (Advanced Air Defence) provides {{endo-atmospheric interception}} at lower altitudes
+• AD-1 interceptor handles {{endo and low exo-atmospheric}} threats for {{2,000-5,000 km range missiles}}
+• AD-2 intercepts {{intermediate range (3,000-5,500 km)}} ballistic missiles in upper atmosphere
+• Project {{Kusha}} is India's indigenous long-range missile defense system under development
+• India's NFU (No First Use) policy states {{nuclear weapons will only be used in response to nuclear attack}}
+
+---
+
+## ADAS (Advanced Driver Assistance System)
+• ADAS features include {{adaptive cruise control, lane keeping, automatic braking, and parking assistance}}
+• ADAS uses {{cameras, radar, and lidar sensors}} for environment perception and decision making
+• Levels of autonomy range from {{Level 0 (no automation) to Level 5 (full automation)}}
+• ADAS improves {{road safety, reduces accidents, and enhances driving comfort}}
+• Challenges: {{poor road infrastructure}}, mixed traffic, cybersecurity risks
+
+
+---
+
+## Satellite Based Toll Collection
+• FASTag uses {{RFID (Radio Frequency Identification)}} technology for electronic toll collection
+• FASTag became mandatory from {{February 2021}} for all vehicles on national highways
+• GPS-based toll collection is being piloted for {{automatic tolling without toll plazas}}
+• National Highways Authority of India (NHAI) implements {{seamless tolling through GNSS technology}}
+
+---
+
+## Vigyan {{Dhara}} Scheme
+• Vigyan {{Dhara}} scheme was launched in {{January 2025}} for science and technology funding
+• Total outlay is {{₹10,579.84 crore}} for the period {{2021-22 to 2025-26}}
+• FY 2025-26 allocation under the scheme is {{₹1,425 crore}}
+• ANRF  {{Anusandhan National Research Foundation}}  provides {{seed funding for }} research bridging academia and industry
+• AIM: {{Atal Innovation Mission}} for entrepreneurship and innovation
+
+---
+
+## Research Security
+• {{Dual-use research}} has potential applications in both civilian and military domains
+• Research collaborations require {{due diligence on foreign funding sources and intentions}}
+• Research security protects: {{intellectual, economic, strategic value}} from threats
+
+• Threats: {{espionage, IP theft, cyberattacks, foreign influence}}
+
+• USA: {{NSPM-33}} ensures foreign transparency in federally funded research
+
+• India needs: {{comprehensive National Research Security Policy}}
+
+• India R&D spending: {{<1% GDP}} vs US {{2.8%}}, China {{2.1%}}, Israel {{4.3%}}
+• IP concerns involve {{ensuring indigenous research benefits India}} rather than foreign entities
+
+---
+
+## MATSYA 6000 - Deep Ocean Mission
+• MATSYA 6000 is {{India's manned submersible}} designed to explore {{6,000 meters depth}}
+• {{Samudrayaan}} project aims to make India {{the sixth country}} after US, Russia, Japan, France, and China
+• Submersible will carry {{3 humans}} for deep-sea exploration and mineral survey
+• {{Cobalt, nickel, and rare earth elements}} are key targets for deep-sea mining
+• IPOI (Indo-Pacific Oceans' Initiative) has four pillars: {{Maritime Ecology, Resources, Capacity Building, and S&T}}
+
+---
+
+## Hyperloop
+• Operates as {{magnetic levitation (maglev)}} system in {{low-pressure tube}}
+
+• {{One set of magnets lifts pods}} to hover; another propels forward
+
+• Theoretical speeds: {{up to 1,200 km/h}}
+
+• {{India approved 40-mile hyperloop}} construction
+
+• Virgin Hyperloop demonstrated {{pod speeds of 366 km/h}} in Nevada test runs
+• Challenges include {{high infrastructure costs, safety concerns, and regulatory frameworks}}
+
+---
+
+## Nobel Prizes
+• 2025 Medicine: Awarded to {{Mary E. Brunkow, Fred Ramsdell and Shimon Sakaguchi}} for their discoveries concerning the cellular and molecular basis of {{peripheral immune tolerance}}.
+• 2025 Physics: Awarded to {{John Clarke, Michel H. Devoret and John M. Martinis}} for the discovery of {{macroscopic quantum mechanical tunnelling}} and energy quantisation in an electric circuit.
+• 2025 Chemistry: Awarded to {{Susumu Kitagawa, Richard Robson and Omar M. Yaghi}} for the development of {{metal-organic frameworks}}.
+• 2024 Medicine: Awarded to {{Victor Ambros and Gary Ruvkun}} for the discovery of {{microRNA}} and its role in post-transcriptional gene regulation.
+• 2024 Physics: Awarded to {{John J. Hopfield and Geoffrey E. Hinton}} for foundational discoveries and inventions that enable {{machine learning}} with {{artificial neural networks}}.
+• 2024 Chemistry: Awarded to {{David Baker}} for {{computational protein design}} and to {{Demis Hassabis and John M. Jumper}} for {{protein structure prediction}}.
+• 2023 Medicine: Awarded to {{Katalin Karikó and Drew Weissman}} for their discoveries concerning {{nucleoside base modifications}} that enabled the development of effective {{mRNA vaccines}} against COVID-19.
+• 2023 Physics: Awarded to {{Pierre Agostini, Ferenc Krausz and Anne L’Huillier}} for experimental methods that generate {{attosecond pulses}} of light for the study of {{electron dynamics}} in matter.
+• 2023 Chemistry: Awarded to {{Moungi G. Bawendi, Louis E. Brus and Alexei I. Ekimov}} for the discovery and synthesis of {{quantum dots}}.
+• 2022 Physics: Awarded to {{Alain Aspect, John F. Clauser and Anton Zeilinger}} for experiments with {{entangled photons}}, establishing the violation of {{Bell inequalities}} and pioneering {{quantum information science}}.
+• 2022 Chemistry: Awarded to {{Carolyn R. Bertozzi, Morten Meldal and K. Barry Sharpless}} for the development of {{click chemistry}} and {{bioorthogonal chemistry}}.
+
+---
+
+
+
+</textarea>
+
+<!-- ==========================================
+     END OF YOUR CONTENT
+=========================================== -->
+
+
+<button id="menu-toggle" class="hidden"
+        onclick="toggleSidebar()">☰</button>
+
+<aside id="sidebar">
+
+    <div class="sidebar-controls">
+        <button onclick="changeSize(1)">Zoom +</button>
+        <button onclick="changeSize(-1)">Zoom -</button>
+
+        <button onclick="toggleTheme()">Theme</button>
+        <button onclick="location.reload()">Reload</button>
+
+        <button onclick="massReveal(true)">Show All</button>
+        <button onclick="massReveal(false)">Hide All</button>
+
+        <button class="full-width"
+                onclick="toggleCurrentSection()">
+            Toggle Visible Section
+        </button>
+    </div>
+
+    <div id="toc"></div>
+
+</aside>
+
+<main id="reader-frame" class="hidden">
+    <div id="content-target"></div>
+</main>
+
+
+<script>
+
+const contentTarget =
+    document.getElementById('content-target');
+
+const tocTarget =
+    document.getElementById('toc');
+
+const sidebar =
+    document.getElementById('sidebar');
+
+let currentSize = 13;
+
+
+function toggleSidebar() {
+    sidebar.classList.toggle('open');
+}
+
+
+function toggleTheme() {
+    const b = document.body;
+
+    b.setAttribute(
+        'data-theme',
+        b.getAttribute('data-theme') === 'dark'
+            ? 'light'
+            : 'dark'
+    );
+}
+
+
+function changeSize(n) {
+    currentSize += n;
+    document.body.style.fontSize = currentSize + 'px';
+}
+
+
+/* MAIN RENDER FUNCTION */
+
+function render(rawText) {
+
+    const lines = rawText.split('\n');
+
+    let html = '';
+    let tocItems = [];
+    let currentSecId = 0;
+
+    const extractWords = (str) => {
+        return str
+            .replace(/[{}]/g, '')
+            .replace(/[#*•-]/g, '')
+            .trim()
+            .split(/\s+/)
+            .slice(0, 5)
+            .join(' ');
+    };
+
+    html += `<div class="section-block"
+                  id="block-${currentSecId}">`;
+
+    lines.forEach((line, index) => {
+
+        const text = line.trim();
+
+        if (!text) return;
+
+        if (text.startsWith('##')) {
+
+            html += `<h2>${text.replace('##','')}</h2>`;
+
+        } else if (text.startsWith('#')) {
+
+            html += `<h1>${text.replace('#','')}</h1>`;
+
+            tocItems.push({
+                id: `block-${currentSecId}`,
+                label: extractWords(text) || "Section"
+            });
+
+        } else if (text.startsWith('---')) {
+
+            currentSecId++;
+
+            html += `</div><hr>
+                     <div class="section-block"
+                     id="block-${currentSecId}">`;
+
+            let nextText = "";
+
+            for (let j = index + 1; j < lines.length; j++) {
+                if (lines[j].trim()) {
+                    nextText = lines[j].trim();
+                    break;
+                }
+            }
+
+            tocItems.push({
+                id: `block-${currentSecId}`,
+                label: extractWords(nextText) ||
+                       "Block " + currentSecId
+            });
+
+        } else if (/^[-*•]/.test(text)) {
+
+            html += `<li>${text.replace(/^[-*•]\s*/, '')}</li>`;
+
+        } else {
+
+            html += `<p>${text}</p>`;
+
+        }
+
+    });
+
+    html += '</div>';
+
+    contentTarget.innerHTML = recursiveMask(html);
+
+    tocTarget.innerHTML = tocItems.map(item =>
+        `<a href="#${item.id}"
+            class="toc-link"
+            onclick="toggleSidebar()">
+            ${item.label}...
+        </a>`
+    ).join('');
+
+    document.getElementById('reader-frame')
+        .classList.remove('hidden');
+
+    document.getElementById('menu-toggle')
+        .classList.remove('hidden');
+
+    attachPillLogic();
+}
+
+
+/* RECURSIVE MASKING */
+
+function recursiveMask(str) {
+
+    let buffer = str;
+
+    const maskRegex = /\{\{([^{}]+)\}\}/g;
+
+    while (buffer.includes('{{')) {
+
+        let next = buffer.replace(
+            maskRegex,
+            (match, inner) => {
+                return `<span class="mask-pill">
+                            <span class="mask-content">${inner}</span>
+                        </span>`;
+            }
+        );
+
+        if (next === buffer) break;
+
+        buffer = next;
+    }
+
+    return buffer;
+}
+
+
+/* INDIVIDUAL MASK CLICK */
+
+function attachPillLogic() {
+
+    document.querySelectorAll('.mask-pill')
+        .forEach(pill => {
+
+            pill.onclick = (e) => {
+                e.stopPropagation();
+                pill.classList.toggle('revealed');
+            };
+
+        });
+}
+
+
+/* SHOW / HIDE ALL */
+
+function massReveal(reveal) {
+
+    document.querySelectorAll('.mask-pill')
+        .forEach(p => {
+
+            reveal
+                ? p.classList.add('revealed')
+                : p.classList.remove('revealed');
+
+        });
+}
+
+
+/* TOGGLE CURRENT SECTION */
+
+function toggleCurrentSection() {
+
+    const sections =
+        document.querySelectorAll('.section-block');
+
+    let activeSection = null;
+    let minOffset = Infinity;
+
+    sections.forEach(sec => {
+
+        const rect = sec.getBoundingClientRect();
+        const offset = Math.abs(rect.top);
+
+        if (offset < minOffset) {
+            minOffset = offset;
+            activeSection = sec;
+        }
+
+    });
+
+    if (activeSection) {
+
+        const pills =
+            activeSection.querySelectorAll('.mask-pill');
+
+        const shouldReveal =
+            !pills[0]?.classList.contains('revealed');
+
+        pills.forEach(p => {
+
+            shouldReveal
+                ? p.classList.add('revealed')
+                : p.classList.remove('revealed');
+
+        });
+    }
+}
+
+
+/* ==========================================
+   AUTOMATICALLY LOAD EMBEDDED TEXT
+=========================================== */
+
+render(
+    document.getElementById('embedded-text').value
+);
+
+</script>
+
+</body>
+</html>

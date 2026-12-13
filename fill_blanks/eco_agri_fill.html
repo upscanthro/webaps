@@ -1,0 +1,5882 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stitch Reader Ultimate: Master Edition</title>
+
+<style>
+:root {
+    --bg: #0a0a0a;
+    --text: #a0a0a0;
+    --header: #ffffff;
+    --border: #222;
+    --pill-bg: #151515;
+    --pill-border: #333;
+    --reveal-border: rgba(255,255,255,0.12);
+    --sidebar-w: 260px;
+}
+
+[data-theme="light"] {
+    --bg: #fcfcfc;
+    --text: #333;
+    --header: #000;
+    --border: #e0e0e0;
+    --pill-bg: #f0f0f0;
+    --pill-border: #d0d0d0;
+    --reveal-border: rgba(0,0,0,0.1);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+
+body {
+    background:var(--bg);
+    color:var(--text);
+    font-family:"JetBrains Mono","Cascadia Code","Fira Code",monospace;
+    font-size:13px;
+    line-height:1.3;
+    transition:background .2s,color .2s;
+    overflow-x:hidden;
+}
+
+/* HAMBURGER */
+#menu-toggle {
+    position:fixed;
+    top:15px;
+    right:15px;
+    z-index:1100;
+    background:var(--bg);
+    border:1px solid var(--border);
+    color:var(--text);
+    width:35px;
+    height:35px;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:18px;
+    border-radius:4px;
+    box-shadow:0 4px 10px rgba(0,0,0,.3);
+}
+
+/* SIDEBAR */
+#sidebar {
+    position:fixed;
+    right:-280px;
+    top:0;
+    bottom:0;
+    width:var(--sidebar-w);
+    background:var(--bg);
+    border-left:1px solid var(--border);
+    z-index:1050;
+    transition:right .2s ease;
+    display:flex;
+    flex-direction:column;
+    padding:60px 15px 20px;
+}
+
+#sidebar.open { right:0; }
+
+.sidebar-controls {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:4px;
+    margin-bottom:20px;
+}
+
+.sidebar-controls button {
+    background:var(--pill-bg);
+    border:1px solid var(--pill-border);
+    color:var(--text);
+    padding:6px;
+    font-family:inherit;
+    font-size:9px;
+    cursor:pointer;
+    text-transform:uppercase;
+    font-weight:bold;
+}
+
+.sidebar-controls button:hover {
+    background:var(--border);
+    color:var(--header);
+}
+
+.sidebar-controls .full-width {
+    grid-column:span 2;
+}
+
+#toc {
+    flex-grow:1;
+    overflow-y:auto;
+    border-top:1px solid var(--border);
+    padding-top:10px;
+}
+
+.toc-link {
+    display:block;
+    padding:4px 0;
+    color:var(--text);
+    text-decoration:none;
+    font-size:11px;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    border-bottom:1px solid transparent;
+}
+
+.toc-link:hover {
+    color:var(--header);
+    border-bottom-color:var(--border);
+}
+
+/* READER */
+#reader-frame {
+    padding:60px 20px;
+    width:100%;
+    max-width:100%;
+}
+
+.section-block {
+    margin-bottom:25px;
+    scroll-margin-top:20px;
+}
+
+h1 {
+    font-size:1.4rem;
+    color:var(--header);
+    margin-bottom:6px;
+    border-bottom:1px solid var(--border);
+    padding-bottom:4px;
+}
+
+h2 {
+    font-size:1.1rem;
+    color:var(--header);
+    margin-top:10px;
+    margin-bottom:4px;
+}
+
+ul { list-style:none; }
+
+li {
+    position:relative;
+    padding-left:18px;
+    margin-bottom:2px;
+}
+
+li::before {
+    content:"*";
+    position:absolute;
+    left:0;
+    opacity:.5;
+}
+
+p { margin-bottom:6px; }
+
+hr {
+    border:0;
+    border-top:1px dashed var(--border);
+    margin:20px 0;
+}
+
+/* MASKED TEXT */
+.mask-pill {
+    display:inline;
+    background:var(--pill-bg);
+    border:1px solid var(--pill-border);
+    padding:0 3px;
+    border-radius:2px;
+    cursor:pointer;
+    user-select:none;
+}
+
+.mask-content {
+    filter:blur(14px);
+    opacity:0;
+    pointer-events:none;
+}
+
+.mask-pill.revealed {
+    background:transparent;
+    border:1px solid var(--reveal-border);
+}
+
+.mask-pill.revealed > .mask-content {
+    filter:blur(0);
+    opacity:1;
+    pointer-events:auto;
+    font-style:italic;
+}
+
+.mask-pill:not(.revealed)::after {
+    content:'...';
+    font-size:10px;
+    opacity:.4;
+    margin-left:2px;
+}
+
+.hidden { display:none !important; }
+</style>
+</head>
+
+<body data-theme="dark">
+
+<!-- ==========================================
+     YOUR CONTENT GOES HERE
+     Replace the sample text with your TXT content.
+     Keep the textarea opening and closing tags.
+=========================================== -->
+
+<textarea id="embedded-text" class="hidden">
+///
+/// PASTE HERE
+
+# QUICK REVISION MASTER LIST
+
+## Must Remember Figures
+
+### Economic Growth
+- GDP Growth FY24: {{7.3%}}
+- Real GDP FY25: {{6.4%}}
+- GDP per capita: {{$2,940}}
+
+### Historical Growth Rates
+- 1952-60: {{3.9%}}
+- 1960s: {{4.1%}}
+- 1970s: {{2.9%}}
+- 1980s: {{5.7%}}
+- 1990s: {{5.8%}}
+
+### Key Percentages
+- GST Growth FY25: {{Rs 22.08 lakh crore}}
+- Startup Growth: {{500}} to {{1,59,157}}
+- Gini Coefficient: {{0.35}}
+- MPI Poor: {{11.3%}} ({{155 million}})
+- GDP per capita 2025: ${{2,940}}, global rank {{139}}
+- HDI 2022: {{0.644}}, rank {{134}}
+- Inequality: Top 1% holds {{40.1%}} of wealth
+- Youth unemployment rate: {{10.2%}}
+- Ease of doing business rank: {{63}}/190
+- Corruption Perceptions Index: {{96th}} (2024)
+
+### Important Dates
+- Planning Commission: {{1950}}
+- BoP Crisis: {{1991}}
+- FRBM Act: {{2003}}
+- NITI Aayog: {{January 1, 2015}}
+- GST Launch: {{July 1, 2017}}
+- Make in India: {{September 25, 2014}}
+
+### Constitutional Articles
+- Budget requirement: Article {{112}}
+- Living wage: Article {{43}}
+- Education Right: {{86th Amendment}}
+
+---
+
+
+
+## Must Remember Figures
+
+### Monetary Policy
+- Repo Rate: {{6.00%}} (April 2025)
+- Reverse Repo Rate: {{3.35%}} (April 2025)
+- CRR: {{4.50%}}
+- SLR: {{18%}}
+- Inflation Target: {{4% (±2%)}}
+- Current Retail Inflation: {{4.9%}} (Dec 2024)
+
+### Banking Sector
+- Public Sector Banks: {{12}}
+- Gross NPAs: {{4.5%}} (2024)
+- PSL Target: {{40%}} of Adjusted Net Bank Credit
+- UPI Transactions: {{₹81 lakh crore}} (Apr-Jul 2024)
+
+### Financial Inclusion
+- PMJDY Accounts: {{55.17 crore}} (April 2025)
+- Women PMJDY Accounts: {{30.80 crore}}
+- Adults with formal account: {{35% → 78%}} (2011-2021)
+- Digital Literacy: {{20%}}
+
+### Financial Market
+- Bond Market Valuation: ${{2.69 trillion}} (Dec 2024)
+- Corporate Bond as % of GDP: {{18%}}
+- Fundraising FY24: ₹{{10.67 trillion}}
+- BSE Sensex: {{30}} scrips
+- Nifty 50: {{50}} scrips
+
+### External Sector
+- Total Exports FY25: ${{602.6 billion}} (+6%)
+- Trade Deficit: ${{79.5 billion}}
+- Services Exports Share: {{4.3%}} global
+- Forex Reserves: >${{600 billion}}
+- FDI FY24: ${{42.1 billion}}
+- Rupee Rate: ₹{{83.2/USD}}
+
+---
+
+## Important Dates
+
+- MPC Establishment: {{2016}}
+- Inflation Targeting Framework: {{February 2015}}
+- LTRO Introduction: {{February 2020}}
+- CBDC Launch: {{October 2022}}
+- Digital Banking Units: {{2022}}
+- NSFE Period: {{2020-2025}}
+- NaBFID Establishment: {{2021}}
+- PMJDY Launch: {{15 August 2014}}
+- FEMA: {{1999}}
+- Trade Settlement in Rupees: {{2022}}
+
+---
+
+## Key Committees
+
+| Committee | Topic |
+|-----------|-------|
+| {{Urjit Patel Committee}} | MPC formation (2014) |
+| {{Narasimham Committee}} | Banking reforms (1991) |
+| {{L.C. Chetty Committee}} | Capital account convertibility (1997) |
+| {{Tarapore Committee}} | Capital account convertibility (1997, 2006) |
+| {{Subhash Chandra Committee}} | Fintech potential |
+| {{Ramesh Chand}} | WPI base revision |
+{{TK Viswanathan Committee}}
+- To tackle insider trading
+- Recommended companies maintain details of immediate relatives
+- Recommended SEBI be given power to tap communications
+
+---
+
+# AUTHORITY BODIES & STATUTORY REFORMS
+
+* **Planning Commission:** Replaced by {{NITI Aayog}} in the year {{2015}}.
+* **CACP:** The {{Commission for Agricultural Costs and Prices}} handles {{MSP}} recommendations.
+* **GEAC:** Stands for {{Genetic Engineering Appraisal Committee}} (Genetic clearances).
+* **GST Council:** Composition includes the {{Union Finance Minister}} and all {{State Finance Ministers}}.
+* **MPC:** The {{Monetary Policy Committee}} is comprised of {{6 members}}.
+
+---
+
+# ECONOMIC DEFINITIONS & TECHNICAL TERMS
+
+* **Inclusive Growth:** Economic growth that creates opportunities for {{all segments}}.
+* **V-Shaped Recovery:** Characterized by a {{quick and sustained}} recovery of economic indicators.
+* **Potential GDP:** The {{maximum sustainable}} growth rate without triggering {{inflation}}.
+* **Effective Capital Expenditure:** Calculated as the sum of {{Capex + Grants}} for capital asset creation.
+* **Living Wage:** Defined by the {{ILO}} as remuneration necessary for a {{decent living standard}}.
+
+---
+
+# COMPACT ACRONYM MATRIX
+
+| Term | Full Form / Core Definition  |
+| :--- | :--- |
+| **BEPS** | {{Base Erosion and Profit Shifting}} |
+| **CBDC** | {{Central Bank Digital Currency}} |
+| **ZBNF** | {{Zero Budget Natural Farming}} |
+| **DTAA** | {{Double Taxation Avoidance Agreement}} |
+| **LTRO** | {{Long Term Repo Operations}} |
+
+
+## Agriculture Sector
+
+| Indicator | Data |
+|-----------|------|
+| Employment | {{42%}} of workforce |
+| GDP Contribution | {{17.66%}} |
+| Small farmers (<2 ha) | {{86%}} of farmers |
+| Irrigation coverage | {{~48%}} rain-fed |
+| Post-harvest losses | {{5-15%}} |
+| FCI storage capacity | {{90 MMT}} |
+
+| Item | Data |
+|------|------|
+| AI for Earth grant (ICRISAT) | {{2018}} |
+| Total subsidy FY25-26 | ₹{{4.26 lakh crore}} |
+| Food subsidy FY25-26 | ₹{{2.03 lakh crore}} |
+| Fertilizer subsidy FY25-26 | ₹{{1.68 lakh crore}} |
+| NPK ratio (current) | {{8:3:1}} |
+| NPK ratio (recommended) | {{4:2:1}} |
+| Sugar production 2023-24 | {{415.5 MMT}} |
+| Livestock population | {{512 million}} |
+| Milch animals | {{119 million}} |
+| LHDCP outlay | ₹{{3,880 crore}} |
+| Fisheries exports | ₹{{60,524 crore}} |
+| PMMSY investment | ₹{{20,050 crore}} |
+
+## MSP Related
+
+| Crop | Number of Crops |
+|------|----------------|
+| Total MSP-covered crops | {{23}} |
+| Kharif crops | {{7}} |
+| Rabi crops | {{6}} |
+| Actual farmers selling at MSP | {{6-7%}} |
+
+## Land Reforms
+
+| Indicator | Data |
+|-----------|------|
+| Village records digitized | {{73%}} |
+| Land records computerized | {{82%}} |
+| Land dispute cases | {{7.7 million}} |
+| Ceiling surplus land distributed | {{~60%}} |
+
+| Item | Data |
+|------|------|
+| Women landholders | {{14%}} |
+| Average holding size | {{1.08 hectares}} |
+| Highest (Nagaland) | {{5 ha}} |
+| Lowest (Kerala) | {{0.18 ha}} |
+| Small/marginal farmers | {{86%}} own land |
+| Operation Barga | {{1978}} |
+
+## Food Processing
+
+| Indicator | Data |
+|-----------|------|
+| GDP Share | {{~3%}} |
+| Processing level | {{10%}} |
+| Cold storage capacity | {{38 million tonnes}} |
+| FDI permitted | {{100%}} |
+
+| Item | Data |
+|------|------|
+| MOFPI formed | {{1988}} |
+| Industry worth | >${{400 billion}} |
+| Mega Food Parks jobs | {{5 lakh}} by 2022 |
+| PM-FME outlay | ₹{{10,000 crore}} |
+| PM-FME units | {{2 lakh}} |
+| Seed capital per SHG | ₹{{40,000}} |
+| Operation Greens budget | ₹{{500 crore}} |
+| Operation Greens TOP | {{22 perishables}} |
+
+---
+
+## Important Dates
+
+| Event | Date |
+|-------|------|
+| Zamindari Abolition | {{1950s-60s}} |
+| BHOOMI Project | {{2000}} |
+| PMFBY Launch | {{2016}} |
+| ZBNF popularized | {{2015-16}} |
+| National Food Security Act | {{2013}} |
+| NFSA Coverage | {{67%}} population |
+
+---
+
+## Key Committees
+
+| Committee | Topic |
+|-----------|-------|
+| {{Dalwai Committee}} | Doubling farmer income |
+| {{Shanta Kumar Committee}} | FCI reforms |
+| {{Ashok Dalwai}} | Agricultural exports |
+| {{Parliamentary Standing Committee}} | GM crops |
+
+---
+
+
+
+
+## Industries
+
+| Metric | Data |
+|--------|------|
+| Manufacturing GDP Share | {{16-17%}} |
+| MSME GDP Contribution | {{>30%}} |
+| MSME Exports | {{45%}} |
+| Startup Unicorns | {{100+}} |
+| PLI Investment | ₹{{1.32 lakh crore}} |
+| Defence Production | ₹{{1.27 lakh crore}} |
+| SEZs Operational | {{265}} |
+
+| Item | Data |
+|------|------|
+| NMP 2011 goal | {{25%}} GDP |
+| NMP 2011 jobs | {{100 million}} |
+| TUFS objective | Investment, exports |
+| Textile domestic market | ${{40-50 billion}} |
+| Electronics (FY17) | ${{48 billion}} |
+| Electronics (FY23) | ${{101 billion}} |
+| Semiconductor outlay | ₹{{76,000 crore}} |
+| Fab capacity (Dholera) | {{50,000 wafers/month}} |
+| Chip assembly (Assam) | {{48 million chips/day}} |
+
+## Services
+
+| Metric | Data |
+|--------|------|
+| Service Sector Share | {{55.3%}} |
+| Global Services Share | {{4.3%}} |
+| Tourism Rank | {{8th}} largest |
+| IT Revenue | ${{253.9 billion}} |
+| Telecom Users | {{1.2 billion}} |
+
+| Item | Data |
+|------|------|
+| Services CAGR 1980s | {{6.2%}} |
+| Services CAGR 1990s | {{7.3%}} |
+| Services CAGR 2001-16 | {{8.7%}} |
+| E-commerce (2020) | ${{46.2 billion}} |
+| E-commerce (2025) | ${{188 billion}} |
+| CEPA with UAE | {{May 2022}} |
+| ECTA with Australia | {{April 2022}} |
+| TEPA with EFTA | {{March 2024}} |
+
+## Infrastructure
+
+| Metric | Data |
+|--------|------|
+| Road Network | {{5.89 million km}} |
+| Installed Power Capacity | {{475 GW}} |
+| Renewable Capacity | {{203.18 GW}} |
+| Railway Route | {{68,102 km}} |
+| National Waterways | {{111}} |
+| Operational Airports | {{150}} |
+| Logistics Cost | {{13-14%}} of GDP |
+
+---
+
+## Important Dates
+
+| Event | Date |
+|-------|------|
+| New Industrial Policy | {{1991}} |
+| Make in India | {{September 25, 2014}} |
+| First EPZ (Kandla) | {{1965}} |
+| SEZ Act | {{2005}} |
+| BharatNet Phase I | {{2017}} |
+| 5G Launch | {{October 2022}} |
+| National Logistics Policy | {{September 17, 2022}} |
+
+---
+
+## Key Committees/Persons
+
+| Committee/Person | Topic |
+|------------------|-------|
+| {{NITI Aayog}} | Manufacturing policy |
+| {{DPIIT}} | Startup ecosystem |
+| {{Tata Group}} | Semiconductor (Dholera) |
+| {{Micron}} | Semiconductor (Sanand) |
+
+---
+
+## Infrastructure Targets
+
+| Target | Year | Goal |
+|--------|------|------|
+| Manufacturing Share | 2025 | {{25%}} of GDP |
+| RE Capacity | 2030 | {{500 GW}} |
+| Economy Size | 2027-28 | ${{5 trillion}} |
+| Logistics Cost | 2030 | {{8%}} of GDP |
+| Aviation Passengers | 2040 | {{1,124 million}} |
+
+---
+
+
+## Investment
+
+| Metric | Data |
+|--------|------|
+| NIP Investment | ₹{{111 lakh crore}} |
+| NMP Value | ₹{{6 lakh crore}} |
+| Household-Private-Public Capex Share | {{39%:39%:22%}} |
+| Energy Sector NIP Share | {{24%}} |
+| Roads Sector NIP Share | {{19%}} |
+
+## Employment Statistics
+
+| Metric | Data |
+|--------|------|
+| Unemployment Rate | {{3.6%}} (2023-24) |
+| Labour Force Participation | {{56.2%}} |
+| Female LFPR Increase | {{18.4 pp}} |
+| Youth Unemployment | {{10.2%}} |
+| Graduate Unemployment | {{29.1%}} |
+
+| Item | Data |
+|------|------|
+| NEET youth | {{28.5%}} |
+| Food processing skill gap | {{17.8 million}} |
+| e-Shram registered | {{50 crore+}} |
+| e-Shram launch | {{August 2021}} |
+
+## Gig Economy
+| Metric | Data |
+|--------|------|
+| Gig contract workers | {{40%}} |
+| Gig part-time workers | {{35%}} |
+| Gig average income | ₹{{18,000/month}} |
+| Current Gig Workers | {{7.5 million}} |
+| 2030 Projection | {{25 million}} |
+| CAGR | {{17%}} |
+
+## Informal Economy
+
+| Metric | Data |
+|--------|------|
+| Informal Employment | {{82%}} |
+| Self-employed | {{55.8%}} |
+| Casual Workers | {{22.7%}} |
+| Formal Employment | {{18%}} |
+
+## Skill Development
+
+| Metric | Data |
+|--------|------|
+| Formal Skill Training | {{4.7%}} |
+| Employability (Graduates) | {{50%}} |
+| PMKVY Trained | {{1.4 crore}} |
+| PMKK Established | {{3,200}} |
+
+## Demographic Dividend
+
+| Metric | Data |
+|--------|------|
+| Working Age Population | {{65%}} |
+| Youth (15-29 years) | {{27.3%}} |
+| Dividend Window | {{2018-2045}} |
+
+
+---
+
+## Important Dates
+
+| Event | Date |
+|-------|------|
+| NIP Launch | {{2019}} |
+| NIIF Establishment | {{2015}} |
+| NMP Launch | {{2021}} |
+| e-Shram Portal | {{August 2021}} |
+| Labour Codes | {{2019-2020}} |
+
+---
+
+## Key Committees/Reports
+
+| Committee/Report | Topic |
+|-----------------|-------|
+| {{India Employment Report 2024}} | IHD-ILO |
+| {{World Employment and Social Outlook}} | ILO |
+| {{India Skills Report}} | various years |
+
+---
+
+## Labour Code Thresholds
+
+| Provision | Threshold |
+|-----------|-----------|
+| Layoff without approval | {{300}} workers |
+| Standing orders mandatory | {{100+}} workers |
+| Social security coverage | {{All workers}} |
+
+---
+
+## Sector-wise Employment Share
+
+| Sector | Share |
+|--------|-------|
+| Agriculture | {{42%}} |
+| Manufacturing | {{11.4%}} |
+| Services | {{30%}} |
+| Construction | {{12%}} |
+
+---
+
+
+
+---
+*********
+---
+
+
+# CHAPTER 1: INDIAN ECONOMY - PAST, PRESENT & FUTURE
+
+## SECTION A: ECONOMIC DEVELOPMENT
+
+### Basic Concepts
+- Economics is the study of how societies use {{scarce resources}} to produce valuable commodities and distribute them among different people.
+- Economic Planning is the {{strategic allocation}} of resources to achieve set goals.
+- GDP (Gross Domestic Product) is the {{market value}} of all final goods and services produced within domestic territory in a financial year.
+
+### Key Definitions
+- **Economic Growth**: {{Increase in value}} of goods and services (GDP/GNP rise)
+- **Economic Development**: {{Improvement in quality of life}} and economic well-being
+- **V-Shaped Recovery**: Quick and sustained recovery after {{sharp economic decline}}
+
+---
+
+## SECTION B: THE INDIAN GROWTH STORY
+
+### Period 1950-2014
+| Decade | Strategy/Background | Average Growth Rate |
+|--------|-------------------|-------------------|
+| 1952-60 | {{State-owned}} enterprises and {{self-reliance}} strategy | {{3.9%}} |
+| 1960s | 1962 Sino-India war, 1965-66 India-Pakistan wars,{{drought}}  | {{4.1%}} |
+| 1970s | 1975 Emergency, oil {{crisis}}, rupee {{devaluation {{57%}}}} | {{2.9%}} |
+| 1980s | {{Reform}} initiatives, removal of {{price controls}}, industrial {{deregulation}} | {{5.7%}} |
+| 1990s | 1991 {{BoP}} crisis, {{structural}} adjustment | {{5.8%}} |
+| 2009-2014 | Post-crisis era, {{high fiscal}} deficit, {{double-digit}} inflation | Below {{5%}} |
+
+#### Early Years of Independence (1950s)
+- India's share of world income declined from {{22.6%}} in 1700 to {{3.8%}} in 1952
+- Strategy aimed at {{rapid industrialization}} with {{state-owned enterprises}}
+- Decadal average growth rate for 1952-60: {{3.9%}}
+
+#### Turbulence (1960s)
+- Impact of {{Indo-China War (1962)}} and {{India-Pakistan War (1965-66)}}
+- Severe drought in {{1965}}
+- Decadal growth rate: {{4.1%}}
+
+#### Decade of Instability (1970s)
+- Rupee devaluation by {{57%}}
+- Emergency imposed in {{1975}}
+- Decadal average growth rate: {{2.9%}}
+
+#### Reform Initiatives (1980s)
+- Removal of {{price controls}} and {{industry deregulation}}
+- GDP growth improved to {{5.7%}}
+
+#### Economic Reforms (1990s)
+- {{BoP Crisis of 1991}} prompted significant reforms
+- Real GDP growth averaged {{5.8%}} per annum
+
+#### Sustained Growth & Global Crisis (2000s)
+- Global financial crisis of {{2008}} exposed vulnerabilities
+- Bad debt peaked at {{11.2%}} in {{2018}}
+
+#### Post-Crisis Era (2009-2014)
+- Annual {{double-digit inflation}} rates during 2009-2014
+- High fiscal deficit of {{4.5%}} in FY13
+- Current account deficit of {{4.8%}} in FY13
+- Rupee depreciated by approximately {{5.9%}} annually
+
+---
+
+### Decade 2014-2024: Transformative Growth
+
+#### Economic Resilience
+- Transition from {{10th}} to {{5th}} largest economy globally
+- GDP growth rates: FY22: {{9.1%}}, FY23: {{7.2%}}, FY24: {{7.3%}}, FY25E: {{6.4%}}
+- Number of universities: increased from {{723}} in 2014 to {{1,113}} in 2023
+- Total higher education enrollment: increased from {{3.4 crore}} to {{4.1 crore}}
+- Girls' GER in higher education: increased from {{12.7%}} in FY10 to {{28.5%}} in 2021-22, surpassing boys
+- Urban unemployment rate: decreased from {{6.5%}} in Oct-Dec 2023 to {{6.4%}} in Oct-Dec 2024 (PLFS 2024)
+
+#### Infrastructure & Education
+- Universities increased from {{723}} (2014) to {{1,113}} (2023)
+- Total enrolment rose from {{3.4 crore}} to {{4.1 crore}}
+- GER for girls in higher education: {{28.5%}} (2021-22)
+
+### Welfare Scheme Achievements Data
+- LPG connections: {{9.11 crore}}
+- Toilets: {{11.72 crore}}
+- Pucca houses: {{2.6 crore}}
+- Ayushman Bharat hospital admissions: {{6.27 crore}}
+
+
+#### Drivers of Growth (Key Reforms)
+| Reform | Key Data |
+|--------|----------|
+| IBC | {{48%}} of all bank recoveries (FY 2023-24) |
+| SARFAESI Act | {{32%}} of recoveries |
+| DRT | {{17%}} of recoveries |
+| GST Collections (FY25) | {{Rs 22.08 lakh crore}} |
+
+| Startups | From {{500}} (2016) to {{1,59,157}} (2025) |
+| Capex (Budget 2024-25) | {{Rs 11.11 lakh crore}} ({{3.4%}} of GDP) |
+| RERA Registered Projects | {{1 lakh+}} projects, {{72,012}} agents registered |
+
+---
+
+## SECTION C: CURRENT CHALLENGES
+
+### Global Integration & Technology
+- Global trade fragmentation due to {{geopolitical tensions}}
+- AI-driven automation threatens {{40%}} of global jobs
+
+### Macroeconomic Concerns
+- GDP per capita (2025): approximately {{$2,940}}, ranking {{139th}} globally
+- Top {{1%}} holds over {{40%}} of wealth
+- Bottom {{50%}} owns just {{3%}} of wealth
+
+### Structural Challenges
+- Agriculture employs {{42%}} but contributes only {{17.66%}} to GDP
+- Unemployment rate dropped from {{5.0%}} to {{4.9%}} (2024)
+
+### Climate Change
+- India ranks {{7th}} most climate-vulnerable nation
+- Estimated losses: {{$9-10 billion}} annually
+- {{60 million}} people face water scarcity
+
+---
+
+## SECTION D: GLOBAL SLOWDOWN & INDIAN ECONOMY
+
+### Growth Amid Global Slowdown
+- {{56%}} of global economists expect weakening (WEF 2025)
+- Only {{17%}} foresee improvement
+
+
+### GDP Projections
+- IMF projects growth at approximately {{6.5%}} for 2025
+- RBI revised forecast to {{6.5%}} citing {{ strong {{domestic consumption}} and {{investment}}}}
+- Manufacturing sector growth: {{1.4%}}, down from {{4.7%}} previous year
+
+### Export Performance (FY 2024-25)
+- Total exports: {{US$ 820.93 billion}} ({{5.5%}} growth)
+- Merchandise exports: {{US$ 437.42 billion}}
+- Services exports: {{US$ 383.51 billion}}
+
+### FDI & Currency
+- FDI: {{$42.1 billion}} in FY24, slight decline from {{$46 billion}} in FY23
+- Rupee averaged {{Rs 83.2/USD}} in early 2025
+- Private consumption growth: {{4.4%}} in FY24
+
+---
+
+## SECTION E: V-SHAPED ECONOMIC RECOVERY (UPSC 2021)
+
+### GDP Growth Trajectory
+| Fiscal Year | Growth Rate |
+|------------|-----------|
+| 2020-21 | {{-6.6%}} {{Contraction}} |
+| 2021-22 | {{9.1%}} {{Rebound}} |
+| 2022-23 | {{7.2%}} Followed |
+| 2023-24 | {{7.6%}} (Projected) |
+
+
+
+### Evidence
+- GST revenue: consistently crossed {{Rs 1.6 lakh crore}}/month in 2023
+- Exports: {{$770 billion}} in FY24
+
+### Criticism
+- Recovery is {{K-shaped}} - formal sectors rebounded faster than informal sectors
+
+---
+
+## SECTION F: DIGITALIZATION IN INDIAN ECONOMY
+
+### Current Status
+- Internet users: {{90 crore}} (2024)
+- World's lowest data cost: {{Rs 6.7/GB}}
+- UPI processing: {{Rs 81 lakh crores}} (Apr-Jul 2024)
+- Recognized startups: {{1.4 lakh}}
+
+### Digital Governance
+- DBT saved {{Rs 2.7 lakh crore}} by eliminating leakages
+- JAM Trinity: {{Jan Dhan, Aadhaar, Mobile}}
+
+### Challenges
+- {{Digital divide}} between urban-rural populations
+- {{Cybersecurity concerns}} and data breaches
+- Absence of {{comprehensive Data Protection Law}}
+- Low {{digital literacy}} in rural areas
+
+  Income & Inequality
+
+- India's GDP per capita 2025: approximately ${{2,940}}, global rank {{139}}
+- Oxfam report: Top {{1%}} holds over {{40%}} of wealth
+- Bottom {{50%}} owns just {{3%}} of wealth
+
+  Structural Challenges
+
+- Agriculture employment share: {{42%}}
+- Agriculture contribution to GDP: {{17.66%}}
+- Unemployment rate 2024 ({{weekly}} status): {{4.9%}} (PLFS)
+
+  Climate Change
+
+- India's global climate {{vulnerability}} rank: {{7th}}
+- Estimated annual {{loss}} from extreme weather: ${{9-10 billion}}
+- Population facing water {{scarcity}}: over {{60 million}}
+
+---
+
+# CHAPTER 2: GROWTH & DEVELOPMENT
+
+## SECTION A: ECONOMIC GROWTH VS DEVELOPMENT
+
+### Key Differences
+
+| Aspect | Economic Growth | Economic Development |
+|--------|----------------|---------------------|
+| Definition | {{Increase in value}} of goods and services | {{Improvement in quality of life}} |
+| Focus | {{Quantitative}} | {{Qualitative}} |
+| Scope | {{Narrow}} - only formal economy | {{Broad}} - includes distribution |
+| Indicators | {{GDP/GNP}} | {{HDI, Literacy, Poverty ratio}} |
+
+---
+
+## SECTION B: DIMENSIONS OF GROWTH AND DEVELOPMENT
+
+### HDI Details
+- Published by {{United Nations Development Programme (UNDP)}}
+- Dimensions: {{Life Expectancy, Education, Standard of Living}}
+- India's HDI Rank: {{134}}/{{193}} countries (2022), remains {{134}} (2024)
+- India's HDI Value: {{0.644}} (medium human development)
+- Comparison with China: {{0.768}}
+
+### Human Development Report Indicators
+- {{Life expectancy}} at birth
+- Expected years of {{schooling}}
+- {{Mean years }}of schooling
+- Gross National {{Income}} per capita (PPP-adjusted)
+
+### Other Indicators
+- **Gini Coefficient**: Developed by {{Corrado Gini}} in {{1912}}
+- India's Gini: {{~0.35}} (income)
+- Urban inequality ({{0.39}}) > Rural ({{0.29}})
+- Top {{10%}} hold {{77%}} of wealth
+
+### Multidimensional Poverty Index (MPI)
+- Introduced by {{UNDP & OPHI}} in {{2010}}
+- {{10}} indicators across Health, Education, Living standards
+- {{11.3%}} of population multidimensionally poor (~{{155 million}} people)
+- {{135 million}} escaped poverty (2015-21)
+- Highest MPI: {{Bihar (27.6%)}}, Lowest: {{Kerala (0.6%)}}
+
+---
+
+## SECTION C: IMPORTANCE OF ECONOMIC GROWTH
+
+### Higher Per Capita Incomes
+- From 2005-06 to 2019-21: {{415 million}} Indians lifted out of poverty
+
+### Gross Saving & Capital Formation
+- Gross Saving to GDP ratio: {{30.7%}} (2023-24) 2021-22: {{30%}} 2020-21: {{28.4%}}
+- Gross saving to GNDI ratio 2023-24: {{30.3%}}
+
+- Gross Saving in USD grew from ${{838}} Billion ₹: 59.4 Lakh Crore in FY20 to a record ${{1.38}} Trillion ₹: 116.9 Lakh Crore in FY25
+
+- Gross Capital Formation to GDP: {{33.3%}} (2023-24) 2021-22: {{35.5%}} 2020-21: {{31.7%}}
+
+### Employment & Tax
+- Employment rate: {{37.3%}} (March 2024) March 2023: {{36.9%}} Source: {{Centre for Monitoring Indian Economy}}
+- Capex increased from ₹{{7.28 lakh crore}} by  to Rs 10 lakh crore (2023-24) ({{37.4%}} increase)
+- Direct tax rose from {{Rs 16.61 lakh crore}} to {{Rs 19.58 lakh crore}} ({{17.7%}} increase)
+
+
+---
+
+## SECTION D: MEASUREMENT AND INDICATORS
+
+### GDP Calculation Changes (2015)
+# TOPIC: GDP CALCULATION REFORMS (2015)
+
+| Parameter | {{ Before 2015 (Old Series) }} | {{ After 2015 (New Series) }} |
+| :--- | :--- | :--- |
+| **Base Year** | {{ {{2004-05}} }} | {{ {{2011-12}} }} |
+| **Main Measure** | {{ {{GDP at Factor Cost}} }} | {{ {{GDP at Market Prices}} }} |
+| **Manufacturing Estimation** | {{ Based on {{IIP}} }} | {{ Based on {{MCA-21}} actual data }} |
+| **Govt. Spending Calculation**| {{ Based on {{budget outlays}} }} | {{ Based on {{actual consumption expenditure}} }} |
+| **Price Indices Used** | {{ {{WPI}} }} | {{ {{CPI and PPI}} }} |
+
+---
+
+# TOPIC: KEY IMPACTS
+* The shift to {{MCA-21}} database allows for a more accurate capture of {{corporate sector filings}} performance.
+* By using {{GDP at Market Prices}}, India aligned its growth calculations with {{international standards}} (SNA 2008).
+* The inclusion of {{actual consumption expenditure}} provides a more realistic picture of the {{Government's}} economic contribution.
+
+
+
+### Advisory Committee
+- {{26-}} member ACNAS {{Advisory Committee on National Accounts Statistics }} chaired by {{Biswanath Goldar}}
+- Revising base year to {{2022-23}}
+- Expected completion: {{early 2026}}
+
+### GDP Deflator
+- Formula: {{Nominal GDP / Real GDP × 100}}
+
+### India's Global Logistics Performance Index
+- 2023 rank: {{38}}/139 countries
+
+### Skill Gap Data
+- ASER 2023: Only {{50%}} of Class 5 students can read Class 2 text
+* **Utility:** ~{{50%}} reported using devices for {{education-related}} activities
+* **Numeracy Gap:** >{{50%}} fail {{3-digit by 1-digit division}} (Standard {{III/IV}} skill).
+* **Vocational:** Critical shortage; only {{5.6%}} taking related courses.
+- Low employability: {{45%}} graduates unemployable (AICTE 2024)
+
+### Bank NPAs
+- NPA ratio 2024: approximately {{4.5%}} (RBI data)
+
+### R&D Expenditure
+- India: approximately {{0.7%}} of GDP
+- China: {{2.4%}}
+- Israel: {{4.9%}}
+
+---
+
+## SECTION E: INCLUSIVE GROWTH
+
+### Definition
+- OECD: Economic growth that creates opportunity for {{all segments}} and distributes {{prosperity fairly}} across society
+
+### Key Data
+- India's MPI (2024): approximately {{23.37 crore}} people multidimensionally poor
+- Vulnerable to multidimensional poverty: {{26.64 crore}} people
+- Escaped poverty 2015-21: {{1.35 crore}} people (fastest reduction)
+- MPI Rankings:
+  - Highest: Bihar {{27.6%}}
+  - Lowest: Kerala {{0.6%}}
+- India's top {{1%}} hold {{22.6%}} of income and {{40.1%}} of wealth by {{World Inequality}} Report 2024 
+- Inclusive Development Index: {{62}} among {{74}} emerging economies (2018)
+
+### Global Gender Gap Report 2024
+- India ranks {{129th}} out of {{146}} countries
+- Gender parity score: {{68.5%}}
+- Full parity requires {{131 years}} at current pace
+- Neighbors Rank: Pakistan {{142}}, Bangladesh {{59}}, China {{107}} , Nepal {{116}}, Sri Lanka {{115}}, Bhutan {{103}}
+
+ASER report {{Annual Status of Education Report}}
+| Parameter |  Male Stat  |  Female Stat  |
+| :--- | :--- | :--- |
+| **Smartphone Ownership** | {{43.7%}} | {{19.8%}} |
+| **Regional Reading** | {{70.9%}} | {{76%}} |
+| **Arithmetic/Math** | {{Higher}} | {{Lower}} |
+| **Digital Task Capability** | {{Higher}} | {{Lower}} |
+
+### Legislative Measures
+- {{86th Amendment (2002)}}: Free education a Fundamental Right
+- {{MGNREGA 2005}}: Right to work for rural residents
+- {{National Food Security Act}}: Food and nutritional security
+
+### Gender Budgeting
+- Initiated in {{2005-06}}
+- Budget 2023-24: {{Rs 2.23 lakh crore}} (~{{4.9%}} of expenditure)
+- Over {{30}} ministries report gender-specific allocations
+
+---
+
+
+## Social Services Public Expenditure Data
+
+### Social Services Expenditure Trends
+- 2008-09: {{5.9%}} of GDP
+- 2022-23: approximately {{7.7%}} of GDP
+
+### Health Expenditure
+- 1990s: approximately {{0.9%}} of GDP
+- 2023-24 Budget: {{2.1%}} of GDP
+
+### Self-Help Group Data
+- Number of members: {{10-25}} persons
+- Government target: {{10 crore}} SHG members (2024)
+
+## Inclusive Growth Challenges Data
+
+### Education & Skills
+- Only {{4.7%}} of workforce received formal skill training (PLFS 2023)
+- Over {{80%}} workers in informal sector
+- Youth unemployment rate (2023-24, 15-29 years, usual status): {{10.2%}}
+- Female labor force participation rate: below {{25%}}
+
+### Malnutrition Data
+- Global Hunger Index 2024 rank: {{105}}/127 countries
+- Score: {{27.3}}, "serious" level of hunger
+
+### Corruption Perceptions Index
+- 2022: {{85th}} (score 40)
+- 2023: {{93rd}} (score 39)
+- 2024: {{96th}}
+
+
+---
+## SECTION F: EQUITY ACROSS GENERATIONS
+
+### Intragenerational Equity Issues
+- Top {{10%}} hold {{77%}} of wealth
+- Regional disparities: Bihar vs Kerala in HDI
+
+### Intergenerational Equity Issues
+- {{Environmental degradation}} affects future generations
+- {{Climate change}} impacts through rising sea levels
+- {{Unsustainable consumption}} patterns
+
+---
+
+## SECTION G: INDIA'S REGIONAL INCOME DISPARITIES
+
+### Geographical Divide
+- Affluent states: {{south, west, northwest}}
+- Less prosperous: {{north, center, east}}
+- Clear distinction in per capita SDP (2019-20)
+
+### Female LFPR
+- Increased from {{37.0%}} to {{41.7%}} (2023-24)
+
+---
+
+## SECTION H: ENVIRONMENT AND DEVELOPMENT
+
+### Developmental Factors
+- Weak {{EIA}} enforcement
+- {{Subsidies}} on electricity/water promote overuse
+- {{Bengaluru wetland loss}}: {{85%}} from 1973-2018
+- {{Environmental Kuznets Curve}}: Damage rises then falls with income
+- Vedanta Mining Incident Supreme Court {{halted}} project in {{2013}}
+
+
+### Way Forward
+- {{Carbon Tax}} to internalize externalities
+- {{Natural Capital Accounting}} and {{Green GDP}}
+- {{Circular Economy}} and {{Electric Vehicles}}
+
+---
+
+## SECTION I: MINIMUM WAGE VS LIVING WAGE
+
+### Current Status
+- {{500 million}} workers in India
+- Informal sector workers: approximately {{43.99 crore}} people
+- Workers earning less than ₹{{176}}/day: {{93%}} of workforce
+- Many earn just {{Rs 176}}/day
+- National wage floor last revised in {{2017}}
+- {{45%}} of salaried workers earn less than {{Rs 9,750}}/month
+
+### ILO Definition of Living Wage
+- Remuneration for {{decent standard of living}} for workers and families
+
+### Constitutional Backing
+- Article {{43}}: State shall ensure {{living wage}} through legislation
+
+### Legislations
+- {{Minimum Wages Act, 1948}}
+- {{Code of Wages, 2019}}: Minimum wage cannot be below {{National Wage Floor}}
+
+### Diversity in Living Costs
+- Mumbai ranked {{136}}, Delhi {{164}} (Cost of Living 2022)
+- {{43.99 crore}} workforce in unorganised sector
+
+---
+
+# CHAPTER 3: ECONOMIC PLANNING
+
+## SECTION A: WHAT IS ECONOMIC PLANNING?
+
+- Strategic allocation of {{resources}} to achieve set goals
+- Complements {{market systems}}
+- Guides {{sustainable growth}} and tackles socio-economic challenges
+
+---
+
+## SECTION B: NITI AAYOG
+
+### Formation
+- Formed on {{January 1, 2015}}
+- Replaced {{Planning Commission}} (1950-2014)
+- {{Cooperative federalism}} approach
+
+### Key Functions (UPSC 2018)
+1. {{Shared Vision}} for national development priorities
+2. {{Federalism}} - promoting cooperative and competitive federalism
+3. {{Planning}} - village-level to higher government levels
+4. {{Marginalised Society}} focus
+5. {{Policy Frameworks}} for long-term policies
+6. {{Monitoring and Evaluation}}
+7. {{Capacity Building}}
+
+### Vision, Strategy and Action
+- 15-year {{Vision Document}} and 7-year {{Strategy (2017-24)}}
+- 3-year {{Action Agenda (2017-20 to 2019-20)}}
+- Goal: {{$5 trillion economy}} by 2027-28
+
+### Opportunities for $5 Trillion Economy
+- Demographic Dividend: {{27.3%}} aged {{15-29}} years
+- {{Digital Transformation}} and {{Entrepreneurship}}
+
+### Criticisms
+- Limited {{Financial Power}}
+- {{Coordination Issues}} with states
+- {{Implementation Gaps}}
+- {{Political Bias}} concerns
+
+---
+
+# CHAPTER 4: GOVERNMENT BUDGETING
+
+## SECTION A: INTRODUCTION
+
+### Budget Definition
+- Annual financial statement of {{revenue and expenditure}}
+- Article {{112}} of Constitution requires this
+
+### Need for Budgeting
+- **Allocational Function**: Corrects {{market failures}}, provides {{public goods}}
+- **Distributional Function**: Reduces {{income inequality}}
+- **Political Need**: {{Control over Public Purse}}, accountability
+
+---
+
+## SECTION B: COMPONENTS OF BUDGET
+
+### Revenue vs Capital Budget
+
+| Feature | Revenue Budget | Capital Budget |
+|---------|---------------|----------------|
+| Focus | {{Day-to-day expenses}} | {{Long-term investments}} |
+| Receipts | {{Taxes, fees, fines}} | {{Borrowings, surplus}} |
+| Expenditure | {{Salaries, subsidies}} | {{Infrastructure}} |
+| Objective | {{Fiscal stability}} | {{Economic growth}} |
+
+### Budget Classification
+- **Revenue Receipts**: {{Tax Revenue + Non-Tax Revenue}}
+- **Capital Receipts**: {{Borrowings + Disinvestment}}
+- **Revenue Expenditure**: {{Salaries, subsidies, interest}}
+- **Capital Expenditure**: {{Infrastructure, PSUs}}
+
+---
+
+## SECTION C: TYPES OF BUDGETING
+
+### Zero Based Budget
+- All expenses evaluated from {{zero base}} each period
+
+### Outcome Budget
+- Introduced in {{2005}}
+- Measures {{development outcomes}} of government programs
+
+### Gender Budgeting (UPSC 2016)
+- Ensures {{gender-sensitive}} formulation and implementation
+- Initiated in {{2005-06}}, one of early adopters in Asia
+
+---
+
+## SECTION D: GOVERNMENT DEFICITS
+
+### Types of Deficits
+
+#### 1. Revenue Deficit
+- Revenue < {{Current Expenditure}}
+- Indicates {{borrowing for operations}}
+
+#### 2. Fiscal Deficit
+- Formula: {{Total Expenditure - Total Revenue (excluding borrowings)}}
+- Shows {{borrowing requirement}}
+
+#### 3. Primary Deficit
+- Formula: {{Fiscal Deficit - Net Interest Payments}}
+- Shows {{borrowing excluding interest}}
+
+#### 4. Effective Revenue Deficit
+- Formula: {{Revenue Deficit - Net Grants for Capital Creation}}
+
+#### Effective Capital Expenditure Formula
+Effective Capital Expenditure = {{Capital {{Expenditure}} + Grants to {{states}} for creation of {{capital assets}}}}
+
+
+### Deficit Financing
+- Methods: {{Borrowing, Issuing Securities, Printing Money}}
+- {{Monetization of Deficit}}: Central bank buys government securities
+
+#### State Finances Data (RBI 2024-25)## Post-Pandemic Performance
+
+* Tax buoyancy 2021-25: {{1.4}} (vs {{0.86}} in 2013-20)
+* Capital expenditure to GDP:
+* 2021-22: {{2.4%}}
+   * 2023-24: {{2.8%}}
+   * 2024-25 Budget: {{3.1%}}
+* State's aggregate fiscal deficit:
+* FY25 budget: {{3.2%}} of GDP
+   * FY24: {{2.9%}} of GDP
+* Debt to GDP ratio:
+March 2026 (Budget Estimate): {{29.2%}} , March 2025 (Revised Estimate): {{28.4%}}, March 2024: {{28.1%}}, March 2021 (Pandemic Peak): {{31.0%}}, Pre-pandemic March 2019: {{25.3%}}
+* FRBM Review Committee (2017) recommendation: reduce to {{20%}}
+
+#### State Budget Concerns
+
+* Free/subsidized services, farm {{loan waivers}}, income {{transfers}}: approximately ₹{{2 lakh crore}} ({{0.6%}} of GDP)
+
+#### RBI Recommendation Priorities
+- {{Debt}} consolidation
+- {{Expenditure}} efficiency
+- {{Subsidy}} rationalization
+- {{Revenue}} generation
+
+---
+
+## SECTION E: FRBM ACT, 2003 (UPSC 2013)
+
+### Objectives
+- Reduce {{fiscal deficits}}
+- Control {{government debt}}
+- Promote {{macroeconomic stability}}
+- Ensure {{intergenerational equity}}
+- Enhance {{transparency and accountability}}
+
+### Documents Mandated
+1. {{Medium-term Fiscal Policy Statement}}
+2. {{Fiscal Policy Strategy Statement}}
+3. {{Macroeconomic Framework Statement}}
+4. {{Statement of Revenue Foregone}}
+
+### Recent Amendments
+- Target: Reduce fiscal deficit to {{4.5%}} of GDP by {{2025-26}}
+- Projected FD 2022-23: {{6.4%}} of GDP
+
+### Shift to Debt-to-GDP Ratio
+- Transition from {{fiscal deficit}} to {{Debt-to-GDP ratio}} as primary anchor
+- Starting from {{FY 2026-27}}
+- Target: {{50±1%}} by {{2031}}
+
+### Interest Payment Trends
+- 2011-12 as percentage of revenue: {{36%}}
+2020-21 as percentage of revenue: {{42%}}
+2024-25 as percentage of revenue: {{37%}}
+2025-26 as percentage of revenue: {{37%}}
+
+---
+
+## SECTION F: GOVERNMENT BORROWINGS
+
+### Components
+| Source | Description |
+|--------|-------------|
+| Market Borrowings (G-Secs) | {{Treasury bills and dated securities}} |
+| External Debt | {{World Bank, ADB, sovereign bonds}} |
+| Small Savings | {{PPF, NSC, Sukanya Samriddhi}} |
+| State Development Loans | {{SDLs raised by states}} |
+
+### Factors Increasing Public Debt
+- Bank {{Recapitalization Bonds (2017-18)}}
+- {{UDAY Bonds}} (2015-17)
+- Low Tax-to-GDP ratio: {{11.7%}} (gross)
+- {{Inefficient}} public fund utilization
+
+---
+
+## SECTION G: RBI REPORT ON STATE FINANCES 2024-25
+
+### Key Highlights
+- Tax buoyancy rose to {{1.4}} (2021-25)
+- Capital expenditure: {{3.1%}} of GDP (2024-25)
+- GFD budgeted at {{3.2%}} of GDP
+- Debt-to-GDP: {{28.5%}} (2024), target {{20%}}
+
+### Subsidy Burden
+- ~{{Rs 2 lakh crore}} (0.6% of GDP)
+
+### RBI Recommendations
+- {{Debt Consolidation}} with clear strategies
+- {{Outcome-based}} budgeting
+- {{Subsidy Rationalization}}
+
+---
+
+# CHAPTER 5: TAXATION
+
+## SECTION A: INTRODUCTION
+
+### Definition
+- {{Compulsory contribution}} to government for {{common interest}}
+- Levied through {{legislation}}
+
+### Features of Good Tax System
+1. {{Fairness}} - Vertical and horizontal equity
+2. {{Adequacy}} - Generate sufficient revenue
+3. {{Simplicity}} - Lower compliance costs
+4. {{Transparency}} - Visible to taxpayers
+5. {{Neutrality}} - Minimal economic distortion
+
+---
+
+## SECTION B: CLASSIFICATION OF TAXES
+
+### Direct Tax
+- Incidence and impact on {{same person}}
+- Examples: {{Income tax, Corporation tax}}
+
+### Indirect Tax
+- Incidence and impact on {{different persons}}
+- Examples: {{GST, Service tax}}
+
+---
+
+## SECTION C: TAX COLLECTION TRENDS
+
+## FY 2024-25 (Provisional)
+
+* Gross Direct Tax growth: {{15.60%}}
+* Net collections: {{Rs 22,26,231 crore}}
+* Corporation Tax: {{Rs 9,86,719 crore}}
+* Personal Income Tax: {{Rs 11,82,875 crore}}
+Gross GST Collections: {{Rs 22.08 lakh crore}}
+Indirect Tax Collections (Total): {{Rs 16.22 lakh crore}}
+
+## Tax-to-GDP Ratio
+
+* Gross tax-to-GDP: {{11.7%}}
+* Direct tax to GDP: {{6.73%}}
+Indirect tax to GDP: {{4.9%}}
+
+total Tax buoyancy for FY25 is estimated at {{1.39}}, driven by a {{net direct tax growth}} of {{15.60%}} against a nominal GDP growth of {{9.9%}}
+
+
+
+---
+
+## SECTION D: DIRECT TAXATION
+
+### Key Components
+- {{Income Tax}} on individuals/HUFs
+- {{Corporate Tax}} on companies
+- {{Securities Transaction Tax (STT)}}
+- {{Capital Gains Tax}}
+
+### Recent Changes
+- Corporate tax reduced for {{new manufacturing companies}}
+- {{Dividend Distribution Tax (DDT)}} abolished
+- {{Long Term Capital Gains Tax (LTCG)}} at {{12.5%}}
+Here is the updated data for FY 2024-25 and the Budget 2025-26 projections, maintaining your requested format.
+
+## Direct Tax Collection (FY 2024-25, Provisional)
+
+* Net total collection: ₹{{22,26,231 crore}}
+* Corporate Tax (CIT): ₹{{9,86,719 crore}}
+* Personal Income Tax (PIT) + STT: ₹{{11,82,875 crore}}
+
+## Tax Growth Rate vs Nominal GDP Growth Comparison
+
+| Fiscal Year | Nominal GDP Growth | Corporate Tax Growth | Income Tax Growth | Tax Buoyancy | Tax-to-GDP Ratio |
+|---|---|---|---|---|---|
+| 2021-22 | 19.5% | 55.6% | 43% | 2.52 | 10.3% |
+| 2022-23 | 15.4% | 16% | 20% | 1.1 | 11.2% |
+| 2023-24 | 9.6% | 10.3% | 25.4% | 1.86 | 11.6% |
+| 2024-25 | 9.9% | 7.9% | 21.7% | 1.47 | 11.7% |
+| 2025-26 (Proj.) | 10.5% | 11.2% | 14.1% | 1.21 | 11.8% |
+
+## Direct Tax as Percentage of Total Tax
+
+* 2024-25: {{57.8%}}
+* 2023-24: {{56.72%}}
+
+
+
+## New Regime Tax Exemption Threshold
+
+* New regime exemption limit (including Standard Deduction): ₹{{12.75 lakh}}
+* FY 2025-26 direct tax projected growth: {{12.7%}}
+
+## Tax Base Data
+
+* Only {{10.4 crore}} individuals pay income tax (82% increase over 9 years)
+
+## Vivad Se Vishwas Scheme
+
+* Number of disputed cases targeted: approximately {{4,83,000}}
+* Extended deadline: {{April 30, 2025}}
+* VSV 2.0 launch date: {{October 1, 2024}}
+
+
+---
+
+## SECTION E: INDIRECT TAXATION
+
+### GST (Goods and Services Tax)
+- Introduced on {{July 1, 2017}}
+- {{One nation, one market, one tax}}
+- Main slabs: {{5%}}, {{18%}}, {{40%}} (Note: The 12% and 28% slabs were merged into 5% and 18%, while {{40%}} now applies to luxury/sin goods)
+- {{GST Council}} recommends rates (requires {{2/3 majority}})
+
+### GST Council
+- Chaired by {{Union Finance Minister}}
+- Members: All State {{Finance}} Ministers Total {{33}} members
+- {{Centre and States}} representation
+- {{Two-thirds majority}} of states present must agree
+
+### Composition Scheme
+- Annual turnover threshold (goods): ₹{{1.5 crore}}
+- Annual turnover threshold (services): ₹{{50 lakh}}
+- Concessional rates range: {{1%-6%}}
+
+
+### GST Collection
+- Monthly collections crossed {{Rs 1.6 lakh crore}}
+- Cumulative FY25: {{Rs 22.08 lakh crore}}
+
+
+## E-Invoice Threshold
+
+* Mandatory e-invoice threshold: annual turnover above ₹{{5 crore}} (remains unchanged as of 2026)
+* Mandatory 30-day reporting window: for turnover above ₹{{10 crore}} (effective since April 1, 2025) [9, 10, 11] 
+
+## GST Compensation Fund
+
+* 5-year compensation period: {{2017-2022}}
+* Extension of Cess levy: up to {{March 31, 2026}} (to repay pandemic-era loans)
+* Annual growth guarantee: {{14%}}
+* COVID-era compensation shortfall: approximately ₹{{90,000 crore}} (vs demand ₹{{3 lakh crore}}) [12, 13, 14, 15] 
+
+
+
+---
+
+## SECTION F: TAXATION ON VIRTUAL ASSETS
+
+The Union Budget 2026 has retained the existing taxation framework for Virtual Digital Assets (VDAs) but introduced strict new penalties for non-compliance starting April 1, 2026. [1, 2, 3] 
+
+* 30% {{tax on income}} from virtual digital assets (plus 4% cess and applicable surcharge)
+* {{1%}} TDS on payments exceeding {{Rs 10,000}}/year (threshold is {{Rs 50,000}} for specified persons)
+* No {{deduction}} allowed except cost of acquisition
+* No {{set-off}} of losses against other VDA gains or other income heads
+* No {{carry forward}} of losses to subsequent years [4, 6, 7, 8, 9] 
+
+## New Compliance & Penalties (Effective April 1, 2026)
+
+* Penalty for non-filing of VDA statements: ₹{{200 per day}}
+* Penalty for inaccurate reporting in VDA statements: ₹{{50,000}}
+* Mandatory reporting: All transactions must be disclosed line-by-line in {{Schedule VDA}} of ITR-2 or ITR-3 forms. [10, 11, 12, 13] 
+
+## GST Update
+
+* GST on platform fees: {{18%}} applies to service/trading fees charged by exchanges, though not on the asset value itself. [14, 15, 16] 
+
+---
+
+## SECTION G: GLOBAL MINIMUM CORPORATE TAX
+
+OECD/G20 Framework Two Pillars
+- Pillar 1: Over {{25%}} of profits of largest profitable MNEs reallocated to market jurisdictions
+- Pillar 2: Minimum {{15%}} corporate tax
+- Agreed by {{130+ countries}} (OECD/G20)
+- Aimed at {{preventing tax avoidance}} by MNCs
+
+Implementation
+- Applies to companies with revenue above {{€750 million}}
+India's Stand
+- September 2019 reduced corporate tax rate to: {{22%}}
+- New manufacturing firms rate: {{15%}}
+- Domestic companies' effective rate (with surcharge and cess): approximately {{25.17%}}
+
+
+---
+
+## SECTION H: DOUBLE TAXATION AVOIDANCE AGREEMENT (DTAA)
+
+### Purpose
+- Avoid {{taxation of same income}} in two countries
+- Promote {{cross-border investment}}
+
+### Key Features
+- Provides {{tax credit}} or {{exemption}}
+- Exchange of {{information}} between countries
+- {{Treaty shopping}} prevention
+- Number of countries with DTAAs signed: over {{90}}
+- India-Mauritius DTAA revision year: {{2016}}
+- Year joined MLI: {{2017}}
+
+---
+
+## SECTION I: BASE EROSION & PROFIT SHIFTING (BEPS)
+
+### OECD Framework
+- {{15 Action Points}} to combat tax avoidance
+- Addresses {{transfer pricing}} manipulation
+- Country-by-Country Reporting ({{CbCR}})
+
+### Key Actions
+- Harmful tax practices
+- {{Transfer pricing}} alignment with value creation
+- {{Digital economy}} taxation
+
+---
+
+---
+
+# CHAPTER 6: MONETARY POLICY AND RELATED TOPICS
+
+## SECTION A: MONETARY POLICY
+
+### Definition
+- {{Policy of central bank}} regarding money supply, interest rates, and financial system
+- Used for achieving macroeconomic objectives like controlling {{inflation}}, consumption, growth, and {{liquidity}}
+
+### Monetary Policy Framework in India
+
+#### Monetary Policy Committee (MPC)
+- Established under {{RBI Act, 1934}} in {{2016}}
+- Recommendation of {{Urjit Patel Committee (2014)}}
+- First MPC meeting held in {{October 2016}}
+
+#### Composition of MPC
+- Total members: {{6}}
+
+| Member | Position |
+|--------|----------|
+| Governor of {{RBI}} | {{Chairperson}} |
+| Deputy Governor of RBI | {{Member}} |
+| One official of RBI | {{Executive Director}} |
+| Three external members | {{Appointed by Central Government}} |
+
+#### MPC Objectives
+- Maintain {{price stability}}
+- Ensure {{economic growth}}
+- Primary target: {{inflation at 4% (±2%)}}
+
+---
+
+## SECTION B: MONETARY POLICY TOOLS
+
+### Policy Rates
+
+| Tool | Definition | Current Rate |
+|------|------------|--------------|
+| **Repo Rate** | Rate at which RBI {{lends to}} banks against {{government securities}} | {{6.00%}} (April 9, 2025) |
+| **Reverse Repo Rate** | Rate at which RBI {{borrows from}} banks | {{3.35%}} (April 9, 2025) |
+| **Standing Deposit Facility (SDF)** | Tool to absorb excess {{liquidity without collateral}} | {{Floor of LAF corridor}} |
+| **Marginal Standing Facility (MSF)** | Emergency borrowing at {{penal rate}} (2% of NDTL) | {{25 bps above repo}} |
+
+### Liquidity Adjustment Tools
+
+| Tool | Description | Current Rate |
+|------|-------------|--------------|
+| **Cash Reserve Ratio (CRR)** | Percentage of {{deposits}} banks must maintain with {{RBI}} | {{4.50%}} (April 9, 2025) |
+| **Statutory Liquidity Ratio (SLR)** | Percentage of deposits banks must invest in {{government securities}} | {{18%}} (April 9, 2025) |
+
+### Other Tools
+- **Open Market Operations (OMO)**: {{Buying and selling of government securities}} by RBI
+- **Bank Rate**: Rate at which RBI {{re-discounts securities}} like bills of exchange
+- **Long Term Repo Operations (LTRO)**: Lending to banks for {{1-3 years}} at repo rate
+
+### LAF Corridor
+- Upper bound: {{MSF rate}} (ceiling)
+- Lower bound: {{SDF rate}} (floor)
+- Middle: {{Policy repo rate}}
+
+---
+
+## SECTION C: STANCES OF RBI ON MONETARY POLICY
+
+| Stance | Meaning |
+|--------|---------|
+| **Accommodative** | Willing to {{support}} economy by providing {{ample liquidity}} and keeping rates {{low}} |
+| **Neutral** | {{Satisfied}} with current state; {{no significant changes}} needed |
+| **Hawkish** | Concerned about {{high inflation}}; wants to {{tighten}} policy |
+| **Calibrated Tightening** | {{Measured rate hikes}}; not in every meeting |
+
+---
+
+## SECTION D: INFLATION TARGETING IN INDIA
+
+### Framework
+- Year of Adoption: {{February 2015}} (Framework Agreement)
+- Formal Adoption: {{April 2016}} ({{RBI}} Act amendment)
+- Target: {{4%}} with {{±2 percentage points}} tolerance band
+- Range: {{2% to 6%}}
+
+### Current Status
+- Retail inflation: {{4.9%}} (December 2024) - lowest in almost a decade
+- Expected to align with 4% target by {{Q1FY26}}
+
+### Types of Inflation
+
+| Type | Description |
+|------|-------------|
+| **Demand-Pull Inflation** | Caused by {{excess demand}} over supply |
+| **Cost-Push Inflation** | Caused by {{increase in input costs}} (oil, food) |
+| **Built-in Inflation** | {{Expectations}} of future inflation becoming self-fulfilling |
+| **Headline Inflation** | Total inflation including {{all goods and services}} |
+| **Core/Clear Inflation** | Inflation excluding {{volatile items}} (food, fuel) |
+
+---
+
+## SECTION E: FOOD INFLATION (UPSC 2024)
+
+### Definition
+- Sustained increase in {{prices of food items}}
+- Measured using {{Consumer Food Price Index (CFPI)}}
+- Food constitutes {{40-45%}} of CPI basket
+
+### Causes of Persistent High Food Inflation in India
+
+1. **Supply-Side Constraints**: Poor agricultural {{infrastructure}}, {{post-harvest losses (5-15%)}}, inadequate {{cold storage}}
+
+2. **Climate-Related Shocks**: Erratic {{monsoons, droughts}}, {{unseasonal rains}}, heatwaves (e.g., 2023 tomato and onion price spikes)
+
+3. **High Input Costs**: Rising prices of {{fertilizers, diesel, electricity, labour}}
+
+4. **Structural Dependence**: Over-reliance on {{rice and wheat}} under MSP leads to underproduction of pulses, oilseeds, fruits, vegetables
+
+5. **Rising Demand**: Changing {{dietary}} preferences, {{urbanisation}}
+
+6. **Inefficient Supply Chains**: {{Multiple intermediaries}}, lack of integrated markets (e-NAM)
+
+### Effectiveness of RBI's Monetary Policy
+- {{Limited effectiveness}} on food inflation (largely supply-driven)
+- Tight monetary policy can dampen {{overall demand}}, reduce {{liquidity}}, anchor inflation expectations
+- Despite rate hikes (2022-24), food inflation remained high due to {{supply shocks}}
+- Requires coordination with {{fiscal policies}}, agri-reforms, investment in storage & logistics
+
+---
+
+## SECTION F: INFLATION INDICES
+
+### Comparison: WPI vs CPI
+
+| Aspect | Wholesale Price Index (WPI) | Consumer Price Index (CPI) |
+|--------|------------------------------|----------------------------|
+| **Definition** | Measures price changes at {{wholesale level}} | Measures price changes from {{consumer's perspective}} |
+| **Released By** | {{Office of Economic Advisor}}, {{Ministry of Commerce}} | {{National Statistical Office NSO}} |
+| **Base Year** | {{2011-12}} | {{2012}} |
+| **Coverage** | {{Only goods (no services)}} | {{Both goods and services}} |
+| **Used For** | {{GDP deflator}}, {{inflation}} trend monitoring | {{Monetary policy}} formulation |
+| **Food weight** | ~{{24%}} | ~{{46%}} |
+
+### Working Group for WPI Revision
+- Head: {{Ramesh Chand}} (NITI Aayog member)
+- Revision from base {{2011-12}} to {{2022-23}}
+
+### Other Indices
+- **Producer Price Index (PPI)**: Being developed by {{RBI}}
+- **GDP Deflator**: Formula = {{(Nominal GDP / Real GDP) × 100}}
+- **Consumer {{Food Price}} Index (CFPI)**: Specifically measures {{food items}} inflation
+
+---
+
+## SECTION G: BANKING SECTOR
+
+### Structure of Indian Banking System
+
+| Category | Number |
+|----------|--------|
+| Public Sector Banks (PSBs) | {{12}} |
+| Private Sector Banks | {{22}} |
+| Foreign Banks | {{46}} |
+| Regional Rural Banks (RRBs) | {{43}} |
+| Urban Cooperative Banks | {{1,485}} |
+| Rural Cooperative Banks | {{96,000}} |
+
+### Key Reforms and Developments
+
+#### 1. Twin Balance Sheet Problem
+- {{Stressed}} assets in banks + {{highly indebted corporate sector}}
+- Resolution through: {{IBC {{2016}}}}, {{SARFAESI Act {{2002}}}}, {{Bank recapitalization}}
+
+#### 2. Bank Recapitalization
+- IBC Impact (FY 2023-24): {{48%}} of all bank recoveries
+- SARFAESI Act: {{32%}} of recoveries
+- DRT: {{17%}} of recoveries
+
+#### 3. Bank Mergers (2019-20)
+- {{{{10}} public sector banks}} merged into {{4}}
+- Present structure: {{12 PSBs}} from original {{27}}
+
+#### 4. Non-Performing Assets (NPAs)
+- Gross NPAs of scheduled commercial banks: {{4.5%}} (2024)
+- Provision Coverage Ratio: {{Improved significantly}}
+
+#### 5. Priority Sector Lending (PSL)
+- Banks must lend {{40%}} of Adjusted Net Bank Credit to priority sectors
+- Includes: {{agriculture, MSMEs, education, housing}}
+
+#### 6. Digital Banking
+- UPI transactions: {{₹81 lakh crore}} (April-July 2024)
+
+### Challenges in Banking Sector
+
+1. **Poor Asset Quality**: Loans not {{repaid}} back - become {{Bad loans/NPA}}
+
+2. **Poor Capital {{Adequacy}}**: Capital {{Adequacy}} Ratio measures capital to meet {{obligations}}
+
+3. **Unhedged Forex Exposure**: Sharp {{fluctuations}} can cause {{significant strain}} on companies with foreign borrowings
+
+4. **Employee and {{Technology}}**: PSBs yet to fully embrace {{technology}}
+
+5. **Balance Sheet Management**: Banks delay {{provisions}}, restructure loans {{off-record}}
+
+6. **Rural Branch Viability**: Most rural branches run at {{loss}} due to {{high overheads}}
+
+### Measures for Banking Growth
+
+
+ **Structural** - Big banks ({{Narasimham Committee 1991}}), {{Nachiket Mor}} Committee  Differentiated banks{{SFBs}}{{Payments Banks}}, {{Basel}} III, {{PSB}} consolidation |
+ **Technological** - RBI {{Innovation}} Hub (Bengaluru), Neo-banks, {{Interoperability}} in internet banking |
+ **Government & RBI** - Financial {{Literacy}} Week, Banks Board {{Bureau}}, {{Priority}} Sector Lending mandates |
+
+---
+
+## SECTION H: FINTECH SECTOR
+
+### Definition
+- Technology-based enterprises that compete with, facilitate, and/or work with {{financial institutions}}
+- Examples: {{Paytm, MobiKwik, Google Pay}}
+
+### Drivers in India
+- Increased usage of {{cellphones, internet access, online shopping}}
+- {{Younger}} population
+- Technological advancements: {{Big Data, AI}}
+- Increased Financial {{Inclusion}}
+
+### Key Segments
+- Digital Payments
+- Digital Lending
+- Wealth Tech
+- InsurTech
+- RegTech
+- {{Neo}}-banking
+
+### Exponential Growth
+- Digital channel loan growth 2017-20: {{12}} times
+- India's digital lending value:
+  - FY15: USD {{33 billion}}
+  - FY20: USD {{150 billion}}
+  - FY23 Projected: USD {{350 billion}}
+- Dominant entities:
+  - Private sector banks: {{55%}} share
+  - NBFCs: {{30%}} share
+  
+### Digital Lending Ecosystem
+
+#### Models of Digital Lending
+
+| Model | Description |
+|-------|-------------|
+| **{{Balance Sheet Lending (BSL)}}** | Banks/NBFCs lend from {{own balance sheets}}, assuming credit risk |
+| **{{Marketplace Lending (MPL)}}** | Does not involve lending {{directly}}; doesn't bear credit risk |
+| **{{Peer-to-Peer (P2P)}}** | Connects lenders and borrowers through {{online platform}} |
+
+#### RBI Regulations on Digital Lending
+- Three categories of digital lenders:
+  1. {{Regulated}} entities
+  2. Entities authorized under other provisions but not {{regulated}} by RBI
+  3. Entities operating {{outside regulatory purview}}
+
+#### Reasons for Regulating Digital Lending
+- Rise in {{illegal/unregistered apps}} (e.g., Rupee Day, Real Rupee)
+- Consumer {{protection}} concerns
+- Financial sector {{risks}}
+- {{Data breaches}} - sensitive user information vulnerable
+
+### Subhash Chandra Committee Recommendations
+1. **Supervision Technology Development**: Use of technology by {{financial regulators}}
+2. **Customer Protection Legal Framework**: Legislative framework for {{consumer protection}}
+3. **Regulation Technology (RegTech)**: Uses IT to improve {{regulatory operations}}
+4. **Credit and insurance companies** using {{remote sensing and drone technology}}
+5. **{{Marketplace model}}** of debt financing for MSMEs, families, individuals
+
+---
+
+## SECTION I: CENTRAL BANK DIGITAL CURRENCY (CBDC)
+
+### Pilot Launch Dates
+- {{Wholesale}} segment (e₹-W): {{October 2022}}
+- {{Retail}} segment (e₹-R): Subsequently for public
+
+### Definition
+- {{Legal}} tender backed by {{central bank}}
+- Stability and {{programmable}} features
+- Liability on {{central}} bank's {{balance sheet}}
+- Legality: Amendment of {{RBI}} Act through {{Finance Act 2022}}
+
+### Features
+
+- Does not earn {{interest}}
+- Maintained in {{digital wallets}}
+
+### Types of CBDC
+
+| Type | Purpose |
+|------|---------|
+| **Wholesale CBDC** | {{Inter-bank and financial market}} transactions (govt {{securities}}, {{inter-bank}} transfers) |
+| **{{Retail}} CBDC (e₹)** | General public and retail transactions |
+
+### Benefits of CBDC
+- Reduces costs of {{physical cash management}}
+- Promotes {{digitalization}}
+- Enhances {{competition and innovation}} in payments
+- Improves {{cross-border payments}}
+- Boosts {{financial inclusion}}
+- Maintains {{currency stability}} amid crypto rise
+- Ensures {{transparent, private, final payment}} transactions
+
+### Challenges of CBDC
+- **Bank Disintermediation**: Poorly designed implementation may {{displace banks}}, impact financial {{stability}}
+- **Technical Hurdles**: Internet {{connectivity}} (especially {{rural}}), interoperability, {{cyber-attack }}vulnerabilities
+- **Financial {{Literacy}}**: Limited financial {{literacy}} poses obstacles
+
+---
+
+## SECTION J: DIGITAL BANKING UNITS (DBU)
+
+### Budget 2022-23
+- {{75 Digital Banking Units (DBUs)}} planned nationwide
+
+### Definition
+- Specialized {{fixed point business unit/hub}} with minimum digital infrastructure
+- Delivers {{digital banking products and services}}
+- Services existing financial products digitally in {{self-service mode at any time}}
+
+### Need for DBU (NITI Aayog Discussion Paper)
+- India has made rapid strides in {{financial inclusion}} catalyzed by {{PMJDY}} and India {{Stack}}
+- Credit penetration remains {{public policy challenge}} - especially for {{63 million}} MSMEs
+- JAM trinity ({{Jan Dhan-Aadhaar-Mobile}}) enabled financial inclusion viability
+- UPI has witnessed {{extraordinary adoption}}
+- India operationalized {{Open Banking}} through Account {{Aggregator}} framework by RBI
+
+---
+
+## SECTION K:  (NSFE) 2020-2025
+
+NSFE {{NATIONAL STRATEGY FOR FINANCIAL EDUCATION}}
+### Overview
+- Released by RBI for implementation over {{five years}} (2020-2025)
+- Strategic Objective: Creating a {{financially aware and empowered India}}
+
+### Financial Literacy Definition
+- "A combination of financial {{awareness}}, knowledge, {{skills}}, {{attitude}} and {{behaviour}} necessary to make sound financial {{decision}}s"
+
+### Financial Education Definition
+- "The process by which financial consumers/imvestors improve understanding of {{financial products, concepts and risks}} through information, instruction, or objective advice"
+
+### World Bank Findex Report 2021
+- Adults with formal account in India: {{35% (2011) → {{78%}} (2021)}}
+
+### Key Focus Areas
+- Basic Banking
+- Credit Management
+- Savings and Investment
+- Insurance
+- Pensions
+- Digital Financial Services
+- Consumer {{Protection}}
+
+---
+
+## SECTION L: DEVELOPMENT BANK FOR INFRASTRUCTURE FUNDING
+
+### National Bank for {{Financing Infrastructure and Development}} (NaBFID)
+
+| Aspect | Details |
+|--------|---------|
+| **Established** | {{2021}} under NaBFID Act |
+| **Objective** | Support {{long-term non-recourse infrastructure}} financing |
+| **Regulation** | RBI as {{{{All India Financial Institution}} (AIFI)}} under RBI Act, 1934 |
+| **Shareholding** | Entire shareholding held by {{Government of India}} |
+| **Authorized Capital** | {{₹1 lakh crore}} |
+
+### Other DFIs (Historical)
+- IFCI (1948), IDBI (1964), IIBI (1972), NABARD (1982), EXIM Bank (1982), SIDBI (1990)
+
+---
+
+## SECTION M: FINANCIAL INCLUSION
+
+### RBI Definition
+- "The process of ensuring access to {{financial services}} and timely and adequate credit where needed by {{vulnerable groups}} such as weaker sections and low-income groups at an affordable cost"
+
+### Significance
+
+| Aspect | Description |
+|--------|-------------|
+| **Economic Growth** | Improves overall savings, pools {{investment resources}} for growth |
+| **Poverty Alleviation** | Better reach of banking services; easier access to {{DBT, MGNREGA}} |
+| **Reduces Leakage** | Easier delivery of {{social services}}; curbs corruption |
+| **Women Empowerment** | {{Financial independence}} and security |
+| **Digital Economy** | Better penetration of {{online payment services}} |
+
+### Steps Taken for Financial Inclusion
+
+1. **Jan Dhan Aadhar (JAM)**: {{PMJDY}} provides banking services; critical for DBTs
+2. **Digital Banking Units (DBUs)**: {{2022}} - Paperless, digital banking in rural/semi-urban
+3. **RBI's Financial Inclusion Index**: Captures {{access, usage, quality}} (Range: 0-100)
+4. **RBI and NABARD initiatives**: Bank branches in {{remote areas}}, SHG linking, Kisan Credit Cards
+5. **Digital Payments**: {{UPI}} revolutionized online payments
+6. **Project Financial Literacy**: Spread awareness to {{school/college children}}, women, rural/urban poor
+
+### Challenges in Financial Inclusion
+
+1. **Digitalization Issues**:
+   - Digital Divide: Only {{31%}} rural population uses Internet vs {{67%}} urban
+   - Digital Literacy: {{20%}} of Indians above age 5 had basic digital literacy
+   - Digital Infrastructure: Only {{15%}} rural households connected to internet
+
+2. **Lack of Access to Banking**: {{48.87 crore}} Jan Dhan accounts in country of {{140 crore}}
+
+3. **Gender Gap**: {{1.1 billion}} of {{2 billion}} unbanked individuals worldwide are women
+
+---
+
+## SECTION N: (PMJDY)
+
+ PMJDY {{PRADHAN MANTRI JAN DHAN YOJANA}}
+### Launch Details
+- **Launch Date**: {{15th August 2014}}
+- **10th Anniversary**: {{August 2024}}
+- Status: National Mission for {{Financial Inclusion}}
+
+### Achievements Under PMJDY
+
+| Metric | Data |
+|--------|------|
+| **Total Accounts** | {{55.17 crore}} (April 2025) |
+| **Rural Accounts** | {{36.73 crore}} |
+| **Women PMJDY Accounts** | {{30.80 crore}} |
+| **Inoperative Accounts** | {{21.17%}} (January 22, 2025) |
+
+### Definition of Inoperative Account
+- No transactions for period of {{two years}}
+
+### Key Features
+- {{Zero}} balance account opening
+- {{RuPay}} Debit Card provided
+- Accidental insurance cover: {{₹2 lakh}}
+- Life insurance cover: {{₹30,000}} (account holders aged below {{30}})
+- Overdraft facility up to {{₹10,000}} (enhanced over time)
+- {{Free}} digital transactions
+
+### Impact on Financial System
+- **Prevent Leakage**: {{DBTs}} ensured every rupee reaches intended beneficiary
+- **Financial Inclusion**: Foundation for DBTs, COVID-19 assistance, {{PM-KISAN, MGNREGA}} wages
+- **Formalization**: Avenue for poor to bring savings into {{formal}} system; escape {{usurious money lenders}}
+
+### Challenges with PMJDY
+- **Financial and Technological Illiteracy**: Rural people lack skills for {{educated}} savings, {{borrowing, investment decisions}}
+- **Connectivity Issues**: Lack of physical and digital connectivity in {{hinterlands, Northeast, J&K}}
+- **Technology Problems**: {{Inadequate connection}}, network outages, {{power shortages}}
+
+### Steps to Overcome Challenges
+- Move from financial inclusion to {{financial empowerment}} through credit
+- Develop AI-based credit models using {{RuPay debit cards}}
+- Create inclusive database capturing {{income and transaction history}} for credit distribution
+
+---
+
+# CHAPTER 7: FINANCIAL SECTOR
+
+## SECTION A: FINANCIAL MARKET
+
+### Definition
+- Market that brings {{buyers and sellers}} together to trade in {{financial securities or assets}} (stocks, bonds, derivatives, currencies)
+
+### Major Segments
+
+| Market | Description |
+|--------|-------------|
+| **Money Market** | Short-term credit: {{call money, treasury bills, commercial papers}} |
+| **Capital Market** | Long-term credit: {{Primary Market (IPOs), Secondary Market (equity, debt)}} |
+
+### Importance of Financial Market
+- **Fuel India's Growth**: Vital for {{National Infrastructure Pipeline}}; $5 trillion economy goal
+- **Reduce Burden on Banks**: Eases pressure for {{long-term financing}}; mitigates NPA issues
+- **Monetary Policy**: Facilitates RBI's monetary policy; helps government through {{OMO, ways and means advance}}
+- **Green Growth**: Supports {{green bonds}} for net-zero targets by 2070
+- **Global and Retail Investment**: Attracts {{FPI investment}}; promotes retail investment
+
+### Issues with Financial Market
+- **Technical Nature**: Complexity not easily understood
+- **Fluctuations**: Influenced by developed country policies ({{FPIs pulled out ₹1.34 lakh crore in 2022}})
+- **Prone to Scams**: Susceptible to manipulation ({{Harshad Mehta scam}})
+- **Unorganised Market**: {{Unregulated money market}} creates debt traps
+- **Insider Trading**: Misuse of {{non-public information}}
+
+### Initiatives for Reforming Financial Markets
+
+| Initiative | Details |
+|------------|---------|
+| **FEMA, 1999** | Regulates all {{foreign securities/exchange transactions}} |
+| **SEBI (PIT) Regulations, 2015** | Monitors trading by designated employees; prevents {{insider trading}} |
+| **Retail Direct** | RBI initiative for {{individual investment in government securities}} |
+| **Settlement Cycle Shortening** | Optional {{T+0 and T+1 settlement}} reduces default risks |
+
+### Key Market Indices
+- **S&P BSE Sensex**: {{30 scrips}}, India's benchmark index
+- **Nifty 50**: {{50 scrips}}, flagship index of NSE
+
+### Regulatory Bodies
+- **SEBI**: Regulates {{securities markets}}
+- **RBI**: Regulates {{money market and foreign exchange}}
+
+---
+
+## SECTION B: CORPORATE BOND MARKET
+
+### Definition
+- Bonds serve as {{loan contracts}} detailing repayment and maturity terms between issuer and holder
+- Corporate Bonds are {{debt securities}} issued by private and public enterprises
+
+### Need for Corporate Bond Market
+
+| Need | Description |
+|------|-------------|
+| **Alternative Finance Source** | Replace bank loans for {{long-term financing}} |
+| **Cost Reduction** | Enhanced competitiveness lowers {{cost of lending}} |
+| **Business Facilitation** | Improved capital access accelerates {{enterprise growth}} |
+| **Support for Startups** | Emerging tech startups require funding for expansion |
+| **Corporate-Led Development** | Eases {{government's investment burden}} |
+
+### Indian Bond Market Size (December 2024)
+- Total valuation: ${{2.69 trillion}} (approximately ₹{{230.24 lakh crore}})
+- Percentage of GDP:
+  - USA: {{120%}}
+  - India: {{18%}}
+  - South Korea: {{80%}}
+  - China: {{36%}}
+
+| **Fundraising in FY24** | ₹{{10.67 trillion}} (~{{$124.8 billion}}), 9% yoy increase 
+
+- Government entities of total financing: {{39%}}
+- AAFIs/Banks share: {{91%}}
+- PSU share: {{8%}}
+
+### Sector-wise Distribution
+- Banking/Financial Services: {{73%}}
+- Housing/Civil Construction/Real Estate: {{6%}}
+
+### Rise in Overseas Bonds
+- Indian companies raised ₹{{3.79 lakh crore}} through overseas borrowing ({{71%}} increase from (previous year ₹{{2.22 lakh crore}}))
+
+### Benefits of Corporate Bond Market
+- **Liquidity**: Can be {{converted to cash}} as per need
+- **Reduces cost of Lending**: Offers {{competitive rates}} to new startups
+- **High and Fixed Income**: {{Predictable income}} at predefined interval; reduces risk of capital losses
+- **Diversified Options**: Various {{alternative options}} to raise capital
+
+### Challenges
+
+| Challenge | Description |
+|-----------|-------------|
+| **Size Constraints** | Market remains {{small}} despite GDP exceeding $2 trillion |
+| **Regulatory Hurdles** | SEBI/government efforts not fully addressing {{concerns }}|
+| **Preference for Sovereign Bonds** | Government bonds {{attract more attention}}, {{crowding out}} private borrowers |
+| **Financial Illiteracy** | Limited understanding of {{corporate bonds}} |
+| **Corporate Dominance** | Market dominated by {{few large corporations}} |
+
+---
+
+# CHAPTER 8: INDIA'S EXTERNAL SECTOR
+
+## SECTION A: EXTERNAL SECTOR OVERVIEW
+
+### Definition
+- Export, import, foreign investment, external debt, current account, capital account, {{balance of payment}}, and other economic operations in {{foreign currency}}
+
+---
+
+## SECTION B: TRENDS IN EXTERNAL SECTOR - ECONOMIC SURVEY 2024-25
+
+### India's Trade Performance (FY25 – April to December)
+
+| Indicator | Data |
+|-----------|------|
+| **Total Exports (Merchandise + Services)** | ${{602.6 billion}}, YoY growth of {{6%}} |
+| **Total Imports** | ${{682.2 billion}}, YoY growth of {{6.9%}} |
+| **Trade Deficit** | Rose to ${{79.5 billion}} (from $69.7 billion in FY24) |
+| **Merchandise Exports** | Modest growth of {{1.6%}} (fall in petroleum product prices) |
+| **Services Exports** | Grew {{11.6%}} despite global challenges |
+
+### India in Global Services Trade (2023)
+- India's Share: {{4.3%}} of global services exports (up from {{1.9%}} in 2005)
+- Telecom, Computer & Info Services: {{10.2%}} global share, {{2nd largest}} exporter
+- Other Business Services: {{7.2%}} share, {{3rd largest}} exporter
+
+### E-Commerce Exports
+- India's B2C Market (2022): ${{83 billion}}, expected to reach ${{150 billion}} by 2026 ({{CAGR 15.9%}})
+- Global Share: Currently only {{1.5%}} of global e-commerce market
+
+### Current Account Deficit (CAD)
+- Q2 FY25 CAD {{Current Account Deficit}}: {{1.2%}} of GDP
+- Merchandise Trade Deficit: Rose to ${{75.3 billion}}
+- Remittances: Increased to ${{31.9 billion}}
+
+---
+
+## SECTION C: TRADE POLICY FOR VIKSIT BHARAT
+
+### Overview
+- Union Budget 2024 highlighted vision of {{Viksit Bharat 2047}}
+- Stressed need for {{trade policy reforms}} to achieve this goal
+
+### About Trade Policy
+- Definition: {{Formal framework of laws, regulations, agreements, and practices}} governing international trade
+- Aim: Strengthen {{domestic economy}} through structured trade practices
+
+### Export Growth Target
+- Expected to rise from ${{775 billion}} (2023-24) to ${{2 trillion}} by 2030
+- Requires {{nominal annual growth rate of over 14%}} in US dollars
+- This pace is {{three times}} faster than IMF's projected growth of global exports
+
+### India's Foreign Trade Policy (FTP) 2023
+- Duration: {{2023-2028}}
+- Vision: Take India's goods and services exports to ${{2 trillion}} by 2030
+
+#### Four Pillars of FTP 2023
+1. {{Incentive to Remission}}
+2. {{Export promotion through collaboration}} - Exporters, States, Districts, Indian Missions
+3. {{Ease of doing business}}, reduction in transaction cost and e-initiatives
+4. {{Emerging Areas}} – E-Commerce, Developing Districts as Export Hubs, streamlining SCOMET policy
+
+### Key Provisions of FTP 2023
+- **Process Re-Engineering**: Paperless, {{online environment}}
+- **Towns of Export Excellence (TEE)**: Four new towns ({{Faridabad, Mirzapur, Moradabad, Varanasi}}) added to existing {{39}} towns
+- **Recognition of Exporters**: {{Status}} based on export performance
+- **Districts as Export Hubs (DEH)**: {{Grassroots trade ecosystem}} development
+
+### Challenges to India's Trade Policy
+
+| Challenge | Description |
+|-----------|-------------|
+| **Bilateral Investment Treaties (BITs)** | India mandates exhausting {{domestic legal remedies}} before international arbitration |
+| **Low Regional Integration** | Trade with {{SAARC and BIMSTEC}} nations remains under {{6%}} |
+| **Weak GVC Integration** | India's participation in {{global supply chains}} is limited |
+| **Service Export Constraints** | India faces restrictions under {{GATS}} |
+| **High Logistics Costs** | Subsidies and poor infrastructure raise {{input costs}} |
+| **EU's CBAM Impact** | {{CBAM (2026)}} could hurt exports like steel and cement |
+
+---
+
+## SECTION D: FOREIGN EXCHANGE/FOREX RESERVES
+
+### Definition
+- Foreign currency assets held by {{central bank (RBI)}} to:
+  - Meet {{foreign exchange obligations}}
+  - Maintain {{confidence in monetary policy}}
+  - Respond to {{external shocks}}
+  - Intervene in {{forex markets}} to manage currency volatility
+
+### Composition of India's Forex Reserves
+
+| Component | Description |
+|-----------|-------------|
+| **Foreign Currency Assets (FCA)** | Major portion ({{USD, EUR, GBP, JPY}}) |
+| **Gold** | Holdings of gold |
+| **SDR (Special Drawing Rights)** | {{IMF's reserve asset}} |
+| **Reserve Position in IMF** | India's position in IMF |
+
+- Foreign securities (mainly US Treasury bills): {{76%}}
+- Deposits with foreign central banks: {{23%}}
+- Gold reserves: {{876}} metric tonnes (approximately {{11%}})
+
+
+### Current Status
+- Forex reserves remain above ${{600 billion}} {{688.84}}
+- One of the {{largest reserve holders}} globally
+- Provides {{import cover}} for approximately {{11-12 months}}
+
+### Management
+- Managed by {{RBI}} under framework of {{FEMA, 1999}}
+- Investment in {{safe, liquid assets}} (mostly government {{securities}} of major economies)
+- {{Diversification of currency}} holdings
+
+
+---
+
+---
+
+## SECTION E: CAPITAL ACCOUNT CONVERTIBILITY
+
+### Definition
+- Freedom to convert {{domestic currency into foreign currency}} and vice versa for capital transactions
+
+### Current Status in India
+- India has {{partial capital account convertibility}}
+- **Current Account Convertibility**: {{Fully convertible}} (no restrictions on trade transactions)
+- **Capital Account**: {{Some restrictions remain}}
+
+### History
+- **L.C. Chetty Committee (1997)**: Recommended {{gradual introduction}} of capital account convertibility
+- **Tarapore Committee Reports ({{1997, 2006}})**: Laid roadmap for {{fuller capital account convertibility}}
+
+### Benefits
+- Attract {{foreign investment}}
+- Integrate with {{global financial markets}}
+- {{Efficient capital allocation}}
+
+### Risks
+- {{Capital flight}} during crises
+- {{Currency volatility}}
+- Impact on {{monetary policy autonomy}}
+
+---
+
+## SECTION F: TRADE SETTLEMENT IN RUPEES
+
+### Definition
+- International trade transactions settled in {{Indian Rupees}} instead of dominant currencies like USD
+
+### Developments
+- RBI permitted banks to settle trade transactions in INR in {{2022}}
+- Aims to promote {{internationalization of rupee}}
+- Reduces dependence on {{dollars}} for bilateral trade
+
+### Key Features
+- Special Rupee Vostro Accounts ({{SRVA}}) mechanism
+- Partner countries can open {{rupee accounts}} with Indian banks
+- Facilitates trade with {{Russia, Sri Lanka, Mauritius, etc.}}
+
+### Benefits
+- Reduces {{transaction costs}}
+- Promotes {{rupee internationalization}}
+- Hedge against {{currency risk}}
+- Reduce {{forex pressure}}
+
+---
+
+## SECTION G: DEPRECIATION OF RUPEE
+
+### Definition
+- Decline in {{value of currency}} relative to another currency
+
+### Causes of Rupee Depreciation
+- {Current account {{deficit}}
+- Capital {{outflows}}
+- {Rising {{crude oil prices}} (increases import bill)
+- Global monetary policy {{tightening}}
+- {{Geopolitical}} factors
+
+### Impact
+- Increases cost of {{imports}} (especially crude oil, electronics)
+- Makes {{exports cheaper}} (competitiveness)
+- {{Inflationary pressure}}
+- Impact on {{forex reserves}}
+
+### RBI's Response
+- RBI intervenes in {{forex}} market to manage {{volatility}}
+- Uses {{forex}} reserves to {{stabilize rupee}}
+- Manages {{liquidity}} through monetary tools
+
+### Historical Data
+- Rupee depreciation: From ₹{{63/USD}} (2013) to ₹{{93/USD}} (2025)
+- Gradual depreciation considered {{normal for emerging economies}}
+
+---
+
+## SECTION H: INTERNATIONALISATION OF RUPEE
+
+### Definition
+- Increasing use of {{Indian Rupee}} in international trade, finance, and investment
+
+### Objectives
+- Reduce dependency on {{foreign currencies}}
+- Lower {{transaction costs}} for Indian businesses
+- Promote India's {{global economic standing}}
+- Enable {{hedging}} of currency risk
+
+### Steps Taken
+
+| Step | Description |
+|------|-------------|
+| **Trade Settlement in Rupees (2022)** | Special Rupee Vostro Accounts |
+| **Internationalization of G-secs** | Allowing {{foreign investment}} in G-secs |
+| **Masala Bonds** | {{Rupee-denominated bonds}} issued abroad |
+| **Bilateral swap arrangements** | {{Currency swaps}} with partner countries |
+
+### Challenges
+- {{Convertibility restrictions}}
+- Depth of {{financial markets}}
+- {{Macroeconomic}} stability
+- Global {{{{trust}} and perception}}
+
+---
+
+## SECTION I: FDI IN INDIA
+
+### Definition
+- Investment by a foreign entity to acquire {{ownership or control}} in an Indian enterprise
+
+### FDI Policy Framework
+- Government regulations under {{FEMA (Foreign Exchange Management Act), 1999}}
+- {{Consolidated FDI Policy}} issued annually by DPIIT
+- Automatic route vs. {{Government route}} for different sectors
+
+### Sector-wise FDI Caps
+
+| Sector | FDI Cap | Route |
+|--------|---------|-------|
+| Most manufacturing, services, construction | {{100%}} | Automatic |
+| Insurance | {{74%}} | Government |
+| Defense | {{74%}} | Government (with restrictions) |
+| Telecom | {{100%}} | Automatic (with restrictions) |
+| Retail (single brand) | {{Prohibited}} | - |
+| Atomic energy, lottery, gambling | {{Prohibited}} | - |
+
+### Routes of FDI
+1. **Automatic Route**: {{No prior approval}} needed
+2. **Government Route**: {{Prior approval}} from respective ministry
+3. **FIPB**: Now {{abolished}}, integrated into DPIIT
+
+### Trends in FDI
+
+## India's Foreign Exchange & FDI Data (FY25)
+Foreign Exchange Reserves
+
+* As of March 27, 2026, India's forex reserves stood at ${{$688.06 billion}}.
+* The reserves reached an all-time high of ${{$728.49 billion}} in February 2026.
+* The current reserves provide approximately {{9 to 11 months}} of import cover.
+
+FDI Performance (FY25)
+
+* Gross FDI Inflows: ${{$81.04 billion}}.
+* Year-on-Year Growth: {{13.7%}} (rising from $71.28 billion in FY24).
+* Cumulative FDI (Since 2000): Over ${{$1 trillion}} (milestone crossed in Sept 2024).
+* Services Sector Share (H1 FY25): {{19.1%}} of total FDI equity.
+* Top Recipient State: {{Maharashtra}}, accounting for {{39%}} of total equity inflows.
+
+Components & Challenges
+
+* Gold Reserves: Valued at ${{$113.52 billion}} as of late March 2026.
+* Net FDI: Dropped to ${{$0.4 billion}} due to high levels of {{profit repatriation}}.
+
+Here is the updated data with FY 2023–24 added for comparison:
+## India's Foreign Exchange & FDI Metrics
+
+| Metric [1, 2, 3] | FY 2023–24 (Final) | FY 2024–25 (Provisional) | Recent (Jan 2026) |
+|---|---|---|---|
+| Forex Reserves | {{$645.58 billion}} | {{$701.4 billion}} | {{$688.06 billion}} |
+| Gross FDI | {{$71.28 billion}} | {{$81.04 billion}} | {{$5.7 billion}} |
+| Net FDI | {{$10.6 billion}} | {{$0.35–$0.4 billion}} | {{-$1.4 billion}} (Outflow) |
+| Import Cover | {{11 months}} | {{11.5 months}} | {{9–11 months}} |
+
+## Key Sector & State Data (FY24 vs FY25)
+
+* Services Sector Share: Accounted for {{16%}} of total equity in FY24, rising to {{19.1%}} in FY25.
+* Top FDI State: Maharashtra maintained its lead, growing from a {{30%}} share in FY24 to {{39%}} in FY25.
+* Cumulative FDI: India crossed the {{$1 trillion}} milestone in September 2024. 
+
+
+### Country-wise FDI Sources
+- {{Singapore, USA, Mauritius, UK, Japan, Netherlands}}
+
+### Sector-wise Distribution
+- Computer Software & Hardware
+- {{Services}},{{ Construction}}
+- {{Automobile, Telecommunications}}
+
+### Impact of FDI
+- Inflow of {{capital and technology}}
+- {{Employment generation}}
+- {{Skill development}}
+- Integration with {{global value chains}}
+- {{Infrastructure development}}
+
+---
+
+## Detailed FTA Status (April 2026)
+
+| Agreement  | Current Status | Key Details & Impacts |
+|---|---|---|
+| India–EU FTA | {{Concluded}} | • Negotiations finished in {{January 2026}}. • Cuts tariffs on {{96.6%}} of EU exports and {{99%}} of Indian exports. • Car tariffs drop from 110% to as low as {{10%}} over 10 years. |
+| India–UK FTA | {{Signed}} | • Signed in {{July 2025}}. • Expected to enter into force in {{April/May 2026}} after ratification. • Reduces duties on {{whisky, cars}}, and garments. |
+| India–Oman CEPA | {{Concluded}} | • Signed in {{December 2025}}. • Aiming for operationalization by {{May 1, 2026}}. • {{98%}} of Indian exports to Oman will be duty-free from Day One. |
+| India–EFTA TEPA | {{In Force}} | • Entered into force on {{October 1, 2025}}. • Includes a binding {{$100 billion}} investment commitment over 15 years. |
+| India–New Zealand FTA | {{Concluded}} | • Concluded in {{December 2025}} after a record {{9-month}} negotiation. • Provides {{100%}} duty-free access for Indian exports. |
+| India–Australia CECA | {{Under Negotiation}} | • Building on the {{ECTA}} (which made all Indian exports zero-duty as of Jan 2026). • Aims to expand into digital trade and government procurement. |
+
+## Key Highlights of New Deals
+
+* India–EU "Mother of All Deals": Expected to save exporters {{€4 billion}} annually in duties. It excludes sensitive agricultural products like {{beef and dairy}} to protect domestic farmers.
+* Investment Commitments: Beyond EFTA’s pledge, the India–New Zealand deal includes a {{$20 billion}} FDI commitment over 15 years.
+* Strategic Frameworks: India reached an {{Interim Agreement framework}} with the [United States] in {{February 2026}}, marking a shift toward more formal trade ties with Washington.
+* Services & Mobility: The UK FTA includes provisions for {{mobility visas}} for Indian professionals, while the New Zealand FTA offers {{5,000}} annual skilled visas. 
+
+
+
+## Latest FPI & Forex Data (March–April 2026)
+The Indian market recently faced a record-breaking sell-off by foreign investors due to the West Asia crisis and surging oil prices.
+
+* FPI Withdrawal (March 2026): FPIs recorded their {{biggest-ever monthly sell-off}} in history, pulling out approximately ₹{{1.22 trillion}} ($14.6 billion) from all asset classes.
+* Forex Reserves (March 27, 2026): Reserves fell for the fourth consecutive week to ${{$688.06 billion}}, a drop of over $40 billion in a single month.
+* Rupee Status: The currency touched a record low of {{95.30}} against the dollar on March 30 before recovering to {{92.81–93.20}} in early April following aggressive RBI intervention. 
+
+## Finalized FY25 & Quarterly Data
+
+* Gross FDI Inflow (FY25): Reached ${{$81.04 billion}}, marking a {{14%}} increase from the previous year.
+* Net FDI Inflows: Narrowed to {{0.7%}} of GDP in 2024–25.
+* Current Account Balance (Q3 FY26): Recorded a deficit of ${{$13.2 billion}} ({{1.3%}} of GDP).
+* Merchandise Trade Deficit (Q3 FY26): Widened to ${{$93.6 billion}}. 
+
+## Macroeconomic Projections (2025–26)
+The International Monetary Fund (IMF) and local agencies have recently adjusted growth expectations based on current geopolitical volatility.
+
+| Source  | 2025–26 GDP Projection | Update/Context |
+|---|---|---|
+| IMF | {{6.6%}} | Revised from 6.8% due to global {{trade tariffs}} and oil shocks. |
+| RBI | {{7.3%}} | Revised upward from {{6.8%}} citing strong domestic demand. |
+| World Bank | {{6.5%}} | Projecting steady growth despite external headwinds. |
+| Asian Dev. Bank | {{7.2%}} | Recently lifted from 7.0%. |
+
+Key Milestone: India officially surpassed the ${{1 trillion}} cumulative gross FDI milestone in {{September 2024}}. 
+
+RBI New Rules on Non-Deliverable Forwards (April 2026)Core ProhibitionEffective April 1, 2026, the RBI has implemented a {{total ban}} on Authorized Dealers (banks) offering {{non-deliverable derivative contracts}} (NDFs) involving the Rupee to any user.Banks are barred from entering into INR derivative contracts with {{related parties}}, such as offshore subsidiaries, to prevent risk transfers.Operational RestrictionsTraders are strictly prohibited from {{rebooking}} any forex derivative contract once it has been cancelled to stop speculative "rolling."Banks can only offer {{deliverable}} forex derivatives if the user confirms they do not hold {{offsetting positions}} in offshore markets.Market Caps & DocumentationA new hard cap on {{daily net open rupee positions}} has been set at ${{100 million}} for all banks, replacing the previous capital-based flexible limits.Banks must now mandate strict {{underlying exposure}} documentation for every hedging trade to ensure it is not for {{speculative purposes}}.
+---
+
+# CHAPTER 8: INTELLECTUAL PROPERTY RIGHTS RELATED TO LIFE MATERIALS
+
+## PRESENT WORLD SCENARIO OF IPR RELATED TO LIFE MATERIALS
+
+### Definition of Intellectual Property Rights (IPR)
+- Legal rights that protect {{creations of the mind}}
+- Includes: inventions, literary works, designs, symbols, names used in commerce
+- IPR related to life materials: Protection of {{biological materials}}, {{genetic resources}}, {{traditional knowledge}}, and {{plant varieties}}
+
+---
+
+## KEY INTERNATIONAL FRAMEWORKS
+
+### 1. TRIPS Agreement ({{Trade-Related Aspects of Intellectual Property Rights}})
+
+| Aspect | Details |
+|--------|---------|
+| **Administered by** | {{WTO}} |
+| **Established** | {{1994}} (Uruguay Round) |
+| **Sets** | {{Minimum standards}} for IP protection |
+| **Article 27** | Allows patents on {{life forms}} with conditions |
+
+### Key Provisions
+- Minimum patent term: {{20 years}}
+- Required provisions: {{Patent}}, {{Trademark}}, {{Copyright}}, {{Industrial Design}}, {{Trade Secrets}}
+- Allows compulsory licensing under {{public health emergencies}}
+- Member countries must provide patent protection for {{microorganisms}}
+- {{Plant}} varieties require patents or effective {{sui}} generis system
+
+
+---
+
+### 2. {{Convention on Biological Diversity}} (CBD)
+
+| Aspect | Details |
+|--------|---------|
+| **Adopted** | {{1992}} (Earth Summit, {{Rio}}) |
+| **Ratified by** | {{196 countries}} |
+| **Secretariat** | {{Montreal, Canada}} |
+
+### Key Features
+- Recognizes {{sovereign rights}} of nations over their genetic resources
+- Access to genetic resources requires {{Prior Informed Consent (PIC)}}
+- Benefits from utilization must be {{shared fairly}} ({{Access and Benefit Sharing - ABS}})
+
+### Nagoya Protocol (2014)
+- Supplementary agreement to CBD
+- Ensures {{access to genetic resources}} and {{benefit sharing}}
+- Establishes {{ABS frameworks}} at national level
+
+---
+
+### 3. UPOV (International {{Union for the Protection of New Varieties of Plants}})
+
+| Aspect | Details |
+|--------|---------|
+| **Established** | {{1961}} (Geneva) |
+| **Purpose** | Protect {{plant breeders'}} rights |
+| **India's status** | Member since {{2005}} |
+
+### Key Features
+- Grants {{breeders' rights}} for new plant varieties
+- Requires: {{Distinctness, Uniformity, Stability (DUS)}}
+- Protection period: {{20-25 years}} (varies by crop)
+
+---
+
+### 4. FAO {{International Treaty on Plant Genetic Resources}} (ITPGRFA)
+
+| Aspect | Details |
+|--------|---------|
+| **Adopted** | {{2001}} |
+| **Also known as** | {{Treaty of the Seed}} |
+
+### Multilateral System
+- Covers {{64 crops}} and {{forage plants}}
+- Facilitates {{exchange of genetic material}} for food and agriculture
+- Benefit sharing through {{Standard Material Transfer Agreement (SMTA)}}
+
+---
+
+## KEY ISSUES IN IPR AND LIFE MATERIALS
+
+### 1. Patent Issues for Medicines and Vaccines
+
+| Issue | Description |
+|-------|-------------|
+| **Access vs Innovation** | Balance between {{affordable medicines}} and {{R&D incentives}} |
+| **Compulsory Licensing** | Allowed under TRIPS for {{public health emergencies}} |
+| **Paragraph 6 Solution** | WTO Decision {{2003}} allowed export of generic medicines |
+
+### India and Patents
+- {{Patents Act, 1970}} (amended 2005)
+- Section 3(d): Prevents {{evergreening}} of patents
+- Compulsory licensing provisions for {{public interest}}
+
+---
+
+### 2. Traditional Knowledge Protection
+
+#### Traditional Knowledge Digital Library (TKDL)
+| Aspect | Details |
+|--------|---------|
+| **Established** | {{2001}} |
+| **By** | {{CSIR}} and {{AYUSH Ministry}} |
+| **Languages** | {{Hindi, English, French, German, Spanish, Japanese}} |
+| **Database** | {{55,000+ formulations}} from {{Ayurveda, Unani, Siddha, Yoga}} |
+
+#### Need for TKDL
+- Prevent {{bio-piracy}} (patenting of traditional knowledge)
+- Protect {{indigenous communities}}' rights
+- Ensure {{benefit sharing}} from commercialization
+
+#### Challenges
+- Lack of {{international recognition}}
+- Difficulty in {{proving prior art}}
+- {{Cultural sensitivity}} issues
+
+---
+
+### 3. Bio-piracy Concerns
+
+| Issue | Description |
+|-------|-------------|
+| **Definition** | Unauthorized use of {{biological resources}} and {{traditional knowledge}} |
+| **Examples** | Neem, Turmeric, Basmati rice patents |
+| **Prevention** | {{TKDL}}, {{ABS frameworks}}, strong national laws |
+
+#### India and Bio-piracy Cases
+| Case | Subject | Outcome |
+|------|---------|---------|
+| Neem | {{Azadirachta indica}} fungicide | {{Patent revoked}} (1995, 2000) |
+| Turmeric | {{Curcuma longa}} wound healing | {{Patent revoked}} (1997) |
+| Basmati | {{Rice varieties}} | {{Modified claims}} (2000) |
+
+---
+
+### 4. Geographical Indications (GI)
+
+| Aspect | Details |
+|--------|---------|
+| **Legal protection** | {{Geographical Indications of Goods Act, 1999}} |
+| **Registered GI Tags** | {{Darjeeling Tea, Basmati Rice, Kanchipuram Silk, Alphonso Mango}} |
+| **Duration** | {{Protection lasts indefinitely}} (renewable every 10 years) |
+
+---
+
+### 5. Plant Breeders' Rights vs Farmers' Rights
+
+| Aspect | Plant Breeders | Farmers |
+|--------|--------------|---------|
+| **Rights** | Exclusive rights to {{sell, produce}} variety | Save, use, exchange {{seed stock}} |
+| **Benefit sharing** | Must share benefits with {{farmers}} | Receive benefits from {{commercialization}} |
+
+#### Protection of Plant Varieties and Farmers' Rights Act, 2001 (PPVFRA)
+- Establishes {{National Gene Fund}}
+- Farmers entitled to {{compensation}} for loss due to crop failure
+- Recognizes {{farmers' rights}} to save, use, exchange seeds
+
+---
+
+## INDIA'S LEGAL FRAMEWORK
+
+### Major Acts
+
+| Act | Year | Purpose |
+|-----|------|---------|
+| **Patents Act** | {{1970}} (amended 2005) | Protect inventions |
+| **Trade Marks Act** | {{1999}} | Protect brand names |
+| **Geographical Indications Act** | {{1999}} | Protect GI goods |
+| **Designs Act** | {{2000}} | Protect industrial designs |
+| **Protection of Plant Varieties** | {{2001}} | Farmers' and breeders' rights |
+| **Biological Diversity Act** | {{2002}} | Protect biodiversity |
+| **Copyright Act** | {{1957}} (amended 2012) | Protect creative works |
+
+---
+
+### Biological Diversity Act, 2002
+
+| Aspect | Details |
+|--------|---------|
+| **Establishes** | {{National Biodiversity Authority}} (NBA) |
+| **State Bodies** | {{State Biodiversity Boards}} |
+| **Local Bodies** | {{Biodiversity Management Committees}} |
+
+### Key Provisions
+- Regulates {{access to biological resources}}
+- Requires {{Prior Informed Consent (PIC)}} from NBA
+- {{Benefit sharing}} mandatory ({{2-5%}} of sale proceeds)
+- Restricts {{transfer of research findings}} to foreign entities
+
+---
+
+## WAY FORWARD FOR IPR IN LIFE MATERIALS
+
+### Recommendations
+
+1. **Stronger Enforcement**: Enhance {{capacity building}} at state level
+
+2. **International Cooperation**: Ratify {{more international treaties}} on ABS
+
+3. **Balance Innovation and Access**: Ensure {{affordable medicines}} and {{food security}}
+
+4. **Protect Farmers' Rights**: Strengthen {{compensation mechanisms}}
+
+5. **Traditional Knowledge**: Expand {{TKDL}} to more traditional systems
+
+6. **Climate Change Adaptation**: Develop {{climate-resilient varieties}} with IPR protection
+
+7. **Digital Sequence Information (DSI)**: Establish {{benefit sharing mechanisms}} for genetic data
+
+
+### Biopiracy Cases
+- {{Basmati}} rice, {{Neem}}, {{Turmeric}}
+
+### India's Patent Status
+- Global patent filing rank: {{2nd}}
+- Commercialization rate: Very low
+
+### Reasons for Low Commercialization
+- R&D spending as % of GDP: Below {{0.5%}} (vs developed countries {{2-3%}})
+- Insufficient startup ecosystem
+
+---
+
+# CHAPTER 9: AGRICULTURAL SECTOR IN INDIA
+
+## SECTION A: INDIAN AGRICULTURE - RECENT TRENDS
+
+### Significance of Agriculture Sector
+
+| Indicator | Data |
+|-----------|------|
+| **Employment** | {{42%}} of workforce |
+| **GDP Contribution** | {{17.66%}} of GDP |
+| **Population Dependent** | {{~50%}} of population |
+
+### Characteristics of Indian Agriculture
+
+| Feature | Details |
+|---------|---------|
+| **Landholding Size** | {{Small and fragmented}} (avg. 1.08 hectares) |
+| **Irrigation** | {{~48%}} net sown area is rain-fed |
+| **Cropping Intensity** | {{~117%}} |
+| **Green Revolution Impact** | Significant increase in {{wheat and rice}} production |
+
+---
+
+## SECTION B: CROPPING PATTERN
+
+### Definition
+- Proportion of area under different crops at a given time
+- Changes due to {{market forces}}, {{technology}}, {{climate}}, {{policy}}
+
+### Types of Cropping Patterns
+
+| Pattern | Description | Example |
+|---------|-------------|---------|
+| **Mono-cropping** | {{Single crop on same land}} | Rice in West Bengal |
+| **Mixed Cropping** | {{Two or more crops together}} | Wheat + {{gram}} |
+| **Inter-cropping** | {{Growing crops in rows between main crop}} | {{Cotton}} + moong |
+| **Crop Rotation** | {{Growing different crops in sequence}} | Rice - {{wheat}} |
+
+### Recent Trends in Cropping Pattern
+
+| Change | Details |
+|--------|---------|
+| **Diversification** | Shift towards {{high-value crops}} ({{vegetables, fruits, spices}}) |
+| **Pulses Gap** | Demand {{25 million tonnes}}; production {{~24 million tonnes}} |
+| **Oilseeds** | Import dependence {{60-70%}} |
+| **Commercialization** | Increase in {{marketed surplus}} ratio |
+
+---
+
+## SECTION C: PRECISION FARMING
+
+### Definition
+- Farming management using {{IT and data-based technologies}} for accuracy
+- Optimizes {{inputs}} and {{outputs}} at micro-level
+
+### Components
+
+| Technology | Application |
+|------------|-------------|
+| **GPS/GIS** | {{Mapping fields, soil analysis}} |
+| **Remote Sensing** | {{Crop monitoring, yield prediction}} |
+| **Drones** | {{Spraying, field surveying}} |
+| **IoT Sensors** | {{Soil moisture, nutrient levels}} |
+| **Variable Rate Technology** | {{Precise input application}} |
+
+### Benefits
+- {{20-30%}} increase in crop yields
+- {{20-30%}} reduction in water usage
+- {{15-20%}} reduction in fertilizer use
+- {{Better quality}} produce
+
+---
+
+## SECTION D: CROP INSURANCE IN INDIA
+
+### {{Pradhan Mantri Fasal Bima Yojana}} (PMFBY)
+
+| Aspect | Details |
+|--------|---------|
+| **Launched** | {{2016}} |
+| **Premium Rates** | {{2%}} for kharif, {{1.5%}} for rabi |
+| **Coverage** | {{Yield losses}} due to natural {{calamities}} |
+
+### Coverage Under PMFBY
+
+| Risk Covered | Description |
+|--------------|-------------|
+| **Yield Loss** | Due to {{drought, flood, cyclone}} |
+| **Post-harvest Losses** | Due to {{cyclone, unseasonal rainfall}} |
+| **Localized Loss** | Due to {{landslide, hailstorm}} |
+
+### Challenges
+- {{Low awareness}} among farmers
+- {{Delayed claim}} settlements
+- {{Adverse selection}} and {{moral}} hazard
+- Dispute over{{ compensation}} amounts
+
+---
+
+## SECTION E: ZERO BUDGET NATURAL FARMING (ZBNF)
+
+### Definition
+- Farming method with {{zero cost}} for external inputs
+- Based on {{traditional Indian wisdom}} and ecological principles
+
+### Four Wheels of ZBNF
+
+| Wheel | Description |
+|-------|-------------|
+| **Jiwamrita** | {{Microbial inoculation}} from cow dung and urine |
+| **Bijamrita** | {{Seed treatment}} with natural ingredients |
+| **Acchadana** | {{Mulching}} with crop residue |
+| **Whapasa** | {{Water/air retention}} in soil |
+
+### Benefits
+- Reduces {{input costs}} to nearly zero
+- Improves {{soil health}} and {{biodiversity}}
+- Climate {{resilient}}
+- Produces {{chemical-free food}}
+
+### Criticism
+- Lack of {{scientific validation}} for claims
+- Initial {{yield reduction}} possible
+- Not suitable for {{all crops}}
+- Scale-up challenges
+
+---
+
+## SECTION F: INTEGRATED FARMING SYSTEMS (IFS) (UPSC 2022)
+
+### Definition
+- Combined farming of {{crops, livestock, poultry, fisheries}} in synergistic manner
+- Waste from one component becomes {{input for another}}
+
+### Benefits for Small and Marginal Farmers
+
+| Benefit | Description |
+|---------|-------------|
+| **Productivity** | {{Increased economic yield}} per unit area |
+| **Profitability** | Reduces {{chemical fertilizer}} use |
+| **Sustainability** | By-product of one subsystem becomes {{input for another}} |
+| **Recycling** | Effective recycling of {{products, by-products, waste}} |
+| **Year-round Income** | Due to {{interaction of enterprises}} |
+| **Employment** | Combines crops with {{livestock enterprises}} |
+
+### Components
+- Crop cultivation
+- Dairy/animal husbandry
+- Poultry
+- Fishery
+- Sericulture
+- Apiary (beekeeping)
+
+---
+
+## SECTION G: INVERSE FORK-TO-FARM STRATEGY
+
+### Definition
+- Agricultural marketing should guide {{flow of produce from farm to fork}}
+- Through {{flow of information from fork to farm}}
+
+### Comparison: Farm-to-Fork vs Fork-to-Farm
+
+| Aspect | Farm-to-Fork | Fork-to-Farm |
+|--------|--------------|--------------|
+| **Approach** | {{Production-led}} | {{Market-led}} |
+| **Strategy** | Sale to ensure {{remunerative prices}} | Cultivation based on {{prevailing demand}} |
+| **Information Flow** | {{From farm to market}} | {{From market to farm}} |
+| **Price Realization** | {{May be lower}} | {{Higher}} |
+| **Integration** | {{Poor}} | {{Higher}} |
+
+### Dalwai Committee Recommendations
+- Promote {{high-value crops}} and {{allied sector}}
+- Cater to {{protein-based foods}} (pulses, egg, fish, meat)
+- {{Prevent inflation}} in agricultural commodities
+- Boost {{exports}} according to international demand
+
+---
+
+## SECTION H: RECENT DEVELOPMENTS IN AGRICULTURE
+
+### Seven Major Agricultural Schemes (Recent Cabinet Approval)
+
+| Scheme | Outlay | Objective |
+|--------|--------|-----------|
+| **{{Digital Agriculture Mission}} (DAM)** | {{Part of ₹14,235 crore}} | Digital tools and infrastructure |
+| **Crop Science for Food Security** | - | {{Climate-resilient}} farming by 2047 |
+| **Sustainable Horticulture** | - | Diverse horticultural cultivation |
+| **Strengthening KVKs** | - | Dissemination of {{farm knowledge}} |
+| **Natural Resource Management** | - | Sustainable resource use |
+
+### Digital Agriculture Mission Components
+- **Agri Stack**: Integrates data for {{credit}}, {{inputs}}, {{advice}}, {{market access}}
+- **Krishi DSS**: Uses satellite data ({{RISAT-1A, VEDAS}}) for {{weather, water, crop yield}}
+
+---
+
+## SECTION I: GENETICALLY MODIFIED CROPS
+
+### Definition (WHO)
+- Crops derived from organisms whose {{genetic material (DNA)}} has been modified in a way that does not occur naturally
+
+### Status in India
+- Approval from {{Genetic Engineering Appraisal Committee (GEAC)}}
+- {{Bt Cotton}} is the only GM crop allowed for commercial production
+
+### Benefits vs Threats
+
+| Benefits | Threats |
+|----------|---------|
+| {{Tackling food security}} | {{Doubtful yield increase}} |
+| {{Higher yield}} | {{Terminator seeds}} (increase dependence) |
+| {{Climate change resilience}} | {{Resistance developed in pests}} |
+| {{Pest resistance}} | {{Potential threat}} to environment and health |
+
+### Recommendations (Parliamentary Standing Committee 2017)
+- Closed field trials in {{consultation with agricultural universities}}
+- {{GEAC}} headed by Biotechnology expert
+- No GM crop without {{scientific assessment of long-term effects}}
+
+---
+
+## SECTION J: BIOTECHNOLOGY IN AGRICULTURE
+
+### Benefits and Applications
+
+| Application | Example |
+|-------------|---------|
+| **Climate-tolerant varieties** | {{Heat-tolerant, drought-resistant}} |
+| **Water-use efficiency** | Varieties for {{water-stress}} conditions |
+| **Pest-resistant crops** | {{Bt Cotton, herbicide-tolerant}} varieties |
+| **Yield improvement** | High-yielding wheat varieties ({{DBW 187, DBW 303}}) |
+| **Livestock improvement** | {{Artificial insemination, Embryo transfer}} |
+| **Fertilizer efficiency** | {{Nano urea}} (higher uptake) |
+| **Bioremediation** | Cleaning up {{contaminated soils and water}} |
+| **Post-harvest management** | {{Improved storage and preservation}} technologies |
+
+---
+
+## SECTION K: AGRICULTURAL CREDIT AND INDEBTEDNESS
+
+### Statistics
+
+| Indicator | Data |
+|-----------|------|
+| **% Agricultural households in debt** | {{>50%}} |
+| **Average loan per household (2018)** | ₹{{74,121}} |
+| **Average monthly income (2018-19)** | ₹{{10,218}} |
+| **Income increase** | {{59%}} compared to ₹{{6,426}} (2012-13) |
+
+### Causes of High Indebtedness
+
+| Cause | Description |
+|-------|-------------|
+| **Inadequate low-cost financing** | Root of {{rural misery}} |
+| **Collateral requirements** | Poor households cannot provide {{assets as collateral}} |
+| **High input costs** | {{Fertilizers, seeds, pesticides}} |
+| **Fluctuating commodity prices** | {{Income uncertainty}} |
+
+### Measures to Improve
+
+| Measure | Description |
+|---------|-------------|
+| **Kisan Credit Card Scheme** | {{Easy credit access}} |
+| **PM Kisan** | {{Direct income support}} |
+| **Agriculture Infrastructure Fund** | {{₹1 lakh crore}} for post-harvest infrastructure |
+| **Credit Guarantee** | {{CGTMSE}} for MSMEs |
+
+---
+
+## SECTION L: IRRIGATION SYSTEM
+
+### Definition
+- Artificial supply of {{water to crops}} for agricultural production
+- Methods: {{Canals, wells, tube-wells, tanks}}
+- Water is a {{State subject}} (Seventh Schedule)
+
+### Challenges
+
+| Challenge | Details |
+|-----------|---------|
+| **Monsoon Dependence** | {{48%}} of net sown area is rain-fed |
+| **Inefficient Water Use** | {{35-40%}} water use efficiency (flood irrigation) |
+| **Aging Infrastructure** | {{Siltation, leakage}} in canals and dams |
+| **Groundwater Over-extraction** | {{Declining water tables}} (Punjab, Haryana) |
+| **High Micro-irrigation Costs** | {{Drip and sprinkler}} systems unaffordable |
+| **Inter-State Disputes** | {{Cauvery, Krishna}} river conflicts |
+
+### Micro-Irrigation System (UPSC 2021)
+
+| Type | Description |
+|------|-------------|
+| **Drip Irrigation** | {{Direct water to roots}} |
+| **Sprinkler** | {{Overhead spray}} |
+| **Micro-irrigation Fund** | ₹{{5,000 crore}} with NABARD |
+
+### Coverage
+- Total area under micro-irrigation: {{25.72 lakh hectares}} (kharif)
+- Total potential: {{151.33 lakh hectares}}
+
+### Government Initiatives
+
+| Initiative | Details |
+|------------|---------|
+| **PMKSY (2015)** | {{Per Drop More Crop}} |
+| **Jal Shakti Abhiyan** | {{256 districts}} initially covered |
+| **Micro Irrigation Fund** | {{₹5,000 crore}} corpus |
+| **Neeranchal Project** | {{Watershed development}} |
+
+---
+
+## SECTION M: STORAGE AND BUFFER STOCK
+
+### Importance
+- India ranks {{105th/125}} in Global Hunger Index 2024
+- Post-harvest losses: {{5-15%}} for food grains
+- ~{{70%}} of food grains retained at {{farm level}}
+
+### Storage Infrastructure
+
+| Agency | Details |
+|--------|---------|
+| **{{Central Warehousing Corporation}} (CWC)** | Established {{1957}}, {{120+ commodities}} |
+| **State Warehousing Corporations** | Separate corporations in each state |
+| **{{Food Corporation of India}} (FCI)** | Established {{1964}} under FCI Act |
+
+### FCI Objectives
+- Effective {{price support}} for farmers
+- Distribution of {{food grains}} through PDS
+- Maintain {{buffer stocks}} for {{national food security}}
+
+### Warehousing Capacity
+- Total capacity: ~{{90 Million Metric Tonnes (MMT)}}
+- State agencies: {{45%}} of capacity
+- Private sector: {{55%}} of capacity
+
+### Issues
+- {{64%}} of storage space in {{Punjab, Haryana, Andhra Pradesh, UP, Chhattisgarh}}
+- {{Gunny bags}} still used instead of {{canisters}}
+- Transit losses: {{4,11,810 tonnes}} (wheat and rice, past 4 years)
+
+### Reforms
+- {{Decentralized Procurement Scheme}}
+- {{Negotiable Warehouse Receipt}} system
+- {{Village Storage Scheme}} (by women's SHGs)
+- {{Private Entrepreneurs Guarantee (PEG)}} scheme
+
+---
+
+## SECTION N: TRANSPORT OF AGRICULTURAL PRODUCE
+
+### Issues
+- Lack of {{modern road and rail infrastructure}}
+- {{Over-reliance on road transport}} ({{97.4%}} of perishables)
+- Only {{1.9%}} transported via rail
+- Seasonally blocked routes in {{Himalayan and NE states}}
+
+### Steps to Improve
+
+| Initiative | Description |
+|------------|-------------|
+| **Kisan Rails** | {{Multi-commodity trains}} for perishable goods |
+| **Krishi Udan Scheme** | {{Air transport}} for agricultural goods |
+| **PM Gram Sadak Yojana** | {{All-weather roads}} for unconnected villages |
+| **Dedicated Freight Corridor** | {{Agro-products}} transportation |
+| **Transport and Marketing Assistance (TMA)** | Export support |
+
+---
+
+## SECTION O: MARKETING OF AGRICULTURAL PRODUCE
+
+### Problems with Agricultural Marketing
+
+#### Upstream Bottlenecks
+| Problem | Description |
+|---------|-------------|
+| **Fragmented Landholdings** | Reduces {{surplus and economies of scale}} |
+| **Lack of Storage** | {{30-40%}} post-harvest losses |
+| **Inadequate Rural Connectivity** | {{Poor roads and logistics}} |
+| **Information Asymmetry** | Lack of {{real-time market data}} |
+
+#### Downstream Bottlenecks
+| Problem | Description |
+|---------|-------------|
+| **APMC Inefficiencies** | {{Monopolistic practices}}, high taxes |
+| **Restricted Market Access** | Cannot sell {{across states}} |
+| **Lack of Grading** | {{No uniform quality standards}} |
+| **Insufficient Processing** | {{<10%}} of produce processed |
+
+### e-NAM (Electronic National Agriculture Market)
+- Pan-India {{trading portal}} connecting APMC markets
+- {{Single license}} for trading across states
+- Real-time {{price discovery}}
+
+---
+
+## SECTION P: APMCs ({{AGRICULTURAL PRODUCE MARKETING COMMITTEES}})
+
+### Definition
+- Statutory committees constituted by {{State Governments}} under APMC Act
+- Regulate {{trade in notified agricultural products}}
+
+### Functions
+- Ensure {{transparency}} in pricing
+- Provide {{market-led extension services}}
+- Ensure {{same-day payment}} to farmers
+- Promote {{public-private partnership}}
+
+### Issues and Criticism
+
+| Issue | Description |
+|-------|-------------|
+| **Less Price Realization** | {{Middlemen earn huge profit}} |
+| **No Direct Selling** | Cannot sell to {{processors, retailers}} |
+| **Multiplicity of Levies** | {{Cascading effect}} on retail prices |
+| **Cartelization** | {{Agents form cartels}} |
+| **Dual Role** | {{Regulator and market operator}} |
+
+### Model APMC Act, 2017
+- Replaces {{APMC Act, 2003}}
+- Single licence for {{agri-produce and livestock}}
+- Better {{price realization}}
+
+---
+
+## SECTION Q: AGRICULTURE EXPORTS
+
+### India's Position
+- Ranked {{9th}} globally in agricultural exports (2021)
+- Major commodities: {{Rice, marine products, sugar, spices, cotton, wheat, buffalo meat}}
+
+### Challenges
+
+| Challenge | Description |
+|-----------|-------------|
+| **Low Value Addition** | {{<15%}} high-value produce (vs US: 25%, China: 49%) |
+| **Poor Infrastructure** | {{High logistics costs}} |
+| **Tariff/Non-Tariff Barriers** | {{Export restrictions}} |
+| **SPS Standards** | {{Sanitary and phytosanitary}} compliance issues |
+
+### Government Initiatives
+
+| Initiative | Description |
+|------------|-------------|
+| **APEDA Schemes** | {{Agricultural Export Policy}} |
+| **NPOP** | {{National Programme for Organic Production}} |
+| **RoDTEP** | {{Remission of Duties}} (from Jan 2021) |
+| **District as Export Hub** | {{Grassroots export ecosystem}} |
+
+---
+
+## SECTION R: {{FARMER PRODUCER ORGANIZATIONS}} (FPO)
+
+### Definition
+- Collective entities formed by farmers to enhance {{bargaining power}} and {{profitability}}
+
+### Origins and Legal Basis
+- Concept traced to {{cooperative movement of 1904}}
+- Incorporated under {{Companies Act, 2013}}
+- Functions like {{private companies}} with {{professional management}}
+
+### Benefits to Small and Marginal Farmers
+
+| Benefit | Description |
+|---------|-------------|
+| **Reduced Input Costs** | {{Bulk procurement}} |
+| **Finance Access** | {{Reasonable cost}} credit |
+| **Reduced Losses** | Cold chain infrastructure ({{Safe N Fresh}}) |
+| **Collective Bargaining** | {{Better market access}} |
+| **Social Impact** | {{Women empowerment}} (Pali, Rajasthan) |
+
+### Challenges
+- High cost of {{institutional credit}}
+- {{Lack of technology}} and forward linkages
+- Inadequate {{infrastructure}} and delays
+
+### Dalwai Committee Recommendations (Top 15)
+1. Improve {{crop productivity}} through high-yielding varieties
+2. Enhance {{livestock productivity}} through breeding practices
+3. Promote {{micro-irrigation}} for water conservation
+4. Increase {{cropping intensity}} with multi-cropping
+5. Diversify towards {{high-value crops}}
+6. Strengthen FPOs for {{bargaining power}}
+7. Promote {{rural entrepreneurship}} and skill development
+8. Invest in {{agricultural infrastructure}}
+9. Develop {{e-NAM}} across country
+10. Encourage {{crop and livestock insurance}}
+11. Simplify {{loan processes}} and reduce interest rates
+12. Support {{agri-startups}} and incubators
+13. Promote {{soil health}} through testing
+14. Empower {{women farmers}} with land rights
+15. Strengthen {{research and extension services}}
+
+---
+
+## SECTION S: TECHNOLOGY FOR FARMERS (UPSC 2023)
+
+### E-Agriculture
+- Integration of {{ICTs and digital innovations}} in agriculture
+- Three pillars: {{Agri-extension + Services + Research}} = {{Digitally empowered farmers}}
+
+### Scope and Significance
+
+| Technology | Application |
+|------------|-------------|
+| **Remedial Measures** | {{Water crisis, desertification, crop pests}} |
+| **Survey Drones** | {{Field monitoring}} |
+| **Agribots** | {{Automated farming}} |
+| **Sensor Technology** | {{Livestock monitoring}} |
+| **Smart Tractors** | {{Precision agriculture}} |
+| **E-procurement** | {{Meri Fasal-Mera Byora}} (Haryana) |
+
+### Precision Farming Technologies
+- GIS-based {{soil mapping}}
+- GPS-guided {{tractor systems}}
+- Sensor-based {{irrigation scheduling}}
+- Drone-based {{crop spraying}}
+- AI/ML for {{yield prediction}}
+
+
+### Key Challenges
+
+| Challenge | Description |
+|-----------|-------------|
+| **Duplication of efforts** | Lack of proper infrastructure |
+| **Adoption inertia** | {{Traditional attitude}} and lack of advisory |
+| **Financial constraints** | Limited {{capital}} for technology |
+| **Awareness gap** | Lack of {{education}} |
+| **Infrastructure** | {{Electricity, connectivity, bandwidth}} issues |
+| **Cyber security** | {{Map restriction policies}} of government |
+| **Linguistic diversity** | {{Language barriers}} |
+
+
+## SECTION: ICT INITIATIVES FOR AGRICULTURE SECTOR
+
+### Government Digital Platforms
+
+| Initiative | Description |
+|------------|-------------|
+| **mKisan SMS Portal** | {{Government portal}} for sending agriculture-related SMS |
+| **Kisan Call Centres** | {{Toll-free helpline}} for farmer queries |
+| **eSagu** | {{Personalized expert advice}} to small/marginal farmers |
+| **Earik** | {{Single window}} for agricultural information in NE India |
+| **aAQUA** | {{Multilingual online problem-solving}} system for farmers |
+| **DBT Central Agri Portal** | {{Direct benefit transfer}} platform |
+| **Digital Mandi** | {{Electronic trading platform}} for agri-commodities |
+| **e-Choupal** | {{Village kiosk}} with computer and internet access |
+| **Akashganga** | {{Milk collection system}} with electronic weighing, fat testing, UID |
+
+### National Agriculture Market (NAM)
+- {{Electronic trading platform}} connecting APMC markets
+- Pan-India {{trading portal}} initiative
+
+### Digital Agriculture Mission (2021-2025)
+- {{Multi-year program}} for digital agriculture transformation
+
+## SECTION: AI IN AGRICULTURE
+
+### ICRISAT-Microsoft Partnership
+- {{ICRISAT}} received {{Microsoft AI for Earth grant}} in {{2018}}
+- Pilot project implemented in {{Andhra Pradesh}}
+- Focus: {{Sowing information}} and traditional methods guidance
+
+### AI Applications in Farming
+- {{Real-time advisory}} for farmers
+- {{Prediction of crop prices}}
+- {{Early detection of pest attacks}}
+- {{Precision farming}} technologies
+
+### AI Tools Examples
+| Tool | Function |
+|------|----------|
+| **CROPTIX** | Diagnose crop diseases, alert rural farmers |
+| **PEAT** | Machine vision for pests/soil defects |
+
+
+## CASE STUDIES - TECHNOLOGY ADOPTION
+
+### Microsoft-ICRISAT Sowing App
+- {{Pilot project}} launched in {{2016}}
+- Provides {{sowing information}} to farmers
+
+### SAMRAKSHANE (Karnataka)
+- {{E-governance solution}} for crop insurance
+- Covers {{PMFBY}} and {{MWBCIS}}
+
+### Rashtriya e-Market Services
+- Karnataka government + {{NCDEX Spot Exchange}}
+- {{Competitive market}} for farmers
+
+### Plantix (Karnataka)
+- {{App to detect pests}}, plant diseases, nutrient deficiencies
+
+### Meghdoot App
+- Launched by {{Government of India}}
+- Provides forecasts on {{temperature, humidity, rainfall, wind speed, direction}}
+
+---
+
+## SECTION T: FARM SUBSIDIES (UPSC 2023)
+
+### Types of Subsidies
+
+| Subsidy Type | Description | Example |
+|--------------|-------------|---------|
+| **Input Subsidy** | Reduces cost of {{inputs}} | {{Fertilizer}}, seed, {{power}} |
+| **Output Subsidy** | Supports {{prices}} | {{MSP, procurement}} |
+| **Direct Income Support** | Cash transfer to farmers | {{PM-KISAN}} |
+
+| Subsidy Type | Amount |
+|--------------|--------|
+| **Total Subsidy** | ₹{{4.26 lakh crore}} |
+| **Food Subsidy** | ₹{{2.03 lakh crore}} |
+| **Fertilizer Subsidy** | ₹{{1.68 lakh crore}} |
+
+### Direct vs Indirect Subsidies
+
+| Aspect | Direct Subsidies | Indirect Subsidies |
+|--------|-----------------|-------------------|
+| **Transfer** | {{Cash or kind}} to farmers | {{Through input manufacturers}} |
+| **Transparency** | {{More transparent}} | Less transparent |
+| **Leakage** | {{Lower}} | {{Higher}} |
+| **Cost** | {{Higher administration}} | Lower administration |
+
+### Major Farm Subsidies in India
+
+| Subsidy | Amount/Details |
+|---------|---------------|
+| **Fertilizer Subsidy** | ~₹{{1.75 lakh crore}} (FY24) |
+| **Power Subsidy** | ~₹{{1 lakh crore}} |
+| **Irrigation Subsidy** | ~₹{{25,000 crore}} |
+| **Credit Subsidy** | Interest subvention on {{crop loans}} |
+
+### Issues with Farm Subsidies
+- {{Fiscal burden}} on government
+- {{Environmental degradation}} (excessive use)
+- {{Market distortion}}
+- {{Leakage}} in delivery
+- {{Inequitable distribution}} (large farmers benefit more)
+
+---
+---
+
+## SECTION: WTO ISSUES WITH FARM SUBSIDIES
+
+### WTO Classification of Subsidies
+
+| Box | Type | Example |
+|-----|------|---------|
+| **Amber Box** | {{Trade}}-distorting | {{MSP}} |
+| **Green Box** | {{Minimal}} distortion | {{R&D, infrastructure}} |
+
+### WTO Concerns
+| Issue | Description |
+|-------|-------------|
+| **Breach of De Minimis Limits** | {{10%}} limit often exceeded |
+| **MSP Linked to Public Stockholding** | {{WTO claims}} distortion of global prices |
+| **Transparency Issues** | {{Delay in notification}} of subsidies |
+| **Export Subsidy Allegations** | {{Implicit support}} via buffer stock exports |
+
+---
+
+## SECTION: SUBSIDIES LED DISTORTIONS
+
+### Fertilizer Usage Imbalance
+- Current NPK ratio: {{8:3:1}}
+- Recommended ratio: {{4:2:1}}
+- Result: {{Soil degradation}}
+
+### Cropping Pattern Distortion
+- Cultivation of {{wheat, rice, sugarcane}} at cost of {{pulses, horticulture}}
+- Over-reliance on {{MSP-notified crops}}
+
+### Agricultural Finance Details
+- Pre-harvest loan rate: {{7%}} interest
+- Timely payment benefit: {{3%}} subvention
+- Post-harvest loans against {{Negotiable Warehouse Receipt}}
+
+---
+
+## SECTION: COMMITTEE RECOMMENDATIONS 
+
+### Kelkar Committee Recommendations
+- Phased elimination of subsidies on {{Diesel, Petrol, Cylinder gas}}
+- Convert to {{capital investments}}
+- {{Rationalize fertilizer subsidy}}
+- {{Long-term export trade policies}}
+
+### NITI Aayog Suggestions
+- Efficient {{fertilizer}} usage
+- Reorient {{fertilizer subsidy policy}}
+- {{Liquid fertilizers}} and micro-irrigation subsidies
+
+---
+
+## SECTION U: MSP ({{MINIMUM SUPPORT PRICE}})
+
+### Definition
+- Minimum price guaranteed by {{government}} to farmers
+- Covers {{23 crops}} (7 rabi, 6 kharif, 5 other commercial crops)
+
+### Crops Covered
+
+| Category | Crops |
+|----------|-------|
+| **Kharif** | {{Paddy}}, {{Jowar}}, {{Bajra}}, {{Maize}}, {{Arhar}}, {{Moong}}, {{Urad}}, {{Cotton}}, {{Groundnut}}, {{Sunflower}}, {{Soybean}} |
+| **Rabi** | {{Wheat}}, {{Barley}}, {{Gram}}, {{Masoor}}, {{Mustard}}, {{Safflower}}, {{Toria}} |
+| **Other** | {{Sugarcane}}, {{Copra}}, {{Cotton (long staple)}} |
+
+### MSP Determination
+- Based on {{C2+50%}} formula ({{Comprehensive cost + 50% margin}})
+- Recommendations by {{Commission for Agricultural Costs and Prices}} (CACP)
+
+### Effectiveness Issues
+
+| Issue | Description |
+|-------|-------------|
+| **Limited Coverage** | {{Only 6-7%}} of farmers actually sell at MSP |
+| **Regional Bias** | {{Punjab, Haryana}} dominate procurement |
+| **Market Distortion** | Creates {{artificial demand}} |
+| **Quality Neglect** | Farmers grow {{ MSP-notified crops}} regardless of soil suitability |
+
+### Shanta Kumar Committee Recommendations
+- {{Decentralize procurement}} to states
+- {{Outsource stocking operations}} to CWC, SWC, private sector
+- {{Hand over procurement}} to experienced states
+
+---
+
+## SECTION: FAIR AND REMUNERATIVE PRICE (FRP)
+
+### Definition
+- Minimum price for {{sugarcane}} purchase by mills
+- Fixed by {{Cabinet Committee on Economic Affairs (CCEA)}}
+- Based on {{CACP recommendations}}
+
+### Sugar Production Data
+| Year | Production |
+|------|-----------|
+| **2023-24** | {{415.5 MMT}} |
+| **Previous year** | {{446.4 MMT}} |
+| **Decline** | {{9%}} |
+
+### India Status
+- World's {{largest producer and consumer}} of sugar
+- {{2nd largest}} exporter globally
+
+---
+## SECTION V: PUBLIC DISTRIBUTION SYSTEM (PDS)
+
+### Definition
+- Government-run {{food distribution}} system
+- Provides {{ subsidized food grains}} to eligible households
+
+### TPDS (Targeted PDS) - 1997
+
+| Category | Criteria | Subsidy |
+|----------|----------|---------|
+| **Antyodaya Anna Yojana (AAY)** | Poorest of the poor | {{35 kg/family/month}} |
+| **BPL** | Below Poverty Line | {{35 kg/family/month}} |
+| **APL** | Above Poverty Line | {{15-35 kg/family/month}} |
+
+### National Food Security Act, 2013
+- Coverage: {{67%}} of population ({{100%}} rural, {{50%}} urban}}
+- Entitlements: {{5 kg/person/month}} at {{₹1-3/kg}}
+
+### Issues with PDS
+- {{Identification errors}} (exclusion/inclusion mistakes)
+- {{Diversion}} of grains (10-15%)
+- {{Corruption}} and {{leakage}}
+- {{Poor quality}} of grains
+- {{Weak targeting}}
+
+### Reforms
+- {{Direct Benefit Transfer (DBT)}} pilot
+- End-to-end {{computerization}}
+- {{Aadhaar seeding}} to prevent duplicates
+- {{Online allocation}} and tracking
+
+---
+
+## SECTION W: FOOD SECURITY
+
+### Definition
+- Physical and economic access to {{sufficient, safe, nutritious food}} at all times
+
+### India and Food Security
+- {{Global Hunger Index}}: {{105th/125}} (2024) - "serious" hunger level
+- Score: {{27.3}}
+- {{64.4 crore}} people food insecure
+
+### Dimensions of Food Security
+
+| Dimension | Description |
+|-----------|-------------|
+| **Availability** | {{Enough food}} produced/imported |
+| **Access** | {{Physical and economic}} access |
+| **Utilization** | {{Safe, nutritious}} food consumption |
+| **Stability** | {{Consistent availability}} at all times |
+
+### Government Programs
+
+| Program | Coverage |
+|---------|----------|
+| **NFSA, 2013** | {{81 crore}} people |
+| **PM-POSHAN** | {{11.8 crore}} school children |
+| **ICDS** | {{13 lakh}} Anganwadi centers |
+| **PM-KISAN** | {{Cash transfer}} for farmers |
+
+---
+
+## SECTION X: ECONOMICS OF ANIMAL REARING
+
+### Livestock Sector Contribution
+- {{4.4%}} of GDP (Agriculture: ~18%)
+- {{28%}} of Agricultural GDP
+- Supports {{55-60 million}} rural households
+
+### Major Livestock Products
+
+| Product | India Rank |
+|---------|-----------|
+| **Milk** | {{1st}} (World) |
+| **Buffalo Meat** | {{1st}} (World) |
+| **Goat Meat** | {{2nd}} (World) |
+| **Wool** | {{3rd}} (World) |
+
+### Animal Husbandry Infrastructure Fund (AHIDF)
+- Outlay: ₹{{15,000 crore}}
+- {{10%}} margin money by entrepreneurs
+- Interest rate: {{9%}} per annum
+
+---
+---
+
+## SECTION: LIVESTOCK CENSUS & DATA (MISSING)
+
+### 20th Livestock Census Findings
+
+| Metric | Data |
+|--------|------|
+| **Livestock population** | {{512 million}} animals |
+| **Milch animals** | {{119 million}} |
+| **Income contribution** | {{16%}} of small farm household income |
+| **Rural population served** | {{2/3}} of rural population |
+| **Employment** | {{8.8%}} of India's population |
+
+### GVA Contribution
+| Year | Contribution |
+|------|-------------|
+| **2014-15** | {{24.32%}} of agri-allied GVA |
+| **2020-21** | {{30.13%}} of agri-allied GVA |
+
+### Total GVA Contribution
+- {{4.90%}} of total GVA (2020-21)
+- {{4.11%}} of total GDP
+- {{25.6%}} of agricultural GDP
+
+
+
+{{LIVESTOCK HEALTH AND DISEASE CONTROL PROGRAMME}} (LHDCP)
+
+### Cabinet Approval
+| Aspect | Details |
+|--------|---------|
+| **Outlay** | ₹{{3,880 crore}} |
+| **Duration** | {{2024-26}} |
+| **New Component** | {{Pashu Aushadhi}} |
+
+### Objective
+- {{Prophylactic vaccination}} against major diseases
+- {{Capacity building}} and {{disease surveillance}}
+- {{Veterinary infrastructure}} strengthening
+
+### Diseases Covered
+{{Foot and Mouth Disease}} (FMD), {{Brucellosis}}, {{Peste des Petits Ruminants}} (PPR), {{Classical Swine Fever}} (CSF), {{Lumpy Skin Disease}} (LSD), {{Anthrax}}, {{Rabies}}
+
+---
+
+
+## SECTION Y: FISHERIES - BLUE REVOLUTION
+
+### Definition
+- Rapid growth in {{fish production and productivity}} through scientific management
+
+### Achievements
+- Fish production: {{19.78 MMT}}
+- Rank: {{2nd}} in world fish production
+- {{10-12%}} of global fish exports
+
+### Blue Revolution Investment
+- Investment target: ₹{{10,000 crore}}
+- Focus: {{Deep sea fishing}}, {{aquaculture}}, {{cold chain}}
+
+(2024-25)
+
+Production: {{19.78 MMT}} total ({{106%}} decadal growth); {{18.40 MMT}} previous; {{75%}} from {{Inland}} sector.
+Labor: {{30 million}} supported; {{74.66 lakh}} new jobs; {{4.49 lakh}} {{KCC}} sanctioned.
+Exports: {{1.70 MMT}} quantity; ₹{{62,408 crore}} value; {{Frozen shrimp}} ({{69%}} share); top market {{USA}}.
+Finance: ₹{{20,050 crore}} {{PMMSY}} outlay; ₹{{21,274.16 crore}} approved; ₹{{6,000 crore}} {{PM-MKSSY}} sub-scheme; ₹{{2,761.80 crore}} {{FY27 Budget}}.
+
+
+### Schemes
+
+| Scheme | Details |
+|--------|---------|
+| **PMMSY** | {{Pradhan Mantri Matsya Sampada Yojana}} |
+| **Kisan Credit Card** | Extended to {{fishermen and fish farmers}} |
+| **Sagar Mitras** | {{Fish vendor}} training program |
+
+### Challenges
+- {{Overfishing}} in coastal waters
+- {{Depleted marine stocks}}
+- {{Infrastructure gaps}} in processing
+- {{Disease outbreaks}} in aquaculture
+
+Topic | Description
+
+{{Meena Kumari Committee}} | Review of deep-sea fishing policy
+{{Ashok Dalwai Committee}} | Policy for doubling farmer income
+{{National Policy on Marine Fisheries (2020)}} | Ecologically healthy, economically viable, socially inclusive fisheries
+{{NFDB}} | National Fisheries Development Board established in 2006
+{{FIDF}} | Fisheries and Aquaculture Infrastructure Development Fund during 2018-19
+
+---
+
+
+---
+
+## SECTION: SECOND GREEN REVOLUTION & EVERGREEN REVOLUTION
+
+### Bringing Green Revolution in Eastern India (BGREI)
+- Flagship programme under {{RKVY}}
+- States: {{Assam, Bihar, Chhattisgarh, Jharkhand, Odisha, West Bengal, Eastern UP}}
+- Focus: {{Water-rich}} eastern region
+
+### Evergreen Revolution
+- Invented by {{Dr. M.S. Swaminathan}}
+- Addresses {{shortcomings}} of Green Revolution
+- Focus: {{Produce more with less}} - less land, pesticide, water
+- Goal: {{Sustainable agriculture}}
+
+---
+
+# CHAPTER 10: FOOD PROCESSING AND RELATED INDUSTRY
+
+## SECTION A: INTRODUCTION
+
+### Definition
+- Transformation of raw agricultural products into {{marketable goods}}
+- Includes: {{Preservation, packaging, labeling, quality assurance}}
+
+### Value Chain
+- Farm → Processing → Packaging → Distribution → Retail → Consumer
+
+---
+
+### MOFPI {{Ministry of Food Processing Industries}} & ANIMAL HUSBANDRY
+MOFPI | Formed {{1988}} | Nodal agency; policy formulation/implementation
+Dept. Animal Husbandry | Matters: {{livestock production, preservation}}, protection from {{disease}}, improvement of {{stocks}}, dairy, fishing
+
+
+
+
+## SECTION B: KEY DRIVERS
+
+| Driver | Description |
+|--------|-------------|
+| **Urbanization** | {{Changing consumption patterns}} |
+| **Rising Income** | {{Higher purchasing power}} |
+| **Youth Demographics** | {{Preference for processed food}} |
+| **Retail Growth** | {{Modern retail expansion}} |
+| **Export Potential** | {{Global demand}} for Indian foods |
+| **Policy Support** | {{100%}} FDI in food processing |
+
+---
+
+## SECTION C: SIGNIFICANCE
+
+### Contribution
+
+| Metric | Data |
+|--------|------|
+| **GDP Share** | {{~3%}} of GDP |
+| **Manufacturing Share** | {{~11%}} of manufacturing GDP |
+| **Employment** | {{~12%}} of food chain employment |
+| **Growth Rate** | {{~8%}} annually |
+
+### Benefits
+
+| Benefit | Description |
+|---------|-------------|
+| **Reduce Wastage** | {{Post-harvest losses}} reduction |
+| **Value Addition** | {{Increase farmer income}} |
+| **Export Growth** | {{Diversify export basket}} |
+| **Employment** | {{Mass employment}} generation |
+| **Food Security** | {{Longer shelf life}} |
+
+---
+
+## SECTION D: SCOPE OF FOOD PROCESSING
+
+### Categories
+
+| Category | Examples |
+|----------|---------|
+| **Primary Processing** | Cleaning, grading, drying |
+| **Secondary Processing** | Flour milling, sugar refining |
+| **Tertiary Processing** | Ready-to-eat meals, snacks |
+
+dont confuse with activity this are all secondary activty ie manufacturing
+
+Primary Processing | Conversion to fit consumption | {{Cleaning, grading, sorting, packing}}
+Secondary Processing | Pre-final stage modification | {{Tomato puree, ground coffee}}
+Tertiary Processing | High value-added/RTE | {{Dairy, ice cream, noodles, sauces}}
+Industry Metrics | Worth: >${{400 billion}} | Global Fruit/Veg Rank: {{2nd}}
+Processing Levels | Fruits/Veg: {{2%}} | Marine: {{8%}} | Milk: {{35%}} | Poultry: {{6%}}
+
+### Major Segments
+
+| Segment | Share |
+|---------|-------|
+| **Dairy** | {{~35%}} |
+| **Grain Processing** | {{~25%}} |
+| **Fruits & Vegetables** | {{~15%}} |
+| **Meat & Poultry** | {{~12%}} |
+| **Marine Products** | {{~8%}} |
+| **Others** | {{~5%}} |
+
+---
+
+## SECTION E: SUPPLY CHAIN MANAGEMENT
+
+### Cold Chain Infrastructure
+
+| Component | Details |
+|-----------|---------|
+| **Cold Storage Capacity** | {{~38 million tonnes}} |
+| **Refrigerated Transport** | {{~25,000}} vehicles |
+| **Cold Chain Gap** | {{~35%}} of requirement |
+
+### Government Support
+
+| Scheme | Details |
+|--------|---------|
+| **PMKSY** | {{Pradhan Mantri Kisan Sampada Yojana}} |
+| **Gobardhan Yojana** | {{Bio-CNG from waste}} |
+| **SAMPADA** | {{Creation of modern food processing infrastructure}} |
+
+### Investment Opportunities
+- {{Modern abattoirs}}
+- {{Pack houses}}
+- {{Ripening chambers}}
+- {{IQF (Individual Quick Freeze) facilities}}
+
+---
+
+## SECTION F: FISHERIES INDUSTRY
+
+### Role in Food Processing
+- Fish processing: {{1.5 million tonnes}} annually
+- Export: {{~11 lakh tonnes}} (₹{{50,000 crore}})
+
+### Processing Types
+- {{Fresh/chilled}} products
+- {{Frozen}} products
+- {{Canned}} products
+- {{Value-added}} products (fish fingers, ready-to-eat)
+
+### Potential
+- {{4.4 million tonnes}} coastal aquaculture potential
+- {{~10 million tonnes}} inland aquaculture potential
+
+---
+
+
+
+### PMKSY & MAJOR SCHEMES
+Mega Food Parks | Launched {{2008}} | {{Large processing zones}} | Jobs: {{5 lakh}} (2022), {{1 million}} Cold Chain (2025)
+Integrated Cold Chain | {{Preservation infrastructure}}
+Creation/Expansion | {{Unit scheme}} for capacities
+Agro-processing Clusters | {{Infrastructure}} development
+Backward-Forward Linkages | {{Farm-to-market chain}}
+Food Safety | {{Quality assurance}} infrastructure
+Operation Greens | Launched {{November 2018}} | ₹{{500 crore}} budget | {{Tomato, Onion, Potato (TOP)}} to {{22 perishable products}}
+PLISFPI | Outlay: ₹{{10,900 crore}} | Goal: {{Global food manufacturing champions}}
+PM-FME | {{June 2020}} – 2025 | ₹{{10,000 crore}} | Target: {{2 lakh}} micro units
+SHG Seed Capital | ₹{{40,000}} per member (Max ₹{{4 lakh}}/SHG) | Purpose: {{Working capital and small tools}}
+E-Pashu Haat | {{National Mission on Bovine Productivity}} | Breeders/farmers link; {{bovine germplasm}}
+
+### POLICY, NUTRITION & REVOLUTION
+National Food Policy 2019 | Objectives: {{Reduce wastages}}, {{better prices}}, fix {{malnourishment and malnutrition}}, {{competitive and future ready}}, {{preferred investment destination}}, {{employment opportunities}}
+Pink Revolution | Increase {{meat and poultry production}} | Focus: {{Livestock, poultry, fisheries}} | Goal: {{Protein availability}}
+Nutritional Security | Targets {{highest rates}} of malnutrition & {{Anemia}} | Protein helps {{improve micronutrient levels}}
+
+### MEGA FOOD PARKS (ISSUES)
+MFP Delay Factors | Bank loans | {{Roads, power, water}} clearances | No unit incentives | {{Equity contribution}} (unwilling co-promoter)
+
+# CHAPTER 11: LAND REFORMS
+
+## SECTION A: INTRODUCTION
+
+### Definition
+- Reforms to change {{land ownership patterns}} and {{tenure systems}}
+- Aims: {{Equity, efficiency, productivity}} in agriculture
+
+---
+
+## SECTION B: TYPES OF LAND REFORMS
+
+### 1. Abolition of Intermediaries
+| Reform | Details |
+|--------|---------|
+| **Zamindari Abolition** | {{Zamindars, Jagirdars, Inamdars}} removed |
+| **Land to Tillers** | {{Cultivators}} became owners |
+
+### 2. Tenancy Reforms
+| Reform | Details |
+|--------|---------|
+| **Regulation of Rent** | Rent capped at {{20-25%}} of produce |
+| **Security of Tenure** | {{Oral leases}} banned |
+| **Right to Purchase** | {{Tenants}} given right to buy land |
+
+### 3. Ceiling on Landholdings
+| Reform | Details |
+|--------|---------|
+| **Maximum Size** | Varies by {{state and land type}} ({{10-27 acres}}) |
+| **Surplus Land** | Distributed to {{landless farmers}} |
+
+### 4. Consolidation of Holdings
+| Reform | Details |
+|--------|---------|
+| **Purpose** | Merge {{fragmented plots}} |
+| **Progress** | {{~50%}} of cultivated area consolidated |
+
+---
+
+## SECTION C: SUCCESS OF LAND REFORMS (UPSC 2024)
+
+### Leading States
+- {{West Bengal, Kerala, Tamil Nadu}} led in implementation
+
+### Factors Responsible for Success
+
+| Factor | Description |
+|--------|-------------|
+| **Political Will** | {{Strong commitment}} of state leadership |
+| **Record Maintenance** | {{Proper land records}} |
+| **Digitization** | {{BHOOMI Project}} (Karnataka) |
+| **Community Participation** | {{Active involvement}} of local bodies |
+
+### BHOOMI Project (Karnataka)
+- Launched: {{2000}}
+- Digitized: {{20 lakh}} land records
+- Features: {{Online mutation, maps, RTC}}
+
+---
+
+## SECTION D: LAND REFORMS AND PRODUCTIVITY
+
+### Relationship
+
+| Aspect | Impact |
+|--------|--------|
+| **Land Ownership** | {{Incentivizes investment}} |
+| **Tenure Security** | {{Encourages long-term planning}} |
+| **Credit Access** | {{Land as collateral}} |
+| **Technology Adoption** | {{Higher}} with ownership |
+
+### Evidence
+- West Bengal reforms led to {{15-20%}} increase in productivity
+- Secure tenure led to {{10-15%}} higher agricultural investment
+
+---
+
+## SECTION E: LAND RECORDS IN INDIA - DIGITIZATION
+
+### Status
+
+| Metric | Data |
+|--------|------|
+| **Village Records Digitized** | {{73%}} |
+| **Land Records Computerized** | {{82%}} |
+| **Map Digitization** | {{~65%}} |
+
+### Digital Land Record Systems
+
+| State | System |
+|-------|--------|
+| **Karnataka** | {{BHOOMI}} |
+| **Maharashtra** | {{7/12, 8A}} |
+| **Andhra Pradesh** | {{Meebhoomi}} |
+| **Gujarat** | {{Any RoR}} |
+| **Rajasthan** | {{Apna Khata}} |
+
+### Benefits of Digitization
+- Reduces {{disputes}}
+- Enables {{credit}} access
+- Facilitates land {{transactions}}
+- {{Transparent}} governance
+
+---
+
+## SECTION F: HURDLES IN LAND REFORMS
+
+### Issues
+
+| Issue | Description |
+|-------|-------------|
+| **Inadequate Records** | {{67%}} villages have outdated records |
+| **Political Interference** | {{Land ceiling laws}} not enforced |
+| **Land Disputes** | {{7.7 million}} cases pending in courts |
+| **Incomplete Distribution** | {{Ceiling surplus land}} not distributed |
+| **Informal Leases** | {{90%}} of tenancies are oral/unrecorded |
+| **APMC Issues** | {{35%}} of produce sold below MSP |
+
+### Land Disputes Statistics
+| Metric | Data |
+|--------|------|
+| **Cases in Courts** | {{7.7 million}} |
+| **Average Disposal Time** | {{20+ years}} |
+| **Value Stuck** | ₹{{50 lakh crore}} |
+
+---
+
+## SECTION G: WAY FORWARD
+
+### Ten Point Agenda
+
+| Point | Description |
+|-------|-------------|
+| 1. | {{National Land Reform Policy}} framework |
+| 2. | Land rights for {{homeless and landless}} |
+| 3. | {{Women's land ownership}} |
+| 4. | {{Land Tribunal}} functioning |
+| 5. | {{Digitization}} of all records |
+| 6. | {{Conflict resolution}} mechanisms |
+| 7. | {{Transparency}} in land administration |
+| 8. | {{Technology adoption}} (blockchain for land records) |
+| 9. | {{Capacity building}} of revenue officials |
+| 10. | {{Community participation}} in land governance |
+
+---
+
+
+---
+
+# CHAPTER 12: INDUSTRIES IN INDIA
+
+## SECTION A: NEW INDUSTRIAL POLICY - 1991
+
+### Background
+- Before 1991: {{Licence Raj}} dominated
+- Controls through {{MRTP}} Act, {{Industrial Development}} Act
+- 1991 reforms marked shift from {{License Raj to Market Freedom}}
+
+### Key Reforms of New Industrial Policy, 1991
+
+| Reform | Details |
+|--------|---------|
+| **Abolition of Industrial Licensing** | {{Except for 18 industries}} |
+| **MRTP Act Abolished** | Removed {{entry barriers}} for large companies |
+| **FDI Liberalization** | Up to {{51%}} allowed in many sectors |
+| **Foreign Technology** | Free import of {{technology}} |
+| **Export Subsidies** | {{Abolished}} |
+| **Decanalisation** | {{State trading corporations divested}} |
+
+### Industries Reserved for Public Sector
+- Reduced from {{17}} to {{8}} core sectors
+- Reserved: {{Defence, atomic energy, railway transport}}
+
+---
+
+## SECTION B: YEARS OF LPG REFORMS - PERSISTENT CHALLENGES
+
+LPG {{Liberalization, Privatisation, and Globalisation}}
+
+### Unified Exchange Rate
+- Introduced in {{1993}}
+- {{Linked to market}} exchange rate
+- Exporters could convert {{dollar earnings}} at market rate
+
+1991 Reforms | {{Mandatory Convertible Clause}} removed; stopped banks from {{nationalizing private firms}} via debt-to-equity conversion
+
+### Impact on Manufacturing
+
+| Indicator | Data |
+|-----------|------|
+| **Manufacturing Share (GDP)** | {{16-17%}} |
+| **Target** | {{25%}} |
+| **Employment Share** | Fell from {{12.1%}} to {{11.4%}} |
+
+
+### Jobless Growth
+
+| Aspect | Data |
+|--------|------|
+| **Employment Elasticity** | {{0.1%}} rise in employment for {{1%}} rise in GDP |
+| **Manufacturing Jobs Lost** | {{24 million}} (2016-21) |
+| **Jobless Growth Nature** | GDP grew but {{employment stagnated}} |
+
+### Challenges Persistent
+
+| Challenge | Description |
+|-----------|-------------|
+| **Informal Sector Dominance** | {{~93%}} of workforce in informal sector |
+| **Jobless Growth** | GDP growth without {{commensurate employment}} |
+| **Sectoral Imbalance** | {{Services-led growth}} without manufacturing base |
+| **Skilled Workforce Gap** | Only {{4.7%}} with formal skill training |
+
+---
+
+## SECTION C: IMPACT OF LIBERALIZATION ON INDIAN-OWNED COMPANIES (UPSC 2013)
+
+### Positive Impacts
+
+| Impact | Description |
+|--------|-------------|
+| **Increased Competition** | Forced Indian companies to {{improve efficiency}} |
+| **Access to Technology** | {{Technology transfer}} from MNCs |
+| **Global Integration** | Indian companies accessed {{foreign markets}} |
+| **Consumer Choice** | {{Wide range}} of products and services |
+
+### Negative Impacts
+
+| Impact | Description |
+|--------|-------------|
+| **Market Share Loss** | Indian companies lost {{market share}} to MNCs |
+| **Acquisition by MNCs** | Many Indian companies {{acquired or merged}} |
+| **SME Impact** | {{Small enterprises}} faced severe competition |
+| **Brand Erosion** | Some Indian brands {{disappeared}} |
+
+### Survival Strategies Adopted
+
+| Strategy | Example |
+|----------|--------|
+| **Mergers & Acquisitions** | {{Tata Steel-Coromandel}} |
+| **Diversification** | {{ITC, HUL}} product diversification |
+| **Technology Upgradation** | {{Auto component sector}} |
+| **Focus on Niche Markets** | {{Rural, Tier 2-3 cities}} |
+
+---
+
+## SECTION D: REASONS FOR INDIA'S LEAP FROM AGRICULTURE TO SERVICES (UPSC 2024)
+
+### Evolution
+- 1950s: {{Agriculture}} dominated (>50% GDP)
+- 1990s: {{Manufacturing}} started growing
+- 2000s+: {{Services sector}} became dominant
+
+### Key Reasons
+
+| Reason | Description |
+|--------|-------------|
+| **IT-BPO Revolution** | {{Software and ITES}} exports drove services growth |
+| **Education Investment** | {{English-medium education}} created IT talent pool |
+| **Global Outsourcing** | India became {{back office}} of world |
+| **Low Manufacturing Productivity** | {{Land, labor issues}} hindered manufacturing |
+| **Services Demand** | Rising {{domestic consumption}} of services |
+| **Policy Focus** | {{Neglected manufacturing}} sector |
+
+### Consequences
+
+| Consequence | Description |
+|-------------|-------------|
+| **Services-Led Growth** | Growth without {{industrial base}} |
+| **Jobless Growth** | {{High growth, less employment}} |
+| **Inequality** | {{Skilled vs unskilled}} divide |
+| **Manufacturing Decline** | {{Deindustrialization}} compared to peers |
+
+---
+
+## SECTION E: GOVERNMENT POLICIES SUPPORTING MANUFACTURING (UPSC 2023)
+
+
+### Make in India Initiative
+
+| Aspect | Details |
+|--------|---------|
+| **Launch Date** | {{September 25, 2014}} |
+| **Objective** | Make India {{global manufacturing hub}} |
+| **Focus Sectors** | {{25 sectors}} including defence, automobiles |
+
+
+
+### Key Achievements
+
+| Metric | Data |
+|--------|------|
+| **FDI Inflows Rise** | {{119%}} increase (2014-24) |
+| **Manufacturing FDI Rise** | {{69%}} increase |
+| **Total FDI Received** | ${{667.41 billion}} ({{67%}} of total 24-year FDI) |
+| **Ease of Doing Business** | Improved from {{Rank 142}} (2014) to {{Rank 63}} (2019) |
+| **Mobile output** | {{43%}} of electronics production |
+| **Electronics (FY17)** | ${{48 billion}} |
+| **Electronics (FY23)** | ${{101 billion}} |
+
+### Production Linked Incentive (PLI) Scheme
+
+| Aspect | Details |
+|--------|---------|
+| **Total Investment** | ₹{{1.32 lakh crore}} |
+| **Output Generated** | ₹{{10.9 lakh crore}} |
+| **Jobs Created** | {{8.5 lakh}} |
+| **Sectors Covered** | {{14 sectors}} |
+
+### Other Initiatives
+
+| Initiative | Details |
+|------------|---------|
+| **National Manufacturing Policy** | {{25%}} share for manufacturing by 2025 |
+| **Defence FDI** | {{100%}} under automatic route |
+| **Semiconductor Mission** | ₹{{76,000 crore}} outlay |
+| **Bharatmala** | {{Road connectivity}} for manufacturing clusters |
+
+---
+
+## SECTION F: UNLOCKING MSME POTENTIAL (UPSC 2023)
+
+### MSME Definition (Revised 2020)
+
+| Category | Investment | Turnover |
+|----------|-----------|----------|
+| **Micro** | < ₹{{1 crore}} | < ₹{{5 crore}} |
+| **Small** | < ₹{{10 crore}} | < ₹{{50 crore}} |
+| **Medium** | < ₹{{50 crore}} | < ₹{{250 crore}} |
+
+### MSME Contribution
+
+| Metric | Data |
+|--------|------|
+| **GDP Contribution** | {{>30%}} |
+| **Exports Share** | {{45%}} |
+| **Employment** | {{11 crore}} jobs |
+| **Total MSMEs** | {{7 crore+}} |
+
+### Challenges
+
+| Challenge | Description |
+|-----------|-------------|
+| **Dwarf Enterprises** | {{85%}} classified as "dwarfs" (>10 years, <100 employees) |
+| **Credit Gap** | ₹{{16.66 trillion}} |
+| **Formal Credit** | Only {{16%}} financed through formal banking |
+| **Women Owned** | Only {{18%}} registered MSMEs |
+
+### Government Support
+
+| Scheme | Details |
+|--------|---------|
+| **ECLGS** | {{Emergency Credit Line Guarantee Scheme}} |
+| **MUDRA Yojana** | Loans up to ₹{{10 lakh}} |
+| **TReDS** | {{Trade Receivables}} Discounting System |
+| **ZED Certification** | {{Zero Defect Zero Effect}} certification |
+
+---
+
+## SECTION G: TEXTILE SECTOR
+
+### Overview
+
+| Metric | Data |
+|--------|------|
+| **Global Market Share** | {{5%}} |
+| **GDP Contribution** | {{2.3%}} |
+| **Employment** | {{10.5 crore}} people |
+
+### Government Initiatives
+
+| Initiative | Details |
+|------------|---------|
+| **PLI Scheme for Textiles** | ₹{{10,683 crore}} outlay |
+| **PM MITRA** | {{7 Mega Integrated Textile Regions}} |
+| **Textile Parks** | {{137}} textile parks planned |
+| **National Technical Textile Mission** | Expand domestic market to ${{40-50 billion}} by 2024 |
+| **TUFS{{Technology upgradation fund scheme}}** | Investment, productivity, exports, jobs |
+| **SITP{{Scheme for Integrated Textile Park}}** | Quality infrastructure for textile parks |
+| **SAMARTH** | Workforce training (excluding spinning/weaving) |
+- 5F: {{Farm-Fiber-Factory-Fashion-Foreign}}
+
+### Challenges
+- {{Fragmented}} supply chain
+- {{Low productivity}} compared to global peers
+- {{Compliance issues}} with global standards
+
+---
+
+## SECTION H: SEMICONDUCTOR INDUSTRY
+
+### India Semiconductor Mission
+
+| Aspect | Details |
+|--------|---------|
+| **Budget** | ₹{{76,000 crore}} |
+| **Program Name** | {{India Semiconductor Mission}} |
+| **Launch Year** | {{2022}} |
+| **Objective** | Make India {{self-reliant}} in chips |
+
+### Semiconductor Plants
+
+| Plant | Location | Details |
+|-------|---------|---------|
+| **Fab** | Dholera, Gujarat | {{28nm to 110nm}} nodes, {{50,000 wafers/month}} |
+| **Assembly** | Morigaon, Assam | {{48 million chips/day}} (Tata Group) |
+| **Packaging** | Sanand, Gujarat | Chip packaging facility |
+
+### Employment Potential
+
+| Type | Jobs |
+|------|------|
+| **Direct Jobs** | {{20,000}} |
+| **Indirect Jobs** | {{60,000}} |
+| **Total Skill Jobs** | {{1 lakh}} |
+
+### Key Players
+- {{Tata Electronics}} - Dholera plant
+- {{Micron}} - Sanand plant (US company)
+- {{CG Power}} -封装
+
+---
+
+
+## SECTION I: PRODUCTION LINKED INCENTIVE SCHEME
+
+### Overview
+
+| Aspect | Details |
+|--------|---------|
+| **Total PLI Budget** | ₹{{1.97 lakh crore}} |
+| **Companies Approved** | {{27}} (including Dell, HP, Foxconn) |
+| **Coverage** | Laptops, tablets, servers, ultra small form factor |
+
+### IT Hardware PLI
+
+| Metric | Details |
+|--------|---------|
+| **Direct Employment** | {{50,000}} |
+| **Indirect Employment** | {{150,000}} |
+| **Production 2022** | ${{15.52 billion}} |
+| **Production 2027 (Target)** | ${{22.77 billion}} |
+
+### Sectors with PLI
+
+| Sector | Outlay |
+|--------|--------|
+| **Mobile Manufacturing** | ₹{{40,951 crore}} |
+| **IT Hardware** | ₹{{7,350 crore}} |
+| **Electronics Components** | ₹{{5,000 crore}} |
+| **Automobiles** | ₹{{25,938 crore}} |
+| **Pharmaceuticals** | ₹{{15,000 crore}} |
+| **Food Processing** | ₹{{10,900 crore}} |
+
+---
+
+## SECTION J: STARTUP ECOSYSTEM IN INDIA
+
+### Definition
+- Entity headquartered in India
+- Opened less than {{10 years}} ago
+- Annual turnover less than ₹{{100 crore}}
+- Not an existing company division
+
+### Current Status (January 2025)
+
+| Metric | Data |
+|--------|------|
+| **Recognized Startups** | {{1,59,157}} |
+| **Global Rank** | {{3rd largest}} ecosystem |
+| **VC Funding (H1 2024)** | ${{4.1 billion}} ({{4th}} globally) |
+| **Tier II/III Startups** | {{50%}} from these cities |
+
+### Startup Jobs
+| Metric | Data |
+|--------|------|
+| **Direct Jobs by Startups** | {{15.5 lakh}} |
+| **Women-led Startups** | {{46%}} |
+| **Recognized in 2024** | {{30,840}} new startups |
+
+### Government Initiatives
+
+| Initiative | Details |
+|------------|---------|
+| **Fund of Funds for Startups** | ₹{{10,000 crore}} |
+| **Startup India Seed Fund** | ₹{{945 crore}} |
+| **Credit Guarantee Scheme** | For startups |
+| **State Startup Ranking** | By {{DPIIT}} |
+
+### Unicorns
+- Total unicorns: {{100+}}
+- Highest value: {{Flipkart, Paytm, PhonePe}}
+- Sectors: {{Fintech, E-commerce, Edtech}}
+
+---
+
+## SECTION K: INDUSTRIAL REVOLUTION 4.0
+
+### Definition
+- Fourth industrial revolution characterized by {{digitalization, automation, AI}}
+
+### Key Technologies
+
+| Technology | Application |
+|------------|-------------|
+| **Artificial Intelligence (AI)** | {{Automation, prediction, decision-making}} |
+| **Internet of Things (IoT)** | {{Connected devices, smart factories}} |
+| **Big Data Analytics** | {{Consumer insights, process optimization}} |
+| **Robotics** | {{Manufacturing automation}} |
+| **3D Printing** | {{Rapid prototyping}} |
+| **Blockchain** | {{Supply chain traceability}} |
+
+### Impact on Jobs
+
+| Source | Prediction |
+|--------|------------|
+| **PwC** | AI could raise global GDP by ${{15.7 trillion}} by {{2030}} |
+| **WEF** | {{14 million}} net job losses by {{2027}} |
+| **WEF** | {{85 million}} jobs displaced globally by {{2025}} |
+
+### India's Readiness
+- {{AI Policy}} in development
+- {{National AI Strategy}} formulated
+- {{AI for All}} mission launched
+- {{5G rollout}} completed ({{2023}})
+
+---
+
+## SECTION L: MAKING INDIA A MANUFACTURING HUB
+
+### Vision
+- $5 trillion economy by 2027-28
+- Manufacturing share: {{25%}} of GDP
+
+### Achievements
+
+| Metric | Data |
+|--------|------|
+| **Merchandise Exports** | ${{437 billion}} (FY24) |
+| **Manufacturing Jobs** | {{64.4 million}} (2023) |
+| **Defence Production** | ₹{{1.27 lakh crore}} |
+| **Defence Exports** | ₹{{21,000 crore}} ({{90+ countries}}) |
+| **UPI Global Share** | {{46%}} of real-time payments |
+
+### Challenges
+- {{Inadequate infrastructure}}
+- {{Complex regulations}}
+- {{Skill shortages}}
+- {{Land acquisition}} difficulties
+
+---
+
+## SECTION M: FDI IN DEFENCE SECTOR (UPSC 2014)
+
+### Policy Evolution
+
+| Year | FDI Cap |
+|------|---------|
+| **Before 2016** | {{26%}} |
+| **2016** | {{49%}} (automatic route) |
+| **2020** | {{74%}} (automatic route) |
+
+### FDI Routes
+
+| Route | Cap | Requirement |
+|-------|-----|-------------|
+| **Automatic** | {{74%}} | No government approval |
+| **Government** | {{100%}} | Case-by-case approval |
+
+### Key Benefits
+- {{Technology}} transfer
+- {{Modernization}} of armed forces
+- Reduction in {{imports}}
+- {{Make in India}} boost
+
+---
+
+## SECTION N: SPECIAL ECONOMIC ZONES (SEZs)
+
+### History
+
+| Event | Year |
+|-------|------|
+| **First EPZ (Kandla, Gujarat)** | {{1965}} - Asia's first EPZ |
+| **SEZ Act Enacted** | {{2005}} |
+| **SEZs Notified** | {{379}} |
+| **SEZs Operational** | {{265}} |
+
+### Incentives
+
+| Incentive | Details |
+|-----------|---------|
+| **Tax Exemption** | {{100%}} for first 5 years |
+| **Duty-free Imports** | {{Capital goods and raw materials}} |
+| **Single Window** | {{Simplified approvals}} |
+| **External Commercial Borrowing** | Up to {{US$500 million}}/year |
+
+### Issues
+
+| Issue | Description |
+|-------|-------------|
+| **MAT & DDT Burden** | {{Minimum Alternate Tax}} and Dividend Distribution Tax |
+| **Inverted Duty Structure** | Higher duty on {{finished goods}} |
+| **Phased-out Incentives** | Post-GST {{incentives reduced}} |
+| **Employment** | Only {{11 lakh}} jobs created |
+
+DESH Bill {{Development of Enterprise and Services Hubs}}  Proposed to {{rehaul SEZ laws}} {{WTO}} compliance (unlinks {{NFE}}); {{Domestic Market Access}} (duty on inputs); {{State Boards}} oversight; {{Enterprise & Services}} Hubs; {{Single Window}} portal; {{15%}} corporate tax ; Status: {{SEZ Amendment Bill (2024)}} pivot
+still not passed
+---
+
+# CHAPTER 13: SERVICES
+
+## SECTION A: INTRODUCTION
+
+### Definition
+- Economic activities that produce {{intangible goods}}
+- Examples: {{IT, banking, education, healthcare, tourism}}
+
+### Growth Drivers
+- {{IT}} revolution and outsourcing
+- Rising {{incomes}} and urbanization
+- {{Digital}} transformation
+- {{Skilled}} workforce
+
+---
+
+## SECTION B: SECTOR-WISE PERFORMANCE
+
+### Service Sector Share
+
+| Metric | Data |
+|--------|------|
+| **Share in GVA (2014)** | {{50.6%}} |
+| **Share in GVA (2025)** | {{55.3%}} |
+| **Global Services Share** | {{4.3%}} (India's share in world services exports) |
+| **Services Rank** | {{7th}} worldwide |
+
+### Employment
+- Approximately {{30%}} of workforce
+- Largest receiver of FDI: {{60%}} of all FDI inflow
+
+### State Contribution
+- Karnataka and Maharashtra contribute over {{25%}} of India's total service sector GSVA
+
+### FDI in Services
+
+| Metric | Data |
+|--------|------|
+| **Gross FDI (H1 FY25)** | ${{55.6 billion}} |
+| **YoY Growth** | {{17.9%}} |
+| **Services FDI Share** | {{19.1%}} of total equity inflows |
+
+
+| Decade | CAGR |
+|--------|------|
+| **1980s** | {{6.2%}} |
+| **1990s** | {{7.3%}} |
+| **2001-16** | {{8.7%}} |
+
+---
+
+## SECTION C: TOURISM SECTOR
+
+### Importance
+
+| Metric | Data |
+|--------|------|
+| **Global Rank** | {{8th}} largest tourist economy |
+| **Foreign Exchange Earnings (2023)** | ₹{{2.3 lakh crore - $24.74 b}} |
+| **Employment** | {{76.17 million}} jobs (2022-23) |
+| **GDP Contribution** | {{~9%}} of GDP |
+
+### Tourist Arrivals
+
+| Metric | Data |
+|--------|------|
+| **Foreign Tourists (2023)** | {{9.24 million}} |
+| **Growth** | {{43.5%}} from 2022 |
+| **WEF Travel Index (2024)** | {{39th}} rank |
+
+### Medical Tourism
+
+| Metric | Data |
+|--------|------|
+| **Global Rank** | {{10th}} out of {{46}} destinations |
+| **MTI (2020-21)** | Medical Value Travel |
+| **E-Medical Visa** | Available for {{156}} countries |
+
+### Government Initiatives
+
+| Initiative | Details |
+|------------|---------|
+| **Swadesh Darshan** | {{13}} theme-based circuits |
+| **PRASAD Scheme** | {{13}} pilgrimage destinations |
+| **Incredible India** | Global marketing campaign |
+| **Visa on Arrival given to** | For {{166}} countries |
+
+---
+
+## SECTION D: IT/BUSINESS PROCESS MANAGEMENT (BPM)
+
+### Sector Overview
+
+| Metric | Data |
+|--------|------|
+| **GDP Share (2025)** | {{10%}} |
+| **Revenue (FY24)** | ${{253.9 billion}} |
+| **Growth Rate** | {{3.8%}} per year |
+| **IT-BPM Workforce** | {{50 lakh+}} |
+| **USA Contribution** | {{>60%}} of exports |
+
+### Key Segments
+
+| Segment | Details |
+|---------|---------|
+| **Software Services** | {{TCS, Infosys, Wipro}} |
+| **Business Process Outsourcing** | {{Captive and third-party BPO}} |
+| **IT Products** | Hardware, software products |
+| **Emerging Tech** | {{AI, Cloud, Cybersecurity}} |
+
+### IT Cities
+- {{Bengaluru}} - Silicon Valley of India
+- {{Hyderabad}} - IT hub of South
+- {{Pune}} - Emerging hub
+- {{Chennai}} - Major destination
+- {{NCR}} - National Capital Region
+
+### Challenges
+- {{Visa restrictions}} in key markets
+- {{Automation}} impact on jobs
+- {{Competition}} from other destinations
+- {{Attrition rates}} and talent shortage
+
+## E-COMMERCE 
+
+| Metric | Data |
+|--------|------|
+| **Global e-commerce rank** | {{8th}} |
+| **Retail market share** | {{10-15%}} |
+| **Market value (2020)** | US${{46.2 billion}} |
+| **Projected (2025)** | US${{188 billion}} |
+| **2027 projection** | {{2/3}} of e-commerce (fashion, grocery, general) |
+
+### Consumer Protection Act 2019
+- {{Regulates}} e-commerce transactions
+
+### Pandemic Effect
+- {{Lockdowns}} accelerated {{online shopping}} shift
+
+---
+## SECTION: WTO MODE SPECIFIC COMMITMENTS
+
+| Mode | Description |
+|------|-------------|
+| **Mode 1** | {{Cross-border supply}} |
+| **Mode 3** | {{Commercial presence}} |
+| **Mode 4** | {{Movement of persons}} |
+
+---
+
+## SECTION E: COMMUNICATION SECTOR
+
+### Telecom Data
+
+| Metric | Data |
+|--------|------|
+| **Overall Tele-density** | {{82.46%}} |
+| **Urban Tele-density** | {{133.81%}} |
+| **Rural Tele-density** | {{57.71%}} |
+| **Mobile Phone Users** | {{1.2 billion}} |
+| **Smartphone Users** | {{600 million}} |
+| **Smartphone Market Rank** | {{2nd largest}} globally |
+
+### BharatNet Project
+- World's largest {{optical fiber-based rural broadband}} connectivity program
+- {{6 lakh}} villages to be connected
+- Phase I: {{1 lakh}} villages (completed)
+- Phase II: {{2.5 lakh}} villages (in progress)
+
+### Digital Infrastructure
+
+| Metric | Data |
+|--------|------|
+| **4G Coverage** | {{97%}} of population |
+| **5G Launch** | {{October 2022}} |
+| **5G Cities** | {{300+}} cities |
+| **Towers** | {{7.5 lakh+}} |
+
+---
+
+# CHAPTER 14: INFRASTRUCTURE
+
+## SECTION A: ENERGY SECTOR
+
+### Overview
+
+| Metric | Data |
+|--------|------|
+| **Global Rank** | {{3rd largest}} primary energy consumer (IEA 2021) |
+| **Per Capita Consumption** | {{1,255 units}} (2021-22) |
+| **Total Installed Capacity** | {{475 GW}} (March 2025) |
+| **Non-fossil Capacity** | {{203.18 GW}} ({{46.3%}}) |
+
+### Installed Capacity Breakdown
+
+| Source | Capacity |
+|--------|----------|
+| **Thermal** | {{~230 GW}} |
+| **Renewable (incl. Large Hydro)** | {{4th largest}} globally |
+| **Wind** | {{47.36 GW}} |
+| **Solar** | {{90.76 GW}} |
+| **Biomass/Co-gen** | {{11.32 GW}} |
+| **Small Hydro** | {{5.07 GW}} |
+| **Waste to Energy** | {{0.55 GW}} |
+| **Large Hydro** | {{46.92 GW}} |
+
+### Renewable Energy Progress
+
+| Metric | Data |
+|--------|------|
+| **Capacity Growth (2014-26)** | {{ 76.4 GW in 2014 to 266.7 GW by Feb 2026}} |
+| **RE Target 2030** | {{500 GW}} (non-fossil) |
+| **Solar Tariff Reduction** | From ₹{{7.36/kWh}} to ₹{{2.34/kWh}} |
+
+### Ethanol Blending
+
+| Target | Date |
+|--------|------|
+| **10% Ethanol** | Achieved {{June 2022}} |
+| **20% Ethanol** | Target {{2025}} (advanced) |
+
+### LED Distribution
+
+| Metric | Data |
+|--------|------|
+| **LED Bulbs Distributed** | {{37 crore}} |
+| **LED Streetlights** | {{1.2 crore}} |
+| **CO2 Reduction** | {{38 million tonnes}} annually |
+
+---
+
+## SECTION B: ROADS
+
+### Network Overview
+
+| Metric | Data |
+|--------|------|
+| **Total Road Length** | {{5.89 million km}} ({{2nd largest}}) |
+| **National Highways** | {{1.46 lakh km}} |
+| **Goods Transport Share** | {{64.5%}} |
+| **Passenger Traffic Share** | {{90%}} |
+
+### Budget Allocation
+
+| Year | Allocation |
+|------|------------|
+| **Budget 2024-25** | ₹{{2,78,000 crore}} {{$29.90 billion}} |
+
+### Key Initiatives
+
+| Initiative | Details |
+|------------|---------|
+| **Bharatmala Pariyojana** | {{35,000 km}} of highways |
+| **Sagarmala** | {{Coastal roads}} development |
+| **PMGSY** | {{All-weather roads}} for villages |
+| **Expressways** | {{Golden Quadrilateral}} enhancement |
+
+### National Infrastructure Pipeline
+
+
+| **Total NIP (2019-25)** | ₹{{111 lakh crore}} |
+
+
+
+| Sector | Investment | Share |
+|--------|------------|-------|
+| **Energy** | ₹{{25 lakh crore}} | {{24%}} |
+| **Roads** | ₹{{20 lakh crore}} | {{19%}} |
+| **Urban** | ₹{{18 lakh crore}} | {{16%}} |
+| **Railways** | ₹{{15 lakh crore}} | {{13%}} |
+| **Irrigation** | ₹{{9 lakh crore}} | {{8%}} |
+| **Social Infra** | ₹{{8 lakh crore}} | {{7%}} |
+
+### FASTag
+- Based on {{Radio Frequency Identification (RFID)}}
+- Enables {{cashless toll collection}}
+- {{100%}} coverage of fee plazas
+
+---
+
+## SECTION C: RAILWAYS
+
+### Network
+
+| Metric | Data |
+|--------|------|
+| **Global Rank** | {{4th largest}} railway network |
+| **Route Length** | {{68,102 route km}} |
+| **Stations** | {{7,325}} |
+| **Electrification** | {{93%}} |
+
+### Revenue
+
+| Metric | Data |
+|--------|------|
+| **Internal Revenue (2024-25)** | ₹{{2,78,600 crore}} |
+| **Revenue Increase** | {{10%}} vs RE 2023-24 |
+| **Freight Revenue Share** | {{68%}} |
+| **Capital Outlay** | ₹{{2.40 lakh crore}} (highest ever) |
+
+### Dedicated Freight Corridor (DFC)
+
+| Aspect | Details |
+|--------|---------|
+| **Corridors** | {{Eastern}} and {{Western}} DFC |
+| **Freight Transfer Target** | {{70%}} of freight trains |
+| **GHG Reduction (with DFC)** | {{124.5 million ton CO2}} |
+| **GHG Without DFC** | {{582 million ton CO2}} |
+
+### Vande Bharat Express
+- Indigenous {{semi-high speed}} train
+- {{Speed}}: {{180 km/h}}
+- Reduced travel time by {{30-40%}}
+
+---
+
+## SECTION D: PORTS & WATERWAYS
+
+### Inland Waterways
+
+| Metric | Data |
+|--------|------|
+| **National Waterways Declared** | {{111}} (NW Act {{2016}}) |
+| **Currently Operational** | {{13}} |
+| **IWT Efficiency** | {{24 tonnes}} moved 1 km per liter of fuel |
+
+### Comparison with Other Modes
+
+| Mode | Efficiency |
+|------|------------|
+| **Inland Waterways** | {{24 tonnes/km per liter}} |
+| **Rail** | {{20 km per liter}} |
+| **Road** | {{16 km per liter}} |
+
+### Sagarmala Project
+
+| Metric | Data |
+|--------|------|
+| **Cabinet Approval** | {{March 2015}} |
+| **Projects Identified** | {{>500}} |
+| **Investment** | ₹{{3.50 lakh crore}} |
+| **Cargo Capacity Added** | {{80 million metric tonnes}}/annum |
+| **Sagarmala 2.0 Budget** | ₹{{40,000 crore}} |
+
+### Major Ports
+| Port | Location |
+|------|----------|
+| **Jawaharlal Nehru Port (JNPT)** | Mumbai |
+| **Mundra Port** | Gujarat |
+| **Chennai Port** | Tamil Nadu |
+| **Kolkata Port** | West Bengal |
+| **Paradip Port** | Odisha |
+
+---
+
+## SECTION E: LOGISTICS SECTOR
+
+### India's Logistics Performance
+
+| Metric | Data |
+|--------|------|
+| **World Bank LPI Rank (2023)** | {{38th}} out of {{139}} countries |
+| **Logistics Costs** | {{13-14%}} of GDP |
+| **Global Average** | {{8-10%}} of GDP |
+
+### National Logistics Policy 2022
+
+| Aspect | Details |
+|--------|---------|
+| **Launch Date** | {{September 17, 2022}} |
+| **Target** | Reduce logistics cost to {{8%}} of GDP by {{2030}} |
+| **Key Reforms** | {{Easing regulations}}, {{digitization}} |
+
+### Multimodal Connectivity
+
+| Mode | Share |
+|------|-------|
+| **Road** | {{64%}} goods |
+| **Rail** | {{31%}} goods |
+| **Waterways** | {{5%}} goods |
+
+---
+
+## SECTION F: AVIATION
+
+### Market Overview
+
+| Metric | Data |
+|--------|------|
+| **Global Rank** | {{Top 10}} civil aviation markets |
+| **Passenger Traffic (FY24)** | {{376 million}} |
+| **Growth CAGR** | {{13%}} (FY22-23) |
+| **Operational Airports** | {{150}} (from {{75}} in 2014) |
+
+### UDAN Scheme
+
+| Metric | Data |
+|--------|------|
+| **Routes Operational** | {{500+}} |
+| **Airports Connected** | {{74}} unserved/underserved |
+| **Passengers Flown** | {{1.15 crore}} (till 2023) |
+| **Heliports/Water Aerodromes** | Included |
+
+### Vision 2040
+
+| Metric | Data |
+|--------|------|
+| **Current Passengers** | {{187 million}} |
+| **2040 Target Passengers** | {{1,124 million}} |
+
+### Airport Development
+| Airport | Status |
+|---------|--------|
+| **Navi Mumbai International** | Under construction |
+| **Jewar (Noida International)** | Under construction |
+| **Dholera International** | Planned |
+
+---
+
+---
+
+# CHAPTER 15: INVESTMENT
+
+## SECTION A: PUBLIC INVESTMENT MODEL
+
+### Definition
+- Government spending on infrastructure, public goods, and social sectors
+- Creates {{laying foundation}} for economic growth
+
+### Importance
+
+| Aspect | Description |
+|--------|-------------|
+| **Infrastructure** | Builds {{roads, railways, ports}} |
+| **Social Sector** | Invests in {{health, education}} |
+| **Multiplier Effect** | {{Crowds in}} private investment |
+
+### Impact of Public Investment
+
+| Impact | Data |
+|--------|------|
+| **GDP Multiplier** | {{1%}} increase → {{2.7%}} GDP boost |
+| **Private Investment Multiplier** | {{1%}} increase → {{10%}} private investment boost |
+| **Employment Multiplier** | {{1%}} increase → {{1.2%}} employment boost |
+
+*Source: IMF Study*
+
+### Government Capital Expenditure
+
+| Year | Capex |
+|------|-------|
+| **2022-23** | ₹{{7.28 lakh crore}} |
+| **2023-24** | ₹{{10 lakh crore}} (+{{37.4%}}) |
+| **2024-25** | ₹{{11.11 lakh crore}} (+{{16.9%}}) |
+
+### Key Areas of Public Investment
+- {{Bharatmala}} - Road infrastructure
+- {{Sagarmala}} - Port connectivity
+- {{UDAN}} - Aviation connectivity
+- {{PMGSY}} - Rural roads
+- {{BharatNet}} - Digital infrastructure
+
+---
+
+## SECTION B: PRIVATE INVESTMENT MODEL
+
+### Definition
+- Investment by private sector (corporates, individuals, FPI)
+- Driven by {{profit motive}} and {{market signals}}
+
+### Drivers of Private Investment in India
+
+| Driver | Description |
+|--------|-------------|
+| **Market Size** | {{1.4 billion}} population |
+| **Economic Growth** | {{7%+}} GDP growth |
+| **Policy Reforms** | {{Ease of doing business}} improvements |
+| **Infrastructure** | {{Improved connectivity}} |
+
+### Trends in Private Investment
+
+| Metric | Data |
+|--------|------|
+| **Private Investment Growth** | {{Recovering}} post-pandemic |
+| **PLI Scheme Impact** | {{₹1.32 lakh crore}} investment |
+| **Manufacturing FDI** | {{69%}} increase (2014-24) |
+
+### Challenges to Private Investment
+
+| Challenge | Description |
+|-----------|-------------|
+| **Land Acquisition** | {{Complex}} land acquisition process |
+| **Environmental Clearances** | {{Time-consuming}} approval process |
+| **State-Level Reforms** | {{Variable}} reform implementation |
+| **Global Factors** | {{Interest rate}} pressures |
+
+---
+
+## SECTION C: PUBLIC-PRIVATE PARTNERSHIP (PPP) MODEL
+
+### Definition
+- Collaboration between {{government}} and {{private sector}} for public service delivery
+
+### Types of PPP Models
+
+| Model | Full Form | Description |
+|-------|-----------|------------|
+| **BOT** | {{Build-Operate-Transfer}} | Private party builds, {{operates, transfers}} to government |
+| **DBFOT** | {{Design-Build-Finance-Operate-Transfer}} | Private party {{designs, builds, finances, operates, transfers}} to govt |
+| **BOLT** | {{Build-Own-Lease-Transfer}} | {{Private party}} builds, owns, leases, transfers |
+| **BOO** | {{Build-Own-Operate}} | {{Private party}} owns and operates permanently |
+| **TOT** | {{Toll-Operate-Transfer}} | {{Government}} builds, transfers to private for toll operation |
+| **HAM** | {{Hybrid Annuity Model}} | {{40%}} fixed (government) + {{60%}} variable (private) its for {{Highway}} projects |
+
+
+
+### PPP Benefits
+
+| Benefit | Description |
+|---------|-------------|
+| **Efficiency** | Private sector {{management skills}} |
+| **Innovation** | New {{technology and processes}} |
+| **Risk Sharing** | Shared between {{government and private}} |
+| **Finance** | Reduces {{fiscal burden}} on government |
+
+### PPP Challenges
+
+| Challenge | Description |
+|-----------|-------------|
+| **Viability Gap** | {{Large gap}} between project cost and revenue |
+| **Political Risk** | {{Policy changes}} affect projects |
+| **Dispute Resolution** | {{Complex}} arbitration process |
+| **Land Issues** | {{Acquisition}} remains difficult |
+
+### PPP Projects in India
+
+| Sector | Examples |
+|--------|----------|
+| **Roads** | {{NHDP}} projects |
+| **Ports** | {{Sagarmala}} projects |
+| **Airports** | {{Greenfield airports}} |
+| **Power** | {{Ultra Mega Power Projects}} |
+| **Urban Infrastructure** | {{Smart Cities}} |
+
+---
+
+## SECTION D: INFRASTRUCTURE INVESTMENT
+
+### Investment Requirements
+
+| Sector | Estimated Need |
+|--------|----------------|
+| **Total Infrastructure** | ${{2-3 trillion}} by 2030 |
+| **Annual Requirement** | ~${{200-250 billion}} |
+
+### Current Investment
+
+| Source | Share |
+|--------|-------|
+| **Government** | {{39%}} |
+| **State Governments** | {{39%}} |
+| **Private Sector** | {{22%}} |
+
+### Sector-wise Investment (NIP)
+
+| Sector | Share |
+|--------|-------|
+| **Energy** | {{24%}} |
+| **Roads** | {{19%}} |
+| **Urban** | {{16%}} |
+| **Railways** | {{13%}} |
+| **Irrigation** | {{8%}} |
+| **Ports/Aviation** | {{5%}} |
+
+### Infrastructure Gap Analysis
+
+| Gap | Details |
+|-----|---------|
+| **Roads** | {{40%}} of national highways still {{2-lane}} |
+| **Ports** | {{Average turnaround}} time high |
+| **Power** | {{Transmission and distribution}} losses high |
+| **Railways** | {{Electrification}} ongoing |
+
+---
+
+## SECTION E: NATIONAL INVESTMENT AND INFRASTRUCTURE FUND (NIIF)
+
+### Overview
+
+| Aspect | Details |
+|--------|---------|
+| **Established** | {{2015}} |
+| **Legal Status** | {{Category-II}} Alternative {{Investment}} Fund |
+| **Objective** | Invest in {{infrastructure and mid-market}} companies |
+
+### Structure
+
+| Component | Details |
+|-----------|---------|
+| **{{Wholesale Fund}}** | For large institutional investors |
+| **{{Master Fund}}** | For diversified infrastructure |
+| **{{Alternative Investment Fund}}** | For growth-stage companies |
+
+### Investment Focus Areas
+
+| Area | Description |
+|------|-------------|
+| **Roads** | {{Expressways and highways}} |
+| **Energy** | {{Renewable and conventional}} |
+| **Real Estate** | {{Commercial and residential}} |
+| **Transportation** | {{Metro, logistics}} |
+
+### Key Partners
+- Government of India
+- Foreign {{sovereign}} funds
+- Global {{institutional}} investors
+
+---
+
+## SECTION F: INDIA INFRASTRUCTURE PROJECT DEVELOPMENT FUND (IIPDF)
+
+### Overview
+
+| Aspect | Details |
+|--------|---------|
+| **Purpose** | Provide {{grant funding}} for project development |
+| **Managed by** | {{NIIF}} Foundation |
+| **Target** | {{Brownfield and greenfield}} projects |
+
+### Support Provided
+
+| Support | Details |
+|---------|---------|
+| **Technical Assistance** | {{Feasibility studies}} |
+| **Transaction Advisory** | {{Bid process management}} |
+| **VGF Support** | {{Viable Gap Funding}} |
+
+---
+
+## SECTION G: NATIONAL INFRASTRUCTURE PIPELINE (NIP)
+
+### Launch Details
+
+| Aspect | Details |
+|--------|---------|
+| **Launched** | {{2019}} |
+| **Duration** | {{2019-2025}} |
+| **Total Investment** | ₹{{111 lakh crore}} |
+
+### Sector-wise Investment
+
+| Sector | Investment | Share |
+|--------|------------|-------|
+| **Energy** | ₹{{25 lakh crore}} | {{24%}} |
+| **Roads** | ₹{{20 lakh crore}} | {{19%}} |
+| **Urban** | ₹{{18 lakh crore}} | {{16%}} |
+| **Railways** | ₹{{15 lakh crore}} | {{13%}} |
+| **Irrigation** | ₹{{9 lakh crore}} | {{8%}} |
+| **Ports/Aviation** | ₹{{6 lakh crore}} | {{5%}} |
+| **Social Infrastructure** | ₹{{8 lakh crore}} | {{7%}} |
+
+### Funding Sources
+
+| Source | Share |
+|--------|-------|
+| **Centre** | {{39%}} |
+| **States/UTs** | {{39%}} |
+| **Private Sector** | {{22%}} |
+
+### Implementation Status
+- {{800+}} projects under implementation
+- {{Sector reforms}} ongoing
+- {{Green infrastructure}} focus
+
+---
+
+## SECTION H: NATIONAL MONETISATION PIPELINE (NMP)
+
+### Definition
+- Unlock value of {{public sector assets}} through lease, concession, or sale
+
+### Asset Categories
+
+| Category | Examples |
+|----------|----------|
+| **Roads/Highways** | {{NHAI}} operational assets |
+| **Power** | {{Transmission lines, substations}} |
+| **Railways** | {{Station redevelopment, freight trains}} |
+| **Ports** | {{Major ports}} |
+| **Oil & Gas** | {{Pipeline}} networks |
+| **Telecom** | {{Tower}} infrastructure |
+
+### Monetisation Value
+
+| Asset Type | Estimated Value |
+|------------|----------------|
+| **Total NMP Value** | ₹{{6 lakh crore}} |
+| **FY22-25 Target** | ₹{{2.5 lakh crore}} |
+
+### Key Routes
+
+| Route | Description |
+|-------|-------------|
+| **Concession** | {{Time-bound rights}} for operation |
+| **Lease** | {{Periodic payments}} for asset use |
+| **Divestment** | {{Stake sale}} in PSU assets |
+
+### Benefits
+
+| Benefit | Description |
+|---------|-------------|
+| **Fiscal Space** | {{Liberates resources}} for new investment |
+| **Efficiency** | {{Private operators}} improve performance |
+| **Infrastructure** | {{Modernization}} without government spend |
+
+---
+
+# CHAPTER 16: EMPLOYMENT, UNEMPLOYMENT AND SKILL DEVELOPMENT
+
+## SECTION A: DEFINITIONS (AS PER ILO)
+
+### Employment Definition
+- People aged {{15+}} who:
+  - Worked at least {{one hour}} during reference week
+  - OR have job with {{permissible absences}}
+
+### Unemployment Definition
+- Individuals aged {{15+}} without job who:
+  - Actively {{seeking employment}} in past 4 weeks
+  - OR {{Available for work}} in reference week
+
+### Key Terms
+
+| Term | Definition |
+|------|------------|
+| **Labour Force** | Employed + Unemployed ({{15+ age group}}) |
+| **Workforce** | Currently employed persons |
+| **Not in Labour Force** | Population not seeking work |
+
+---
+
+## SECTION B: CAUSES OF UNEMPLOYMENT
+
+### Structural Causes
+
+| Cause | Description |
+|-------|-------------|
+| **Skill Mismatch** | {{Education}} doesn't match job requirements |
+| **Technological Change** | {{Automation}} displaces jobs |
+| **Demographic Transition** | {{Young population}} entering labour market |
+
+### Cyclical Causes
+
+| Cause | Description |
+|-------|-------------|
+| **Economic Slowdown** | {{Reduced demand}} for labour |
+| **Sectoral Shifts** | {{Agriculture}} to services transition |
+| **Global Factors** | {{Recession}} impacts exports |
+
+### Institutional Causes
+
+| Cause | Description |
+|-------|-------------|
+| **Labour Market Rigidities** | {{Inflexible}} hiring/firing laws |
+| **Informal Sector Dominance** | {{82%}} in informal employment |
+| **Wagerigidities** | {{Minimum wages}} affect hiring |
+
+### Demand-Side Causes
+
+| Cause | Description |
+|-------|-------------|
+| **Jobless Growth** | {{GDP growth without employment}} |
+| **Manufacturing Decline** | {{17%}} manufacturing target |
+| **Education System** | {{Theoretical}} focus vs skills |
+
+---
+
+## SECTION C: UNEMPLOYMENT IN INDIA
+
+### Unemployment Rates
+
+| Year | Rate |
+|------|------|
+| **2020-21** | {{4.2%}} |
+| **2021-22** | {{4.1%}} |
+| **2022-23** | {{3.2%}} |
+| **2023-24** | {{3.6%}} |
+
+### Labour Force Participation Rate (LFPR)
+
+| Category | Data |
+|----------|------|
+| **Overall LFPR (2024)** | {{56.2%}} |
+| **Female LFPR (2017-18)** | {{23.3%}} |
+| **Female LFPR (2023-24)** | {{41.7%}} |
+| **Female LFPR Increase** | {{18.4 percentage points}} |
+
+### Youth Unemployment
+
+| Category | Data |
+|----------|------|
+| **Youth (15-29 years)** | {{10.2%}} (2023-24) |
+| **Secondary Education+** | {{18.4%}} |
+| **Graduates** | {{29.1%}} |
+| **NEET Youth** {{Not in Employment, Education, or Training}} | {{28.5%}} (2022) |
+
+
+
+### Types of Unemployment
+
+| Type | Description | Prevalence |
+|------|-------------|------------|
+| **Disguised Unemployment** | {{More workers than needed}} | Agriculture |
+| **Seasonal Unemployment** | {{No work in off-season}} | Agriculture |
+| **Technological Unemployment** | {{Jobs lost to technology}} | Manufacturing |
+| **Educated Unemployment** | {{Graduates without jobs}} | Urban areas |
+
+---
+
+## SECTION D: THE STATE OF INFORMAL ECONOMY IN INDIA
+
+### Magnitude
+
+| Metric | Data |
+|--------|------|
+| **Informal Employment** | {{82%}} of workforce |
+| **Self-Employed** | {{55.8%}} (2022) |
+| **Casual Employment** | {{22.7%}} (2022) |
+| **Regular Employment** | {{21.5%}} (2022) |
+
+### Sector-wise Distribution
+
+| Sector | Informal Share |
+|--------|---------------|
+| **Agriculture** | {{92%}} |
+| **Manufacturing** | {{74%}} |
+| **Services** | {{64%}} |
+| **Construction** | {{85%}} |
+
+### Characteristics of Informal Workers
+
+| Characteristic | Details |
+|---------------|---------|
+| **No Written Contract** | {{90%}} of informal workers |
+| **No Social Security** | {{Most}} lack PF, pension |
+| **Low Wages** | {{Below minimum wage}} often |
+| **No Job Security** | {{Can be terminated}} easily |
+
+### Issues
+
+| Issue | Description |
+|-------|-------------|
+| **Low Productivity** | {{Limited capital}} and technology |
+| **Wage Disparity** | {{Wide gap}} vs formal sector |
+| **Vulnerability** | {{No protection}} during shocks |
+| **Poverty** | {{High}} incidence among informal |
+
+### Government Interventions
+
+| Scheme | Details |
+|--------|---------|
+| **MGNREGA** | {{100 days}} guaranteed work |
+| **PMJDY** | {{Banking access}} for informal workers |
+| **PM-SYM** | {{Pension scheme}} for informal |
+| **ESI** | {{Health insurance}} (where applicable) |
+
+---
+
+## SECTION E: SKILL DEVELOPMENT
+
+### Current Status
+
+| Metric | Data |
+|--------|------|
+| **Workforce with Formal Training** | {{4.7%}} (PLFS 2023) |
+| **Skilled Workforce** | {{5.4%}} (PLFS 2020-21) |
+| **Employability of Graduates** | {{50%}} (India Skills Report 2024) |
+
+### Skill Gap Analysis
+
+| Sector | Gap |
+|--------|-----|
+| **IT/ITeS** | {{Shortage}} of skilled workers |
+| **Manufacturing** | {{Technical skills}} gap |
+| **Healthcare** | {{Para-medical}} staff shortage |
+| **Construction** | {{Skilled tradesmen}} shortage |
+
+### Government Initiatives
+
+| Initiative | Details |
+|-----------|---------|
+| **PMKVY** | Trained over {{1.4 crore}} youth (2015-21) |
+| **PMKK** | {{3,200}} Pradhan Mantri Kaushal Kendras |
+| **National Skills Qualification Framework (NSQF)** | {{5-level}} qualifications |
+| **Skill India Mission** | {{Multiple}} skilling programs |
+
+### Pradhan Mantri Kaushal Vikas Yojana (PMKVY)
+
+| Aspect | Details |
+|--------|---------|
+| **Launch** | {{2015}} |
+| **Training Duration** | {{80-600 hours}} |
+| **Beneficiaries Trained** | {{1.4 crore+}} |
+| **Certification** | {{Industry-recognized}} |
+
+### National Skills Qualification Framework (NSQF)
+
+| Level | Description |
+|-------|-------------|
+| **Level 1-2** | {{Basic skills}} |
+| **Level 3-4** | {{Occupational skills}} |
+| **Level 5-6** | {{Technical/skilled}} |
+| **Level 7-8** | {{Supervisory/management}} |
+
+---
+
+## SECTION F: JOBLESS GROWTH IN INDIA (UPSC 2015)
+
+### Definition
+- Phenomenon where {{GDP growth}} occurs without corresponding {{increase in employment}}
+
+### Evidence
+
+| Year | GDP Growth | Employment Growth |
+|------|------------|-------------------|
+| **2011-12** | {{6.7%}} | {{0.5%}} |
+| **2012-13** | {{4.5%}} | {{0.3%}} |
+| **2013-14** | {{4.7%}} | {{0.2%}} |
+
+### Employment Elasticity
+
+| Sector | Elasticity |
+|--------|------------|
+| **Overall** | {{0.1%}} employment for {{1%}} GDP growth |
+| **Manufacturing** | {{0.3%}} |
+| **Services** | {{0.4%}} |
+
+### Reasons for Jobless Growth
+
+| Reason | Description |
+|--------|-------------|
+| **Capital-Intensive Growth** | {{Technology-driven}} growth |
+| **Services-Led Growth** | {{Less employment-intensive}} |
+| **Informal Sector** | {{Unrecorded}} employment growth |
+| **Productivity Focus** | {{Output per worker}} increase |
+
+### Solutions
+
+| Solution | Description |
+|----------|-------------|
+| **Manufacturing Push** | {{PLI schemes}} to create jobs |
+| **Labour-intensive Sectors** | Focus on {{textiles, footwear}} |
+| **Skill Development** | {{Match skills}} to demand |
+| **Entrepreneurship** | {{Startup ecosystem}} support |
+
+---
+
+## SECTION G: DEMOGRAPHIC DIVIDEND VS EMPLOYABILITY DEFICIT (UPSC 2014)
+
+### Demographic Dividend
+
+| Aspect | Details |
+|--------|---------|
+| **Definition** | {{Economic growth}} potential from changing age structure |
+| **Window Period** | {{2018-2045}} (when dependency ratio is low) |
+| **Working Age Population** | {{65%}} of total |
+| **Youth Share** | {{27.3%}} aged {{15-29}} years |
+
+### Demographic Transition Stages
+
+| Stage | Dependency Ratio | Dividend Potential |
+|-------|-----------------|-------------------|
+| **Pre-Dividend** | {{High}} | Limited |
+| **Dividend** | {{Low}} | Maximum |
+| **Post-Dividend** | {{Rising}} | Declining |
+
+### Employability Deficit
+
+| Aspect | Details |
+|--------|---------|
+| **Skilled Workforce** | Only {{4.7%}} with formal training |
+| **Education-Employment Mismatch** | {{Mismatch}} between courses and jobs |
+| **Employability** | {{50%}} of graduates employable |
+
+### Comparison
+
+| Aspect | Demographic Dividend | Employability Deficit |
+|--------|-------------------|----------------------|
+| **Opportunity** | {{Large workforce}} | Skill mismatch |
+| **Challenge** | {{Job creation}} needed | {{Quality}} of workforce |
+| **Risk** | {{Jobless dividend}} | Social unrest |
+
+### Leveraging Demographic Dividend
+
+| Strategy | Action |
+|----------|--------|
+| **Quality Education** | {{Universal}} primary education |
+| **Skill Development** | {{Industry-relevant}} training |
+| **Job Creation** | {{Manufacturing}} and services push |
+| **Health** | {{Reduce disease burden}} |
+
+---
+
+## SECTION H: CARE ECONOMY
+
+### Definition
+- Unpaid work of {{caregiving}} (children, elderly, sick)
+- Includes: {{Cooking, cleaning, childcare, eldercare}}
+
+### Magnitude
+
+| Aspect | Data |
+|--------|------|
+| **Women's Unpaid Work** | {{4-6 hours/day}} |
+| **GDP Uncounted** | {{~10%}} of GDP (care work) |
+| **Time Poverty** | {{Women}} spend {{3x}} time on unpaid work |
+
+### Issues
+
+| Issue | Description |
+|-------|-------------|
+| **Unpaid Work** | {{Not counted}} in GDP |
+| **Double Burden** | {{Work + caregiving}} for women |
+| **Career Impact** | {{Career breaks}} for caregiving |
+| **Poverty Risk** | {{Elderly women}} face poverty |
+
+### Government Measures
+
+| Measure | Description |
+|---------|-------------|
+| **Maternity Benefit Act** | {{26 weeks}} paid leave |
+| **Creches** | {{Mandated}} under BFactories Act |
+| **Elderly Care** | {{National Programme}} for elderly |
+| **ICDS** | {{Anganwadi services}} for children |
+
+### Economic Valuation
+- UN report: Global unpaid care work valued at ${{10.8 trillion}}/year
+- India's share: ~${{600 billion}}/year
+
+---
+
+## SECTION I: GIG WORKERS
+
+### Definition
+- Workers in {{temporary or flexible}} employment
+- Engaged through {{digital platforms}}
+
+### Current Status
+
+| Metric | Data |
+|--------|------|
+| **Gig Workers** | {{7.5 million}}+ in India |
+| **2030 Projection** | {{25 million}} |
+| **Growth Rate (CAGR)** | {{17%}} |
+| **Market Size by 2023** | ${{455 billion}} |
+
+### Categories
+
+| Category | Examples |
+|----------|----------|
+| **Platform Gig** | {{Uber, Zomato, Swiggy}} |
+| **Fixed-term Gig** | {{Consultants, freelancers}} |
+| **Independent Gig** | {{Content creators, designers}} |
+
+### Characteristics
+
+| Characteristic | Data |
+|---------------|------|
+| **Contract Workers** | {{40%}} |
+| **Part-time Workers** | {{35%}} |
+| **Full-time Gig** | {{25%}} |
+| **Average Income** | {{₹18,000/month}} |
+
+### Challenges
+
+| Challenge | Description |
+|-----------|-------------|
+| **No Social Security** | {{Limited}} coverage |
+| **Job Insecurity** | {{Platform policies}} can change |
+| **No Minimum Wage** | {{Earnings}} variable |
+| **Health Risks** | {{Accidents}} common |
+
+### Government Measures
+
+| Measure | Description |
+|---------|-------------|
+| **Code on Social Security (2020)** | {{Includes}} gig workers |
+| **Registration Portal** | {{e-Shram}} portal |
+| **Welfare Schemes** | {{Accident insurance}} |
+
+### e-Shram Portal
+- Launched: {{August 2021}}
+- Workers registered: {{50 crore+}}
+- Benefits: {{Portable}} social security
+
+---
+
+## SECTION J: LABOUR LAW REFORMS
+
+### Overview of Four Labour Codes (2019-2020)
+
+| Code | Year | Coverage |
+|------|------|----------|
+| **Code on Wages** | 2019 | {{Minimum wages, bonuses}} |
+| **OSHWC Code** | 2020 | {{Occupational safety, health}} |
+| **Industrial Relations Code** | 2020 | {{Grievance redressal}} |
+| **Social Security Code** | 2020 | {{Gig workers, social security}} |
+
+### Code on Wages, 2019
+
+| Feature | Details |
+|---------|---------|
+| **Minimum Wage** | Universalization across sectors |
+| **Coverage** | {{All workers}} (not just organized) |
+| **National Floor Wage** | {{To be fixed}} by central government |
+
+### Occupational Safety, Health and Working Conditions Code (OSHWC), 2020
+
+| Feature | Details |
+|---------|---------|
+| **Work Hours** | {{12 hours}} (with overtime) |
+| **Leave** | {{Annual}} with pay |
+| **Women Workers** | {{Night shifts}} allowed with consent |
+
+### Industrial Relations Code, 2020
+
+| Feature | Details |
+|---------|---------|
+| **Layoff Threshold** | Up to {{300}} workers without approval |
+| **Standing Orders** | {{Mandatory}} for establishments with {{100+}} workers |
+| **Grievance Redressal** | {{Within}} 30 days |
+
+### Social Security Code, 2020
+
+| Feature | Details |
+|---------|---------|
+| **Gig Workers** | {{Eligible}} for schemes |
+| **EPFO** | {{Fixed-term}} employees covered |
+| **Aadhaar** | {{Aadhaar}} for authentication |
+
+### Key Changes
+
+| Change | Before | After |
+|--------|--------|-------|
+| **Layoff Threshold** | {{100}} workers | {{300}} workers |
+| **Social Security** | Limited | {{Gig/platform}} workers included |
+| **Minimum Wage** | Sector-specific | {{National Floor}} |
+
+### Implementation Status
+- {{Labour Codes pending implementation}} by states
+- States need to {{frame rules}} under each code
+- {{No fixed timeline}} announced
+
+---
+
+
+</textarea>
+
+<!-- ==========================================
+     END OF YOUR CONTENT
+=========================================== -->
+
+
+<button id="menu-toggle" class="hidden"
+        onclick="toggleSidebar()">☰</button>
+
+<aside id="sidebar">
+
+    <div class="sidebar-controls">
+        <button onclick="changeSize(1)">Zoom +</button>
+        <button onclick="changeSize(-1)">Zoom -</button>
+
+        <button onclick="toggleTheme()">Theme</button>
+        <button onclick="location.reload()">Reload</button>
+
+        <button onclick="massReveal(true)">Show All</button>
+        <button onclick="massReveal(false)">Hide All</button>
+
+        <button class="full-width"
+                onclick="toggleCurrentSection()">
+            Toggle Visible Section
+        </button>
+    </div>
+
+    <div id="toc"></div>
+
+</aside>
+
+<main id="reader-frame" class="hidden">
+    <div id="content-target"></div>
+</main>
+
+
+<script>
+
+const contentTarget =
+    document.getElementById('content-target');
+
+const tocTarget =
+    document.getElementById('toc');
+
+const sidebar =
+    document.getElementById('sidebar');
+
+let currentSize = 13;
+
+
+function toggleSidebar() {
+    sidebar.classList.toggle('open');
+}
+
+
+function toggleTheme() {
+    const b = document.body;
+
+    b.setAttribute(
+        'data-theme',
+        b.getAttribute('data-theme') === 'dark'
+            ? 'light'
+            : 'dark'
+    );
+}
+
+
+function changeSize(n) {
+    currentSize += n;
+    document.body.style.fontSize = currentSize + 'px';
+}
+
+
+/* MAIN RENDER FUNCTION */
+
+function render(rawText) {
+
+    const lines = rawText.split('\n');
+
+    let html = '';
+    let tocItems = [];
+    let currentSecId = 0;
+
+    const extractWords = (str) => {
+        return str
+            .replace(/[{}]/g, '')
+            .replace(/[#*•-]/g, '')
+            .trim()
+            .split(/\s+/)
+            .slice(0, 5)
+            .join(' ');
+    };
+
+    html += `<div class="section-block"
+                  id="block-${currentSecId}">`;
+
+    lines.forEach((line, index) => {
+
+        const text = line.trim();
+
+        if (!text) return;
+
+        if (text.startsWith('##')) {
+
+            html += `<h2>${text.replace('##','')}</h2>`;
+
+        } else if (text.startsWith('#')) {
+
+            html += `<h1>${text.replace('#','')}</h1>`;
+
+            tocItems.push({
+                id: `block-${currentSecId}`,
+                label: extractWords(text) || "Section"
+            });
+
+        } else if (text.startsWith('---')) {
+
+            currentSecId++;
+
+            html += `</div><hr>
+                     <div class="section-block"
+                     id="block-${currentSecId}">`;
+
+            let nextText = "";
+
+            for (let j = index + 1; j < lines.length; j++) {
+                if (lines[j].trim()) {
+                    nextText = lines[j].trim();
+                    break;
+                }
+            }
+
+            tocItems.push({
+                id: `block-${currentSecId}`,
+                label: extractWords(nextText) ||
+                       "Block " + currentSecId
+            });
+
+        } else if (/^[-*•]/.test(text)) {
+
+            html += `<li>${text.replace(/^[-*•]\s*/, '')}</li>`;
+
+        } else {
+
+            html += `<p>${text}</p>`;
+
+        }
+
+    });
+
+    html += '</div>';
+
+    contentTarget.innerHTML = recursiveMask(html);
+
+    tocTarget.innerHTML = tocItems.map(item =>
+        `<a href="#${item.id}"
+            class="toc-link"
+            onclick="toggleSidebar()">
+            ${item.label}...
+        </a>`
+    ).join('');
+
+    document.getElementById('reader-frame')
+        .classList.remove('hidden');
+
+    document.getElementById('menu-toggle')
+        .classList.remove('hidden');
+
+    attachPillLogic();
+}
+
+
+/* RECURSIVE MASKING */
+
+function recursiveMask(str) {
+
+    let buffer = str;
+
+    const maskRegex = /\{\{([^{}]+)\}\}/g;
+
+    while (buffer.includes('{{')) {
+
+        let next = buffer.replace(
+            maskRegex,
+            (match, inner) => {
+                return `<span class="mask-pill">
+                            <span class="mask-content">${inner}</span>
+                        </span>`;
+            }
+        );
+
+        if (next === buffer) break;
+
+        buffer = next;
+    }
+
+    return buffer;
+}
+
+
+/* INDIVIDUAL MASK CLICK */
+
+function attachPillLogic() {
+
+    document.querySelectorAll('.mask-pill')
+        .forEach(pill => {
+
+            pill.onclick = (e) => {
+                e.stopPropagation();
+                pill.classList.toggle('revealed');
+            };
+
+        });
+}
+
+
+/* SHOW / HIDE ALL */
+
+function massReveal(reveal) {
+
+    document.querySelectorAll('.mask-pill')
+        .forEach(p => {
+
+            reveal
+                ? p.classList.add('revealed')
+                : p.classList.remove('revealed');
+
+        });
+}
+
+
+/* TOGGLE CURRENT SECTION */
+
+function toggleCurrentSection() {
+
+    const sections =
+        document.querySelectorAll('.section-block');
+
+    let activeSection = null;
+    let minOffset = Infinity;
+
+    sections.forEach(sec => {
+
+        const rect = sec.getBoundingClientRect();
+        const offset = Math.abs(rect.top);
+
+        if (offset < minOffset) {
+            minOffset = offset;
+            activeSection = sec;
+        }
+
+    });
+
+    if (activeSection) {
+
+        const pills =
+            activeSection.querySelectorAll('.mask-pill');
+
+        const shouldReveal =
+            !pills[0]?.classList.contains('revealed');
+
+        pills.forEach(p => {
+
+            shouldReveal
+                ? p.classList.add('revealed')
+                : p.classList.remove('revealed');
+
+        });
+    }
+}
+
+
+/* ==========================================
+   AUTOMATICALLY LOAD EMBEDDED TEXT
+=========================================== */
+
+render(
+    document.getElementById('embedded-text').value
+);
+
+</script>
+
+</body>
+</html>

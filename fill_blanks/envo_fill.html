@@ -1,0 +1,2815 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stitch Reader Ultimate: Master Edition</title>
+
+<style>
+:root {
+    --bg: #0a0a0a;
+    --text: #a0a0a0;
+    --header: #ffffff;
+    --border: #222;
+    --pill-bg: #151515;
+    --pill-border: #333;
+    --reveal-border: rgba(255,255,255,0.12);
+    --sidebar-w: 260px;
+}
+
+[data-theme="light"] {
+    --bg: #fcfcfc;
+    --text: #333;
+    --header: #000;
+    --border: #e0e0e0;
+    --pill-bg: #f0f0f0;
+    --pill-border: #d0d0d0;
+    --reveal-border: rgba(0,0,0,0.1);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+
+body {
+    background:var(--bg);
+    color:var(--text);
+    font-family:"JetBrains Mono","Cascadia Code","Fira Code",monospace;
+    font-size:13px;
+    line-height:1.3;
+    transition:background .2s,color .2s;
+    overflow-x:hidden;
+}
+
+/* HAMBURGER */
+#menu-toggle {
+    position:fixed;
+    top:15px;
+    right:15px;
+    z-index:1100;
+    background:var(--bg);
+    border:1px solid var(--border);
+    color:var(--text);
+    width:35px;
+    height:35px;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:18px;
+    border-radius:4px;
+    box-shadow:0 4px 10px rgba(0,0,0,.3);
+}
+
+/* SIDEBAR */
+#sidebar {
+    position:fixed;
+    right:-280px;
+    top:0;
+    bottom:0;
+    width:var(--sidebar-w);
+    background:var(--bg);
+    border-left:1px solid var(--border);
+    z-index:1050;
+    transition:right .2s ease;
+    display:flex;
+    flex-direction:column;
+    padding:60px 15px 20px;
+}
+
+#sidebar.open { right:0; }
+
+.sidebar-controls {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:4px;
+    margin-bottom:20px;
+}
+
+.sidebar-controls button {
+    background:var(--pill-bg);
+    border:1px solid var(--pill-border);
+    color:var(--text);
+    padding:6px;
+    font-family:inherit;
+    font-size:9px;
+    cursor:pointer;
+    text-transform:uppercase;
+    font-weight:bold;
+}
+
+.sidebar-controls button:hover {
+    background:var(--border);
+    color:var(--header);
+}
+
+.sidebar-controls .full-width {
+    grid-column:span 2;
+}
+
+#toc {
+    flex-grow:1;
+    overflow-y:auto;
+    border-top:1px solid var(--border);
+    padding-top:10px;
+}
+
+.toc-link {
+    display:block;
+    padding:4px 0;
+    color:var(--text);
+    text-decoration:none;
+    font-size:11px;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    border-bottom:1px solid transparent;
+}
+
+.toc-link:hover {
+    color:var(--header);
+    border-bottom-color:var(--border);
+}
+
+/* READER */
+#reader-frame {
+    padding:60px 20px;
+    width:100%;
+    max-width:100%;
+}
+
+.section-block {
+    margin-bottom:25px;
+    scroll-margin-top:20px;
+}
+
+h1 {
+    font-size:1.4rem;
+    color:var(--header);
+    margin-bottom:6px;
+    border-bottom:1px solid var(--border);
+    padding-bottom:4px;
+}
+
+h2 {
+    font-size:1.1rem;
+    color:var(--header);
+    margin-top:10px;
+    margin-bottom:4px;
+}
+
+ul { list-style:none; }
+
+li {
+    position:relative;
+    padding-left:18px;
+    margin-bottom:2px;
+}
+
+li::before {
+    content:"*";
+    position:absolute;
+    left:0;
+    opacity:.5;
+}
+
+p { margin-bottom:6px; }
+
+hr {
+    border:0;
+    border-top:1px dashed var(--border);
+    margin:20px 0;
+}
+
+/* MASKED TEXT */
+.mask-pill {
+    display:inline;
+    background:var(--pill-bg);
+    border:1px solid var(--pill-border);
+    padding:0 3px;
+    border-radius:2px;
+    cursor:pointer;
+    user-select:none;
+}
+
+.mask-content {
+    filter:blur(14px);
+    opacity:0;
+    pointer-events:none;
+}
+
+.mask-pill.revealed {
+    background:transparent;
+    border:1px solid var(--reveal-border);
+}
+
+.mask-pill.revealed > .mask-content {
+    filter:blur(0);
+    opacity:1;
+    pointer-events:auto;
+    font-style:italic;
+}
+
+.mask-pill:not(.revealed)::after {
+    content:'...';
+    font-size:10px;
+    opacity:.4;
+    margin-left:2px;
+}
+
+.hidden { display:none !important; }
+</style>
+</head>
+
+<body data-theme="dark">
+
+<!-- ==========================================
+     YOUR CONTENT GOES HERE
+     Replace the sample text with your TXT content.
+     Keep the textarea opening and closing tags.
+=========================================== -->
+
+<textarea id="embedded-text" class="hidden">
+
+---
+
+# <b>PART 1: ENVIRONMENT & ECOSYSTEM + ENVIRONMENTAL DEGRADATION </b>
+
+---
+
+## <b>1. ENVIRONMENT & ECOSYSTEM </b>
+
+---
+
+## <b>Key Definitions </b>
+
+- <b>Ecosystem </b> is {{a geographic area where {{living organisms}} (plants, animals) interact with their environment (weather, landscapes) to form a {{self-sustaining system}}}}
+  - Example: {{Coral reefs}}, where corals provide shelter/food and fish maintain reef health
+
+- <b>Ecology </b> is {{the scientific study of interactions of organisms with their {{physical environment}} and with each other}}
+  - Example: {{Bees and flowers}} exhibit mutualism—bees collect nectar while aiding plant reproduction
+
+- <b>Carrying Capacity </b> is {{the balance between {{population needs}} and an ecosystem's ability to provide essential resources like food, water, and habitat}} (UPSC 2019)
+
+- <b>Green GDP </b> measures {{economic growth considering {{environmental impact}} and sustainability of natural resources}}
+
+- <b>Gross Environment Product (GEP) </b> measures {{the value of {{ecosystem services}} provided by natural areas (forests, water bodies, oceans)}}
+
+---
+
+## <b>Functions of Ecosystem </b>
+
+- <b>Productivity </b>: {{Converting {{solar energy}} into biomass}} supporting growth and providing food
+- <b>Energy Flow </b>: {{Transferring energy through {{feeding relationships}}}} driving nutrient flow through food webs
+- <b>Nutrient Cycling </b>: {{Continuously recycling and redistributing nutrients}} (e.g., Nitrogen Cycle)
+- <b>Decomposition </b>: {{Breaking down {{dead organic matter}}}} recycling nutrients into soil
+- <b>Stability </b>: {{Maintaining {{resilience and balance}}}} ensuring survival despite disturbances
+- <b>Support of Life </b>: {{Providing {{habitats, food, water}}}} for diverse species
+
+---
+
+## <b>Threats to Ecosystems and Biodiversity </b>
+
+- <b>Habitat Loss and Fragmentation </b>: {{Destruction and fragmentation of habitats}} displace species
+- <b>Climate Change </b>: {{Rising temperatures}} disrupt ecosystems, alter migration patterns, increase extinction risks
+- <b>Pollution </b>: {{Human-induced contamination}} negatively affects plants, animals, food chains
+- <b>Invasive Species </b>: {{Non-native species}} outcompete native species, disrupting ecosystems
+- <b>Disease and Pathogens </b>: {{Outbreaks}} cause mass mortality, disrupt food webs
+- <b>Genetic Pollution </b>: {{Introduction of {{GMOs}}}} affects native species' genetic diversity
+
+---
+
+## <b>Green GDP </b>
+
+- India's {{Green GDP (G3) in 2019}} was {{₹165.9 trillion}} vs Conventional GDP of {{₹175.8 trillion}}
+- Green GDP Growth: {{91% increase}} in a decade
+- Factors: {{National Solar Mission aims for {{100 GW}} of solar power capacity}}, PAT Scheme, Namami Gange
+
+---
+
+## <b>Gross Environment Product (GEP) </b>
+
+- <b>Uttarakhand </b> became {{the 1st state}} to assign monetary values to natural resources as GEP
+- <b>Advantages </b>: Scientific basis for eco-compensation, measures anthropogenic pressure, ecosystem services status
+- <b>Problems </b>: Policy failure (no recognition), market failure (missing markets), institutional failure (insufficient compensation)
+
+---
+
+## <b>TSR Subramanian Committee Recommendations </b>
+
+- {{Creation of {{Indian Environment Service (IES)}}}} to recruit qualified human resources
+- {{Widening {{Environment Protection Act}}}} by subsuming Air Act and Water Act
+
+---
+
+## <b>2. ENVIRONMENTAL DEGRADATION </b>
+
+---
+
+## <b>Key Statistics </b>
+
+- {{600 million}} people in India face high to extreme water stress ({{NITI Aayog}})
+- {{30%}} of land affected by degradation and desertification ({{ISRO 2021}})
+- India ranked {{176th among 180 countries}} (EPI 2024)
+- Budget allocation for highways is {{40 times}} greater than Ministry of Environment budget (2022-23)
+
+---
+
+## <b>Causes of Environmental Degradation </b>
+
+- <b>Social Factors </b>: {{Rapid population growth}} strains resources; poverty is both cause and effect
+- <b>Developmental Factors </b>: {{Landfills, industrial wastes, deforestation, unplanned urbanization}}
+- <b>Ecological Disruptions </b>: {{Avalanches, earthquakes, tidal waves, wildfires}}
+- <b>Land Degradation </b>: {{Both human activities and natural events}}; ~{{40%}} of global agricultural land severely degraded
+
+---
+
+## <b>Consequences of Environmental Degradation </b>
+
+- <b>Health Risks </b>: {{Toxic air pollutants}} lead to respiratory problems, premature deaths
+- <b>Biodiversity Loss </b>: {{Deforestation, warming, overpopulation, pollution}} disrupt ecosystem balance
+- <b>Ozone Depletion </b>: {{CFCs}} contribute to significant ozone layer depletion
+- <b>Poverty and Food Insecurity </b>: {{Inadequate resources}} and poor-quality food
+- <b>Atmospheric Changes </b>: {{Global warming, climate change}} increase disaster risk
+- <b>Economic Consequences </b>: {{Restoration efforts, cleanup costs}} have significant economic implications
+
+---
+
+## <b>Constitutional Provisions </b>
+
+- <b>Article 21 </b>: {{Fundamental right to {{clean environment}}}}; duty for future generations
+- <b>Article 48-A </b>: {{State shall protect and improve {{environment and forest/wildlife}}}}
+- <b>Article 51-A (Fundamental Duty) </b>: {{Duty to protect natural environment}} including forests, lakes, rivers, wildlife
+
+---
+
+## <b>3. LAND DEGRADATION AND DESERTIFICATION </b>
+
+---
+
+## <b>Definitions </b>
+
+- <b>Land Degradation </b>: {{Negative trend in land condition caused by {{human-induced processes}} including climate change}}
+- <b>Desertification </b>: {{Land degradation in {{arid, semi-arid, dry sub-humid areas}}}} (UNCCD definition)
+
+---
+
+## <b>Key Statistics </b>
+
+- Degraded land in India: {{96.4 million hectares (29%)}}
+- Desertification affects {{30%}} of geographical area ({{ISRO 2021}})
+- Global cost of land restoration: {{$300 billion by 2030}}
+- <b>Rajasthan </b> most affected: {{61.2%}} of area facing desertification
+- Grassland lost by India: {{5.65 million hectares (31%)}} in a decade
+- Forest cover target (1988 Policy): {{33.3%}} of total area
+- Forest cover in 2019: {{21.67%}}
+
+---
+
+## <b>Causes of Land Degradation </b>
+
+- <b>Loss of Soil Cover </b>: {{11.01%}} - due to rainfall and surface runoff
+- <b>Vegetation Degradation </b>: {{9.15%}} - reduction in density, structure, species composition
+- <b>Water Erosion </b>: {{10.98%}} - leads to Badland Topography
+- <b>Wind Erosion </b>: {{5.46%}} - wind-driven sand encroachment
+- <b>Climate Change </b>: {{Alters temperature, rainfall, solar radiation, winds}}
+
+---
+
+## <b>Global Efforts </b>
+
+- <b>UNCCD </b>: Established {{in 1994}}; legally binding with {{197 Parties}}
+- <b>Bonn Challenge </b>: {{Restore {{150 million hectares}} by 2020, 350 million by 2030}} (surpassed milestone in 2017)
+- <b>Glasgow Leaders' Declaration (COP26) </b>: {{141 countries}} committed to prevent/reverse forest loss by 2030
+- <b>Delhi Declaration (2019) </b>: {{Better access and stewardship over land}} and gender-sensitive projects
+
+---
+
+## <b>National Efforts </b>
+
+- <b>Integrated Watershed Management Programme </b>: {{Restoring ecological balance}}; subsumed under PMKSY
+- <b>Desert Development Programme </b>: Targets {{hot deserts (Rajasthan, Gujarat)}} and {{cold deserts (J&K, HP)}}
+- <b>National Afforestation Programme </b>: {{Afforestation of degraded forest lands}} since 2000
+- <b>National Mission on Green India </b>: {{Approved in 2014}}; protect/restore/enhance forest cover within 10 years
+
+---
+
+## <b>Land Degradation Neutrality (LDN) </b>
+
+- {{Aims to achieve balance between {{land degradation}} and land reclamation/conservation efforts}} (UNCCD)
+
+---
+
+## <b>4. SOIL POLLUTION </b>
+
+---
+
+## <b>Causes </b>
+
+- <b>Industrial Wastes </b>: {{Untreated industrial pollutants}} lead to soil contamination
+- <b>Fertilizers, Pesticides </b>: {{Overuse of {{DDT, endosulfan}}}} contaminates soil
+- <b>Plastics </b>: {{Non-recyclable plastic waste}} accumulates, releases toxic compounds
+- <b>Mining Activities </b>: {{Dust from mining}} settles on soil
+- <b>Landfills </b>: {{Garbage}} pollutes soil
+
+---
+
+## <b>Impact </b>
+
+- <b>Environment </b>: {{Releases pollutants into {{groundwater and food chains}}}}
+- <b>Soil </b>: {{Affects biodiversity, reduces organic matter}}, filtering capacity
+- <b>Agriculture </b>: {{Reduces crop yield, harms soil microbes, reduces fertility}}
+- <b>Human Health </b>: {{Headaches to severe conditions like {{organ damage and cancer}}}}
+
+---
+
+## <b>Government Measures </b>
+
+- <b>Soil Health Card Scheme </b>: {{Assesses soil health, guides farmers}} for amendments
+- <b>PM-Kisan Yojana </b>: {{Prevents soil erosion, promotes rainwater harvesting}}
+- <b>PM-PRANAM Scheme </b>: {{Reduces chemical fertilizers}} by incentivizing alternatives
+- <b>PKVY </b>: {{Encourages eco-friendly, low-cost technologies}} for chemical-free products
+
+---
+
+## <b>Solid Organic Carbon (SOC) </b>
+
+- {{Non-living organic material in soil fraction}} from decomposition of dead plants, animals, microbial residues
+- Importance: {{Key building block for healthy soil}}, improves structure, water holding capacity, nutrient cycling
+
+---
+
+## <b>5. ILLEGAL MINING </b>
+
+---
+
+## <b>Consequences </b>
+
+- <b>Environmental Degradation </b>: {{Deforestation, soil erosion, water/air/soil pollution, biodiversity loss}}
+- <b>Health Hazards </b>: {{Exposure to {{mercury, lead}}}} (e.g., Sonbhadra, UP)
+- <b>Socio-Economic Impacts </b>: {{Community displacement, loss of livelihoods}} (Maharashtra, Karnataka)
+
+---
+
+## <b>GO and NO-GO Zones </b>
+
+- <b>GO Zones </b>: {{Areas permissible for mining under strict {{environmental guidelines}}}}
+  - Category A: {{Highly sensitive}}; mining only under exceptional circumstances
+  - Category B: {{Less sensitive}}; mining with proper precautions
+- <b>NO-GO Zones </b>: {{Prohibited for mining}} due to ecological sensitivity (wildlife sanctuaries, national parks)
+
+---
+
+# <b>PART 2: ENVIRONMENTAL POLLUTION </b>
+
+---
+
+## <b>6. ENVIRONMENTAL POLLUTION </b>
+
+---
+
+## <b>Definition </b>
+
+- {{Any addition of {{unwanted material}} in environment due to human activities}} leading to undesirable changes
+
+---
+
+## <b>7. AIR POLLUTION </b>
+
+---
+
+## <b>Key Statistics (World Air Quality Report 2024) </b>
+
+- India ranked {{5th most polluted country}} (improved from 3rd in 2023)
+- Delhi PM2.5: {{91.6 μg/m³}} (world's most polluted capital)
+- Byrnihat: {{128.2 μg/m³}} (most polluted city - Assam-Meghalaya border)
+- India's Average PM2.5: {{50.6 μg/m³}} ({{7% reduction}} from 2023)
+- WHO Safe Limit: {{5 μg/m³}} (India remains {{10 times higher}})
+- Stubble burning contribution: {{60%}} of PM2.5 in northern India during peak periods
+- Economic cost: {{USD 150 billion annually}}
+
+---
+
+## <b>Consequences of Air Pollution </b>
+
+- <b>Adverse Health Impacts </b>: {{Approximately {{7 million deaths}} globally per year}} (WHO)
+- <b>Acid Rain </b>: {{Formation of {{nitric and sulfuric acids}}}} damages aquatic ecosystems
+- <b>Eutrophication </b>: {{Airborne nitrogen deposits}} stimulate algal blooms, deplete oxygen
+- <b>Ozone Depletion </b>: {{CFCs and HCFCs}} destroy stratospheric ozone
+- <b>Crop and Forest Damage </b>: {{Ground-level ozone}} reduces agricultural yields
+- <b>Gendered Impacts </b>: {{Women and children}} disproportionately suffer from household air pollution
+
+---
+
+## <b>Bharat Stage Norms </b>
+
+- India adopted BS Standards since {{2000}}, modelled on EU norms
+- {{April 2020}}: India leapfrogged from BS-IV to BS-VI
+- Current standards similar to {{Euro-6/VI norms}}
+
+---
+
+## <b>Initiatives to Control Air Pollution </b>
+
+- <b>National Clean Air Programme (NCAP) </b>: {{Long-term, time-bound strategy}} under Central Sector Scheme
+- <b>BS6 Phase 2 </b>: {{BS6 phase 2 RDE norms}} effective from April 1, 2023
+- <b>Graded Response Action Plan (GRAP) </b>: {{Graded measures for four AQI categories}}
+- <b>National Air Quality Index (AQI) </b>: {{Focuses on health effects}} from breathing polluted air
+- <b>Pradhan Mantri Ujjwala Yojana (PMUY) </b>: {{Providing clean-cooking fuel}} to poor households
+
+---
+
+## <b>8. STUBBLE BURNING </b>
+
+---
+
+## <b>Key Facts </b>
+
+- Common during {{October and November}} in Punjab, Haryana, UP
+- Stubble burning in Delhi-NCR decreased by {{31.5%}} between 2021-2022 (CAQM)
+- Punjab produces {{20 million tonnes}} of rice stubble yearly; {{80%}} burnt
+- 2022 reduction: Punjab {{30%}}, Haryana {{47.60%}}, UP {{21.435%}}
+
+---
+
+## <b>Impact </b>
+
+- Releases {{carbon monoxide, methane, volatile organic compounds}}
+- Raises {{soil temperature}}, kills beneficial soil organisms
+- Causes {{skin irritation to neurological, cardiovascular, pulmonary issues}}
+- Insufficient infrastructure: {{15.4 million metric tonnes}} burned due to lack of alternatives
+
+---
+
+## <b>Initiatives to Tackle </b>
+
+- <b>PUSA Decomposers </b>: {{Bio-decomposer technique for converting stubble into compost}}
+- <b>Happy Seeder, Rotavator, Baler </b>: {{Subsidized innovative farm technologies}}
+- <b>Pusa Basmati-1509 and PR-126 </b>: {{Quick-maturing seed varieties}}
+- <b>Palletization </b>: {{Paddy straw combined with coal}} as fuel in thermal plants
+
+---
+
+## <b>9. PHOTOCHEMICAL SMOG (UPSC 2022) </b>
+
+---
+
+## <b>Definition </b>
+
+- {{Air pollution formed when {{sunlight interacts with NOx and VOCs}}}} in presence of heat
+
+---
+
+## <b>Formation </b>
+
+- Sunlight triggers {{chemical reactions between {{NOx and VOCs}}}}, producing {{ozone (O₃) and PAN}}
+- Sources: {{Vehicles, power plants, industrial processes}}
+
+---
+
+## <b>Effects </b>
+
+- <b>Human Health </b>: {{Respiratory issues, eye irritation, worsens lung conditions}}
+- <b>Environment </b>: {{Damages crops, reduces agricultural productivity, harms aquatic life}}
+- <b>Climate Impact </b>: {{Contributes to greenhouse effect and climate change}}
+
+---
+
+## <b>1999 Gothenburg Protocol </b>
+
+- Goal: {{Reduce air pollution and acidification}} in Europe
+- Limits: {{SO₂, NOx, NH₃, and VOCs}}
+- Approach: {{National emission ceilings, best practices}}
+
+---
+
+## <b>10. NATIONAL CLEAN AIR PROGRAMME (NCAP) </b>
+
+---
+
+## <b>Overview </b>
+
+- Launched by {{Ministry of Environment, Forest and Climate Change}}
+- {{132 non-attainment cities}} identified based on Air Quality data 2014-2018
+
+---
+
+## <b>Targets </b>
+
+- Original Target: {{20-30% reduction in PM10}} by 2024-25 (vs 2017-18 baseline)
+- Revised Target: {{Up to 40% reduction in PM10}} or meet national standards ({{60 μg/m³}}) by 2025-26
+
+---
+
+## <b>Performance Analysis (CREA) </b>
+
+- <b>Positive </b>: 49 out of 131 cities showed improved air quality
+- <b>Areas for Improvement </b>: Only {{38 cities}} achieved annual targets; only {{37 cities}} completed source apportionment studies
+
+---
+
+## <b>11. COMMISSION FOR AIR QUALITY MANAGEMENT (CAQM) </b>
+
+---
+
+## <b>Overview </b>
+
+- Formed through {{CAQM Ordinance of 2020}}, enshrined in {{CAQM Act of 2021}}
+- Chairperson: {{Rank of Secretary or Chief Secretary}}; {{3 years or until age 70}}
+
+---
+
+## <b>Key Action </b>
+
+- Prohibited use of {{coal in industrial, domestic, non-essential applications}} in Delhi-NCR from {{January 1, 2023}}
+- Benefits: Saves {{1.7 million tonnes of coal per year}}
+
+---
+
+## <b>12. WATER POLLUTION </b>
+
+---
+
+## <b>Key Statistics </b>
+
+- Over {{2 billion}} people live in water-stressed countries
+- At least {{2 billion}} people use drinking water contaminated with feces
+- Almost {{60%}} of polluted river stretches in {{8 states}}: Maharashtra, Assam, MP, Kerala, Gujarat, Odisha, WB, Karnataka
+- {{70%}} of freshwater sources contaminated ({{NITI Aayog}}); India ranks {{120th out of 122 countries}} in water quality
+
+---
+
+## <b>Causes </b>
+
+- <b>Sewage Water </b>: {{Discharges from residential/commercial areas}} with human/animal waste
+- <b>Industrial Wastes </b>: {{Toxic substances like {{heavy metals (mercury, cadmium, lead)}}}}
+- <b>Agricultural Factors </b>: {{Dissolved salts, nutrients (nitrates, phosphates), pesticides}}
+- <b>Thermal Pollution </b>: {{Hot water discharge by industries/power plants}} reduces DO
+
+---
+
+## <b>BOD and COD </b>
+
+- <b>BOD </b>: {{Oxygen needed by bacteria}} for decomposition of organic matter
+- <b>COD </b>: {{Oxygen required for {{chemical oxidation}} of total organic matter}}
+
+---
+
+## <b>Effects </b>
+
+- Lower {{Dissolved Oxygen}} threatens plankton, mollusks, fish
+- {{Biocides, PCBs, heavy metals}} pose severe toxicity
+- Water-borne diseases: {{Jaundice, cholera, typhoid}}
+- {{Mercury compounds}} converted to toxic methyl-mercury causes {{Minamata disease}}
+
+---
+
+## <b>Control Measures </b>
+
+- Mandate {{sewage and industrial effluent treatment}} before discharge
+- Ensure {{power plants cool hot water}} before release
+- Encourage {{reduced fertilizer and pesticide use}}
+- Utilize {{water hyacinth}} to purify water by extracting toxins
+
+---
+
+## <b>13. RIVER POLLUTION </b>
+
+---
+
+## <b>Key Statistics </b>
+
+- {{163 million}} Indians lack access to safe drinking water
+- {{200,000}} people lose lives annually due to contaminated water consumption ({{NITI Aayog}})
+- In 2025: {{1,341 cubic meters}} per capita water availability; may fall to {{1,140 cubic meters}} by 2050
+
+---
+
+## <b>Sources </b>
+
+- <b>Sewage/Wastewater </b>: {{Disease-causing agents}}; Delhi discharges untreated sewage into Yamuna
+- <b>Excess fertilizers/pesticides </b>: {{Reach groundwater by leaching or surface runoff}}
+- <b>Chemicals/Effluents </b>: {{Industrialization along river belts}}; e.g., Ammonia pollution in Yamuna
+- <b>Garbage Dumping </b>: {{Non-biodegradable waste, especially plastics}}
+- <b>Sand Dredging </b>: {{Extraction for construction industry}}
+
+---
+
+## <b>Namami Gange Initiative </b>
+
+- {{UN recognized}} as one of top 10 World Restoration Flagships programmes
+- {{National Mission for Clean Ganga (NMCG)}} since 2016
+- Structure: {{5-tiered}} - National Ganga Council (PM chaired), Empowered Task Force, NMCG, State/District Ganga Committees
+- Mission-II approved in 2022: {{₹22,500 Crore}} outlay, extending until March 31, 2026
+
+---
+
+## <b>14. MARINE POLLUTION (UPSC 2023) </b>
+
+---
+
+## <b>Key Statistics (IUCN Report) </b>
+
+- Over {{3 billion}} people depend on marine/coastal biodiversity for livelihoods
+- Marine/coastal resources: {{$3 trillion per year}} (~5% of global GDP)
+- {{14 million tonnes}} of plastic end up in ocean annually; plastic is {{80%}} of all marine debris
+
+---
+
+## <b>Causes </b>
+
+- <b>Sewage </b>: {{Untreated sewage from Mumbai, Kolkata}} into Arabian Sea and Bay of Bengal
+- <b>Toxic Chemicals </b>: {{Chemical industries in Gujarat}} discharge into Gulf of Khambhat
+- <b>Oil Spills </b>: {{2020 oil spill off Chennai coast}}
+- <b>Ocean Mining </b>: {{Mining in Andaman Sea}} poses risks to coral reefs
+- <b>Plastic Pollution </b>: {{Floating plastic debris}}; e.g., Great Pacific Garbage Patch
+
+---
+
+## <b>Effects </b>
+
+- {{Long-term exposure}} leads to cancer, reproductive system failure, behavioral changes
+- Causes {{coral bleaching}}, reduces biodiversity
+- {{Bioaccumulation and biomagnification}}; e.g., Mercury in fish affecting dolphins/orcas
+
+---
+
+## <b>Global Initiatives </b>
+
+- <b>GPA (Global Programme of Action) </b>: {{Connectivity between terrestrial, freshwater, coastal, marine ecosystems}}
+- <b>MARPOL Convention (1973) </b>: {{Prevention of marine pollution from ships}}
+- <b>London Convention (1972) </b>: {{Effective control of all sources of marine pollution}}
+
+---
+
+## <b>15. GROUNDWATER POLLUTION </b>
+
+---
+
+## <b>Key Statistics </b>
+
+- Total annual groundwater recharge: {{437.60 BCM}} (Ministry of Jal Shakti, 2022)
+- Groundwater extracted: {{239.16 BCM}} (lowest since 2004)
+- Usage: Irrigation {{208.49 BCM}}, Domestic {{27.05 BCM}}, Industrial {{3.64 BCM}}
+
+---
+
+## <b>Causes </b>
+
+- <b>Natural Sources </b>: {{Iron, manganese}} dissolve; e.g., high arsenic in West Bengal/Bihar
+- <b>Agriculture </b>: {{Inefficient irrigation}} leads to residual nitrogen
+- <b>Industrial Waste </b>: {{Improper disposal of hazardous waste and spills}}
+- <b>Uncontrolled Extraction </b>: {{Excessive withdrawal}}; inland saline in Punjab/Haryana; seawater intrusion in coastal aquifers
+
+---
+
+## <b>Impact </b>
+
+- {{Arsenic poisoning}}: skin ailments, gastrointestinal problems, cancer
+- {{Fluoride pollution}}: joint damage, bone abnormalities, fluorosis
+- {{High clean-up expenses}}; increased healthcare expenditures
+
+---
+
+## <b>16. PLASTIC POLLUTION </b>
+
+---
+
+## <b>Global Statistics </b>
+
+- Out of {{9.2 billion tonnes}} manufactured (1950-2017), ~{{7 billion tonnes}} ended as waste
+- By 2050: {{More plastic than fish}} in ocean
+- Only {{15%}} of global plastic waste collected for recycling (OECD)
+
+---
+
+## <b>India's Statistics </b>
+
+- Plastic demand (2021-22): {{20.89 million tonnes}}
+- Per capita consumption: {{25,490 grams}}
+- Global ranking: {{94th}} in per capita plastic waste generation
+- Government claims {{60%}} gets recycled
+
+---
+
+## <b>NGT Order and Rules </b>
+
+- {{National Green Tribunal (NGT)}} ordered all states/UTs to submit action plans
+- {{Plastic Waste Management Rules 2016}} (replacing 2011 rules)
+
+---
+
+## <b>Plastic Waste Management (Amendment) Rules 2024 </b>
+
+- {{Biodegradable plastics}}: Definition and criteria established
+- {{Microplastics testing}}: Mandate for testing biodegradable plastics
+- {{Digital EPR Certificates}}: Introduced for streamlined compliance
+- {{Mandatory recycled plastics}}: Producers must incorporate specified percentage
+
+---
+
+## <b>Extended Producer Responsibility (EPR) </b>
+
+- {{Policy framework mandating producers}} to take financial/physical responsibility
+- First introduced in India {{2012}} for e-waste
+- Expanded to plastics through {{PWM Rules 2016}}
+
+---
+
+## <b>17. RADIOACTIVE POLLUTION </b>
+
+---
+
+## <b>Key Statistics </b>
+
+- Annual generation: {{4 tonnes per Gigawatt (GW)}} of nuclear power capacity
+- Total volume: {{27,120 tonnes}} annually
+
+---
+
+## <b>Causes </b>
+
+- <b>Nuclear Power Plants </b>: {{Radioactive materials used as fuel}}; accidents can occur
+- <b>Nuclear Weapons Testing </b>: {{Radioactive fallout}}
+- <b>Mining and Processing </b>: {{Uranium mining}} releases radioactive materials
+- <b>Medical Facilities </b>: {{Radioactive materials}} in diagnostics/therapy
+
+---
+
+## <b>Harmful Effects </b>
+
+- {{Increased cancer risk}} from radiation damaging cells
+- {{DNA mutations}} lead to hereditary disorders and birth defects
+- {{Acute radiation sickness}}: nausea, vomiting, organ failure
+
+---
+
+## <b>Control Measures </b>
+
+- <b>Atomic Energy Regulatory Board (AERB) </b>: {{Regulates and monitors}} nuclear/radiation activities
+- <b>Waste Immobilization Plant (WIP) </b>: At {{Tarapur}}; Waste Management Division of BARC
+
+---
+
+## <b>18. OIL POLLUTION (UPSC 2023) </b>
+
+---
+
+## <b>Key Examples </b>
+
+- <b>Deepwater Horizon </b>: {{2010}}, Gulf of Mexico - one of largest marine oil spills
+- <b>Ennore Oil Spill </b>: {{2017}}, India (Chennai) - ships collided, affected marine life
+- <b>MV Wakashio </b>: {{2020}}, Mauritius - Japanese ship ran aground, spilled oil
+
+---
+
+## <b>Causes </b>
+
+- {{Oil spills from tankers and offshore rigs}}
+- {{Leakages during drilling, transportation, refining}}
+- {{Ballast water discharge from ships}}
+- {{Pipeline ruptures and sabotage}}
+
+---
+
+## <b>Consequences </b>
+
+- {{Death of marine flora/fauna}}; long-term damage to coral reefs, mangroves
+- {{Bioaccumulation of toxins}}
+- Loss of livelihoods: {{Fisheries, tourism}}; high cleanup costs
+- {{Skin disorders, respiratory issues}}; seafood contamination
+
+---
+
+## <b>Steps Taken </b>
+
+- <b>International </b>: MARPOL Convention (1973/78), OPRC (1990), IMO Standards
+- <b>India </b>: NOS-DCP ({{National Oil Spill Disaster Contingency Plan}} under Indian Coast Guard), CRZ Norms, OISD Guidelines
+
+---
+
+# <b>PART 3: SUSTAINABLE DEVELOPMENT & WASTE MANAGEMENT </b>
+
+---
+
+## <b>19. SUSTAINABLE DEVELOPMENT </b>
+
+---
+
+## <b>Core Elements (UPSC 2012) </b>
+
+- {{Sustainable development}} balances {{current needs}} with {{future generations' needs}}
+- {{Brundtland Report (1987)}} defined sustainable development
+
+---
+
+## <b>Sustainable Agriculture </b>
+
+- {{Cultivating methods that optimize {{natural resource utilization}}}} and minimize environmental harm
+- Balances {{environmental health, economic profitability, and social equity}}
+- Practices: {{Crop rotation, minimal tillage, organic manure use}}
+
+---
+
+## <b>Zero Budget Natural Farming (ZBNF) </b>
+
+- <b>Jivamrita/Jeevamrutha </b>: {{Fermented microbial culture}} enriching soil, stimulating microbial activity
+- <b>Bijamrita </b>: {{Blend of desi cow dung, urine, jaggery}} for plant health
+- <b>Acchadana/Mulching </b>: {{Protective layer of biomass}} suppressing weeds
+- <b>Whapasa </b>: {{Presence of both air and water}} molecules in soil
+- Cost reduction: Up to {{30%}} in Karnataka
+
+---
+
+## <b>Organic Farming vs. ZBNF </b>
+
+| Aspect | Organic Farming | ZBNF |
+|--------|-----------------|------|
+| Intervention | {{Holistic system}} optimizing productivity | {{Minimal intervention}} preserving natural agroecosystem |
+| Practices | {{Ploughing, tilling}} | {{Avoids ploughing, tilling, manuring}} |
+| Cost | {{Capital-intensive}} (bulk organic manures) | {{Extremely low/zero cost}} |
+
+---
+
+## <b>Climate Smart Agriculture (CSA) </b>
+
+- {{Agricultural practices that aim to:}} boost productivity, improve resilience, decrease GHG emissions
+- <b>Three Pillars </b>: Production Focus, Adaptation Strategy, Mitigation Efforts
+- <b>NICRA </b>: {{National Innovations on Climate Resilient Agriculture}}
+
+---
+
+## <b>Sikkim: India's First Organic State </b>
+
+- <b>Ecological Benefits </b>: Soil/water conservation, biodiversity preservation, reduced pollution
+- <b>Economic Benefits </b>: Premium prices, cost savings, tourism growth
+
+---
+
+## <b>20. WASTE MANAGEMENT </b>
+
+---
+
+## <b>Waste Generation in India </b>
+
+- <b>Solid Waste </b>: {{152,245 MT/D}} generated; {{75%}} (114,183 MT/D) processed
+- <b>Plastic Waste </b>: ~{{3.4 million tonnes}} annually; only {{30%}} recycled
+- <b>Hazardous Waste </b>: ~{{7.90 million tonnes}} annually from 41,523 industries
+- <b>E-Waste </b>: {{Third-largest}} contributor globally (after China, US)
+- <b>Biomedical Waste </b>: ~{{710 MT/day}} (101 COVID + 609 regular)
+
+---
+
+## <b>Solid Waste Management </b>
+
+- {{Complete process of collecting, treating, disposing of solid waste}}
+- <b>SWM Rules 2016 </b>: {{Segregation into Wet, Dry, and Domestic hazardous wastes}}
+- <b>4R Principle </b>: {{Reduce, Reuse, Recycle, Recover}}
+
+---
+
+## <b>E-Waste Management </b>
+
+- {{Discarded electronic devices}} containing lead, mercury, cadmium
+- Challenge: {{90%}} of collection and {{70%}} of recycling by informal sector
+- <b>E-Waste (Management) Rules 2022 </b>: {{EPR, registration requirements, collection targets}}
+
+---
+
+## <b>Vehicle Scrappage Policy </b>
+
+- Objective: {{Phased-out removal of older, unfit, polluting vehicles}}
+- Expected to cut vehicular air pollution by {{25-30%}}
+- {{51 lakhs}} LMVs older than 20 years
+- Fitness test at {{Automated Fitness Centers}}; failing vehicles mandatorily scrapped
+
+---
+
+## <b>21. CIRCULAR ECONOMY </b>
+
+---
+
+## <b>Definition </b>
+
+- {{Closed-loop system}} replacing "take-make-dispose" where {{resources are regenerated and continuously circulated}}
+
+---
+
+## <b>Principles </b>
+
+- <b>Reduce </b>: {{Designing products/processes to be more resource-efficient}}
+- <b>Reuse </b>: {{Extending lifespan of products}} by using multiple times
+- <b>Recycle </b>: {{Recovering materials}} converting into new products
+- <b>Repair </b>: {{Extending useful life}}, reducing replacement need
+- <b>Refurbish </b>: {{Restoring products to like-new condition}}
+- <b>Remanufacture </b>: {{Disassembling, refurbishing components}}, reassembling
+
+---
+
+## <b>Need in India </b>
+
+- {{18%}} of global population on {{2.4%}} of world's surface (resource scarcity)
+- Municipal Solid Waste: ~{{150,000 tonnes per day}}
+- <b>Circular Economy Cell </b>: Constituted in {{NITI Aayog}}
+- {{G-20 Outcomes}}: Enhancing circularity in steel, promoting EPR, fostering circular bioeconomy
+
+---
+
+# <b>SUMMARY TABLE: KEY STATISTICS </b>
+
+| Parameter | Value |
+|-----------|-------|
+| India's Green GDP (2019) | {{₹165.9 trillion}} |
+| Degraded land in India | {{96.4 million hectares (29%)}} |
+| India's EPI 2024 ranking | {{176th of 180 countries}} |
+| Delhi PM2.5 | {{91.6 μg/m³}} |
+| WHO Safe PM2.5 Limit | {{5 μg/m³}} |
+| Air pollution cost (India) | {{USD 150 billion annually}} |
+| Global plastic waste (annual) | {{14 million tonnes}} in oceans |
+| India's e-waste rank | {{3rd largest globally}} |
+| Groundwater recharge (India) | {{437.60 BCM}} |
+| National Solar Mission target | {{100 GW}} solar capacity |
+| Bonn Challenge target | {{350 million hectares}} by 2030 |
+
+---
+
+# <b>SUMMARY TABLE: KEY ORGANIZATIONS & BODIES </b>
+
+| Organization | Role |
+|--------------|------|
+| <b>UNCCD </b> | Combats desertification ({{197 Parties}}, since 1994) |
+| <b>CAQM </b> | Air quality management in NCR (since 2020/2021) |
+| <b>AERB </b> | Regulates nuclear and radiation activities |
+| <b>CREA </b> | Analyses NCAP performance |
+| <b>NMCG </b> | National Mission for Clean Ganga |
+| <b>NITI Aayog </b> | Water stress data, circular economy initiatives |
+
+---
+
+# <b>SUMMARY TABLE: KEY ACTS & RULES </b>
+
+| Act/Rule | Year | Purpose |
+|----------|------|---------|
+| <b>Plastic Waste Management Rules </b> | 2016 | Plastic waste management framework |
+| <b>SWM Rules </b> | 2016 | Solid waste segregation (Wet, Dry, Hazardous) |
+| <b>E-Waste (Management) Rules </b> | 2022 | EPR, collection targets |
+| <b>CAQM Act </b> | 2021 | Air quality management in NCR |
+| <b>Compensatory Afforestation Act </b> | 2016 | Efficient utilization of afforestation funds |
+
+
+# <b>PART 4: CLIMATE CHANGE & BIODIVERSITY CONSERVATION </b>
+
+---
+
+## <b>22. CLIMATE CHANGE AND GLOBAL WARMING </b>
+
+---
+
+## <b>Causes of Climate Change (UPSC 2017) </b>
+
+- <b>Greenhouse Effect </b>: {{Atmospheric phenomenon where {{greenhouse gases}} trap heat radiating from Earth}} warming surface and lower atmosphere
+- <b>Enhanced Greenhouse Effect </b>: {{Increased greenhouse gas concentrations from {{human activities}}}} accelerate global warming
+
+---
+
+## <b>Greenhouse Gases </b>
+
+| Gas | Source | Effect |
+|-----|--------|--------|
+| <b>CO₂ </b> | {{Fossil fuel combustion, deforestation}} | Primary driver of climate change |
+| <b>Methane (CH₄) </b> | {{Agriculture, wetlands, fossil fuels}} | {{25x more potent}} than CO₂ over 100 years |
+| <b>Nitrous Oxide </b> | {{Agriculture, industrial processes}} | {{300x more potent}} than CO₂ |
+| <b>CFCs </b> | {{Refrigerants, aerosols}} | {{Ozone depletion + warming}} |
+
+---
+
+## <b>Greenhouse Effect Mechanism </b>
+
+- Solar radiation passes through {{clear atmosphere}} → Earth absorbs {{~50%}} → Re-radiates as {{infrared radiation}}
+- Greenhouse gases absorb {{infrared radiation}}, re-emit in all directions
+- Result: {{Warming of Earth's surface and lower atmosphere}}
+
+---
+
+## <b>Global Warming </b>
+
+- <b>Definition </b>: {{Long-term heating of Earth's climate system}} due to human activities (primarily fossil fuel combustion)
+- <b>Evidence </b>: Global average temperature rose {{~1.1°C}} since pre-industrial era
+
+---
+
+## <b>India and Climate Change </b>
+
+- India heating {{slower than world average}} (UPSC 2022)
+- Reasons: {{Large landmass, monsoon circulation, aerosol pollution masking}}
+- Impacts: {{Glacier retreat}}, altered monsoon patterns, increased extreme weather
+
+---
+
+## <b>Ozone Depletion </b>
+
+- <b>Ozone Layer </b>: {{Stratospheric region (~15-35 km)}} containing high ozone concentration
+- <b>Ozone Hole </b>: {{Severe depletion over Antarctica}} during spring (September-October)
+- <b>Causes </b>: {{CFCs, HCFCs, halons}} break down ozone molecules
+- <b>Impact </b>: {{Increased UV-B radiation reaching Earth}} → skin cancer, ecosystem damage
+
+---
+
+## <b>Montreal Protocol (1987) </b>
+
+- {{Legally binding protocol}} to phase out {{ODS (Ozone-Depleting Substances)}}
+- India ratified in {{1991}}
+- Success: {{Phase-out of CFCs, HCFCs}} preventing further ozone layer damage
+
+---
+
+## <b>23. INTERNATIONAL EFFORTS TO COMBAT CLIMATE CHANGE </b>
+
+---
+
+## <b>Kyoto Protocol (1997) </b>
+
+- First international treaty with {{binding emission reduction targets}} for developed countries
+- {{京都议定书}} established {{Clean Development Mechanism (CDM)}}, Emissions Trading
+- India ratified in {{2002}}
+
+---
+
+## <b>Paris Agreement (2015) </b>
+
+- <b>Goal </b>: Limit global warming to {{1.5-2°C}} above pre-industrial levels
+- <b>NDCs </b>: {{Nationally Determined Contributions}} - country-specific emission reduction targets
+- <b>Global Stocktake </b>: Assess collective progress every 5 years
+- India committed to: {{33-35% reduction in emission intensity}} by 2030 (vs 2005 levels)
+
+---
+
+## <b>COP Summits </b>
+
+| Summit | Key Outcome |
+|--------|-------------|
+| <b>COP26 (Glasgow, 2021) </b> | {{Glasgow Climate Pact}}; Phase-down of unabated coal; {{1.5°C}} target reaffirmed |
+| <b>COP27 (Sharm El Sheikh, 2022) </b> | {{Loss and Damage Fund}} established |
+| <b>COP28 (Dubai, 2023) </b> | {{Global Stocktake}}; Transition away from fossil fuels |
+
+---
+
+## <b>India's Climate Commitments (Panchamrit) </b>
+
+- <b>Non-fossil energy capacity </b>: {{500 GW}} by 2030
+- <b>Renewable energy share </b>: {{50%}} of installed capacity by 2030
+- <b>Emission reduction </b>: {{45% reduction in emission intensity}} (vs 2005) by 2030
+- <b>Net Zero </b>: By {{2070}}
+
+---
+
+## <b>India's Updated NDCs </b>
+
+- Enhanced ambition: {{50% cumulative electric power}} from renewable sources by 2030
+- {{Carbon neutrality}} by {{2070}} through LTS/Low Emission Development Strategy
+
+---
+
+## <b>24. NATIONAL EFFORTS TO TACKLE CLIMATE CHANGE </b>
+
+---
+
+## <b>India's Long-Term Low Emission Development Strategy (LT-LEDS) </b>
+
+- Roadmap for {{decarbonization}} across sectors
+- Focus: {{Renewable energy, green hydrogen, electric mobility}}
+
+---
+
+## <b>Carbon Markets </b>
+
+- <b>Definition </b>: {{Trading system where carbon credits}} can be bought and sold
+- <b>Carbon Credit </b>: {{Permit allowing holder to emit {{CO₂ or other GHGs}}}} equivalent
+- <b>Cap-and-Trade </b>: {{Government sets cap}} on emissions, companies trade allowances
+- <b>Voluntary Markets </b>: {{Companies purchase credits}} to offset emissions
+
+---
+
+## <b>Carbon Credit Trading Scheme, 2023 </b>
+
+- {{India's domestic carbon market}} launched under Energy Conservation Act
+- Covers: {{Power sector, steel, cement, aluminium, fertiliser, railways}}
+- Will enable: {{Trading of carbon credits}} between entities
+
+---
+
+## <b>Carbon Border Adjustment Mechanism (CBAM) </b>
+
+- {{EU mechanism}} to prevent {{carbon leakage}}
+- Imposes {{carbon price}} on imports from countries lacking carbon pricing
+- Impact on India: {{Exports of steel, aluminium, cement to EU}} will face additional costs
+- India's response: {{Developing own carbon pricing mechanism}}
+
+---
+
+## <b>Climate Finance </b>
+
+- <b>Definition </b>: {{Financial resources}} mobilized to address climate change
+- <b>Green Climate Fund (GCF) </b>: {{$100 billion/year}} commitment by developed countries
+- <b>Adaptation Fund </b>: {{Supports vulnerable developing countries}}
+- <b>Challenge </b>: {{Gap between commitment and delivery}}; India seeks {{$1 trillion}} for energy transition
+
+---
+
+## <b>25. LOSS AND DAMAGE (L&D) FUND </b>
+
+---
+
+## <b>Definition </b>
+
+- {{Compensation for {{climate impacts}} that cannot be avoided}} through adaptation or mitigation
+- Addresses: {{Irreversible losses}} (species extinction, lost territories) and {{economic losses}} (infrastructure damage, agricultural losses)
+
+---
+
+## <b>Key Developments </b>
+
+- <b>COP27 (2022) </b>: {{Loss and Damage Fund}} established
+- <b>COP28 (2023) </b>: Operationalization agreed; Transitional Committee established
+- <b>Funding </b>: {{Developed countries}} to contribute; {{Vulnerable countries}} to receive
+
+---
+
+## <b>Significance for India </b>
+
+- India among {{most vulnerable countries}} to climate impacts
+- Annual losses estimated at {{$150-200 billion}}
+- Himalayan glacier melt, cyclones, sea-level rise pose existential threats
+
+---
+
+## <b>26. CONSERVATION OF BIODIVERSITY </b>
+
+---
+
+## <b>Biodiversity Hotspots </b>
+
+- {{Globally significant regions}} with high endemism and habitat loss
+- <b>34 global hotspots </b> identified by {{Conservation International}}
+- <b>4 in India </b>: {{Western Ghats, Himalayas, Sundarbans, Indo-Burma}}
+
+---
+
+## <b>India and Biodiversity </b>
+
+- {{17-18% of world's population}} on {{2.4% of world's area}}
+- Hosts {{~8%}} of world's species
+- {{7 of 36 global biodiversity hotspots}} include parts of India
+
+---
+
+## <b>Threats to Biodiversity </b>
+
+- <b>Habitat Loss </b>: {{Deforestation, urbanization}} destroys species' homes
+- <b>Invasive Species </b>: {{Non-native species}} outcompete indigenous species
+- <b>Climate Change </b>: {{Alters habitats, migration patterns, phenology}}
+- <b>Pollution </b>: {{Chemical contamination}} affects food chains
+- <b>Overexploitation </b>: {{Unsustainable harvesting}} depletes species
+- <b>Poaching </b>: {{Illegal wildlife trade}} threatens endangered species
+
+---
+
+## <b>Biological Diversity (Amendment) Act, 2023 </b>
+
+- {{Amended Biodiversity Act, 2002}} to facilitate {{ease of business}} while conserving biodiversity
+- Key changes: {{Simplified ABS (Access and Benefit Sharing)}} for AYUSH sector, notification of {{biological resources}} exemption
+
+---
+
+## <b>COP 15 of Convention on Biological Diversity </b>
+
+- Held in {{Montreal, Canada (2022)}}
+- <b>Kunming-Montreal Global Biodiversity Framework (GBF) </b>
+- <b>30x30 Target </b>: {{Protect 30% of land and ocean}} by 2030
+- {{Four goals and 23 targets}} for 2030
+
+---
+
+## <b>27. FOREST CONSERVATION </b>
+
+---
+
+## <b>Forest Cover in India </b>
+
+- {{21.67%}} of geographical area (Forest Survey of India, 2021)
+- Target (1988 Policy): {{33.3%}} of total area
+- {{18.92%}} tree cover (outside recorded forest area)
+
+---
+
+## <b>Causes of Forest Loss </b>
+
+- {{Agricultural expansion}} (largest driver)
+- {{Infrastructure development}} (roads, dams, mining)
+- {{Fuelwood and timber extraction}}
+- {{Forest fires}} (natural and human-caused)
+- {{Climate change}} (drought, pests, diseases)
+
+---
+
+## <b>Forest (Conservation) Amendment Act 2023 </b>
+
+- {{Exemptions for certain forest lands}} from FC Act provisions
+- Applies to: {{Security-related infrastructure, transit corridors, villages within forest areas}}
+- Controversy: {{Environmental concerns}} about dilution of forest protection
+
+---
+
+## <b>Forest Conservation Efforts </b>
+
+- <b>Compensatory Afforestation Fund (CAMPA) </b>: {{Funds for afforestation}} on non-forest land
+- <b>National Forest Policy </b>: {{Aims for {{33%}} forest/tree cover}}
+- <b>Green India Mission </b>: {{Restore {{10 million hectares}} of degraded forest land}}
+
+---
+
+## <b>28. WESTERN GHATS CONSERVATION </b>
+
+---
+
+## <b>UNESCO World Heritage Site </b>
+
+- {{Western Ghats}} declared UNESCO World Heritage Site in {{2012}}
+- Extends over {{6 Indian states}}: Kerala, Tamil Nadu, Karnataka, Goa, Maharashtra, Gujarat
+- Rich in {{endemic species}} (~65% endemic plants, ~50% endemic birds)
+
+---
+
+## <b>Threats </b>
+
+- {{Hydropower projects, mining, plantation expansion}}
+- {{Population pressure, infrastructure development}}
+- {{Biodiversity loss, fragmentation}}
+
+---
+
+## <b>Conservation Measures </b>
+
+- {{Ecological Sensitive Areas (ESA)}} notified by MoEFCC
+- {{Grazing bans, road widening restrictions}} in critical zones
+
+---
+
+## <b>29. MANGROVES </b>
+
+---
+
+## <b>Definition </b>
+
+- {{Salt-tolerant trees/shrubs}} growing in coastal intertidal zones
+- Found in {{tropical and subtropical}} regions
+
+---
+
+## <b>Importance </b>
+
+- {{Coastal protection}} from storms, erosion, tsunamis
+- {{Carbon sequestration}} (Blue Carbon)
+- {{Fish breeding grounds}}; supports fisheries
+- {{Water filtration, sediment trapping}}
+
+---
+
+## <b>Distribution in India </b>
+
+- {{~40%}} of India's coastline has mangroves
+- {{Sundarbans (West Bengal)}} - largest, UNESCO site
+- Other areas: {{Gujarat, Andhra Pradesh, Tamil Nadu, Odisha, Andaman & Nicobar}}
+
+---
+
+## <b>MISHTI Scheme </b>
+
+- {{Mangrove Initiative for Shoreline Habitats & Tangled Inshore marine ecosystems}}
+- Launched in {{2023-24}}
+- Aims: {{Conserve and restore mangroves}} along coasts and islands
+
+---
+
+## <b>Causes of Depletion </b>
+
+- {{Coastal development, aquaculture expansion}}
+- {{Pollution, sedimentation}}
+- {{Sea-level rise, altered salinity}}
+
+---
+
+## <b>30. CORAL REEFS </b>
+
+---
+
+## <b>Definition </b>
+
+- {{Marine limestone structures}} built by coral polyps
+- Support {{~25% of marine biodiversity}} despite covering ~0.1% of ocean floor
+
+---
+
+## <b>Growth Conditions </b>
+
+- {{Warm water (20-29°C)}}
+- {{Clear, shallow water}} (<50m depth)
+- {{Low sediment, adequate light}}
+- {{Normal salinity (34-37 ppt)}}
+
+---
+
+## <b>Importance </b>
+
+- {{Biodiversity hotspots}}; nursery habitat for fish
+- {{Coastal protection}} from waves, storms
+- {{Tourism, fisheries support}}
+- {{Carbonate production, reef building}}
+
+---
+
+## <b>Coral Bleaching </b>
+
+- {{Expulsion of symbiotic algae (zooxanthellae)}} due to stress
+- Causes: {{Elevated sea temperature (thermal stress)}}, pollution, acidity
+- Results: {{Loss of colour, starvation, mortality}} if stress continues
+
+---
+
+## <b>Major Indian Coral Reef Areas </b>
+
+- {{Andaman & Nicobar Islands}}
+- {{Lakshadweep Islands}}
+- {{Gulf of Mannar, Palk Bay}}
+- {{Gulf of Kachchh}}
+
+---
+
+## <b>Restoration Methods </b>
+
+- {{Coral gardening}}: Grow coral fragments in nurseries, transplant to reefs
+- {{Biorock}}: Apply low-voltage electricity to stimulate growth
+- {{Artificial reefs}}: Substrates for coral larval settlement
+
+---
+
+## <b>31. PROJECT TIGER - 50 YEARS </b>
+
+---
+
+## <b>Launch </b>
+
+- {{Project Tiger}} launched in {{1973}} with 9 tiger reserves
+- Now covers {{53 tiger reserves}} across {{18 states}}
+
+---
+
+## <b>Achievements </b>
+
+- Tiger population: {{2,967 (2018)}} to {{3,682 (2022)}} (35% increase)
+- India hosts {{~75%}} of global wild tiger population
+- {{Improved habitat quality, reduced poaching}}
+
+---
+
+## <b>International Big Cat Alliance (IBCA) </b>
+
+- Launched by India on {{April 11, 2023}}
+- Membership: {{123 countries}}
+- Focus: {{Conservation of lions, leopards, tigers, snow leopards, jaguars}}
+
+---
+
+## <b>32. HUMAN-WILDLIFE CONFLICT (HWC) </b>
+
+---
+
+## <b>Causes </b>
+
+- {{Habitat encroachment, crop raiding, livestock predation}}
+- {{Infrastructure (roads, railways) through habitats}}
+- {{Climate change altering prey-predator dynamics}}
+
+---
+
+## <b>Impact </b>
+
+- Human casualties: {{Elephant attacks (~500/year)}}, snakebites, leopard conflicts
+- Economic losses: {{Crop damage, livestock loss}}
+- Wildlife mortality: {{Poisoning, electrocution, rail/road kills}}
+
+---
+
+## <b>Mitigation Measures </b>
+
+- {{Compensation schemes}} for losses
+- {{Early warning systems, barriers}}
+- {{Habitat management, prey augmentation}}
+- {{Community-based conservation}}
+
+---
+
+# <b>PART 5: WATER CONSERVATION & CLEAN ENERGY </b>
+
+---
+
+## <b>33. WATER CONSERVATION AND MANAGEMENT </b>
+
+---
+
+## <b>Water Crisis in India </b>
+
+- {{600 million}} people face high to extreme water stress ({{NITI Aayog}})
+- {{163 million}} lack access to safe drinking water
+- Per capita availability: {{1,341 m³}} (2025); projected {{1,140 m³}} (2050)
+- India ranked {{120th of 122 countries}} in water quality ({{NITI Aayog}})
+
+---
+
+## <b>Water Stress Indicators </b>
+
+- {{Per capita water availability below 1,700 m³/year}} = water-stressed
+- {{Below 1,000 m³/year}} = water scarcity
+- {{Below 500 m³/year}} = absolute scarcity
+
+---
+
+## <b>National Water Policy (UPSC 2013) </b>
+
+- {{2012 Policy}} emphasized: {{Water conservation, river linking, pricing}}
+- Key principles: {{Water as public trust, participatory approach, basin-level management}}
+- Recommendations: {{National Water Framework Law}}, {{Water regulatory authority}}
+
+---
+
+## <b>Interlinking of Rivers (UPSC 2017) </b>
+
+- <b>Concept </b>: {{Connect rivers via canals}} to transfer water from surplus to deficit areas
+- <b>National River Linking Project (NRLP) </b>: {{Links 30 rivers}} through {{14 river links}}
+- <b>Benefits </b>: {{Irrigation, flood control, hydropower, navigation}}
+- <b>Concerns </b>: {{Ecological impact, displacement, inter-state disputes}}
+
+---
+
+## <b>Ken-Betwa Link </b>
+
+- {{First river linking project}} approved
+- Links: {{Ken River (MP) to Betwa River (UP)}}
+- Benefits: {{Irrigation to 9 lakh hectares}}, drinking water
+
+---
+
+## <b>34. WETLANDS CONSERVATION (UPSC 2018) </b>
+
+---
+
+## <b>Definition </b>
+
+- {{Land areas permanently/temporarily submerged}} with shallow water
+- Includes: {{Marshes, peat bogs, floodplains, mangroves, coral reefs}}
+
+---
+
+## <b>Importance </b>
+
+- {{Water purification, flood control}}
+- {{Biodiversity habitat (40% of species)}}
+- {{Carbon storage (Blue Carbon)}}
+- {{Groundwater recharge, fish breeding}}
+
+---
+
+## <b>Ramsar Convention (1971) </b>
+
+- {{Intergovernmental treaty}} for wetland conservation
+- India has {{80 Ramsar sites}} (largest network in South Asia)
+- {{Wetlands of International Importance}} must be conserved sustainably
+
+---
+
+## <b>Threats to Wetlands </b>
+
+- {{Encroachment for agriculture, development}}
+- {{Pollution from agricultural/industrial sources}}
+- {{Invasive species}}
+- {{Water diversion, drainage}}
+
+---
+
+## <b>National Wetland Conservation Programme </b>
+
+- {{Implements conservation measures}} for {{115 wetlands}}
+- Includes: {{Survey, demarcation, enforcement of regulations}}
+
+---
+
+## <b>Sundarbans </b>
+
+- {{World's largest mangrove forest}} (India-Bangladesh)
+- UNESCO World Heritage Site
+- {{Royal Bengal Tiger}} habitat
+- Threatened by: {{Sea-level rise, cyclones, erosion}}
+
+---
+
+## <b>35. COASTAL CONSERVATION </b>
+
+---
+
+## <b>Coastal Regulation Zone (CRZ) </b>
+
+- {{ notified under EPA, 1986}}
+- Classifies coastal areas ({{CRZ I, II, III, IV}}) with development restrictions
+- {{CRZ IA}}: Ecologically sensitive areas ({{No development}})
+- {{CRZ IB}}: {{Intertidal zone}}
+- {{CRZ II}}: {{Built-up areas}}
+- {{CRZ III}}: {{Rural areas}} (development regulated)
+- {{CRZ IV}}: {{Water areas}} (construction regulated)
+
+---
+
+## <b>Coastal Sand Mining (UPSC 2019) </b>
+
+- {{Unsustainable extraction of sand}} from beaches, riverbeds
+- Impacts: {{Beach erosion, infrastructure damage, ecosystem destruction}}
+- {{MoEFCC}} issued directions to states to stop sand mining in coastal areas
+
+---
+
+## <b>Coastal Adaptation </b>
+
+- {{Strategies to adapt}} to sea-level rise, extreme weather
+- Includes: {{Coastal protection structures, setback lines, managed retreat}}
+- {{National Coastal Mission}} promotes adaptation measures
+
+---
+
+## <b>One Water Approach </b>
+
+- {{Integrated water management}} considering all water sources (surface, groundwater, recycled, desalinated)
+- {{Water-Energy-Food Nexus}} framework
+- {{Circular water economy}} principles
+
+---
+
+## <b>High Seas Treaty </b>
+
+- {{BBNJ (Biodiversity Beyond National Jurisdiction) Treaty}}
+- Agreed at {{UN in March 2023}}
+- {{Protects marine areas}} outside national jurisdiction
+- {{Sharing benefits}} from marine genetic resources
+
+---
+
+## <b>UN 2023 World Water Conference </b>
+
+- {{First in 45 years}} (since 1977)
+- Adopted {{Water Action Agenda}} with {{500+ commitments}}
+- India launched: {{International Decade of Actions (2023-2032) on Water}}
+
+---
+
+## <b>36. CLEAN ENERGY AND ENERGY CONSERVATION </b>
+
+---
+
+## <b>India's Renewable Energy Targets </b>
+
+- {{500 GW}} non-fossil energy capacity by 2030
+- {{50%}} renewable share in energy mix by 2030
+- {{Net Zero}} carbon emissions by {{2070}}
+- {{Panchamrit commitments}} at COP26
+
+---
+
+## <b>Importance of Renewable Energy </b>
+
+- {{Reduces fossil fuel dependence}} and import bills
+- {{Mitigates climate change}} by lowering emissions
+- {{Creates jobs}} in manufacturing, installation, O&M
+- {{Improves energy security}}
+
+---
+
+## <b>Issues with Renewable Energy </b>
+
+- {{Intermittency}}: Solar/wind dependent on weather
+- {{Grid integration challenges}}: Transmission infrastructure
+- {{Land availability}}: Large areas required
+- {{Storage costs}}: Battery technology expensive
+- {{Supply chain dependencies}}: Rare earth minerals
+
+---
+
+## <b>37. SOLAR ENERGY (UPSC 2020) </b>
+
+---
+
+## <b>Key Statistics </b>
+
+- Solar capacity: {{~66 GW}} (2023); target {{280 GW by 2030}}
+- {{Rooftop solar}} growing but still low (~{{10 GW}})
+- {{Lowest cost}} renewable source in India
+
+---
+
+## <b>Initiatives </b>
+
+- {{National Solar Mission}}: {{100 GW}} target (including 40 GW rooftop)
+- {{PM-KUSUM}}: Solar pumps for farmers
+- {{Solar Park Scheme}}: {{50 solar parks}} with {{40 GW}} capacity
+- {{Grid-connected rooftop solar}} program
+
+---
+
+## <b>International Solar Alliance (ISA) (UPSC 2021) </b>
+
+- {{Cooperative alliance}} of solar-resource-rich countries
+- Launched by India and France at {{COP21, Paris (2015)}}
+- Headquarters: {{Gurugram, India}}
+- {{101 member countries}}
+- Aim: {{Mobilize $1 trillion}} for solar energy by 2030
+
+---
+
+## <b>One Sun One World One Grid (OSOWOG) (UPSC 2021) </b>
+
+- {{Intercontinental electricity grid}} connecting solar energy
+- Launched at {{COP26 (2021)}} by ISA
+- {{Vision}}: Share solar energy across time zones
+- Benefits: {{Round-the-clock solar power}}, cost optimization
+
+---
+
+## <b>Solar Energy Potential </b>
+
+- India receives {{~5-7 kWh/m²/day}} of solar insolation
+- {{Desert states (Rajasthan, Gujarat, Maharashtra)}} have highest potential
+- {{20% land area}} with solar panels could meet India's energy needs
+
+---
+
+## <b>38. WIND ENERGY </b>
+
+---
+
+## <b>Key Statistics </b>
+
+- Installed capacity: {{~42 GW}} (2023)
+- {{Tamil Nadu, Gujarat, Karnataka, Maharashtra, Rajasthan}} major states
+- Wind potential: {{~300 GW}} at 100m hub height
+
+---
+
+## <b>Offshore Wind Energy </b>
+
+- Target: {{5 GW by 2022, 30 GW by 2030}} (National Offshore Wind Policy, 2015)
+- Potential: {{127 GW}} in India's exclusive economic zone
+- {{11,098 km}} coastline available
+- Challenges: {{High costs, regulatory framework}}
+
+---
+
+## <b>Challenges </b>
+
+- {{Land availability}} for wind farms
+- {{Transmission infrastructure}} to connect remote sites
+- {{Noise pollution, bird strikes}}
+- {{Grid integration}} due to intermittency
+
+---
+
+## <b>39. HYBRID ENERGY </b>
+
+---
+
+## <b>Concept </b>
+
+- {{Combining solar and wind}} power with storage
+- Addresses: {{Variability of individual sources}}
+- Complementary: {{Wind blows more at night, solar during day}}
+
+---
+
+## <b>National Wind-Solar Hybrid Policy (2018) </b>
+
+- {{No additional transmission charges}} for hybridization at existing plants
+- {{CEA and CERC}} to formulate standards
+- Aims: {{Optimal utilization}} of transmission infrastructure
+
+---
+
+## <b>40. BIOFUELS AND BIOENERGY </b>
+
+---
+
+## <b>National Bioenergy Programme </b>
+
+- Duration: {{FY 2021-22 to 2025-26}}
+- Sub-schemes: {{Waste to Energy, Biomass, Biogas Programme}}
+- Biomass potential: {{500 million tonnes/year}}; surplus {{120-150 million tonnes}}
+
+---
+
+## <b>Biofuels </b>
+
+- {{Renewable fuels from biomass}} (crop stubble, plant waste, MSW)
+- Types: {{Bio-ethanol, bio-diesel, CBG, bio-hydrogen}}
+- Contribution: {{12.83%}} of renewable energy generation
+
+---
+
+## <b>Ethanol Blending Program (EBP) </b>
+
+- Achieved: {{10% ethanol blending}} in June 2022
+- Target: {{20% blending (E20) by 2025-26}} (advanced from 2030)
+- Savings potential: {{$4 billion annually}} (USD 30,000 crore)
+- Benefits: {{Carbon neutral, farmer income, import reduction}}
+
+---
+
+## <b>Pradhan Mantri JI-VAN Yojana (2019) </b>
+
+- {{Advanced biofuel production}} from agricultural/forest residues, MSW
+- Aim: {{Create ecosystem}} for 2G ethanol projects
+
+---
+
+## <b>GOBARdhan Scheme </b>
+
+- {{Galvanizing Organic Bio-Agro Resources DHAN}}
+- {{Converting cattle dung, organic waste}} to biogas, bio-CNG, compost
+- {{500 new plants}} targeted (2023-24): {{200 CBG + 300 community/cluster-based}}
+
+---
+
+## <b>Global Biofuels Alliance (GBA) </b>
+
+- Launched at {{G20 Summit, New Delhi (2023)}}
+- {{24 member countries, 12 international organizations}}
+- Market size: {{$109.11 billion (2024) → $182.88 billion (2034)}}
+- IEA predicts: {{3.5-5x growth in biofuels by 2050}}
+
+---
+
+## <b>41. METHANOL ECONOMY </b>
+
+---
+
+## <b>Benefits </b>
+
+- {{Reduced emissions, greater energy security}}
+- {{Substitute for petrol, diesel, cooking fuel}}
+- {{Import dependency reduction}}
+- {{Near zero pollution}}
+- {{5 million jobs}} potential
+
+---
+
+## <b>Current Status </b>
+
+- Installed capacity: {{2 MT/year}}
+- NITI Aayog target: {{20 MT/year}} by 2025
+- Sources: {{High ash coal, stranded gas, biomass}}
+
+---
+
+## <b>Initiatives </b>
+
+- {{Methanol Cooking Fuel Program}}: Asia's first (Assam Petrochemicals)
+- {{BIS standards}} for blending 20% DME with LPG
+
+---
+
+## <b>42. HYDROGEN-BASED ENERGY </b>
+
+---
+
+## <b>Hydrogen Facts </b>
+
+- India consumption: {{6 million metric tonnes/year}}
+- {{2.5 times}} energy per tonne vs natural gas
+- Delhi: {{First city to operate H-CNG buses}} (pilot, October 2020)
+
+---
+
+## <b>National Green Hydrogen Mission </b>
+
+- Target: {{5 MMT green hydrogen}} by 2030
+- Components: {{SIGHT (incentives), pilot projects, SHIP (R&D), skill development}}
+- {{Green hydrogen auctions}} by SECI
+
+---
+
+## <b>Challenges </b>
+
+- {{High separation costs}} from companion substances
+- {{Storage and transport difficulties}}
+- {{Highly flammable}} (4-75% concentrations in air)
+
+---
+
+## <b>43. ELECTRIC VEHICLES POLICY (UPSC 2023) </b>
+
+---
+
+## <b>Targets (2030) </b>
+
+- {{30%}} private cars
+- {{70%}} commercial cars
+- {{40%}} buses
+- {{80%}} two and three-wheelers
+
+---
+
+## <b>Government Initiatives </b>
+
+- {{NEMMP 2020}}: National Electric Mobility Mission Plan
+- {{FAME India Scheme}}: Faster Adoption of EVs
+- {{GST reduced from 12% to 5%}} on EVs
+- {{Green license plates}} for battery-operated vehicles
+
+---
+
+## <b>Electric Mobility Promotion Scheme 2024 </b>
+
+- Focus: {{e-2W and e-3W}} adoption
+- Boost: {{Green mobility, EV manufacturing ecosystem}}
+
+---
+
+## <b>44. BATTERY ENERGY STORAGE SCHEME </b>
+
+---
+
+- Target: {{4,000 MWh}} by 2030-31
+- Viability Gap Funding: {{Up to 40% of capital cost}}
+- Initial outlay: {{Rs. 9,400 crore}} (budgetary support Rs. 3,760 crore)
+- {{85%}} capacity allocated to Discoms
+
+---
+
+## <b>45. ENVIRONMENT IMPACT ASSESSMENT (EIA) </b>
+
+---
+
+## <b>Definition </b>
+
+- {{Systematic process to identify, predict, evaluate}} environmental impacts of projects before decision-making
+
+---
+
+## <b>Objectives (Brundtland Commission) </b>
+
+- Design {{greener project approach}}
+- Ensure {{effective resource utilization}}
+- Identify {{actions to lessen potential effects}}
+- Enable {{informed decision-making}}
+- {{Protect human health and safety}}
+- {{Prevent serious environmental harm}}
+- {{Preserve ecology and natural resources}}
+- {{Strengthen social components}}
+
+---
+
+## <b>Guiding Principles of EIA </b>
+
+| Principle | Description |
+|-----------|-------------|
+| <b>Participation </b> | {{Involve public in documentation and decision-making}} |
+| <b>Transparency </b> | {{Public access to information}} |
+| <b>Accountability </b> | {{Decision-maker responsible for environmental protection}} |
+| <b>Credibility </b> | {{Professional, impartial assessment}} |
+| <b>Cost-effective </b> | {{Achieve objectives within available resources}} |
+| <b>Integrated </b> | {{Address social, economic, biophysical interrelationships}} |
+
+---
+
+## <b>EIA Process </b>
+
+1. <b>Identification </b>: {{Impacts, zones, mitigation possibilities}}
+2. <b>Screening </b>: {{Scale, location, statutory clearances}}
+3. <b>Scoping </b>: {{Identify and compare alternatives}}
+4. <b>Impact Prediction </b>: {{Positive/negative, reversible/irreversible}}
+5. <b>Mitigation </b>: {{Prevent, minimize, bypass impacts}}
+6. <b>Reporting </b>: {{DPR, Environment Impact Statement (EIS)}}
+7. <b>Public Hearing </b>: {{Inform, consult affected public}}
+8. <b>Review </b>: {{Based on stakeholder comments}}
+9. <b>Decision Making </b>: {{Final decision by Impact Assessment Authority}}
+10. <b>Monitoring </b>: {{Monitor implementation phases}}
+11. <b>Audit </b>: {{Feedback and learning after implementation}}
+
+---
+
+## <b>EIA Notification, 2006 </b>
+
+- {{Decentralized approval}} into Category A (national) and Category B (state)
+- <b>Category A </b>: {{National appraisal by IAA, EAC}} (mandatory clearance)
+- <b>Category B </b>: {{State appraisal by SEIAA, SEAC}} (screened)
+- <b>B1 </b>: Mandatory EIA required
+- <b>B2 </b>: Exempt from EIA
+
+---
+
+## <b>Draft EIA Notification, 2020 </b>
+
+- {{Notice period reduced from 30 to 20 days}}
+- Exemptions: {{A, B1, B2 categories from public scrutiny}}
+- Post-facto clearance: {{Judiciary rejected as against environmental law}}
+- Issues: {{Encourages violations, easy clearance for 'strategic' projects}}
+
+---
+
+## <b>PARIVESH </b>
+
+- {{Web-based platform}} for environmental clearances
+- Launched: {{2018 by MoEFCC}}
+- Benefits: {{Reduced costs/time, transparency, streamlined workflow}}
+
+---
+
+## <b>Social Impact Assessment (SIA) </b>
+
+- {{Identifies social impacts}} of projects on individuals, communities
+- Dimensions: {{Ways of life, culture, community, health and well-being}}
+- Required under: {{Right to Fair Compensation Act, 2013}}
+
+---
+
+## <b>Strategic Environmental Assessment (SEA) </b>
+
+- {{Evaluates environmental impacts}} at policy/plan/program level
+- Benefits: {{Better coordination, cross-sectoral actions, improved project EIAs}}
+
+---
+
+## <b>Case Studies (NGO/Activist Influence) </b>
+
+| Project | NGO/Activist | Outcome |
+|---------|--------------|---------|
+| <b>Niyamgiri Bauxite Mining </b> | Survival International, Dongria Kondh | {{SC upheld tribal rights, Gram Sabha approval}} |
+| <b>Mumbai Coastal Road </b> | Vanashakti, Conservation Action Trust | {{HC halted construction (2019)}} |
+| <b>POSCO Steel Plant </b> | Posco Pratirodh Sangram Samiti | {{EC suspended, POSCO withdrew (2017)}} |
+| <b>Aarey Metro Car Shed </b> | Save Aarey Movement | {{800 acres preserved, car shed relocated}} |
+
+---
+
+# <b>SUMMARY TABLE: KEY TARGETS & COMMITMENTS </b>
+
+| Target | Value | Deadline |
+|--------|-------|----------|
+| Non-fossil energy capacity | {{500 GW}} | 2030 |
+| Renewable share | {{50%}} | 2030 |
+| Solar capacity | {{280 GW}} | 2030 |
+| Green hydrogen | {{5 MMT}} | 2030 |
+| Ethanol blending | {{20% (E20)}} | 2025-26 |
+| EV (2-wheelers) | {{80%}} | 2030 |
+| Tiger population | {{5,000}} | 2026 |
+| Protected areas | {{30% land/ocean}} | 2030 |
+| Carbon neutrality | {{2070}} | - |
+| Forest cover | {{33.3%}} | - |
+
+---
+
+# <b>SUMMARY TABLE: KEY SCHEMES </b>
+
+| Scheme | Purpose |
+|--------|---------|
+| <b>PM-KUSUM </b> | Solar pumps for farmers |
+| <b>GOBARdhan </b> | Biogas from organic waste |
+| <b>FAME India </b> | EV adoption |
+| <b>SIGHT </b> | Green hydrogen incentives |
+| <b>MISHTI </b> | Mangrove conservation |
+| <b>NRLP </b> | River interlinking |
+| <b>ISA </b> | Solar energy cooperation |
+| <b>GBA </b> | Biofuels alliance |
+
+---
+
+# <b>SUMMARY TABLE: KEY ACTS </b>
+
+| Act | Year | Purpose |
+|-----|------|---------|
+| <b>Biological Diversity Act </b> | 2002 | Biodiversity conservation |
+| <b>Biological Diversity Amendment </b> | 2023 | Ease of business |
+| <b>Forest (Conservation) Amendment </b> | 2023 | Forest exemptions |
+| <b>EIA Notification </b> | 2006 | Project appraisal |
+| <b>EPA </b> | 1986 | Environmental protection |
+| <b>Water Act </b> | 1974 | Water pollution control |
+| <b>Air Act </b> | 1981 | Air pollution control |
+
+---
+
+# <b>SUMMARY TABLE: KEY TREATIES </b>
+
+| Treaty | Year | Purpose |
+|--------|------|---------|
+| <b>Montreal Protocol </b> | 1987 | Ozone layer protection |
+| <b>Kyoto Protocol </b> | 1997 | GHG emission targets |
+| <b>Paris Agreement </b> | 2015 | Climate change action |
+| <b>Ramsar Convention </b> | 1971 | Wetland conservation |
+| <b>CBD </b> | 1992 | Biodiversity conservation |
+| <b>UNCLOS </b> | 1982 | Law of the Sea |
+
+---
+
+# <b>KEY UPSC PREVIOUS YEAR QUESTIONS </b>
+
+| Year | Topic |
+|------|-------|
+| 2023 | Marine Pollution, Electric Vehicles, Oil Pollution |
+| 2022 | Photochemical Smog, Climate Change slower in India |
+| 2021 | ISA, OSOWOG, WHO Air Quality Guidelines |
+| 2020 | NCAP, EIA Notification 2006, Solar Energy |
+| 2019 | Carrying Capacity, Coastal Sand Mining |
+| 2018 | Sikkim Organic State, Wetlands Conservation, Solid Waste |
+| 2017 | Climate Change Causes, Interlinking of Rivers |
+| 2014 | Carbon Credit Trading, EIA Thermal Plants |
+| 2013 | Illegal Mining, National Water Policy |
+
+
+
+---
+
+## <b>46. SUSTAINABLE DEVELOPMENT GOALS (SDGs) </b>
+
+---
+
+## <b>SDG Framework </b>
+
+- <b>17 Goals </b> adopted by UN in {{2015}} under {{Agenda 2030}}
+- Replaced {{Millennium Development Goals (MDGs)}}
+- Universally applicable to all countries
+
+---
+
+## <b>SDG 15: Life on Land </b>
+
+- {{Protect, restore, promote}} sustainable use of terrestrial ecosystems
+- {{Combat desertification, halt land degradation, reverse biodiversity loss}}
+
+---
+
+## <b>Rio+20 (2012) </b>
+
+- {{UN Conference on Sustainable Development}}
+- Objective: {{Develop SDGs}} converging with post-2015 agenda
+
+---
+
+## <b>47. ENVIRONMENTAL CONSERVATION ACTS & POLICIES </b>
+
+---
+
+## <b>Water (Prevention and Control of Pollution) Act, 1974 </b>
+
+- Objective: {{Prevent and control water pollution}} and restore wholesomeness
+- <b>Regulatory Authority </b>: {{State Pollution Control Boards (SPCBs)}} enforce effluent standards
+- <b>CPCB </b>: {{Central Pollution Control Board}} for Union Territories
+- <b>1988 Amendment </b>: Empowered closure of {{defaulting industrial plants}}
+
+---
+
+## <b>Water (Amendment) Act, 2024 </b>
+
+- {{Exempt certain industrial categories}} from outlet restrictions
+- Appoint {{Adjudicating Officer (not below Joint Secretary)}} to impose penalty
+- <b>Penalty </b>: {{Rs. 10,000 to Rs. 15 lakhs}}; {{Rs. 10,000 per day}} for persistent contravention
+
+---
+
+## <b>Air (Prevention and Control of Pollution) Act, 1981 </b>
+
+- Enacted to implement {{Stockholm Conference (1972)}} decisions
+- Extended {{CPCB and SPCB authority}} to air pollution control
+- Industries must obtain {{"consent" from SPCBs}} in designated areas
+
+---
+
+## <b>Wildlife (Protection) Act, 1972 </b>
+
+- Establishes {{legal framework}} for protection, preservation, management of wildlife
+- Controls {{trade in wildlife and wildlife products}}
+- <b>Schedules </b>: {{Six categories based on protection level}}
+
+---
+
+## <b>Wildlife (Protection) Amendment Act, 2022 </b>
+
+- {{Implements CITES provisions}}
+- Reduces schedules from {{6 to 4}}:
+  - Schedule I: {{Highest protection}}
+  - Schedule II: {{Lesser degree}}
+  - Schedule III: {{Plant species}}
+  - Schedule IV: {{CITES specimens}}
+- <b>Increased Penalties </b>: {{Rs. 1 lakh (general)}}, {{Rs. 25,000 (specially protected)}}
+
+---
+
+## <b>Environment Protection Act, 1986 </b>
+
+- Constitutional Basis: {{Article 48A}} (DPSP) and {{Article 51A(g)}} (Fundamental Duties)
+- Central Government powers: {{Take all measures to prevent/control pollution}}
+- <b>Locus Standi </b>: {{Even common citizens}} can approach court
+- <b>Penal Provisions </b>: Imprisonment up to {{5 years}}, fine up to {{Rs. 1 lakh}}
+
+---
+
+## <b>Biological Diversity Act, 2002 </b>
+
+- Fulfills objectives of {{UN Convention on Biological Diversity (CBD) 1992}}
+- <b>Three-Tier Structure </b>:
+  1. <b>National Biodiversity Authority (NBA) </b>: {{Apex body for policies, approvals}}
+  2. <b>State Biodiversity Boards (SBB) </b>: {{Implementing within state}}
+  3. <b>Biodiversity Management Committees (BMC) </b>: {{Local level management}}
+
+---
+
+## <b>Indian Forest Act, 1927 </b>
+
+- Consolidation of {{previous forest laws}} into single legislation
+- Declaration of: {{Reserved Forest, Protected Forest, Village Forest}}
+- {{Regulation of forest produce movement}} and transit
+
+---
+
+## <b>Forest Conservation Act, 1980 </b>
+
+- Purpose: {{Regulate and limit utilization}} of forests for non-forest purposes
+- {{Advisory Committee}} provides guidance to Central Government
+
+---
+
+## <b>National Forest Policy, 1988 </b>
+
+- {{Preservation of Ecological Equilibrium}}
+- {{33% forest/tree cover}} target (later revised)
+- {{People's Participation}} through Joint Forest Management
+
+---
+
+## <b>Forest Rights Act, 2006 </b>
+
+- Recognized Rights: {{Community rights, MFP rights, traditional knowledge rights}}
+- <b>Gram Sabha </b>: {{Designated as competent authority}} for determining forest rights
+- <b>Minor Forest Produce (MFP) </b>: {{Bamboo, tendu leaves, mahua, honey, lac, medicinal plants}}
+- Rights are {{heritable but not alienable}}
+
+---
+
+## <b>Coastal Regulation Zone (CRZ) Notification </b>
+
+- <b>1991 </b>: {{First CRZ notification}}
+- <b>2011 </b>: {{Four categories (CRZ I, II, III, IV)}}
+- <b>2018 </b>: 
+  - CRZ III split: {{CRZ IIIA (densely populated)}}, {{CRZ IIIB (lower density)}}
+  - No-development zone for CRZ IIIA: {{50 meters}} from HTL
+  - No-development zone for CRZ IIIB: {{200 meters}} from HTL
+
+---
+
+## <b>Wetland Conservation and Management Rules, 2017 </b>
+
+- {{State Wetland Authority (SWA)}} required in every state/UT
+- {{Wise Use Principle}} for sustainable practices
+- {{National Wetland Committee (NWC)}} replaces Central Wetlands Regulatory Authority
+- {{Digital Inventory}} required every 10 years
+
+---
+
+## <b>National Green Tribunal (NGT) Act, 2010 </b>
+
+- India became {{third country}} (after Australia, New Zealand) to have specialized environmental tribunal
+- Addresses civil cases under {{seven environmental laws}}
+- <b>Penalties </b>: Imprisonment up to {{3 years}}, fine up to {{Rs. 10 crore}}
+- Appeal to Supreme Court within {{90 days}}
+
+---
+
+## <b>48. INTERNATIONAL ENVIRONMENTAL EFFORTS </b>
+
+---
+
+## <b>Stockholm Conference (1972) </b>
+
+- {{UN Conference on the Human Environment}}
+- Created {{UN Environment Programme (UNEP)}}
+- {{Stockholm+50 (2022)}}: {{Right to clean, healthy, sustainable environment}}
+
+---
+
+## <b>Earth Summit - Rio (1992) </b>
+
+- Outcomes: {{Agenda 21}}, {{UNFCCC}}, {{CBD}}, Forest Principles
+- <b>Rio Conventions </b>: CBD, UNCCD, UNFCCC
+- <b>Agenda 21 </b>: {{Blueprint for 21st-century sustainability}}
+
+---
+
+## <b>UNFCCC (1992) </b>
+
+- Signed at Earth Summit; headquartered in {{Bonn, Germany}}
+- <b>Parties </b>: {{198 parties}} including India
+
+---
+
+## <b>UN Convention on Biological Diversity (1992) </b>
+
+- <b>Parties </b>: {{196 nations}} (all UN members except USA)
+- <b>Cartagena Protocol (2000) </b>: {{Movement, handling, use of LMOs}}
+- <b>Nagoya Protocol (2010) </b>: {{Access to genetic resources and benefit sharing}}
+
+---
+
+## <b>UNCCD (1994) </b>
+
+- Focus: {{Desertification, land degradation, drought}} in arid, semi-arid areas
+- <b>COP 16 (2024) </b>: {{30th anniversary in Saudi Arabia}}
+
+---
+
+## <b>REDD+ </b>
+
+- Framework created by {{UNFCCC}} to reduce emissions from {{deforestation and forest degradation}}
+- Guides towards {{sustainable forest management}} and conservation
+
+---
+
+## <b>International Treaty on PGRFA (2001) </b>
+
+- {{Svalbard Global Seed Vault}} provided international legal framework under this treaty
+- <b>GB9 Session (India hosted) </b>: {{India appointed Co-Chair of Working Group on Enhancement of MLS}}
+
+---
+
+## <b>49. INDIGENOUS PEOPLE AND FOREST CONSERVATION </b>
+
+---
+
+## <b>Issues </b>
+
+- After {{World Heritage designation}}, indigenous people displaced from habitats
+- {{Forest Rights Act (FRA)}} implementation remains {{lax in many states}}
+- {{Development vs Conservation}} conflict: Dams, mining, railway lines
+- {{More than 3 lakh hectares}} of reserved forest land under encroachment
+
+---
+
+## <b>Role in Conservation </b>
+
+- {{Magico-religious beliefs}} lead to conservation of plants
+- {{Traditional knowledge}} for cultivation of medicinal plants
+- {{Sacred Groves}}: Vital role in preserving {{biodiversity in virgin forests}}
+- {{Aka Tribes of Arunachal Pradesh}}: {{Only necessary components}} taken from forests
+
+---
+
+## <b>Way Forward </b>
+
+- Recognition of {{indigenous people's rights}} to preserve biodiversity
+- {{Effective FRA implementation}} through trust building
+- {{Traditional knowledge conservation}} (Biodiversity Act 2002)
+
+---
+
+## <b>50. FOREST CONSERVATION - DETAILED STATISTICS (ISFR 2023) </b>
+
+---
+
+## <b>Forest Cover India </b>
+
+- Total: {{827,356.95 km²}} ({{25.17% of geographical area}})
+- Forest cover: {{715,342.61 km²}} ({{21.76%}})
+- Tree cover: {{112,014.34 km²}} ({{3.41%}})
+- Overall increase: {{1,445.81 km²}}
+
+---
+
+## <b>State-wise Performance </b>
+
+| State | Change |
+|-------|--------|
+| <b>Maximum Increase (overall) </b>: Chhattisgarh ({{684 km²}}), UP ({{559 km²}}), Odisha ({{559 km²}}), Rajasthan ({{394 km²}}) |
+| <b>Maximum Increase (forest) </b>: Mizoram ({{242 km²}}), Gujarat ({{180 km²}}), Odisha ({{152 km²}}) |
+| <b>Largest Decrease </b>: MP ({{612.41 km²}}), Karnataka ({{459.36 km²}}), Ladakh ({{159.26 km²}}), Nagaland ({{125.22 km²}}) |
+
+---
+
+## <b>Top States by Forest Cover </b>
+
+- {{Madhya Pradesh}}: {{77,073 km²}}
+- {{Arunachal Pradesh}}: {{65,882 km²}}
+- {{Chhattisgarh}}: {{55,812 km²}}
+
+---
+
+## <b>Forest Cover Percentage </b>
+
+- {{Lakshadweep}}: {{91.33%}}
+- {{Mizoram}}: {{85.34%}}
+- {{Andaman & Nicobar}}: {{81.62%}}
+- {{Eight states/UTs}} above {{75%}}
+
+---
+
+## <b>Carbon Stock </b>
+
+- Total: {{7,285.5 million tonnes}} ({{+81.5 Mt from 2021}})
+- India's carbon stock: {{30.43 billion tonnes CO₂ equivalent}}
+- Top: Arunachal Pradesh ({{1,021 Mt}}), MP ({{608 Mt}}), Chhattisgarh ({{505 Mt}})
+
+---
+
+## <b>Mangrove Cover </b>
+
+- Total: {{4,991.68 km²}} ({{0.15% of geographical area}})
+- Decrease: {{7.43 km²}} since 2021
+
+---
+
+## <b>51. FOREST (CONSERVATION) AMENDMENT ACT 2023 - DETAILED </b>
+
+---
+
+## <b>Land under Purview </b>
+
+- {{Forest land declared/notified}} under Indian Forest Act, 1927
+- Land notified as forest on or after {{October 25, 1980}}
+- {{Excludes}} land changed from forest use before {{December 12, 1996}}
+
+---
+
+## <b>Exempted Categories </b>
+
+- Rail lines/public roads: {{Up to 0.10 hectare}}
+- Within {{100 km}} from international borders, LoC, LAC: {{For strategic projects}}
+- Security/defense projects: {{Up to 10 hectares}}
+- Left-wing extremism areas: {{Up to 5 hectares}}
+
+---
+
+## <b>Supreme Court: T.N. Godavarman Case (1996) </b>
+
+- Definition of "forest" expanded to:
+  - All areas recorded as "forest" in government records
+  - All areas conforming to "dictionary" meaning
+  - Areas identified as "forest" by expert committees
+
+---
+
+## <b>Van (Sanrakshan Evam Samvardhan) Rules, 2023 </b>
+
+- {{Rule 16}}: State Governments must prepare consolidated record within {{one year}}
+
+---
+
+## <b>52. WESTERN GHATS CONSERVATION - DETAILED </b>
+
+---
+
+## <b>Key Statistics </b>
+
+- Flowering plants: {{5,000 species}}
+- Bird species: {{508}}
+- Mammal species: {{139}}
+- Endemism: {{30% flowering plants}}, {{77% amphibians}}, {{66% reptiles}}
+- {{35% forest cover loss}} over last 90 years ({{ISRO study}})
+
+---
+
+## <b>Madhav Gadgil Committee (2011) </b>
+
+- Recommended: {{All of Western Ghats}} be declared ESA
+
+---
+
+## <b>Kasturirangan Committee (2012) </b>
+
+- Recommended: {{Only 37% of total area}} to be brought under ESA
+- Complete ban on {{mining, quarrying, sand mining}} in ESA
+- No thermal power projects; hydropower only after {{detailed study}}
+
+---
+
+## <b>53. CORAL REEFS - DETAILED </b>
+
+---
+
+## <b>Growth Conditions </b>
+
+- Temperature: {{Not below 20°C}}; favorable {{23-25°C}}
+- Salinity: {{27-40%}}
+- Depth: {{Less than 50 m}}; maximum {{200m}}
+
+---
+
+## <b>Global Statistics </b>
+
+- {{14% of coral reefs}} lost between 2009-2018 ({{GCRMN}})
+- {{70-90% decline}} predicted at {{1.5°C warming}} by 2100 ({{IPCC}})
+- Gulf of Mannar: {{37% (2005) to 27.3% (2021)}}
+
+---
+
+## <b>Restoration Methods </b>
+
+- <b>Biological </b>: {{Coral growth and transplanting}}
+- <b>Structural </b>: {{Artificial reefs, sinking wrecks}}
+- <b>Physical </b>: {{Improving growth conditions}}
+
+---
+
+## <b>Global Coral Initiatives </b>
+
+- {{International Coral Reef Initiative (ICRI)}}
+- {{Coral Reef Breakthrough Initiative}}
+- {{Global Coral Reef Alliance (GCRA)}}
+
+---
+
+
+</textarea>
+
+<!-- ==========================================
+     END OF YOUR CONTENT
+=========================================== -->
+
+
+<button id="menu-toggle" class="hidden"
+        onclick="toggleSidebar()">☰</button>
+
+<aside id="sidebar">
+
+    <div class="sidebar-controls">
+        <button onclick="changeSize(1)">Zoom +</button>
+        <button onclick="changeSize(-1)">Zoom -</button>
+
+        <button onclick="toggleTheme()">Theme</button>
+        <button onclick="location.reload()">Reload</button>
+
+        <button onclick="massReveal(true)">Show All</button>
+        <button onclick="massReveal(false)">Hide All</button>
+
+        <button class="full-width"
+                onclick="toggleCurrentSection()">
+            Toggle Visible Section
+        </button>
+    </div>
+
+    <div id="toc"></div>
+
+</aside>
+
+<main id="reader-frame" class="hidden">
+    <div id="content-target"></div>
+</main>
+
+
+<script>
+
+const contentTarget =
+    document.getElementById('content-target');
+
+const tocTarget =
+    document.getElementById('toc');
+
+const sidebar =
+    document.getElementById('sidebar');
+
+let currentSize = 13;
+
+
+function toggleSidebar() {
+    sidebar.classList.toggle('open');
+}
+
+
+function toggleTheme() {
+    const b = document.body;
+
+    b.setAttribute(
+        'data-theme',
+        b.getAttribute('data-theme') === 'dark'
+            ? 'light'
+            : 'dark'
+    );
+}
+
+
+function changeSize(n) {
+    currentSize += n;
+    document.body.style.fontSize = currentSize + 'px';
+}
+
+
+/* MAIN RENDER FUNCTION */
+
+function render(rawText) {
+
+    const lines = rawText.split('\n');
+
+    let html = '';
+    let tocItems = [];
+    let currentSecId = 0;
+
+    const extractWords = (str) => {
+        return str
+            .replace(/[{}]/g, '')
+            .replace(/[#*•-]/g, '')
+            .trim()
+            .split(/\s+/)
+            .slice(0, 5)
+            .join(' ');
+    };
+
+    html += `<div class="section-block"
+                  id="block-${currentSecId}">`;
+
+    lines.forEach((line, index) => {
+
+        const text = line.trim();
+
+        if (!text) return;
+
+        if (text.startsWith('##')) {
+
+            html += `<h2>${text.replace('##','')}</h2>`;
+
+        } else if (text.startsWith('#')) {
+
+            html += `<h1>${text.replace('#','')}</h1>`;
+
+            tocItems.push({
+                id: `block-${currentSecId}`,
+                label: extractWords(text) || "Section"
+            });
+
+        } else if (text.startsWith('---')) {
+
+            currentSecId++;
+
+            html += `</div><hr>
+                     <div class="section-block"
+                     id="block-${currentSecId}">`;
+
+            let nextText = "";
+
+            for (let j = index + 1; j < lines.length; j++) {
+                if (lines[j].trim()) {
+                    nextText = lines[j].trim();
+                    break;
+                }
+            }
+
+            tocItems.push({
+                id: `block-${currentSecId}`,
+                label: extractWords(nextText) ||
+                       "Block " + currentSecId
+            });
+
+        } else if (/^[-*•]/.test(text)) {
+
+            html += `<li>${text.replace(/^[-*•]\s*/, '')}</li>`;
+
+        } else {
+
+            html += `<p>${text}</p>`;
+
+        }
+
+    });
+
+    html += '</div>';
+
+    contentTarget.innerHTML = recursiveMask(html);
+
+    tocTarget.innerHTML = tocItems.map(item =>
+        `<a href="#${item.id}"
+            class="toc-link"
+            onclick="toggleSidebar()">
+            ${item.label}...
+        </a>`
+    ).join('');
+
+    document.getElementById('reader-frame')
+        .classList.remove('hidden');
+
+    document.getElementById('menu-toggle')
+        .classList.remove('hidden');
+
+    attachPillLogic();
+}
+
+
+/* RECURSIVE MASKING */
+
+function recursiveMask(str) {
+
+    let buffer = str;
+
+    const maskRegex = /\{\{([^{}]+)\}\}/g;
+
+    while (buffer.includes('{{')) {
+
+        let next = buffer.replace(
+            maskRegex,
+            (match, inner) => {
+                return `<span class="mask-pill">
+                            <span class="mask-content">${inner}</span>
+                        </span>`;
+            }
+        );
+
+        if (next === buffer) break;
+
+        buffer = next;
+    }
+
+    return buffer;
+}
+
+
+/* INDIVIDUAL MASK CLICK */
+
+function attachPillLogic() {
+
+    document.querySelectorAll('.mask-pill')
+        .forEach(pill => {
+
+            pill.onclick = (e) => {
+                e.stopPropagation();
+                pill.classList.toggle('revealed');
+            };
+
+        });
+}
+
+
+/* SHOW / HIDE ALL */
+
+function massReveal(reveal) {
+
+    document.querySelectorAll('.mask-pill')
+        .forEach(p => {
+
+            reveal
+                ? p.classList.add('revealed')
+                : p.classList.remove('revealed');
+
+        });
+}
+
+
+/* TOGGLE CURRENT SECTION */
+
+function toggleCurrentSection() {
+
+    const sections =
+        document.querySelectorAll('.section-block');
+
+    let activeSection = null;
+    let minOffset = Infinity;
+
+    sections.forEach(sec => {
+
+        const rect = sec.getBoundingClientRect();
+        const offset = Math.abs(rect.top);
+
+        if (offset < minOffset) {
+            minOffset = offset;
+            activeSection = sec;
+        }
+
+    });
+
+    if (activeSection) {
+
+        const pills =
+            activeSection.querySelectorAll('.mask-pill');
+
+        const shouldReveal =
+            !pills[0]?.classList.contains('revealed');
+
+        pills.forEach(p => {
+
+            shouldReveal
+                ? p.classList.add('revealed')
+                : p.classList.remove('revealed');
+
+        });
+    }
+}
+
+
+/* ==========================================
+   AUTOMATICALLY LOAD EMBEDDED TEXT
+=========================================== */
+
+render(
+    document.getElementById('embedded-text').value
+);
+
+</script>
+
+</body>
+</html>

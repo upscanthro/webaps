@@ -1,0 +1,2768 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stitch Reader Ultimate: Master Edition</title>
+
+<style>
+:root {
+    --bg: #0a0a0a;
+    --text: #a0a0a0;
+    --header: #ffffff;
+    --border: #222;
+    --pill-bg: #151515;
+    --pill-border: #333;
+    --reveal-border: rgba(255,255,255,0.12);
+    --sidebar-w: 260px;
+}
+
+[data-theme="light"] {
+    --bg: #fcfcfc;
+    --text: #333;
+    --header: #000;
+    --border: #e0e0e0;
+    --pill-bg: #f0f0f0;
+    --pill-border: #d0d0d0;
+    --reveal-border: rgba(0,0,0,0.1);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+
+body {
+    background:var(--bg);
+    color:var(--text);
+    font-family:"JetBrains Mono","Cascadia Code","Fira Code",monospace;
+    font-size:13px;
+    line-height:1.3;
+    transition:background .2s,color .2s;
+    overflow-x:hidden;
+}
+
+/* HAMBURGER */
+#menu-toggle {
+    position:fixed;
+    top:15px;
+    right:15px;
+    z-index:1100;
+    background:var(--bg);
+    border:1px solid var(--border);
+    color:var(--text);
+    width:35px;
+    height:35px;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:18px;
+    border-radius:4px;
+    box-shadow:0 4px 10px rgba(0,0,0,.3);
+}
+
+/* SIDEBAR */
+#sidebar {
+    position:fixed;
+    right:-280px;
+    top:0;
+    bottom:0;
+    width:var(--sidebar-w);
+    background:var(--bg);
+    border-left:1px solid var(--border);
+    z-index:1050;
+    transition:right .2s ease;
+    display:flex;
+    flex-direction:column;
+    padding:60px 15px 20px;
+}
+
+#sidebar.open { right:0; }
+
+.sidebar-controls {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:4px;
+    margin-bottom:20px;
+}
+
+.sidebar-controls button {
+    background:var(--pill-bg);
+    border:1px solid var(--pill-border);
+    color:var(--text);
+    padding:6px;
+    font-family:inherit;
+    font-size:9px;
+    cursor:pointer;
+    text-transform:uppercase;
+    font-weight:bold;
+}
+
+.sidebar-controls button:hover {
+    background:var(--border);
+    color:var(--header);
+}
+
+.sidebar-controls .full-width {
+    grid-column:span 2;
+}
+
+#toc {
+    flex-grow:1;
+    overflow-y:auto;
+    border-top:1px solid var(--border);
+    padding-top:10px;
+}
+
+.toc-link {
+    display:block;
+    padding:4px 0;
+    color:var(--text);
+    text-decoration:none;
+    font-size:11px;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    border-bottom:1px solid transparent;
+}
+
+.toc-link:hover {
+    color:var(--header);
+    border-bottom-color:var(--border);
+}
+
+/* READER */
+#reader-frame {
+    padding:60px 20px;
+    width:100%;
+    max-width:100%;
+}
+
+.section-block {
+    margin-bottom:25px;
+    scroll-margin-top:20px;
+}
+
+h1 {
+    font-size:1.4rem;
+    color:var(--header);
+    margin-bottom:6px;
+    border-bottom:1px solid var(--border);
+    padding-bottom:4px;
+}
+
+h2 {
+    font-size:1.1rem;
+    color:var(--header);
+    margin-top:10px;
+    margin-bottom:4px;
+}
+
+ul { list-style:none; }
+
+li {
+    position:relative;
+    padding-left:18px;
+    margin-bottom:2px;
+}
+
+li::before {
+    content:"*";
+    position:absolute;
+    left:0;
+    opacity:.5;
+}
+
+p { margin-bottom:6px; }
+
+hr {
+    border:0;
+    border-top:1px dashed var(--border);
+    margin:20px 0;
+}
+
+/* MASKED TEXT */
+.mask-pill {
+    display:inline;
+    background:var(--pill-bg);
+    border:1px solid var(--pill-border);
+    padding:0 3px;
+    border-radius:2px;
+    cursor:pointer;
+    user-select:none;
+}
+
+.mask-content {
+    filter:blur(14px);
+    opacity:0;
+    pointer-events:none;
+}
+
+.mask-pill.revealed {
+    background:transparent;
+    border:1px solid var(--reveal-border);
+}
+
+.mask-pill.revealed > .mask-content {
+    filter:blur(0);
+    opacity:1;
+    pointer-events:auto;
+    font-style:italic;
+}
+
+.mask-pill:not(.revealed)::after {
+    content:'...';
+    font-size:10px;
+    opacity:.4;
+    margin-left:2px;
+}
+
+.hidden { display:none !important; }
+</style>
+</head>
+
+<body data-theme="dark">
+
+<!-- ==========================================
+     YOUR CONTENT GOES HERE
+     Replace the sample text with your TXT content.
+     Keep the textarea opening and closing tags.
+=========================================== -->
+
+<textarea id="embedded-text" class="hidden">
+
+
+# PART 1: GEOMORPHOLOGY
+
+---
+
+## ORIGIN AND EVOLUTION OF EARTH
+
+• {{Big Bang Theory {{proposed by Edwin Hubble}}}} suggests universe originated from a singular point expanding rapidly ~{{13.6 billion {{years}}}} ago.
+
+• Nebular Hypothesis {{by Kant and Laplace}}}} proposed hot gaseous nebula cooled/contracted → formed spinning disk → condensed into rings = planets, center = {{Sun.
+
+• {{Planetesimal Hypothesis {{by Chamberlain and Moulton}}}} proposed passing star pulled cigar-shaped material from {{Sun}} → condensed into planets/meteorites.
+
+• {{Tidal Hypothesis {{by Jeans and Jeffrey}}}} proposed Sun interacted with another star → pulled material to form planets.
+
+• {{Protoplanet Hypothesis}} states rapidly rotating nebular material created vortexes → formed {{protoplanets}} and planetary satellites.
+
+• {{Earth's age {{4.54 billion {{years}}}}}} estimated via {{radiometric dating}} analyzing radioactive element decay.
+
+---
+
+## MOTIONS OF THE EARTH
+
+ Effects of Earth's Rotation:
+
+• {{Earth's rotation creates {{24-hour}}}} cycle of day/night.
+
+• Earth bulges at {{equator}} and flattens at {{poles}} due to rotation.
+
+• {{Coriolis effect {{deflects}}}} winds and ocean currents.
+
+ Effects of Earth's Revolution:
+
+• Earth slowest at {{aphelion}} (farthest from Sun) and fastest at {{perihelion}} (closest).
+
+• {{Earth's {{axial tilt}}}} causes seasonal changes via varying sunlight.
+
+• Daylight hours vary: longer in {{summer}}, shorter in {{winter}}.
+
+ The Three North Poles:
+
+• {{Geographic North Pole {{intersects Earth's rotational axis}}}} with surface.
+
+• {{Magnetic North Pole {{dips vertically}}}} where Earth's magnetic field points straight down.
+
+• {{Geomagnetic North Pole {{northernmost point}}}} of Earth's magnetosphere.
+
+---
+
+## EARTH'S INTERNAL STRUCTURE
+
+ Direct vs Indirect Sources:
+
+• Direct sources {{include Deep Ocean Drilling and Volcanic Eruption}}.
+
+• Indirect sources {{include Meteors, Gravitation, Magnetic Field, Seismic Activity}}.
+
+ Crust:
+
+• Outermost shell: thin over oceans ({{5-10 km}}) and thick under continents ({{35 km}}, max {{70 km}} in mountains).
+
+• Mohorovicic discontinuity {{separates {{crust}} from {{mantle}}}}.
+
+ Continental Crust Layers:
+
+• {{Sial {{upper layer rich in {{silica}} and {{aluminum}}}}}} ({{11 km}} thick).
+
+• {{Sima {{lower layer rich in {{silica}} and {{magnesium}}}}}} ({{22 km}} thick).
+
+• Conrad discontinuity {{separates {{Sial}} from {{Sima}}}}.
+
+ Mantle:
+
+• Extends from {{Mohorovicic discontinuity}} to {{2900 km}} depth.
+
+• Gutenberg-Weichert discontinuity {{separates {{mantle}} from {{core}}}}.
+
+• Upper mantle ({{0-1000 km}}) contains {{Gutenberg layer}} with decreased seismic velocity zone.
+
+• Lower mantle ({{1000-2900 km}}).
+
+• Lithosphere {{comprises {{crust}} and upper mantle}}}} resting on {{asthenosphere.
+
+ Core:
+
+• {{Liquid outer core}} and {{solid inner core}} due to immense pressure.
+
+• Absence of S-waves {{indicates outer core's liquid state}}.
+
+• Temperature ~{{6000°C}} with pressure >{{3 million atmospheres}}.
+
+• Composed primarily of {{nickel}} and {{iron}}.
+
+---
+
+## DISTRIBUTION OF OCEANS AND CONTINENTS
+
+ Continental Drift Theory:
+
+• Alfred Wegener {{proposed Continental Drift Theory in 1912}}.
+
+• Pangaea {{supercontinent existed ~{{335 million {{years}}}} ago}}.
+
+• {{Panthalassa {{ancient ocean}}}} surrounded Pangaea.
+
+• Pangaea split into {{Laurasia}} and {{Gondwana}}.
+
+ Evidence for Continental Drift:
+
+• {{Jigsaw fit {{of {{South America}} and {{Africa}}}}}} coastlines.
+
+• Matching rocks {{~{{2 billion}} years old}}}} on opposite sides of {{Atlantic Ocean.
+
+• {{Tillite deposits {{in {{India}} and other Gondwana lands}}}} indicate widespread glaciation.
+
+• Gold placer deposits {{in {{Ghana}}}}}} originated from {{Brazil.
+
+• Mesosaurus fossils {{found in {{South America}} and {{Africa}}}}.
+
+ Forces Responsible:
+
+• Polar fleeing force {{associated with Earth's rotation}}.
+
+• Tidal force {{due to attraction between {{Sun}} and {{Moon}}}}.
+
+ Convectional Currents Theory (Arthur Holmes, 1930s):
+
+• {{Heat from radioactive elements {{creates temperature differences}}}} → circulates hot/buoyant rock.
+
+ Seafloor Spreading Theory (Harry Hess, 1961):
+
+• {{Ocean floor spreads at {{mid-ocean ridges}}}} via volcanic eruptions.
+
+• Oceanic crust {{younger}} near ridges, {{older}} farther away.
+
+• Seafloor consumed at {{subduction zones}} in oceanic trenches.
+
+ Plate Tectonics Theory (McKenzie, Parker, Morgan, 1967):
+
+• {{Lithosphere {{broken into large tectonic plates}}}} moving horizontally.
+
+• Plates move ~{{few centimeters per year}}.
+
+ Major Plates:
+
+• Antarctic Plate}}, {{North American Plate}}, {{South American Plate}}, {{Pacific Plate}}, {{India-Australia-New Zealand Plate}}, {{African Plate}}, {{Eurasian Plate.
+
+ Minor Plates:
+
+• {{Cocos}}, {{Nazca}}, {{Arabian}}, {{Philippine}}, {{Caroline}}, {{Fiji}} Plates.
+
+---
+
+## PLATE BOUNDARIES
+
+ Divergent Boundaries:
+
+• Plates move {{apart}} at mid-ocean ridges → creates new seafloor.
+
+• Creates {{rift valleys}} and volcanic rock: {{basalt}} (fast-cooling), {{gabbro}} (slow-cooling).
+
+ Convergent Boundaries:
+
+• {{Oceanic-Continental}} convergence: oceanic plate subducts beneath continental.
+
+• {{Oceanic-Oceanic}} convergence: older, denser plate subducts.
+
+• {{Continental-Continental}} convergence: neither subducts → forms mountains.
+
+ Transform Boundaries:
+
+• Plates slide {{horizontally past each other}}.
+
+• Creates {{transform faults}} like {{San Andreas Fault}}.
+
+---
+
+## SEISMICITY AND EARTHQUAKES
+
+• Earthquakes = sudden {{energy bursts}} released in Earth's lithosphere.
+
+ Seismic Wave Types:
+
+• {{P-waves {{travel through {{solids, liquids, gases}}}}}} - fastest, highest frequency.
+
+• S-waves {{move perpendicular to path}}}} - only travel through {{solids.
+
+• {{L-waves {{confined to surface}}}} - slowest but most destructive.
+
+ Shadow Zones:
+
+• {{P-wave shadow zone {{at {{105-180°}} from epicenter}}}} - P-waves refract through liquid core.
+
+• {{S-wave shadow zone {{at {{>105°}} from epicenter}}}} - S-waves cannot pass through liquid core.
+
+ Recording Earthquakes:
+
+• Richter Scale {{measures {{magnitude}} on scale {{0-10}}}}.
+
+• Mercalli Scale {{measures {{intensity}} on scale {{1-12}}}}.
+
+ Earthquake Types:
+
+• Tectonic {{most common, caused by plate movement}}.
+
+• Volcanic {{near active volcanoes}}.
+
+• Collapse {{underground mines}}.
+
+• Explosion {{detonation of explosives}}.
+
+• Induced {{human activities (reservoirs)}}.
+
+ Global Distribution:
+
+• {{Ring of Fire {{around {{Pacific Ocean}}}}}} = {{81%}} of world's largest earthquakes.
+
+• {{Alpide Belt {{from {{Java}} through {{Himalayas}} to {{Atlantic}}}}}} = {{17%}} of largest earthquakes.
+
+• Mid-Atlantic Ridge {{divergent plate boundary}}.
+
+ Seismic Mapping of India:
+
+• ~{{59%}} of India's land prone to earthquakes.
+
+---
+
+## VOLCANOES
+
+• Volcano = opening in Earth's surface for {{lava, gasses, ash, rock fragments}} eruption.
+
+ Key Parts:
+
+• Magma Chamber {{stores {{molten rock}} and gases}}.
+
+• Conduit {{channels magma from chamber to vent}}.
+
+• Vent {{opening at top for eruption}}.
+
+• Crater {{bowl-shaped depression around vent}}.
+
+• Slopes {{descend from central vent}}.
+
+ Volcano Types:
+
+• Composite volcanoes {{have {{felsic/intermediate}} rock, {{high viscosity}}, {{explosive}} eruptions}}.
+
+• Shield volcanoes {{have {{fluid}} lava, {{low viscosity}}, {{non-explosive}} eruptions}}.
+
+• Caldera {{formed by {{explosive}} eruptions causing {{collapse}}}}.
+
+• Cinder cones {{small, cone-shaped}}.
+
+• Mid-ocean ridge volcanoes {{found in oceanic areas}}.
+
+---
+
+## LANDFORMS AND THEIR EVOLUTION
+
+ Wind/Aeolian Landforms:
+
+• Erosion: {{Ventifacts}}, {{Yardangs}}, {{Deflation hollows}}, {{Mushroom rocks}}, {{Zeugen}}, {{Inselbergs}}.
+
+• Depositional: {{Sand dunes}} (Crescentric, Linear, Star, Parabolic, Dome types).
+
+• {{Loess {{fine wind-blown dust}}}} beyond deserts.
+
+ Glacial Landforms:
+
+• Glacier = huge {{moving ice}} mass moving by gravity.
+
+• Erosion by {{plucking}} and {{abrasion}}.
+
+• Erosional: {{Cirques}}, {{Nunataks}}, {{Arêtes}}, {{Horns}}, {{Crevasses}}, {{Fjords}}.
+
+• Depositional: {{Moraines}}, {{Glacial till}}, {{Glacial flour}}, {{Glacial erratics}}.
+
+ Karst Topography:
+
+• Forms in {{soluble bedrock}} (esp. {{limestone}}) with abundant rainfall.
+
+• Erosional: {{Sinkholes}}, {{Dolines}}, {{Uvalas}}, {{Poljes}}, {{Disappearing streams}}.
+
+• Depositional: {{Stalactites}}, {{Stalagmites}}, {{Pillars}}.
+
+ Fluvial Landforms:
+
+• Erosional: {{Waterfalls}}, {{Canyons}}, {{Gorges}}, {{River valleys}}, {{Potholes}}.
+
+• Depositional: {{Alluvial fans}}, {{Natural levees}}, {{Floodplains}}, {{Channels/bars}}, {{Deltas}}.
+
+ Coastal Landforms:
+
+• Erosional: {{Headlands}}, {{Bays}}, {{Cliffs}}, {{Wave-cut platforms}}, {{Caves}}, {{Arches}}, {{Stacks}}, {{Stumps}}.
+
+• Depositional: {{Beaches}}, {{Spits}}, {{Bars}}, {{Lagoon}}.
+
+ Coastal Erosion in India:
+
+• {{33.6%}} of India's coastline faces significant erosion.
+
+• {{Odisha}} erosion impacts {{28%}} of its coast.
+
+---
+
+# PART 2: CLIMATOLOGY
+
+---
+
+## DIFFERENCE BETWEEN CLIMATE AND WEATHER
+
+• {{Weather {{has {{short-term {{hours to days}}}}}} timescale; {{Climate {{has {{long-term {{decades to centuries}}}}}} timescale.
+
+• Weather {{is {{highly variable}}}}; {{Climate {{represents {{average conditions}}}}.
+
+• {{Weather {{is {{difficult to predict beyond few days}}}}; {{Climate {{is {{more predictable}}}} on longer timescales.
+
+• Weather {{affects {{daily life}}}}; {{Climate {{impacts {{ecosystems, agriculture, water resources}}}}.
+
+---
+
+## EARTH'S ATMOSPHERE
+
+• {{Nitrogen {{78%}} and Oxygen {{21%}}}} constitute {{99%}} of atmosphere.
+
+• Other gases: {{Argon {{0.93%}}, CO₂ {{0.04%}}, Neon, Helium, Hydrogen}}.
+
+ Atmosphere Layers:
+
+| Layer | Key Facts |
+|-------|-----------|
+| Troposphere {{lowest layer}} | Height: {{8-18 km}}; contains {{most weather phenomena}}; temp drops {{1°C/165m}}; separated by {{Tropopause {{-45°C to -80°C}}}}. |
+| Stratosphere {{contains ozone layer}} | Height: up to {{50 km}}; ozone absorbs {{UV radiation}}; temp rises with height. |
+| Mesosphere {{coldest layer}} | Min temp: {{-90°C}} at {{Mesopause}}; most {{meteors}} burn up here. |
+| Thermosphere {{temperature rises}} | {{ISS}} orbits here; {{Kármán Line {{100 km}}}} marks space boundary. |
+| Ionosphere {{electrically charged}} | Height: {{80-400 km}}; reflects {{radio waves}}; includes {{Aurora}}. |
+| Exosphere {{outermost layer}} | Extends beyond {{400 km}}; merges into space. |
+
+---
+
+## HEAT BUDGET
+
+• Earth absorbs {{incoming solar radiation}} (shortwave) and emits {{terrestrial radiation}} (longwave).
+
+• {{Heat budget {{balance between {{incoming and outgoing heat}}}}}} maintains stable temperature.
+
+• Uneven heating {{due to {{spherical shape}}}}}}: warmer at {{equator}}, cooler at {{poles.
+
+• {{Atmosphere and oceans {{redistribute heat}}}} globally.
+
+• {{Greenhouse gases {{trap outgoing longwave radiation}}}} causing global warming.
+
+---
+
+## URBAN HEAT ISLAND (UHI)
+
+• Urban Heat Island {{urban areas are {{warmer}} than rural areas}}.
+
+• Contributing factors: increased {{sensible heat}}, reduced {{evaporative cooling}}, higher {{anthropogenic heat}}.
+
+---
+
+## CRYOSPHERE AND CLIMATE CHANGE
+
+ Cryosphere Components:
+
+• Cryosphere {{solid water on Earth}}}} = {{Snow}}, {{Glaciers}}, {{Ice caps}}, {{Ice sheets}}, {{Sea ice}}, {{Frozen lakes/rivers}}, {{Permafrost.
+
+ Impacts on Global Climate:
+
+• {{Albedo effect {{ice reflects {{75-95%}}}} of solar radiation}}; melting → darker surfaces absorb more heat.
+
+• Rising seas {{from melting {{glaciers}} and {{ice sheets}}}}.
+
+• Ocean disruption {{freshwater dilutes {{ocean salinity}}}}.
+
+• {{Feedback loops {{melting ice releases {{methane}}}}}} accelerating warming.
+
+• Cryosphere stores {{70%}} of {{freshwater}}.
+
+ Significance of Cryosphere:
+
+• Climate regulation {{via albedo effect}}.
+
+• Sea level control {{prevents coastal flooding}}.
+
+• Water security {{releases freshwater}}.
+
+ Initiatives:
+
+• PACER {{Polar Science and Cryosphere Research}}.
+
+• ACROSS {{Atmosphere and Cryosphere through Earth System Science Research Program}}.
+
+---
+
+## POLLUTION DOME
+
+• Pollution dome {{trapped pollutants under {{temperature inversion}}}}.
+
+• Common in {{winter}} when ground cools rapidly.
+
+---
+
+## HEAT DOME
+
+• Heat dome {{high-pressure system traps warm air}}.
+
+• 2018 heat wave {{in {{Northeast Asia}}}}}} caused heat strokes in {{Japan.
+
+---
+
+## WINTER STORM IN US
+
+• Winter storm {{warm moist air meets cold dry air}}.
+
+• {{Polar vortex {{cold Arctic air mass}}}} pushes south.
+
+---
+
+## TROPICAL CYCLONE (UPSC 2014)
+
+• Tropical cyclone {{forms over {{warm tropical oceans}} with SST >{{26.5°C}}}}.
+
+• Low {{air pressure}} in center creates {{eye}}.
+
+• Driven by {{Coriolis force}} and {{latent heat of condensation}}.
+
+ Structure:
+
+• {{Eye {{calm, clear center}}}} ({{10-65 km}} diameter).
+
+• Eyewall {{intense convection, strongest winds}}.
+
+• Rain bands {{spiral arms extending outward}}.
+
+ India Classification:
+
+| Category | Wind Speed |
+|----------|------------|
+| Low pressure | <{{17.2 knots}} |
+| Depression | {{17.2-33 knots}} |
+| Deep depression | {{33-47 knots}} |
+| Cyclonic storm | {{47-63 knots}} |
+| Severe cyclonic storm | {{63-89 knots}} |
+| Very severe cyclonic storm | {{89-117 knots}} |
+| Super cyclonic storm | >{{117 knots}} |
+
+---
+
+## TORNADOES (UPSC 2024)
+
+• Tornado {{violently rotating column from thunderstorm to ground}}.
+
+• Wind speeds up to {{300 mph}}.
+
+• Measured by {{Enhanced Fujita Scale {{EF0-EF5}}}}.
+
+• Common in {{USA}} ("Tornado Alley").
+
+• Rare in India; occur in {{Odisha}} and {{West Bengal}}.
+
+---
+
+# PART 3: OCEANOGRAPHY
+
+---
+
+## OCEAN RELIEFS
+
+• Continental shelf {{shallow submerged extension of continent}}.
+
+• Continental slope {{continuous sloping margin extending to abyssal plain}}.
+
+• Abyssal plains {{extremely flat, featureless deep ocean floor}}.
+
+• Submarine trenches {{long, narrow ocean floor depressions}}.
+
+---
+
+## SALINITY (UPSC 2017)
+
+• Salinity {{dissolved salts per kg of seawater ({{grams/kg}})}}.
+
+ Factors Affecting Salinity:
+
+• {{Evaporation {{increases salinity}}}} in warm, dry regions.
+
+• {{Freshwater input {{decreases salinity}}}} from precipitation, rivers.
+
+• Ocean current mixing {{higher salinity in enclosed seas}}.
+
+ Distribution:
+
+• Global range: {{33-37 grams/kg}}.
+
+• Highest: {{15°-20°}} latitudes.
+
+• Vertical: increases with depth at high latitudes; peaks ~{{35m}} at mid-latitudes.
+
+ Regional Variations:
+
+• Pacific Ocean {{varies due to vast size}}.
+
+• Atlantic Ocean {{avg salinity {{36-37 g/kg}}}}.
+
+• {{Indian Ocean {{avg salinity {{35 g/kg}}}}}}; Bay of Bengal (low due to Ganges); Arabian Sea (high due to evaporation).
+
+• Mediterranean Sea {{high salinity due to high evaporation}}.
+
+• Baltic Sea {{low salinity due to river influx}}.
+
+ Importance:
+
+• {{Salinity determines {{seawater density}}}} affecting ocean circulation.
+
+• Sea surface salinity reflects {{Earth's water cycle}}.
+
+---
+
+## OCEANIC TEMPERATURE
+
+• Temperature varies with {{latitude}}, {{depth}}, {{ocean currents}}.
+
+• {{Thermocline {{zone of rapid temperature change}}}} (~{{300-1000m}} depth).
+
+---
+
+## GLOBAL OCEAN HEAT CONTENT (OHC)
+
+• Ocean heat content {{total heat stored in oceans}}.
+
+• {{Rising OHC {{drives sea level rise}}}} via thermal expansion.
+
+• {{Ocean has absorbed {{90%}} of excess heat}} from greenhouse gases.
+
+---
+
+## MOVEMENT OF OCEAN WATERS
+
+ Waves:
+
+• Wave {{oscillatory movement created by {{wind transferring energy}}}}.
+
+• Highest point = {{crest}}; lowest point = {{trough}}.
+
+• Energy moves horizontally; water particles move in circles.
+
+ Tides:
+
+• Tide {{regular rise/fall of sea levels}}}} due to {{gravitational pull of Moon and Sun.
+
+ Types by Frequency:
+
+• Semi-diurnal tide {{2 high + 2 low tides/day}}.
+
+• Diurnal tide {{1 high + 1 low tide/day}}.
+
+ Types by Alignment:
+
+• {{Spring tide {{highest/lowest when Sun, Moon, Earth align}}}} (new/full moon).
+
+• {{Neap tide {{less extreme when Sun/Moon at right angles}}}} (1st/3rd quarter).
+
+---
+
+## OCEAN CURRENTS (UPSC 2015)
+
+• Ocean current {{horizontal flow of ocean water in definite direction over long distance}}.
+
+ Primary Forces (Initiate Movement):
+
+• {{Solar heating {{warms equatorial waters}}}} → slight bulge → initiates movement.
+
+• Wind friction {{drags surface water}}.
+
+• Coriolis force {{deflects currents right (N) / left (S)}}.
+
+• Landmasses {{obstruct and divert currents}}.
+
+ Secondary Factors (Affect Flow):
+
+• {{Temperature and salinity {{affect density}}}} → denser water sinks.
+
+• Climate change {{may disrupt AMOC}}.
+
+ Effects:
+
+• {{Climate control {{warm currents warm coasts; cold currents cool}}}} (e.g., {{North Atlantic Drift {{warms England}}}}).
+
+• Rainfall/deserts {{warm currents → rain; cold currents → deserts}}.
+
+• Fishing zones {{convergence of warm/cold → {{plankton growth}}}}.
+
+• Navigation {{ships use currents for efficiency}}.
+
+ Gyre, Drift, Stream:
+
+| Type | Definition | Example |
+|------|-----------|---------|
+| Gyre {{large rotating current system}} | Coriolis force | {{North Pacific Gyre}} |
+| Drift {{huge water movement from prevailing wind}} | Wind-driven | {{North Atlantic Drift}} |
+| Stream {{water in definite path like river}} | Speed > drift | {{Gulf Stream}} |
+
+---
+
+## CORAL REEFS
+
+• Coral reef {{underwater structure built by coral polyps}}.
+
+ India - Three Major Types:
+
+• Fringing reef {{borders coastline}}.
+
+• Barrier reef {{parallel to shore at distance}}.
+
+• Atoll {{ring-shaped reef encircling lagoon}}.
+
+ Ideal Conditions:
+
+• Sunlight {{for zooxanthellae algae photosynthesis}}.
+
+• Warm water {{~{{20-29°C}}}}.
+
+• Clear water {{for light penetration}}.
+
+• Salinity {{~{{35 ppt}}}}.
+
+• Solid foundation {{for attachment}}.
+
+ Coral Bleaching:
+
+• Coral bleaching {{expulsion of zooxanthellae, coral turns white}}.
+
+• Causes: {{Ocean warming}}, {{pollution}}, {{excessive sunlight}}, {{low tides}}.
+
+ Significance:
+
+• Biodiversity hotspot {{~{{4000}} fish species}}.
+
+• Economic powerhouse {{fisheries + tourism}}.
+
+• Natural barrier {{absorbs wave energy}}.
+
+ Conservation:
+
+• Wildlife Protection Act 1972 {{(Schedule I)}}.
+
+• Environment Protection Act 1986 {{(EPA)}}.
+
+• CRZ 1991 {{Coastal Regulation Zone Notification}}.
+
+• Marine Protected Areas {{(MPAs)}}.
+
+---
+
+## OCEAN POLLUTION
+
+• {{Microplastics {{<{{5mm}} plastic particles}}}} = >{{80%}} of ocean debris.
+
+• Bioaccumulation {{contaminants accumulate up food chain}}.
+
+• Oxygen depletion {{decomposition consumes dissolved oxygen}}.
+
+ Mitigation:
+
+• MARPOL {{International Convention for Prevention of Marine Pollution}}.
+
+• UNCLOS {{United Nations Convention on Law of the Sea}}.
+
+---
+
+## MARINE RESOURCES
+
+ Types:
+
+• Biological resources {{fish, shellfish, phytoplankton, coral}}.
+
+• Mineral resources {{sand, gravel, oil, natural gas}}.
+
+ Threats:
+
+• >{{60%}} of coral reefs under threat.
+
+ Conservation Initiatives:
+
+• Blue Carbon Initiative {{marine ecosystem conservation}}.
+
+• Blue Nature Alliance {{ocean conservation}}.
+
+• Seabed 2030 {{map entire ocean floor by 2030}}.
+
+• Deep Ocean Mission {{India's deep sea exploration}}.
+
+---
+
+## ATLANTIC MERIDIONAL OVERTURNING CIRCULATION (AMOC)
+
+• AMOC {{massive system transporting warm tropical waters northward}}.
+
+• Weakening AMOC {{could cause {{sea level rise}} on US East Coast, {{harsher winters}} in Europe}}.
+
+---
+
+# PART 4: INDIAN CLIMATE
+
+---
+
+## CHARACTERISTIC FEATURES OF INDIAN CLIMATE
+
+• Indian climate is {{diverse due to {{location, altitude, sea proximity, relief}}}}.
+
+• Multiple seasons {{divided into {{winter, summer, monsoon}}}}.
+
+• Seasonal wind reversal {{winds shift direction between winter and summer}}.
+
+• Monsoonal rainfall {{80% of annual rainfall during summer monsoon}}.
+
+• Himalayas {{block cold Arctic winds}}.
+
+• Jet streams {{influence upper air circulation}}.
+
+• Southern regions {{hot due to equator proximity}}.
+
+---
+
+## INDIAN MONSOON (UPSC 2017)
+
+• Monsoon {{derived from Arabic 'Mausam' meaning 'season'}}.
+
+• Global phenomenon caused by {{seasonal wind reversals}}.
+
+ Thermal Theory (Halley):
+
+• Sun's apparent northward movement → {{uneven heating of land and sea}}.
+
+• Summer: large {{low pressure}} over NW plains → draws {{moisture-laden air masses}}.
+
+ Origin Factors:
+
+• {{Sub-Tropical Jet Stream {{weakens and shifts north}}}} → allows monsoon winds northward.
+
+• Tropical Easterly Stream {{guides moisture from Bay of Bengal and Arabian Sea}}.
+
+• Himalayas and Tibetan Plateau {{initiate monsoon circulation}}.
+
+• El Niño {{typically weakens monsoon}}.
+
+• La Niña {{typically strengthens monsoon}}.
+
+---
+
+## JET STREAMS
+
+• Jet streams {{fast air currents {{6-9 miles above Earth}}}}.
+
+• Characterized by {{strong west-to-east winds}}.
+
+• Result from {{Earth's uneven heating}} creating temperature differences.
+
+ Key Features:
+
+• Location: between {{poles}} and {{20° latitude}}.
+
+• Wind speeds: {{75 mph}} in winter, {{30 mph}} in summer.
+
+• Seasonal shifts {{follow southern Himalayan slopes in winter}}.
+
+ Types:
+
+• Subtropical Jet Stream {{above 30-35° latitude}}.
+
+• Polar Front Jet Stream {{between 40-60° latitude}}.
+
+---
+
+## NATURE AND IMPORTANT ASPECTS OF MONSOON
+
+ Onset Mechanism:
+
+• Land-sea temperature contrast {{summer heat creates low pressure over NW India}}.
+
+• ITCZ {{shifts northward with sun's movement}}.
+
+• Crossing equator {{S Hemisphere trade winds cross to N Hemisphere}}.
+
+ Rain-Bearing Systems:
+
+# Arabian Sea Branch:
+
+• 1st stream → {{heavy rainfall on Western Ghats (orographic lifting)}}.
+
+• 2nd stream → {{through Narmada-Tapi valleys}}.
+
+• 3rd stream → {{minimal along Aravalli Range}}.
+
+# Bay of Bengal Branch:
+
+• 1st stream → {{Ganga-Brahmaputra delta and Meghalaya}}.
+
+• 2nd stream → {{follows Himalayan foothills → widespread rainfall on Ganga Plain}}.
+
+ Break in Monsoon:
+
+• {{Dry spells during monsoon season}} after initial rainfall.
+
+ Retreat:
+
+• {{October-November withdrawal {{from north India}}}} (~{{3 months}}).
+
+---
+
+## INDIAN OCEAN DIPOLE (IOD)
+
+• IOD {{difference in SST between western and eastern Indian Ocean}}.
+
+ Positive IOD:
+
+• Warmer west, cooler east {{enhances monsoon}}.
+
+• Increased rainfall {{particularly in central India}}.
+
+ Negative IOD:
+
+• Cooler west, warmer east {{weakens monsoon}}.
+
+• Drought risk {{in central and eastern India}}.
+
+---
+
+## EL-NIÑO AND INDIAN MONSOON
+
+• El Niño {{disrupts global atmospheric circulation}}.
+
+• Weakened monsoon {{reduces moisture flow across equator}}.
+
+• Delayed arrival {{affects agricultural planning}}.
+
+• Regional variations {{central/north more susceptible}}.
+
+---
+
+## LA NIÑA AND INDIAN MONSOON
+
+• Enhanced rainfall {{increases SW monsoon June-September}}.
+
+• Reduced NE monsoon {{December-February rainfall decreased}}.
+
+• Increased cyclones {{more Bay of Bengal systems, positioned further north}}.
+
+---
+
+## WHY CYCLONES ARE RARE IN PEAK MONSOON (JULY & AUGUST)?
+
+• Strong surface winds {{southwest/west winds hinder cyclone formation}}.
+
+• High vertical wind shear {{disrupts storm development}}.
+
+• Environmental conditions {{warm ocean/moist atmosphere less prevalent}}.
+
+---
+
+## DISTRIBUTION OF RAINFALL
+
+ Key Factors:
+
+• Relief features {{windward side receives more rain}}.
+
+• Cyclonic depressions {{bring heavy rain to eastern coasts/deltas}}.
+
+• Direction of winds {{Aravalli blocks Arabian Sea branch}}.
+
+ Rainfall Patterns:
+
+• Decreases northward {{from Meghalaya to Haryana/Punjab}}.
+
+• Coast to interior decrease {{in peninsular India}}.
+
+• Altitude increase {{Northeast rainfall increases with altitude}}.
+
+ Distribution:
+
+| Category | Regions |
+|----------|---------|
+| High rainfall {{>{{200 cm}}}} | Western Ghats, sub-Himalayan NE, Garo-Khasi-Jaintia hills |
+| Moderate rainfall {{100-200 cm}} | Parts of Western Ghats, West Bengal, Odisha, Bihar |
+| Low rainfall {{60-100 cm}} | Parts of UP, Rajasthan, interior Deccan |
+| Inadequate rainfall {{<{{60 cm}}}} | Western Rajasthan, Gujarat, Ladakh |
+
+---
+
+## KOEPPEN'S CLASSIFICATION
+
+• Koeppen identified {{close relationship between vegetation and climate}}.
+
+• Amw {{Monsoon type, short dry season - western coast south of Goa}}.
+
+• As {{Monsoon type, dry summer - Coromandel coast}}.
+
+• Aw {{Tropical Savanna - peninsular region except coastal areas}}.
+
+• BShw {{Semi-arid steppe - interior plateau, Gujarat, Rajasthan, Haryana, Punjab}}.
+
+• BWhw {{Hot desert - western Rajasthan}}.
+
+• Cwg {{Monsoon type, dry winters - northern plains}}.
+
+• Dfc {{Cold-humid winter, short summer - NE India}}.
+
+• E {{Polar type - Jammu & Kashmir mountains}}.
+
+---
+
+## MONSOON AND ECONOMIC LIFE
+
+• Over {{64%}} of population relies on agriculture}}.
+
+• Diverse crops {{due to regional monsoon variations}}.
+
+• Winter rainfall {{supports {{rabi crops}}}}.
+
+• Irrigation dependence {{areas with limited infrastructure}}.
+
+• Regional climates {{influence food, clothing, housing}}.
+
+---
+
+# PART 5: POPULATION AND MIGRATION IN INDIA
+
+---
+
+## POPULATION: KEY FACTS
+
+• Total population {{India's population ~{{1.44 billion}} ({{2024}} - world's most populous)}.
+
+• Population growth rate {{0.83%}} ({{2024}}).
+
+• Sex ratio {{939 females per 1000 males}} ({{end of 2023}}).
+
+• Population density {{439 people per sq km}} ({{2024}}).
+
+• {{Rural population {{~{{65%}}}} of total.
+
+• Literacy rate {{77.7%}} ({{2023}}, NSO).
+
+• Life expectancy {{70.19 years}} ({{2022}})}}, expected {{82.0 years}} by {{2100}}.
+
+---
+
+## TRENDS IN POPULATION GROWTH
+
+| Period | Characteristics |
+|--------|-----------------|
+| 1901-1921 {{Stagnant population}} | High birth/death rates; {{1921}} = "Demographic Divide" |
+| 1921-1951 {{Steady growth}} | High birth rates, declining mortality |
+| 1951-1981 {{Rapid high growth}} | Mortality dropped, high birth rates persisted |
+| 1981-2011 {{High growth with slowing}} | Peak {{22.2%}} ({{1971-81}}); gradual decline thereafter |
+
+---
+
+## FACTORS FOR HIGH POPULATION GROWTH
+
+• High fertility rate {{2.0 children per woman}} (NFHS-5: {{2019-21}}).
+
+• Declining mortality {{IMR}} at {{35 per 1000 live births}} (NFHS-5).
+
+• Limited {{family planning}} only {{50%}} of married women use modern {{contraceptives}}.
+
+• Poverty and education {{{{27.5%}} below poverty line (Census {{2011}}).
+
+---
+
+## IMPLICATIONS OF HIGH POPULATION GROWTH
+
+ Issues:
+
+• Resource strain {{pressure on food, water, housing, energy}}.
+
+• Infrastructure overload {{transport, healthcare, education}}.
+
+• Job market strain {{unemployment/underemployment risk}}.
+
+• Environmental degradation {{deforestation, pollution}}.
+
+ Positive:
+
+• {{Demographic dividend {{young population can boost productivity}}}} ({{India: {{2018-2055}}}}).
+
+---
+
+## DISTRIBUTION OF POPULATION
+
+ Factors for Unequal Distribution:
+
+• {{Terrain {{flat plains support agriculture → high density}}}} (Ganges plain vs. Arunachal Pradesh).
+
+• {{Climate {{extreme temps/low rainfall → low density}}}} (Himalayas, Thar).
+
+• {{Mineral resources {{attract investment → high density}}}} (Chota Nagpur plateau).
+
+• {{Fertile soil {{supports agriculture → high density}}}} (Ganges plains).
+
+• {{Urbanization {{cities attract people}}}} (Delhi, Mumbai, Kolkata).
+
+ Census in India:
+
+• First census: {{1872}} under {{Lord Mayo}}.
+
+• Second census: {{1881}} under {{Lord Rippon}} (established 10-year cycle).
+
+• First post-independence: {{1951}}.
+
+---
+
+## WORKING POPULATION
+
+• LFPR {{Labour Force Participation Rate {{urban {{49.9%}} ({{Oct-Dec 2023}})}}.
+
+• Female LFPR {{37.0%}} ({{2023}}, PLFS {{2022-23}}).
+
+• Unemployment {{urban {{6.5%}} ({{Oct-Dec 2023}})}}, rural {{2.4%}} ({{2022-23}}).
+
+---
+
+## DEMOGRAPHIC DIVIDEND
+
+• UNPF defines {{DD as economic growth potential from {{working age {{15-64 years}}}} > non-working age}}.
+
+• India's window {{2018-2055}}.
+
+ Significance:
+
+• Economic boom {{larger workforce → higher GDP}}.
+
+• Innovation hub {{youthful population → tech advancement}}.
+
+ Challenges:
+
+• Brain drain {{migration of skilled individuals}}.
+
+• Digital divide {{only {{2.7%}} of poorest {{20%}} households have computers}}}} ({{Oxfam}} {{2022}}).
+
+---
+
+## HUMAN DEVELOPMENT
+
+ UNDP Definition:
+
+• Human development {{"process of enlarging people's choices"}}.
+
+ Indices:
+
+• {{HDI {{Human Development Index {{combines life expectancy, education, GNI per capita}}}}}} (UNDP).
+
+• {{GGI {{Gender Gap Index {{India ranks {{135/146}} countries}}}}}} (WEF).
+
+• GII {{Gender Inequality Index {{India ranks {{122/190}} (2021)}}}}.
+
+• IHDI {{Inequality-adjusted HDI {{adjusts for inequality in health, education, income}}}}.
+
+• MPI {{Multidimensional Poverty Index {{India ranked {{first}} in 2022}}}}.
+
+ Key Challenges:
+
+• Poverty {{16.4%}} per MPI.
+
+• Healthcare {{1.4 beds, 1 doctor/{{1445}} people, 1.7 nurses/{{1000}} people}}.
+
+• Unemployment {{8.11%}} ({{April 2023}}).
+
+---
+
+## CHINA AND INDIA: CONTRASTING TRENDS
+
+• India surpassed China {{April 2023}} ({{1.426 billion}}).
+
+• China's population peaked {{2022}}}}; may fall below {{1 billion}} by {{2100.
+
+• {{China fertility rate {{1.2 births/woman}} ({{2022}})}} due to past policies.
+
+• India fertility rate {{2.0 births/woman}} ({{2022}})}}; projected peak ~{{2064.
+
+---
+
+## MIGRATION
+
+• IOM defines migrant {{person moving from usual residence, temporarily or permanently}}.
+
+ Internal Migration:
+
+• {{Internal migrants {{45.36 crore}} ({{2011 Census}})}} = {{37%}} of population.
+
+ Types:
+
+• Inter-State Migration}}, {{Rural-Urban Migration}}, {{Seasonal Migration}}, {{Educational Migration.
+
+ Factors:
+
+• Economic {{jobs, wages, living standards}}.
+
+• Social {{marriage, education}}.
+
+• Environmental {{disasters, climate change}}.
+
+ Significance:
+
+• Economic push {{fuels growth, labor supply}}.
+
+• Urban transformation {{drives urbanization}}.
+
+ Challenges:
+
+• Strained infrastructure}}, {{social disadvantage}}, {{economic insecurity.
+
+---
+
+## EXTERNAL MIGRATION
+
+ Types:
+
+• Emigration from India {{for employment, education}}.
+
+• Immigration to India {{for work, business}}.
+
+• Refugee migration {{fleeing persecution/conflict}}.
+
+ Impacts:
+
+• Positive: {{Economic boost {{remittances, skills transfer}}}}, {{cultural diversity}}.
+
+• Negative: {{Brain drain}}, {{remittance reliance}}, {{social friction}}.
+
+---
+
+## DEMOGRAPHIC WINTER (UPSC 2024)
+
+• Demographic winter {{population decline due to low birth rates + aging population}}.
+
+• Global trends {{falling fertility rates worldwide}}.
+
+• Implications {{shrinking workforce, economic slowdown}}.
+
+---
+
+## POPULATION EDUCATION (UPSC 2021)
+
+• Population education {{systematic study of population dynamics}}.
+
+• Objectives {{awareness of population issues, demographic awareness}}.
+
+---
+
+# PART 6: HUMAN SETTLEMENTS
+
+---
+
+## CLASSIFICATION OF SETTLEMENTS
+
+• Settlement = {{community where people live}} (hamlets, villages, towns, cities)
+
+ Urban Settlement:
+• Population density >{{400}} persons/km²
+• {{>5000}} people ({{2011 Census}})
+• {{>75%}} working men in non-primary occupations
+• {{>400}} people/km²
+
+ Rural Settlement:
+• {{Villages}} = "parcel of ground with definite boundaries for revenue purposes" ({{mauza}})
+
+---
+
+## URBANIZATION IN INDIA
+
+• Urban population {{475 million}} ({{2021}})
+• Urbanization rate {{1.34%}} ({{2021}})
+• Growth from {{2010-2021}}: {{19.6%}}
+
+ Reasons for Increasing Urbanization:
+• {{Economic opportunities}} in cities
+• {{Better services}} (healthcare, education)
+• {{Improved infrastructure}} (roads, transport, electricity)
+• {{Rural-to-urban migration}} for quality of life
+• {{Population growth}} and urban sprawl
+
+ Problems:
+• {{Overcrowding and housing shortages}} → proliferation of slums
+• {{Infrastructure strain}} (transport, sewage)
+• {{Environmental degradation}} (air/water pollution, loss of green spaces)
+• {{Social inequality}} (poor lack quality education, employment)
+• {{Resource scarcity}} (water shortages, groundwater over-extraction)
+
+ Faulty Pattern - Social-Cultural Implications:
+• {{Gated communities}} create cosmopolitan areas surrounded by slums
+• {{Mental health issues}} due to barriers between habitations
+• {{Social immobility}} leads to informalization of employment
+• {{Urban crime}} due to lack of formalization
+
+---
+
+## GOVERNMENT MEASURES
+
+• {{In-situ Slum Rehabilitation {{2013}}}}: removes fear of removal
+• {{AMRUT {{Atal Mission for Rejuvenation and Urban Transformation {{2015}}}}}}: tap water + sewer connection
+• {{PMAY-U {{Pradhan Mantri Awas Yojana {{2015}}}}}}: interest rate rebate on home loan EMI
+• {{Smart City Mission {{2015}}}}: potential to mitigate urban poverty
+
+---
+
+## HUMAN SETTLEMENTS AND WATER POLLUTION
+
+• {{377 million}} urban people live in {{7935}} towns/cities
+• {{62 million tonnes}} municipal solid waste per annum
+
+ Significance of Urban Water Bodies:
+• {{Reduce UHI effect}} (absorb heat)
+• Stabilize microclimate
+• Carbon sequestration
+• Employment generation
+
+ Causes of Pollution:
+• Rapid unplanned urbanization
+• Discharge of untreated sewage
+• {{Religious practices}} (carcasses in rivers)
+
+---
+
+## HUMAN SETTLEMENTS AND AIR POLLUTION
+
+ Impact:
+• {{UHI effect}} (85% urban area = concrete structures)
+• {{>1.67 million}} annual deaths from stroke, heart attack, diabetes
+• {{Agricultural impact}} (ground-level ozone affects crop yields)
+• {{Material damage}} (SOX, NOX emissions)
+
+ Causes:
+• {{Burning of urban waste}}, diesel soot, vehicular exhaust
+• {{Unplanned urbanization}} → slums + poor public transport
+• {{Agricultural activities}} (pesticides, crop residue burning)
+• {{Poor governance}} (pollution = low policy priority)
+
+ Steps to Combat:
+• {{NCAP {{National Clean Air Programme}}}}: monitor air quality
+• Prana Portal}} in {{Non-Attainment Cities (NAC)
+• {{BS-VI {{Bharat Stage VI}}}} vehicles (quantum jump from BS-IV)
+• {{Vehicle scrapping policy}} for old vehicles
+• National ambient air quality standards
+
+---
+
+## URBAN FLOODING
+
+• Urban flooding {{excess water in urban areas beyond drainage capacity}}.
+• Causes: {{impervious surfaces}}, {{climate change}}, {{drainage congestion}}.
+
+---
+
+## CLIMATE CHANGE IMPACT ON COASTAL CITIES
+
+• Mumbai: {{27 million}} people may be affected by {{2035}}.
+• {{Sea level rise}} + {{flooding}} risk
+• {{Saltwater intrusion}} into coastal aquifers
+• {{Erosion}} of coastal habitats
+
+ Climate Smart Cities Assessment:
+• MoHUA launched framework for {{100}} smart cities.
+• 30 indicators across 5 sectors.
+
+ Mandate:
+• Energy: {{energy-efficient street lighting}}, {{green buildings}}
+• Mobility: {{adequate public transport}}, {{clean technologies}}
+• Waste: {{scientific landfill management}}
+• Water: {{effective water resource management}}, {{energy-efficient wastewater}}
+
+---
+
+## SMART CITY MISSION
+
+• Smart City Mission {{launched {{2015}} by MoHUA}}.
+• {{100}} cities selected
+• Focus: {{climate-sensitive urban planning}}
+
+---
+
+# PART 7: LAND USE PATTERN
+
+---
+
+## LAND USE PATTERN
+
+ Land Use Classification:
+• {{Forests}} - habitats, timber, biodiversity
+• {{Net Area Sown}} - total area sown with crops and orchards
+• {{Miscellaneous Tree Crops}} - cultivable land not in net area sown
+• {{Private land}} - owned by individuals
+• {{Community land}} - owned by community for common use
+
+ Changing Trends in India:
+Three economic changes affect land use:
+• {{Size of economy grows}} with population, income, technology
+• {{Composition changes}} - secondary/tertiary grow faster than primary
+• {{Dependency on agriculture}} remains despite reduced contribution
+
+---
+
+## LAND USE CHANGE
+
+ Causes:
+• {{Urbanization}} - agricultural → residential/commercial/industrial
+• {{Agricultural expansion}} to meet growing demand
+• {{Industrialization}} requires large tracts
+• {{Infrastructure development}} - roads, railways
+• {{Deforestation}} - major factor
+
+ Impact:
+• {{Biodiversity loss}} - habitat fragmentation
+• {{Soil degradation}} - affects productivity, risk of desertification
+• {{Water cycle disruption}} - reduces groundwater recharge
+• {{Climate change}} - releases CO₂, GHGs
+• {{Reduced agricultural productivity}} - unsustainable practices
+
+---
+
+## DESERTIFICATION
+
+ UNCCD Definition:
+• Land degradation in {{arid, semi-arid, dry sub-humid}} areas
+
+ Causes:
+• {{Climate change}} - prolonged droughts, reduced rainfall
+• {{Deforestation}} - removal of vegetation cover
+• {{Overgrazing}} - beyond land's carrying capacity
+• {{Unsustainable agriculture}} - excessive fertilizers, pesticides
+• {{Land mismanagement}} - improper planning, tenure systems
+• {{Mining}} - unregulated in arid areas
+• Poverty and population pressure
+
+ Regions Affected:
+• {{Thar Desert}} (Rajasthan)
+• Western Gujarat
+• Parts of Haryana and Punjab
+
+---
+
+## LAND USE AND CLIMATE CHANGE
+
+• {{Deforestation, urbanization, cropping changes}} impact GHG emissions
+• {{Land as carbon sink}} in global carbon cycle
+• {{GHG emissions}} - CO₂, CH₄, N₂O
+• {{Feedback loops}} - land use amplifies climate change
+
+---
+
+## TOURISM-INDUCED STRAIN (UPSC 2015)
+
+ Ecologically Sensitive Regions:
+• Jammu & Kashmir
+• Himachal Pradesh
+• Uttarakhand
+
+ Issues:
+• {{Ecological carrying capacity}} exceeded
+• {{Environmental degradation}} from tourist influx
+• {{Water scarcity}} in hill stations
+• Waste management problems
+• Habitat disruption
+
+ Sustainable Tourism Measures:
+• Carrying capacity assessment
+• Eco-tourism promotion
+• Waste management infrastructure
+
+---
+
+## LAND AND WATER RESOURCE MANAGEMENT (UPSC 2018)
+
+ Key Issues:
+• {{Land degradation}} affects productivity
+• {{Water resource depletion}} - groundwater over-extraction
+• {{Inequitable access}} to resources
+• {{Climate change impacts}} on availability
+
+ Management Strategies:
+• Micro-watershed development
+• Rainwater harvesting
+• Soil conservation measures
+• Integrated water management
+
+---
+
+# PART 8: INDUSTRIES (PRIMARY, SECONDARY, TERTIARY)
+
+---
+
+## PRIMARY ACTIVITIES
+
+ Overview:
+• Primary sector = {{uses natural resources to produce goods}}
+• {{18-20%}} of GDP
+• {{48.9%}} of workforce employed
+
+ Agriculture in India:
+• Average annual growth {{4.6%}} ({{last 6 years}})
+• 3.0%}} growth in {{2021-22
+
+# Top Producer Globally:
+• Potatoes, ginger, okra, onions, brinjal
+• Jute, cashews, papaya, spices, coconut, mango, bananas
+• Largest cotton exporter
+
+# Animal Husbandry:
+• {{32%}} of agricultural output
+• Livestock GDP contribution {{4.11%}}
+
+ Livestock Census Facts:
+• World's highest livestock owner}} - {{535.78 million
+• First}} in buffalo population - {{109.85 million
+• Second}} in goats - {{148.88 million
+• {{Second}} in poultry market
+• {{Second}} in fish production & aquaculture
+• Third}} in sheep - {{74.26 million
+• Fifth}} in ducks/chickens - {{851.81 million
+• Tenth}} in camels - {{2.5 lakhs
+
+---
+
+## TYPES OF AGRICULTURE
+
+ Subsistence Agriculture:
+• {{Primitive subsistence}} - shifting cultivation (tribal areas)
+• {{Intensive subsistence}} - small landholdings, high yield/unit area, low labor productivity
+• {{80%}} farmers hold small & marginal lands
+
+ Plantation Agriculture:
+• {{Monoculture}} commercial farming
+• Crops: {{Tea, coffee, cocoa, rubber, cotton, oil palm, sugarcane, bananas, pineapples}}
+• {{Tropical areas}} - introduced by Europeans
+
+ Mixed Farming:
+• Wheat, barley, oats, rye, maize, fodder, root crops
+• {{Crop rotation and intercropping}} for soil fertility
+• Equal emphasis on crops and animal husbandry
+
+---
+
+## GREEN REVOLUTION (UPSC 2014)
+
+ Key Points:
+• {{Green Revolution {{virtually bypassed eastern region}}}} despite fertile soil & good water
+• Focus: {{Punjab, Haryana, Western UP}}
+• Components: {{HYV seeds, fertilizers, irrigation}}
+
+---
+
+## DAIRY SECTOR IN INDIA
+
+• {{55%}} of rural residents depend on animal husbandry
+• Products: {{Meat, wool, hides, skin}}
+• {{Cooperative farming}} enables scientific processing & export
+
+---
+
+## AGRO-BASED INDUSTRIES (UPSC 2019)
+
+ Localization Factors - North-West India:
+• Raw material proximity
+• Transportation infrastructure
+• Market accessibility
+• Skilled labor availability
+
+---
+
+## MINING SECTOR IN INDIA
+
+ Major Minerals:
+• Coal}} - {{Jharkhand, Odisha, Chhattisgarh
+• Iron ore}} - {{Odisha, Karnataka, Chhattisgarh
+• Limestone}} - {{Rajasthan, Madhya Pradesh, Chhattisgarh
+• Bauxite}} - {{Odisha, Gujarat, Jharkhand
+• Copper}} - {{Jharkhand, Rajasthan
+
+ Challenges:
+• Environmental concerns
+• Land acquisition issues
+• Low value addition
+
+---
+
+## INDUSTRIAL CORRIDORS (UPSC 2018)
+
+ Major Corridors:
+• Delhi-Mumbai Industrial Corridor (DMIC)}} - {{6 states
+• Bengaluru-Mumbai Economic Corridor
+• Chennai-Bengaluru Industrial Corridor
+
+ DMIC Features:
+• Priority nodes}} - {{Ahmedabad, Vadodara, Surat, Mumbai
+• Dedicated freight corridor connectivity
+• Smart cities development
+
+---
+
+## TEXTILE INDUSTRIES
+
+ Cotton Textile:
+• {{First industrial sector}} in India
+• {{Cotton producing states}} - Gujarat, Maharashtra, Telangana, Andhra Pradesh
+• {{Major centers}} - Mumbai, Ahmedabad, Surat, Coimbatore
+
+ Silk Industry:
+• {{Sericulture}} - silk production
+• {{Major states}} - Karnataka, Andhra Pradesh, Tamil Nadu, West Bengal
+• {{Varanasi}} - famous for Banarasi silk
+
+ Woolen Industry:
+• {{Major centers}} - Ludhiana, Amritsar, Dhariwal
+• {{Raw wool}} from Jammu & Kashmir, Himachal Pradesh
+
+ Jute Industry:
+• Majorly concentrated in West Bengal
+• {{Raw jute}} from {{Assam, Bihar, Odisha}}
+• {{Kolkata/Haldia}} - major ports for export
+
+---
+
+## SUGAR INDUSTRY
+
+• Second largest agro-based industry
+• {{Maharashtra}} - largest producer
+• {{Uttar Pradesh}} - second largest
+• {{Season}} - Oct to Mar (crushing season)
+• {{By-products}} - molasses, bagasse
+
+ Factors:
+• Sugarcane availability
+• {{Cool climate}} for factory operations
+• Transport connectivity
+
+---
+
+## TERTIARY SECTOR
+
+ Characteristics:
+• {{Services sector}} - contributes {{55-60%}} of GDP
+• {{Information Technology (IT)}} - major contributor
+• Banking, finance, insurance
+• Education, healthcare
+
+ Key Growth Areas:
+• {{IT and ITES}} - Bengaluru, Hyderabad, Pune, Chennai
+• {{Financial services}} - Mumbai, Delhi, Kolkata
+• {{Tourism}} - contributes significant forex
+
+---
+
+## QUATERNARY SECTOR / KNOWLEDGE INDUSTRIES
+
+ Definition:
+• Knowledge-based activities involving {{R&D, data analysis, information processing}}.
+
+ Examples:
+• Research and development
+• Education and training
+• Information technology
+• Data analytics and AI
+
+ Key Features:
+• High skill requirements
+• Innovation-driven
+• Remote work potential
+
+---
+
+## INDUSTRIAL LOCATION FACTORS
+
+ Weber's Least Cost Theory:
+• Transport costs
+• Labor costs
+• Agglomeration economies
+
+ Modern Factors:
+• Infrastructure availability
+• Policy incentives
+• Skilled workforce
+• Market access
+
+---
+
+# PART 9: MINERALS AND ENERGY RESOURCES
+
+---
+
+## TYPES OF MINERAL RESOURCES
+
+ Ferrous Minerals:
+
+• Iron ore {{largest reserve in Asia}}}} - {{95%}} in {{Odisha, Jharkhand, Chhattisgarh
+• Manganese {{associated with Dharwar system}}}} - {{Odisha, Karnataka, Telangana, Goa, Jharkhand
+
+ Non-Ferrous Minerals:
+
+• {{Bauxite {{India ranks {{4th}} globally}}}} - {{Odisha, Jharkhand, Gujarat, Chhattisgarh}}; {{22.49 million tonnes}} ({{2021-22}}, {{-10.37% YoY}})
+• Copper {{Jharkhand, Madhya Pradesh, Rajasthan}}}} - used in {{wires, motors, transformers, generators
+
+ Non-Metallic Minerals:
+
+• Mica {{Jharkhand, Andhra Pradesh, Telangana}}}} - used in {{electrical/electronic industries
+• {{Limestone, dolomite, phosphate}} - other significant non-metallic minerals
+
+---
+
+## MINERAL BELTS IN INDIA
+
+| Belt | Area | Minerals |
+|------|------|----------|
+| NE Peninsular Belt | {{Aravalli to Chotanagpur Plateau}} | {{Coal, iron ore, copper, lead, zinc}} |
+| SW Belt | {{Karnataka, Goa, Maharashtra}} | {{High-grade iron ore, manganese, bauxite}} |
+| NW Belt | {{Rajasthan, Gujarat}} | {{Limestone, marble, gypsum, bentonite}} |
+| Central Belt | {{Chhattisgarh, MP}} | {{Coal, iron ore, bauxite, limestone, dolomite}} |
+| Eastern Belt | {{Odisha, West Bengal, Jharkhand}} | {{Iron ore, coal, manganese, chromium}} |
+| Western Belt | {{Maharashtra, Gujarat}} | {{Manganese, bauxite, limestone, gypsum}} |
+
+ Key Production Facts:
+• {{97.04%}} of mineral production from {{7 states}} ({{2023-24}})
+• {{Metallic minerals value {{INR {{132,747}} crore}} ({{FY23}})
+
+---
+
+## ENERGY RESOURCES
+
+ Total Energy Consumption:
+• {{1550 billion units}} ({{2023-24}})
+
+ Energy Mix ({{2024}}):
+• Coal {{69%}}
+• Renewable Energy {{26%}}
+• Hydroelectric Power {{3%}}
+• Nuclear Power {{2%}}
+
+---
+
+## CONVENTIONAL SOURCES
+
+ Thermal Power:
+• Generated using oil and coal
+• Coal consumption {{23.1 exajoules}} ({{2023}})
+
+ Hydroelectric Power:
+• Harnesses energy of moving water
+• Estimated capacity {{148,701 MW}} ({{2024}})
+
+ Nuclear Power:
+• {{22 nuclear reactors}} operating
+• Total installed capacity {{7,480 MW}} ({{2024}})
+
+---
+
+## NON-CONVENTIONAL SOURCES (RENEWABLE)
+
+ Total Capacity ({{April 2024}}):
+• {{144.75 GW}} total
+• Solar Power {{82.64 GW}}
+• Wind Power {{46.16 GW}}
+
+ Solar Power:
+• Installed capacity {{81.8 GW}} ({{2024}})
+• Solar rooftops {{11.9 GW}} ({{2024}})
+• {{Bhadla Solar Park {{2.25 GW}} (Rajasthan)}} - largest in India
+• {{50+ solar parks}} with {{40+ GW}} capacity ({{2022}})
+
+ Tidal Energy:
+• {{Potential {{12,455 MW}}}} along India's coastline
+• {{Gulf of Kutch {{most promising site}}}} (Gujarat)
+
+---
+
+## NATIONAL GREEN HYDROGEN MISSION
+
+ Objectives:
+• Make India {{leading producer}} of Green Hydrogen
+• Creation of {{export opportunities}}
+• Reduce {{dependence on imported fossil fuels}}
+• 6 lakh jobs}} by {{2030
+
+ Projected Outcomes ({{2030}}):
+• {{5 MMT}} green hydrogen production capacity
+• {{125 GW}} renewable energy capacity addition
+• {{Over Rs. 8 lakh crore}} investments
+• {{50 MMT}} annual GHG emission reduction
+
+---
+
+## GAS-BASED ECONOMY
+
+• {{Current share {{6%}}}} (vs global avg {{23%}})
+• Target share {{15%}} by {{2030}}
+• 55%}} imported as {{LNG
+• {{80%}} of ONGC/OIL production under {{APM}} (Administered Price Mechanism)
+
+---
+
+## CRITICAL MINERALS & LITHIUM
+
+ Lithium Reserves:
+• {{Mandya district, Karnataka}} - potential reserves found by {{AMD}} ({{Atomic Minerals Directorate}})
+
+ Challenges:
+• Himalayan ecosystem fragility
+• Biodiversity loss
+• River system disruption
+• Food security concerns
+
+---
+
+## BIOFUELS / ETHANOL
+
+ Ethanol Blending Programme:
+• Target {{20%}} blending by {{2025}}
+• {{10 billion liters}} ethanol needed annually
+• {{Fair Remunerative Price (FRP) {{Rs. {{31}}/quintal}}}} (raised from Rs. 29)
+
+ Significance:
+• Energy security
+• Agricultural sector support
+• Ecological benefits
+• Farmer income increase
+
+ Challenges:
+• Massive water requirement
+• Expensive production
+• {{Regulatory clearance}} ("Red category")
+
+---
+
+## FLY ASH
+
+ Advantages:
+• Higher strength}}, {{increased durability
+• {{Low cost}} vs clay bricks
+• {{Reduces excavation}} of clay
+• {{Reduces pollution}} via waste reuse
+
+ Environmental Problems:
+• {{Groundwater contamination}} (arsenic, barium, beryllium)
+• {{Heavy metals}} (cadmium, lead, mercury)
+• {{pH increase}} in topsoil
+
+---
+
+## GOVERNMENT INITIATIVES
+
+• National Infrastructure Pipeline
+• {{100% FDI}} (automatic approval)
+• Ultra-Mega Solar Power
+• UDAY {{Ujwal Discoms Assurance Yojana}}
+• Saubhagya Scheme
+• NSGM {{National Smart Grid Mission}}
+• Green Energy Corridors
+
+---
+
+# PART 10: WATER RESOURCES AND MANAGEMENT
+
+---
+
+## WATER RESOURCES IN INDIA
+
+• {{18%}} of world's population but only {{4%}} of freshwater
+• {{Monsoon}} is primary supply of freshwater
+• Annual rainfall {{4000 BCM}} or {{1170 mm}}
+
+---
+
+## WATER SCARCITY (Falkenmark Index)
+
+| Category | Threshold |
+|----------|-----------|
+| Water stress | <{{1700 m³}}/person/year |
+| Water shortage | <{{1000 m³}}/person/year |
+| Water scarcity | <{{500 m³}}/person/year |
+
+---
+
+## WATER RESOURCE MANAGEMENT (WRM)
+
+• {{World Bank defines WRM as {{planning, developing, managing water resources}}}} (quantity + quality)
+
+---
+
+## NEED FOR WATER MANAGEMENT
+
+ NITI Aayog Report ({{June 2018}}):
+• Composite Water Management Index (CWMI)
+• 600 million}} people experiencing {{high to extreme water stress
+• {{200,000}} deaths annually from insufficient safe water
+• {{120th}} out of {{122}} nations in water quality
+
+ Ground Water:
+• {{256}} of {{700}} districts have {{"critical" or "over-exploited"}} groundwater levels
+
+ Other Issues:
+• {{Uneven distribution}} of water
+• Urban demand > supply
+• {{Social/political conflicts}} over water
+• {{21%}} of diseases are water-related
+
+---
+
+## MICRO IRRIGATION
+
+ Types:
+• {{Sprinkler irrigation}} - applies water like rain (0.5-4 mm droplets)
+• {{Drip irrigation}} - water drips slowly to root zone
+• {{Sub-surface irrigation}} - water delivered from below surface
+• {{Bubbler irrigation}} - {{230 liters/hour}} dispersal rate
+
+ Benefits:
+• Water utilization efficiency {{50-90%}}
+• Water saving {{25-40%}}
+• {{Low pressure operation {{2-4 bar}}}} (saves electricity)
+• Uniform water application
+
+ India Status ({{2024}}):
+• Average penetration {{22%}}
+• {{Sikkim, Andhra Pradesh, Karnataka, Maharashtra {{>50%}}}} under micro irrigation
+• {{Uttar Pradesh sugarcane {{only 1.5%}}}} (despite being largest producer)
+• Punjab {{only 1.2%}}
+
+---
+
+## MICRO-WATERSHED DEVELOPMENT (UPSC 2015)
+
+• Watershed {{geo-hydrological unit that gathers and empties water through central location}}
+• {{Goal {{store and replenish groundwater}}}} (percolation tanks, recharge wells, artificial ponds)
+
+ Classification by Size:
+• Micro watershed {{100-1000 hectares}}
+• Mini watershed {{1-100 hectares}}
+• Macro watershed {{>50,000 hectares}}
+
+ Benefits:
+• Increased water use efficiency
+• Prevention of soil erosion
+• Improves quality of life
+• Restoration of natural water resources
+• Infrastructure development
+
+---
+
+## GOVERNMENT INITIATIVES
+
+• {{Jal Shakti Ministry}} for water management
+• Swajal Scheme {{demand-driven, community-centred programme}}
+• {{Jal Jeevan Mission {{2019}}}} - piped potable water to every rural household
+• {{National Hydrology Project {{2016}}}} - improve water resources information accessibility
+• {{Atal Bhujal Yojana (ABHY)}} - groundwater management in selected states
+• {{PM Krishi Sinchayi Yojana}} - "Per Drop, More Crop"
+• {{National Water Mission}} - integrated water resource management
+• {{AMRUT 2.0}} - complete sewage/septage management in {{500}} cities
+• {{Interlinking of Rivers}} - greater equity in water distribution
+
+---
+
+# PART 11: TRANSPORT AND COMMUNICATION IN INDIA
+
+---
+
+## RAILWAY TRANSPORT
+
+• Indian Railways {{4th largest railway network globally}}
+• Total network {{68,000 km}}
+• {{New track commissioned {{9,910 km}} out of {{29,147 km}} planned}} ({{2024}})
+• {{9,000 freight trains}} daily
+• {{3.05 million tonnes}} freight transported daily
+
+---
+
+## NATIONAL RAIL PLAN VISION 2030
+
+• Modal share target {{45%}} in freight transportation
+• Target freight train speed {{50 km/h}}
+• 100% electrification target
+• Dedicated Freight Corridors (DFCs)
+• High-speed rail corridors
+• Private sector participation
+
+ Bibek Debroy Committee Recommendations ({{2015}}):
+• Modernization and upgradation
+• Infrastructure expansion
+• {{Make in India}} and self-reliance
+• Roll-on Roll-off model for DFCs
+
+---
+
+## ROAD TRANSPORT
+
+ Key Statistics:
+• {{Total road network {{6.9 million km}}}} ({{2024}})
+• National Highways {{146,145 km}}
+• State Highways {{183,011 km}}
+• Registered motor vehicles {{323 million}}
+• {{Rural roads {{71.4%}}}} of total network
+• {{Road transport GVA contribution {{3.06%}}}} ({{2023-24}})
+
+ Major Schemes:
+• {{Bharatmala Pariyojana {{2017}}}} - connect {{550 districts}} via national highway linkages
+• {{PM-GATI SHAKTI {{2021}}}} - six pillars: comprehensive, prioritization, optimization, synchronization, analytical, dynamic
+• {{Project Parvatmala {{2022}}}} - ropeways for hilly areas
+
+ Challenges:
+• {{Road accidents {{1,55,622 deaths}}}} ({{2022}})
+
+---
+
+## CIVIL AVIATION
+
+• GDP contribution {{5%}}
+• {{4 million}} direct + {{7 million}} tourism-related jobs
+• {{Passenger traffic {{190 million}}}} ({{FY 2023-24}})
+• {{7th largest}} civil aviation market globally
+• Projected {{3rd largest}} by {{2024}
+
+ Schemes:
+• UDAN Scheme {{enhances regional air connectivity}}
+• {{RCS {{Regional Connectivity Scheme}}}} - revive airstrips as No-Frills Airports
+• {{Krishi Udaan}} - boost agricultural exports
+• {{Open Sky Agreements}} with SAARC countries
+
+---
+
+## SHIPPING AND INLAND WATERWAYS
+
+ IWAI ({{Inland Waterways Authority of India}}):
+• Established {{1985}}}} under {{Inland Waterways Authority of India Act
+
+ Key Facts:
+• 12 major ports}} + {{200+ non-major ports
+• {{7500 km}} coastline
+• {{14,500 km}} navigable river channels ({{2000 km}} used)
+• {{Maritime transport handles {{95%}} of trade volume}}, {{65%}} of trade value
+• {{2nd}} in global ship recycling
+• {{Inland water transport cargo share {{2%}}}} (grew from {{0.5%}} in 5 years)
+
+ Benefits:
+• {{Cost {{0.25 Rs/km}}}} (rail {{1.5 Rs/km}}, road {{2.5 Rs/km}})
+• Fuel efficient}} and {{fewer emissions
+• Decongests highways and railways
+
+ Major Initiatives:
+• {{National Waterways Act {{2016}}}} - {{111 rivers/stretches}} declared as National Waterways
+• {{Jal Marg Vikas Project (JMVP) {{2015}}}} - enhance NW-1 navigational capacity
+• {{Sagarmala Project {{2015}}}} - modernize ports, port-led industrialization
+
+---
+
+## INTERLINKING OF RIVERS (UPSC 2020)
+
+ National River Linking Project (NRLP):
+• Nodal Agency {{NWDA (National Water Development Agency)}}
+• {{37}} rivers through {{3000 storage dams}}
+• South Asian water grid
+
+ Components:
+• {{Himalayan component {{14 projects}}}} (Ganga, Brahmaputra)
+• Peninsular component {{Mahanadi, Godavari, Krishna, Cauvery, Pennar, Vaigai}
+
+ Completed Project:
+• Godavari-Krishna link {{2015}}
+• {{Ken-Betwa link}} (next)
+
+ Benefits:
+• Equitable water distribution
+• Drought mitigation
+• Flood control
+• Hydropower generation
+
+---
+
+## PIPELINE TRANSPORT
+
+• Ideal for {{liquids, gases, slurry (solids)}}
+• Low transit losses
+• {{Easy to lay}} in difficult terrains
+• Unaffected by seasonal variations
+• Low maintenance}} and {{environment friendly
+• Lower transportation costs
+
+ Challenges:
+• {{Lack of flexibility}} (fixed routes)
+• Fixed capacity
+• High initial capital investment
+• {{Vulnerable to attacks}} (e.g., TAPI pipeline)
+• Difficult leak detection/repair
+
+---
+
+# PART 12: DISASTERS IN INDIA
+
+---
+
+## DISASTER DEFINITION
+
+• {{DM Act 2005 {{disaster = catastrophe from natural/manmade causes}}}} causing substantial loss, suffering, damage beyond community coping capacity
+
+ India's Vulnerability:
+• {{85%}} of land vulnerable to single/multiple disasters
+• {{59%}} vulnerable to earthquakes
+• {{12%}} flood-prone
+• {{8%}} vulnerable to cyclones
+• {{70%}} of cultivated land drought-prone
+• {{57%}} area in high seismic zones
+
+---
+
+## HAZARD VS DISASTER
+
+• {{Hazard {{dangerous condition/event causing injury/loss}}}} (earthquakes, cyclones, floods, droughts)
+• {{Disaster {{sudden calamity disrupting essential societal functions}}}} (beyond community coping capacity)
+
+---
+
+## EARTHQUAKE (UPSC 2021)
+
+• NDMA defines earthquake {{sudden violent ground shaking from stress release in lithospheric plates}}
+
+ Causes in India:
+• Indian plate movement ({{47 mm/year}})}} obstructed by {{Eurasian plate
+• {{10 major earthquakes}} in {{15 years}} ({{20,000+ deaths}})
+• {{Himalayan Belt susceptible to {{magnitude >8.0}}}} earthquakes
+
+ Seismic Zones:
+| Zone | Risk Level | Intensity |
+|------|-----------|-----------|
+| Zone V | Very High | {{IX and above}} |
+| Zone IV | High | {{VIII}} |
+| Zone III | Moderate | {{VII}} |
+| Zone II | Low | {{VI and below}} |
+
+ Recent Earthquakes:
+• Koyna {{1967}}}} • {{Latur {{1993}}}} • {{Jabalpur {{1997}}
+
+---
+
+## CYCLONES
+
+• Post-monsoon {{October-December}}}} and {{pre-monsoon {{April-May}}
+• Lifespan {{7-14 days}}
+
+ Initial Conditions:
+• SST >27°C}} • {{Weak low-pressure area}} • {{Coriolis force}} • {{Stable vertical wind shear
+
+ India's Cyclone-Prone Areas:
+• {{71%}} spans {{10 states}} ({{Gujarat, Maharashtra, Goa, Karnataka, Kerala, Tamil Nadu, Puducherry, Andhra Pradesh, Odisha, West Bengal}})
+• Tropical cyclones occur between {{30°N-30°S}}
+
+ Recent Cyclones:
+• Yaas, Nisarg, Asani, Biparjoy, Sitrang
+
+ Reasons for Increasing Intensity:
+• Rising SST}} • {{Sea level rise}} • {{Changing wind patterns}} • {{Higher ocean heat content
+
+---
+
+## DROUGHT
+
+• {{IMD defines drought {{rainfall deficiency ≥26%}}}} of long-term normal
+
+ Statistics:
+• {{68%}} of India prone to drought
+• {{33%}} facing chronic drought
+• 57%}} increase in drought-vulnerable area since {{1997
+• {{2-5%}} GDP decline from severe droughts ({{1998-2017}})
+
+ Types:
+• Meteorological drought {{prolonged inadequate rainfall}}
+• Agricultural drought {{low soil moisture, crop failures}}
+• Hydrological drought {{insufficient water in aquifers/lakes}}
+• Ecological drought {{ecosystem productivity failure}}
+
+ Impact:
+• Crop failures {{20-40%}} in rainfed areas
+• Agricultural GDP decline {{3.1%}}
+• {{Rs. {{39,000 crore}}}} income loss
+
+---
+
+## LANDSLIDES
+
+• Landslide {{movement of rock/earth/debris down slope}}
+
+ IIT Delhi Landslide Susceptibility Map:
+• {{First high-resolution map}} for India
+• 100 m resolution
+• High susceptibility}} in {{Himalayan foothills, Assam-Meghalaya, Western Ghats
+
+ Key Facts:
+• {{12.6%}} of India prone to landslides
+• 66.5%}} from {{NW Himalayas
+• 18.8%}} from {{NE Himalayas
+• 14.7%}} from {{Western Ghats
+
+ Joshimath Land Subsidence:
+• {{Built on old landslip deposits}} (low load-bearing capacity)
+• {{1976 Mishra Committee Report}} ignored (warned about unstable foundation)
+• {{Hydel projects}} (NTPC Tapovan Vishnugad) exacerbated instability
+
+---
+
+## HEATWAVES
+
+ IMD Criteria:
+| Region | Heat Wave | Severe Heat Wave |
+|--------|----------|-----------------|
+| Plains | {{≥40°C}} | {{≥45°C}} |
+| Coastal | {{≥37°C}} | - |
+| Hilly | {{≥30°C}} | - |
+
+ Classification by Departure:
+• Normal heatwave {{4.5-6.4°C above normal}}
+• Severe heatwave {{>6.4°C above normal}}
+
+ Recent Causes:
+• Urban heat island effect {{+3-4°C}}
+• {{Absence of Western Disturbances}} over North India
+• {{Dry hot westerly winds}} from Baluchistan/Pakistan/Thar Desert
+• {{Climate change {{+0.8°C}}}} in past century
+
+---
+
+## FOREST FIRES
+
+• {{95%}} of forest fires are anthropogenic
+• {{75%}} of wildfires globally human-caused
+
+ Vulnerability:
+• {{36%}} of India's forest prone to fires
+• {{4%}} extremely prone • {{6%}} very highly prone
+• {{Dry deciduous forests}} most prone
+
+ Key States: {{Andhra Pradesh, Assam, Chhattisgarh, HP, Mizoram, MP, Maharashtra, Odisha, Telangana, UP, Uttarakhand}}
+
+ Initiatives:
+• {{National Disaster Management Plan {{2019}}}} - forest fire as hazard
+• National Action Plan on Forest Fires (NAPFF) {{2018}}
+• {{Van Agni Geo-portal}} - centralized information
+• {{Fire Weather Index (FFDRS)}} - risk identification
+• Forest Fire Alert System}} - satellite data from {{NASA}} and {{ISRO
+
+---
+
+## FLOODS
+
+• {{40 million hectares}} ({{12%}}) flood-prone
+• Major damage {{Bihar {{27%}}, UP/Uttarakhand {{33%}}, Punjab/Haryana {{15%}}}
+
+ Causes:
+• Natural {{heavy rainfall, sediment deposition, cyclones, cloud bursts}}
+• Anthropogenic {{drainage interference, deforestation, flood plain encroachment}}
+
+ Management Measures:
+• {{Embankments}} (e.g., Yamuna near Delhi)
+• {{Afforestation}} in catchment areas
+• Restoration of drainage systems
+• {{Reservoirs}} (e.g., Damodar Valley dams)
+
+---
+
+## URBAN FLOODING (UPSC 2024, 2020, 2016)
+
+• {{Submergence of dry areas}} by excessive water
+• {{17,000+ deaths}} from floods/heavy rains ({{2012-2021}})
+
+ Reasons:
+• {{Climate change}} - increased rainfall intensity
+• {{Urban heat island}} - higher temperatures
+• Encroachment in low-lying areas
+• Faulty drainage systems
+• Improper waste disposal
+
+---
+
+## GLACIAL LAKES OUTBURST FLOODS (GLOF)
+
+• Nanda Devi Glacier Incident}} - glacier break-off in {{Joshimath, Uttarakhand
+
+ Triggers:
+• {{Fast slope migration}} - displaces water
+• {{Dam deterioration}} - increases hydrostatic pressure
+• {{Black carbon}} - reduces albedo, accelerates melting
+• {{Anthropogenic activities}} - tourism, hydropower projects
+• Heavy rainfall/snowmelt
+
+---
+
+## TSUNAMI (20 YEARS AFTER 2004)
+
+• Indian Ocean Tsunami {{December 26, 2004}}
+• Triggered by {{Sumatra earthquake {{magnitude 9.1-9.3}}}}
+• ~2,30,000 deaths}} across {{14 countries
+
+ Warning Systems:
+• {{Deep-ocean Assessment and Reporting of Tsunamis (DART)}} system
+• IOC/UNESCO tsunami warning system
+
+---
+
+## WAY FORWARD: DISASTER MANAGEMENT
+
+ Sendai Framework Priorities:
+• Understanding disaster risk
+• Strengthening disaster risk governance
+• Investing in DRR
+• Enhancing preparedness
+
+ Key Measures:
+• {{Building codes}} (National Building Code {{2005}})
+• {{Community participation}} and awareness
+• Early warning systems
+• {{Capacity building}} and training
+• Research and development
+
+---
+
+# COMPLETE - ALL 12 PARTS
+
+---
+
+## Summary of Topics Covered:
+
+| Part | Topic | Key Concepts |
+|------|-------|--------------|
+| 1 | Geomorphology | Earth origins, plate tectonics, earthquakes, volcanoes, landforms |
+| 2 | Climatology | Atmosphere, heat budget, UHI, cryosphere, cyclones, tornadoes |
+| 3 | Oceanography | Ocean relief, salinity, currents, coral reefs, marine pollution |
+| 4 | Indian Climate | Monsoon, jet streams, IOD, El Niño/La Niña, rainfall distribution |
+| 5 | Population & Migration | Demographics, growth trends, demographic dividend, migration |
+| 6 | Human Settlements | Urbanization, water/air pollution, smart cities, urban flooding |
+| 7 | Land Use Pattern | Land classification, desertification, tourism strain |
+| 8 | Industries | Primary/secondary/tertiary sectors, location factors |
+| 9 | Minerals & Energy | Mineral belts, renewable/non-renewable energy, biofuels |
+| 10 | Water Resources | Water scarcity, micro-irrigation, watershed management |
+| 11 | Transport | Railways, roads, aviation, shipping, pipelines, river linking |
+| 12 | Disasters | Earthquakes, cyclones, drought, landslides, floods, GLOF, tsunamis |
+
+---
+
+*File: Geography_Layered_Active_Recall_Complete.md*
+*Format: Advanced Fill in the Blanks with Onion-Style Masking*
+*Source: Prahaar Summary 2024 - Geography and Disaster Management*
+*Purpose: UPSC CSE Mains Revision Notes*
+
+</textarea>
+
+<!-- ==========================================
+     END OF YOUR CONTENT
+=========================================== -->
+
+
+<button id="menu-toggle" class="hidden"
+        onclick="toggleSidebar()">☰</button>
+
+<aside id="sidebar">
+
+    <div class="sidebar-controls">
+        <button onclick="changeSize(1)">Zoom +</button>
+        <button onclick="changeSize(-1)">Zoom -</button>
+
+        <button onclick="toggleTheme()">Theme</button>
+        <button onclick="location.reload()">Reload</button>
+
+        <button onclick="massReveal(true)">Show All</button>
+        <button onclick="massReveal(false)">Hide All</button>
+
+        <button class="full-width"
+                onclick="toggleCurrentSection()">
+            Toggle Visible Section
+        </button>
+    </div>
+
+    <div id="toc"></div>
+
+</aside>
+
+<main id="reader-frame" class="hidden">
+    <div id="content-target"></div>
+</main>
+
+
+<script>
+
+const contentTarget =
+    document.getElementById('content-target');
+
+const tocTarget =
+    document.getElementById('toc');
+
+const sidebar =
+    document.getElementById('sidebar');
+
+let currentSize = 13;
+
+
+function toggleSidebar() {
+    sidebar.classList.toggle('open');
+}
+
+
+function toggleTheme() {
+    const b = document.body;
+
+    b.setAttribute(
+        'data-theme',
+        b.getAttribute('data-theme') === 'dark'
+            ? 'light'
+            : 'dark'
+    );
+}
+
+
+function changeSize(n) {
+    currentSize += n;
+    document.body.style.fontSize = currentSize + 'px';
+}
+
+
+/* MAIN RENDER FUNCTION */
+
+function render(rawText) {
+
+    const lines = rawText.split('\n');
+
+    let html = '';
+    let tocItems = [];
+    let currentSecId = 0;
+
+    const extractWords = (str) => {
+        return str
+            .replace(/[{}]/g, '')
+            .replace(/[#*•-]/g, '')
+            .trim()
+            .split(/\s+/)
+            .slice(0, 5)
+            .join(' ');
+    };
+
+    html += `<div class="section-block"
+                  id="block-${currentSecId}">`;
+
+    lines.forEach((line, index) => {
+
+        const text = line.trim();
+
+        if (!text) return;
+
+        if (text.startsWith('##')) {
+
+            html += `<h2>${text.replace('##','')}</h2>`;
+
+        } else if (text.startsWith('#')) {
+
+            html += `<h1>${text.replace('#','')}</h1>`;
+
+            tocItems.push({
+                id: `block-${currentSecId}`,
+                label: extractWords(text) || "Section"
+            });
+
+        } else if (text.startsWith('---')) {
+
+            currentSecId++;
+
+            html += `</div><hr>
+                     <div class="section-block"
+                     id="block-${currentSecId}">`;
+
+            let nextText = "";
+
+            for (let j = index + 1; j < lines.length; j++) {
+                if (lines[j].trim()) {
+                    nextText = lines[j].trim();
+                    break;
+                }
+            }
+
+            tocItems.push({
+                id: `block-${currentSecId}`,
+                label: extractWords(nextText) ||
+                       "Block " + currentSecId
+            });
+
+        } else if (/^[-*•]/.test(text)) {
+
+            html += `<li>${text.replace(/^[-*•]\s*/, '')}</li>`;
+
+        } else {
+
+            html += `<p>${text}</p>`;
+
+        }
+
+    });
+
+    html += '</div>';
+
+    contentTarget.innerHTML = recursiveMask(html);
+
+    tocTarget.innerHTML = tocItems.map(item =>
+        `<a href="#${item.id}"
+            class="toc-link"
+            onclick="toggleSidebar()">
+            ${item.label}...
+        </a>`
+    ).join('');
+
+    document.getElementById('reader-frame')
+        .classList.remove('hidden');
+
+    document.getElementById('menu-toggle')
+        .classList.remove('hidden');
+
+    attachPillLogic();
+}
+
+
+/* RECURSIVE MASKING */
+
+function recursiveMask(str) {
+
+    let buffer = str;
+
+    const maskRegex = /\{\{([^{}]+)\}\}/g;
+
+    while (buffer.includes('{{')) {
+
+        let next = buffer.replace(
+            maskRegex,
+            (match, inner) => {
+                return `<span class="mask-pill">
+                            <span class="mask-content">${inner}</span>
+                        </span>`;
+            }
+        );
+
+        if (next === buffer) break;
+
+        buffer = next;
+    }
+
+    return buffer;
+}
+
+
+/* INDIVIDUAL MASK CLICK */
+
+function attachPillLogic() {
+
+    document.querySelectorAll('.mask-pill')
+        .forEach(pill => {
+
+            pill.onclick = (e) => {
+                e.stopPropagation();
+                pill.classList.toggle('revealed');
+            };
+
+        });
+}
+
+
+/* SHOW / HIDE ALL */
+
+function massReveal(reveal) {
+
+    document.querySelectorAll('.mask-pill')
+        .forEach(p => {
+
+            reveal
+                ? p.classList.add('revealed')
+                : p.classList.remove('revealed');
+
+        });
+}
+
+
+/* TOGGLE CURRENT SECTION */
+
+function toggleCurrentSection() {
+
+    const sections =
+        document.querySelectorAll('.section-block');
+
+    let activeSection = null;
+    let minOffset = Infinity;
+
+    sections.forEach(sec => {
+
+        const rect = sec.getBoundingClientRect();
+        const offset = Math.abs(rect.top);
+
+        if (offset < minOffset) {
+            minOffset = offset;
+            activeSection = sec;
+        }
+
+    });
+
+    if (activeSection) {
+
+        const pills =
+            activeSection.querySelectorAll('.mask-pill');
+
+        const shouldReveal =
+            !pills[0]?.classList.contains('revealed');
+
+        pills.forEach(p => {
+
+            shouldReveal
+                ? p.classList.add('revealed')
+                : p.classList.remove('revealed');
+
+        });
+    }
+}
+
+
+/* ==========================================
+   AUTOMATICALLY LOAD EMBEDDED TEXT
+=========================================== */
+
+render(
+    document.getElementById('embedded-text').value
+);
+
+</script>
+
+</body>
+</html>

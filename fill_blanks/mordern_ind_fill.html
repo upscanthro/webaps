@@ -1,0 +1,3253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stitch Reader Ultimate: Master Edition</title>
+
+<style>
+:root {
+    --bg: #0a0a0a;
+    --text: #a0a0a0;
+    --header: #ffffff;
+    --border: #222;
+    --pill-bg: #151515;
+    --pill-border: #333;
+    --reveal-border: rgba(255,255,255,0.12);
+    --sidebar-w: 260px;
+}
+
+[data-theme="light"] {
+    --bg: #fcfcfc;
+    --text: #333;
+    --header: #000;
+    --border: #e0e0e0;
+    --pill-bg: #f0f0f0;
+    --pill-border: #d0d0d0;
+    --reveal-border: rgba(0,0,0,0.1);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+
+body {
+    background:var(--bg);
+    color:var(--text);
+    font-family:"JetBrains Mono","Cascadia Code","Fira Code",monospace;
+    font-size:13px;
+    line-height:1.3;
+    transition:background .2s,color .2s;
+    overflow-x:hidden;
+}
+
+/* HAMBURGER */
+#menu-toggle {
+    position:fixed;
+    top:15px;
+    right:15px;
+    z-index:1100;
+    background:var(--bg);
+    border:1px solid var(--border);
+    color:var(--text);
+    width:35px;
+    height:35px;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:18px;
+    border-radius:4px;
+    box-shadow:0 4px 10px rgba(0,0,0,.3);
+}
+
+/* SIDEBAR */
+#sidebar {
+    position:fixed;
+    right:-280px;
+    top:0;
+    bottom:0;
+    width:var(--sidebar-w);
+    background:var(--bg);
+    border-left:1px solid var(--border);
+    z-index:1050;
+    transition:right .2s ease;
+    display:flex;
+    flex-direction:column;
+    padding:60px 15px 20px;
+}
+
+#sidebar.open { right:0; }
+
+.sidebar-controls {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:4px;
+    margin-bottom:20px;
+}
+
+.sidebar-controls button {
+    background:var(--pill-bg);
+    border:1px solid var(--pill-border);
+    color:var(--text);
+    padding:6px;
+    font-family:inherit;
+    font-size:9px;
+    cursor:pointer;
+    text-transform:uppercase;
+    font-weight:bold;
+}
+
+.sidebar-controls button:hover {
+    background:var(--border);
+    color:var(--header);
+}
+
+.sidebar-controls .full-width {
+    grid-column:span 2;
+}
+
+#toc {
+    flex-grow:1;
+    overflow-y:auto;
+    border-top:1px solid var(--border);
+    padding-top:10px;
+}
+
+.toc-link {
+    display:block;
+    padding:4px 0;
+    color:var(--text);
+    text-decoration:none;
+    font-size:11px;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    border-bottom:1px solid transparent;
+}
+
+.toc-link:hover {
+    color:var(--header);
+    border-bottom-color:var(--border);
+}
+
+/* READER */
+#reader-frame {
+    padding:60px 20px;
+    width:100%;
+    max-width:100%;
+}
+
+.section-block {
+    margin-bottom:25px;
+    scroll-margin-top:20px;
+}
+
+h1 {
+    font-size:1.4rem;
+    color:var(--header);
+    margin-bottom:6px;
+    border-bottom:1px solid var(--border);
+    padding-bottom:4px;
+}
+
+h2 {
+    font-size:1.1rem;
+    color:var(--header);
+    margin-top:10px;
+    margin-bottom:4px;
+}
+
+ul { list-style:none; }
+
+li {
+    position:relative;
+    padding-left:18px;
+    margin-bottom:2px;
+}
+
+li::before {
+    content:"*";
+    position:absolute;
+    left:0;
+    opacity:.5;
+}
+
+p { margin-bottom:6px; }
+
+hr {
+    border:0;
+    border-top:1px dashed var(--border);
+    margin:20px 0;
+}
+
+/* MASKED TEXT */
+.mask-pill {
+    display:inline;
+    background:var(--pill-bg);
+    border:1px solid var(--pill-border);
+    padding:0 3px;
+    border-radius:2px;
+    cursor:pointer;
+    user-select:none;
+}
+
+.mask-content {
+    filter:blur(14px);
+    opacity:0;
+    pointer-events:none;
+}
+
+.mask-pill.revealed {
+    background:transparent;
+    border:1px solid var(--reveal-border);
+}
+
+.mask-pill.revealed > .mask-content {
+    filter:blur(0);
+    opacity:1;
+    pointer-events:auto;
+    font-style:italic;
+}
+
+.mask-pill:not(.revealed)::after {
+    content:'...';
+    font-size:10px;
+    opacity:.4;
+    margin-left:2px;
+}
+
+.hidden { display:none !important; }
+</style>
+</head>
+
+<body data-theme="dark">
+
+<!-- ==========================================
+     YOUR CONTENT GOES HERE
+     Replace the sample text with your TXT content.
+     Keep the textarea opening and closing tags.
+=========================================== -->
+
+<textarea id="embedded-text" class="hidden">
+
+# Layered Active Recall: Modern India - Detailed Notes
+
+## 11. Significant Personalities and their Contribution in Indian National Movement
+
+---
+
+### Bal Gangadhar Tilak - The Lion of Maharashtra
+- Tilak was known as {{The {{Lion of Maharashtra}}}}
+- Educated at {{Deccan College, Pune}}
+- Joined INC in {{1890}}
+- He was one of the first leaders to openly advocate for {{complete {{self-rule (Swaraj)}}}}
+- His famous declaration was: {{"Swaraj is my birthright, and I shall have it"}}
+- Tilak organized the {{Deccan Education Society}} in {{1906}} to promote national education
+- He started the newspaper {{"Kesari"}} along with {{Gopal Krishna Gokhale}}
+- His field of work included {{political activism}} and {{social reform}}
+- Tilak supported the {{Swadeshi Movement}} during {{the Partition of Bengal}}
+- He was imprisoned for {{6 years}} in {{1908-1909}} for his revolutionary activities
+- His philosophies were based on {{nationalism}} and {{self-reliance}}
+- Tilak popularized the {{Ganapati Festival}} as a means of mass mobilization
+- Imprisoned for {{6 years}} in {{1908}} for sedition, he was released in {{1914}} due to ill health
+
+---
+
+### Ideology of Sardar Vallabh Bhai Patel - The Iron Man of India
+- Patel was renowned as {{The {{Iron Man of India}}}}
+- His primary contribution was {{political unity}} and {{integration of princely states}}
+- Patel integrated {{562}} princely states into {{the Indian Union}} after independence
+- He served as {{Deputy Prime Minister}} and {{Home Minister}} in independent India
+- His approach to princely states was based on {{"policy of no compulsion, but no isolation"}}
+- Patel opposed {{partition}} but accepted it after {{Mahatma Gandhi's}} decision
+- He played crucial role in {{Hyderabad}} integration in {{1948}}
+- Patel championed the cause of {{peasants}} through {{Bardoli Satyagraha}} in {{1928}}
+- He was known for {{pragmatic nationalism}} and {{administrative efficiency}}
+- Patel established the {{Indian Civil Service}} reforms for better administration
+
+---
+
+### Contribution of Jawaharlal Nehru - The Architect of Modern India
+- Nehru was titled {{The {{Architect of Modern India}}}}
+- He served as {{First Prime Minister}} of India from {{1947}} to {{1964}}
+- Nehru championed the concept of {{"Panchsheel"}} (Five Principles of Peaceful Coexistence)
+- His foreign policy was based on {{non-alignment}} and {{anti-colonialism}}
+- Nehru was instrumental in the formation of {{the Non-Aligned Movement (NAM)}}
+- He advocated for {{socialism}} with a {{democratic}} character
+- Nehru launched the {{First Five-Year Plan}} in {{1951}}
+- He established institutions like {{IIT}}, {{IIM}}, and {{Indian Institutes of Science}}
+- Nehru emphasized {{scientific temperament}} and {{secularism}}
+- His vision was encapsulated in {{"A Tryst with Destiny"}} speech on {{August 14, 1947}}
+- Nehru was a key figure in {{the Indian National Congress}} since {{1919}}
+
+---
+
+### Contribution of Netaji Subhash Chandra Bose
+- Bose was popularly known as {{Netaji}}
+- He founded {{All India Forward Bloc}} in {{1939}} after leaving {{the Congress}}
+- Bose advocated for {{complete independence}} through {{aggressive nationalism}}
+- He famously said: {{"Give me blood, and I will give you freedom"}}
+- Bose established {{the Indian National Army (INA)}} or {{Azad Hind Fauj}} during {{World War II}}
+- The INA was formed with the support of {{Japanese}} forces in {{1943}}
+- Bose took command of the INA at a ceremony in {{Singapore}} on {{July 5, 1943}}
+- He established {{Provisional Government of Free India}} on {{October 21, 1943}}
+- Bose's INA fought battles in {{Imphal}} and {{Kohima}}
+- He in {{1945}} after a plane crash in {{Taipei, Formosa}}
+- Bose inspired young Indians through {{his charismatic leadership}}
+
+---
+
+### Comparison of Ideologies: Jawaharlal Nehru and Subhash Chandra Bose
+- Nehru believed in {{gradual democratic change}} while Bose advocated {{direct action}}
+- Nehru supported {{non-violence}} whereas Bose accepted {{violent means}} for independence
+- Nehru aligned with {{Western democratic socialism}} while Bose leaned towards {{revolutionary nationalism}}
+- Nehru emphasized {{institutional building}} whereas Bose focused on {{mass mobilization}}
+- Nehru's approach was {{internationalist}} with {{secular values}}
+- Bose's approach was {{militaristic nationalism}} with emphasis on {{national honor}}
+- Nehru worked within {{the Congress}} framework while Bose operated {{outside}} it
+- Both shared the goal of {{Indian independence}} but differed in {{methods}}
+
+| Aspect | Nehru | Bose |
+
+|--------|-------|------|
+
+| {{Approach}} | {{Non-violence}} | Armed resistance |
+
+| {{International}} | {{Non-alignment}} | Axis Powers |
+
+| {{Leadership}} | {{Democratic, intellectual}} | Authoritarian |
+
+| {{Vision}} | {{Secular democracy}} | Military overthrow |
+
+
+---
+
+### Comparison of Ideologies: Jawaharlal Nehru and Mahatma Gandhi
+- Both were part of {{the Indian National Congress}} but had {{different visions}}
+- Nehru was influenced by {{Western socialism}} and {{scientific rationalism}}
+- Gandhi was influenced by {{Indian traditions}} and {{spiritual values}}
+- Nehru believed in {{modern industrial development}} through {{state planning}}
+- Gandhi advocated for {{village-based self-sufficient economy}} through {{Khadi}} and {{village industries}}
+- Nehru supported {{centralized planning}} with {{heavy industries}}
+- Gandhi emphasized {{decentralized economy}} and {{hand-spinning (charkha)}}
+- Nehru supported {{democratic socialism}} with {{individual freedoms}}
+- Gandhi believed in {{trusteeship}} and {{self-discipline}}
+- Both worked for {{national independence}} but with {{different approaches to nation-building}}
+
+| Aspect | Nehru | Gandhi |
+
+|--------|-------|--------|
+
+| {{Freedom means}} | {{Industrialization}} | Rural self-reliance |
+
+| {{Economy}} | {{Mixed economy}} | Swadeshi |
+
+| {{Caste}} | {{Social reforms}} | Harijan upliftment |
+
+| {{West}} | {{Modernization}} | Self-sufficiency |
+
+
+
+---
+
+### Comparison of Ideologies: Subhash Chandra Bose and Mahatma Gandhi (UPSC Mains 2016)
+- UPSC Mains {{2016}} asked about {{the ideological differences}} between Bose and Gandhi
+- Gandhi championed {{non-violence (Ahimsa)}} as the supreme dharma
+- Bose believed in {{"the end justifies the means"}} approach
+- Gandhi's method was {{Satyagraha}} and {{non-violent resistance}}
+- Bose's method was {{armed struggle}} and {{international alliances}}
+- Gandhi saw violence as {{morally corrupting}} to the freedom movement
+- Bose saw violence as {{necessary}} to overthrow oppressive rule
+- Gandhi emphasized {{spiritual nationalism}} while Bose focused on {{political nationalism}}
+- Both sought {{Indian independence}} but disagreed on {{ethical means}}
+
+| Aspect | Bose | Gandhi |
+
+|--------|------|--------|
+
+| {{Method}} | {{Armed struggle}} | Non-violence |
+
+| {{Dialogue}} | {{Rejected}} | Advocated |
+
+| {{Leadership}} | {{Centralized}} | Moral authority |
+
+| {{Support}} | {{Axis Powers}} | Negotiation |
+
+
+---
+
+### Comparison between Mahatma Gandhi and Rabindra Nath Tagore (UPSC 2023)
+- UPSC {{2023}} compared {{Gandhi}} and {{Tagore}} on {{philosophy}}
+- {{Gandhi}} emphasized {{village republics}} and {{decentralization}}
+- {{Tagore}} advocated {{universalism}} and {{humanism}}
+- {{Gandhi}} promoted {{charkha}} and {{village industries}}
+- {{Tagore}} promoted {{art and culture}} at {{Shantiniketan}}
+- Gandhi's {{approach}}: {{Practical}} and {{constructive}}
+- Tagore's {{approach}}: {{Aesthetic}} and {{intellectual}}
+- {{Gandhi}} saw {{villages}} as {{basis}} of {{Indian civilization}}
+- {{Tagore}} transcended {{national boundaries}} with {{cosmopolitanism}}
+- {{Gandhi}} wrote in {{Hindi/English/Gujarati}}
+- {{Tagore}} wrote in {{Bengali}} and {{English}}
+- {{Tagore}} won {{Nobel Prize}} in {{Literature}} (1913)
+- {{Gandhi}} won {{Nobel Prize}} (not awarded to him)
+- {{Both}} advocated {{human dignity}} and {{freedom}}
+- {{Gandhi}} was {{politically active}}; {{Tagore}} was {{culturally active}}
+
+---
+
+### Dr B.R. Ambedkar's Contribution to the Indian Freedom Struggle
+- Ambedkar championed the cause of {{the depressed classes (Dalits)}}
+- He founded {{Bahishkrit Hitakarini Sabha}} in {{1924}} for {{social upliftment}}
+- Ambedkar led the {{Mahad (Chowdar Tank) Satyagraha}} in {{1927}}
+- He launched the {{Kalaram Temple Entry Movement}} in {{1930}}
+- Ambedkar famously said: {{"I will not be killed by the poison of casteism, but I will fight it"}}
+- He organised the {{Mhow Conference}} in {{1927}}
+- Ambedkar drafted the {{-minutes of evidence}} for the {{Southborough Committee}}
+- He gave evidence before the {{Simon Commission}} on {{behalf of the depressed classes}}
+- Ambedkar negotiated {{the Poona Pact}} with {{Mahatma Gandhi}} in {{1932}}
+- He served as {{Chairman}} of the {{Drafting Committee}} of {{the Constitution}}
+- Ambedkar's vision was {{social justice}} and {{equality before law}}
+- He advocated for {{reservations}} for {{scheduled castes}} and {{scheduled tribes}}
+
+---
+
+### Vinayak Damodar Savarkar
+- Savarkar was popularly known as {{Veer Savarkar}}
+- He was associated with {{Hindu nationalist}} ideology called {{"Hindutva"}}
+- Savarkar wrote {{"Hindutva: Who is a Hindu?"}}, {{Essentials of Hinduutva}} in {{1923}}
+- He was a member of {{the Abhinav Bharat Society}} (Secret Society)
+- Savarkar was involved in the {{Murder of Sir Wyllie}} in {{1909}}
+- He was tried in the {{Indian Mercantile Murders trial}} in {{1910-1911}}
+- Savarkar was imprisoned in the {{Cellular Jail}} in {{Andaman and Nicobar Islands}} from {{1911}} to {{1920}}
+- He advocated for {{Hindu unity}} against {{British rule}} and {{Muslim separatism}}
+- Savarkar believed in {{"Hindu Nationalism"}} as the basis of {{Indian nationalism}}
+- His philosophy included {{self-rule}} and {{cultural nationalism}}
+- Savarkar opposed {{the two-nation theory}} proposed by {{Muhammad Ali Jinnah}}
+
+---
+
+### Gopal Krishna Gokhale and his Contributions to the Indian Freedom Struggle
+- Gokhale was known as {{"the political guru of Mahatma Gandhi"}}
+- He served as {{President}} of {{the Indian National Congress}} in {{1905}}
+- Gokhale was instrumental in founding {{the Servants of India Society}} in {{1905}}
+- He advocated for {{moderate politics}} and {{gradual reform}}
+- Gokhale emphasized {{self-government (Swaraj)}} through {{constitutional means}}
+- He promoted {{national education}} and {{social reforms}}
+- Gokhale was a founding member of {{the All India Muslim League}} (advisory role)
+- He opposed {{the Partition of Bengal}} in {{1905}}
+- Gokhale mentored {{Mahatma Gandhi}} during his early political career
+- He believed in {{dialogue}} and {{negotiation}} with the {{British Government}}
+- Gokhale served as {{Member}} of {{the Imperial Legislative Council}}
+- Instrumental in {{Morley-Minto Reforms}} ({{1909}})
+- Advocated {{Indian Industrial Commission}}
+- Used {{international tours}} to highlight India's plight
+
+---
+
+### Sarojini Naidu and her Contributions to the Indian Freedom Struggle
+- Sarojini Naidu was known as {{"The Nightingale of India"}}
+- She was a poet and {{political activist}} who championed {{nationalist cause}}
+- Naidu was the {{first Indian woman}} to become {{President}} of {{the Indian National Congress}} in {{1925}}
+- She worked closely with {{Mahatma Gandhi}} during {{the Non-Cooperation Movement}}
+- Naidu was imprisoned several times for her {{anti-colonial activities}}
+- She advocated for {{women's emancipation}} and {{educational opportunities}}
+- Naidu's poetry emphasized {{patriotism}} and {{Indian culture}}
+- Famous poem: {{"In the Bazaars of Hyderabad"}}
+- She served as {{Governor of United Provinces}} (now {{Uttar Pradesh}}) from {{1947}} to {{1948}}
+- Naidu believed in {{non-violence}} and {{peaceful resistance}}
+- She was instrumental in the {{Civil Disobedience Movement}} and {{Salt March}}
+
+---
+
+### Brief Detail about Other Personalities
+- Annie {{Besant}} founded {{the Home Rule Movement}} in {{1916}} and became {{President of INC}} in {{1917}}
+- {{Bal Keshav Tilak}} organized {{the Ganapati Festival}} for mass mobilization
+- Bipin Chandra {{Pal}} advocated {{"New Hindu" ideology}} and supported {{Swadeshi Movement}}
+- Dadabhai {{Naoroji}} known as {{"Grand Old Man of India"}} and published {{"Poverty of India"}}
+- {{Gopal Krishna Gokhale}} mentored {{Mahatma Gandhi}} in South Africa
+- Lala Lajpat {{Rai}} founded {{Indian Home Rule League}} and was called {{"Punjab Kesari"}}
+- Madan Mohan {{Malaviya}} established {{Kashi Hindu University}} and championed {{national education}}
+- Motilal {{Nehru}} founded {{the Swaraj Party}} in {{1923}}
+- {{Muhammad Ali Jauhar}} led the {{Khilafat Movement}} and founded {{Al-Hilal}} newspaper
+- Omeo Kumar {{Mazumdar}} was a member of {{the Barbford Circle}} and wrote {{"The Life of Henry Lawrence"}}
+
+**Abdul Ghaffar Khan - {{"Frontier Gandhi"}}**
+- Born {{1890}} in {{Uttamazai, NWFP}}
+- Founded {{Khudai Khidmatgar}} movement ({{1929}}) - "{{Red Shirt Movement}}"
+- Opposed {{partition}}, demanded {{Pakhtoonistan}}
+- Awarded {{Bharat Ratna}} ({{1987}})
+
+**Abul Kalam Azad**
+- Born {{1888}} in {{Mecca}}, raised in {{Calcutta}}
+- Published {{Al Hilal}} and {{Al Balagh}}
+- Book: {{"India Wins Freedom"}}
+- INC President ({{1940-45}}) - only President during Quit India
+- India's first {{Education Minister}}
+
+**Bhikaji Cama**
+- Designed Indian flag with {{saffron, red, green stripes}}, {{moon, stars}}
+- Raised flag at {{Stuttgart, Germany}} in {{1907}}
+- Founded {{Free India Society}} in {{UK}}
+
+**Madan Mohan Malaviya**
+- Founded {{Bharati Krishna Tirtha}} (excuse) - founded {{BHU}} in {{1916}}
+- Founded {{Hindustan}} and {{Indian Union}} publications
+
+---
+
+## 10. Role of Different Stakeholders in Indian National Movement
+
+---
+
+### Role Played by Women in the National Movement
+- Women participated extensively in {{various stages}} of {{the Freedom Struggle}}
+- {{Bhikaiji Cama}} designed the {{first Indian flag}} with {{saffron, green, and white}} stripes
+- {{Anandibai Joshi}} was the first Indian woman to study medicine abroad
+- Kamaladevi {{Chattopadhyay}} was a champion of {{women's rights}} and {{handicrafts}}
+- Women participated in {{the Non-Cooperation Movement}} by making {{khadi}} and {{picketing}} foreign goods
+- Usha {{Mehta}} organized {{Underground Radio}} during {{the Quit India Movement}} in {{1942}}
+- Vijaya {{LMS}} and {{Sucheta Kriplani}} organized {{women's volunteers}} for {{the movement}}
+- Aruna Asaf {{Ali}} hoisted the {{Indian National Congress flag}} at {{the Gowalia Tank Maidan}} in {{1942}}
+- {{Kasturba Gandhi}} was a constant companion of {{Mahatma Gandhi}} in all his movements
+- Mithan J. {{Lam}} championed {{women's education}} and {{political participation}}
+- Sarojini {{Naidu}} inspired thousands of women through her {{poetry}} and {{speeches}}
+- Hansa {{Mehta}} advocated for {{women's rights}} in the {{U.N. Commission on Human Rights}}
+- Women participated in {{the Salt March}} of {{1930}} led by {{Mahatma Gandhi}}
+- Kamala Devi {{Chattopadhyay}} organized {{the All India Women's Conference}} in {{1927}}
+- Women faced {{imprisonment}} and {{police brutality}} during {{the movements}}
+- Pandita Ramabai ({{1858-1922)}} founded {{Sharada Sadan (1882)}} for widowed women
+- Women's India Association ({{1927}}) founded by {{Sarojini Naidu, Annie Besant, Margaret Cousins}}
+- All India Women's Conference ({{1927}}) established by {{Mahatma Gandhi}}
+- Mother India: {{Katherine Mayo}} criticized Hindu patriarchal society in {{1927}}
+- Tarabai Shinde published {{'Stree Purush Tulana' (1882)}} comparing women and men
+- Mumtaz Ali's {{'Huqooq-e-Niswan' (1880)}} advocated women's rights
+- Begum Rokeya's {{Aurat (1895)}} demanded women's education and equality
+
+**Legislative Measures:**
+
+| {{Act}} | Year | Features |
+
+|-----|------|----------|
+
+| {{Bengal Sati Regulation}} | {{1829}} | Banned Sati |
+
+| {{Hindu Widows Remarriage Act}} | {{1856}} | Legalized remarriage |
+
+| {{Native Marriage Act}} | {{1872}} | Prohibition (limited) |
+
+| {{Age of Consent Act}} | {{1891}} | Girl child below 12 |
+
+| {{Sharda Act}} | {{1929}} | Marriage age: 14 girls, 18 boys |
+
+
+**Key Women:**
+- {{Pandita Ramabai}} - {{Arya Mahila Sabha, Sharada Sadan}}
+- {{Savitribai Phule}} - {{First school for girls}} ({{1848}})
+- - {{Sarla Devi {{ Chaudhrani}} - {{Bharat Stree Mahamandal}} ({{1910}}) }}
+- - {{Margaret Cousins}} {{ - {{All India Women's Conference}} ({{1927}}) }}
+
+
+---
+
+### Barriers to Women's Involvement in the Freedom Struggle
+- {{Patriarchal social norms}} restricted women's public participation
+- {{Seclusion (purdah)}} system in {{Muslim}} and {{upper-caste Hindu}} families
+- Lack of {{education}} prevented women from understanding {{political issues}}
+- Domestic {{responsibilities}} confined women to {{household duties}}
+- Safety {{concerns}} made families reluctant to send women to {{public gatherings}}
+- Societal {{restrictions}} on {{women's mobility}} and {{interaction with strangers}}
+- Conservative religious {{interpretations}} opposed women's {{political activism}}
+- Economic {{dependence}} on male family members limited {{autonomous action}}
+- Lack of organizational {{support}} for women's {{separate mobilization}}
+- British {{policies}} often ignored women's {{specific grievances}} and {{needs}}
+- {{Illiteracy}} among women was around {{90%}} in the early {{20th century}}
+- Family {{opposition}} to women's participation in {{politics}} and {{movements}}
+- {{Purdah Nashini}} tradition in {{Bengal}} restricted women's visibility in public life
+- {{Dowry system}} and {{marriage customs}} consumed family resources
+- Legal {{disabilities}} under {{British Indian law}} denied women {{property rights}}
+
+---
+
+### Role of Capitalist Class in Freedom Struggle
+- Indian capitalists provided {{financial support}} to {{the Congress}} and {{movements}}
+- G.D. {{Birla}} and {{Jamnalal Bajaj}} were major {{industrialists}} who funded {{nationalist activities}}
+- The capitalist class supported {{Swadeshi Movement}} by promoting {{Indian industries}}
+- J.R.D. {{Tata}} and {{Birla family}} established {{educational institutions}} and {{industries}}
+- Capitalists formed {{the Federation of Indian Chambers of Commerce and Industry (FICCI)}} in {{1927}}
+- They advocated for {{protective tariffs}} and {{government contracts}} for {{Indian businesses}}
+- The capitalist class supported {{the Civil Disobedience Movement}} through {{hartals}} and {{boycotts}}
+- {{Prakash}} Cotton Mills and {{Bengal Paper Mills}} organized {{workers' strikes}}
+- Capitalists supported {{national education}} and {{swadeshi goods production}}
+- They provided {{bail money}} and {{legal support}} for imprisoned {{nationalists}}
+- The capitalist class was divided on {{the use of violence}} and {{mass movements}}
+- Moderate {{capitalists}} supported {{constitutional methods}} while {{radical ones}} backed {{mass struggles}}
+- Capitalists benefited from {{British economic policies}} but opposed {{political domination}}
+- They established {{cooperative societies}} and {{banks}} for {{Indian enterprise}}
+- Business {{leaders}} like {{Lala Shri Ram}} and {{Arjun Lal Sethi}} participated in {{Round Table Conferences}}
+
+---
+
+### Labour and Communist Class in Freedom Struggle
+- Labour movements emerged in {{early 20th century}} with {{industrial growth}}
+- N.M. {{Joshi}} was the first {{Labour Leader}} to become {{Member of Legislative Council}}
+- The {{All India Trade Union Congress (AITUC)}} was founded in {{1925}}
+- {{S.A. Dange}} and {{Muzaffar Ahmad}} were early {{communist leaders}} in India
+- The {{Communist Party of India (CPI)}} was established in {{1925}}
+- Labourers participated in {{the Swadeshi Movement}} by {{picketing}} foreign goods
+- {{Kancha Labour strike}} in {{1920}} and {{Madhya Pradesh}} protests were significant
+- Communists organized {{peasants}} and {{workers}} against {{British imperialism}} and {{feudalism}}
+- The {{Naxalbari Movement}} of {{1967}} represented {{radical agrarian struggle}}
+- Trade {{unions}} were formed in {{tea gardens}} of {{Assam}} and {{jute mills}} of {{Bengal}}
+- Labour class supported {{the Non-Cooperation Movement}} through {{general strikes}}
+- Communist {{leaders}} like {{E.M.S. Namboodiripad}} and {{A.K. Gopalan}} led {{workers' movements}}
+- The {{Royal Commission on Labour}} was established in {{1929}}
+- Textile {{workers}} of {{Bombay}} participated in major strikes in {{1934}} and {{1946}}
+- Labour class's role included {{economic demands}} and {{anti-colonial politics}}
+
+---
+
+### Major Conspiracy Cases:
+
+| {{Case}} | Year | Key Figures |
+
+|------|------|------------|
+
+| {{Peshawar}} | {{1922-27}} | Muslim Mujahirs |
+
+| {{Kanpur Bolshevik}} | {{1924}} | S.A. Dange, Muzaffar Ahmad |
+
+| {{Lahore Conspiracy}} | {{1928-29}} | Bhagat Singh |
+
+| {{Meerut Conspiracy}} | {{1929-33}} | 31 communists arrested March 14, 1929 |
+
+--
+
+
+---
+
+### Role of Princely States in Freedom Struggle
+- {{Princely states}} covered {{about 40%}} of {{India's area}} before independence
+- {{Travancore}} under {{Maharaja Sree Chithira Thirunal Balarama Varma}} saw {{political movements}}
+- {{Kashmir}} under {{Maharaja Hari Singh}} witnessed {{popular uprising}} in {{1947}}
+- {{Hyderabad}} under {{Nizam Osman Ali Khan}} had the {{Telangana Movement}} in {{1940s}}
+- {{Patiala}} under {{Maharaja Bhupinder Singh}} supported {{national causes}}
+- {{Baroda}} under {{Sayajirao Gaekwad III}} established {{progressive administration}}
+- {{Mysore}} under {{Krishna Raja Wadiyar IV}} modernized {{industries}} and {{education}}
+- {{Cochin}} and {{Travancore}} had {{matruvendi}} system with {{popular ministries}}
+- Princely {{states}} provided {{financial support}} to {{the Congress}} during {{movements}}
+- States' People's {{Congresses}} were established in various {{princely states}}
+- {{Junagadh}} in {{1947}} had {{popular agitation}} against {{Maharaja's accession}} to {{Pakistan}}
+- {{Hyderabad}} integration in {{1948}} involved {{"Police Action"}} by {{Indian Army}}
+- Princely states' role included {{administrative reforms}} and {{political awakening}}
+- Ranjit {{Singh}} of {{Punjab}} and {{Maharaja of Mysore}} supported {{national education}}
+- {{Princes}} like {{Madhav Rao Scindia}} and {{Kumar Mehta}} participated in {{Round Table Conferences}}
+- Ruled over approximately {{2/5th}} of India with {{1/3rd}} population
+- Participated in {{1857 Revolt}} - {{Jhansi, Bareilly, Jagdishpur}}
+- Emergence of {{Praja Mandals}} / {{State People's Conferences}}
+- {{Kolhapur}} rulers championed modern ideas
+- Joined {{Quit India Movement}} ({{1942}})
+
+---
+
+### Various Ideological Strands of National Movement and Expansion of Social Base (UPSC Mains 2020)
+- UPSC Mains {{2020}} examined {{ideological strands}} and {{social base expansion}}
+- Moderate {{ideology}} (1885-1905) believed in {{petitioning British}} for {{reforms}}
+- Extremist {{ideology}} (1905-1919) advocated {{self-reliance}} and {{direct action}}
+- Gandhian {{ideology}} (1919-1947) emphasized {{non-violence}} and {{mass participation}}
+- {{Socialist ideology}} influenced {{Communist}} and {{Marxist}} thinkers
+- Revolutionary {{ideology}} promoted {{armed struggle}} against {{British rule}}
+- Communal {{ideology}} led to {{Hindu-Muslim politics}} and {{partition}}
+- Secular {{ideology}} under {{Nehru}} advocated {{religious neutrality}} of {{the state}}
+- The movement expanded from {{educated elite}} to {{peasants, workers, and women}}
+- Socialist {{leaders}} like {{Nehru}} influenced {{planning}} and {{industrialization}}
+- Caste-based {{movements}} under {{Ambedkar}} demanded {{social justice}} and {{reservations}}
+- Regional {{movements}} emerged in {{Punjab, Bengal, and South India}}
+- Tribal {{movements}} in {{Adivasi}} areas challenged {{British exploitation}}
+- Youth {{movements}} through {{student organizations}} mobilized {{young India}}
+- The {{franchise expansion}} in {{1937 elections}} broadened {{political participation}}
+- Trade {{union}} and {{kisan movements}} integrated {{workers}} and {{peasants}}
+
+**Nationalist Revolution:**
+- {{Kakori Train Robbery}} ({{1925}}) for funds
+- Punjab Naujawan {{Sabha}} led by {{Bhagat Singh}}
+
+**Gandhism:**
+- {{Champaran, Kheda}} - peasant movements
+- {{Temple entry}} movement for Harijans
+- Labour {{movements}} at {{Ahmedabad Mills}}
+
+**Communism:**
+- {{MN Roy}} - inspiration
+- {{Communist Party of India}} ({{1925}})
+- Strikes at {{Bombay, TISCO, Southern Railway}}
+
+**Feminism:**
+- {{All India Women's Conference}} (1927)
+
+**Caste-based Movements:**
+- Justice {{Party}} ({{1925}}) by {{Periyar}}
+- {{Vaikom Satyagraha}} ({{1924}})
+
+**Socialism:**
+- {{Subhash Chandra Bose, Jawaharlal Nehru}} embraced socialism
+- Workers' and Peasants' {{Parties}} spread {{Marxist ideology}}
+
+
+---
+
+### Foreign Participation in Freedom Movement
+- British {{sympathizers}} like {{Annie Besant}} supported {{Home Rule Movement}}
+- Annie {{Besant}} was Irish-born and founded {{the Home Rule League}} in {{1916}}
+- Edmund {{Russell}} and {{St. John}} advocated {{Indian self-governance}}
+- British Labour {{Party}} members like {{George Lansbury}} supported {{Indian independence}}
+- International {{bodies}} like {{the League of Nations}} heard {{Indian grievances}}
+- {{American sympathizers}} like {{Lala Lajpat Rai}} visited {{United States}} to lobby support
+- Soviet {{Union}} supported {{Indian communists}} and {{anti-colonial movements}}
+- {{German influence}} was seen during {{World War I}} with {{Ghadar Party}} connections
+- Japanese {{support}} for {{Subhash Chandra Bose}} and {{INA}} during {{World War II}}
+- South African {{ties}} through {{Mahatma Gandhi's experiments}} in {{non-violence}}
+- International {{conferences}} like {{the Round Table Conferences}} included {{Indian leaders}}
+- Foreign {{press}} like {{The Manchester Guardian}} published {{pro-Indian articles}}
+- Indian {{diaspora}} in {{UK, USA, and Canada}} advocated for {{home rule}}
+- International {{Year}} of {{Women, 1975}} recognized contributions of {{Indian women activists}}
+- Global anti-colonial {{movements}} influenced {{Indian nationalist strategies}}
+
+---
+
+## 9. Indian National Movement – Phase III (1939-1947)
+
+---
+
+### Second World War and India: Impacts
+- World War {{II}} broke out in {{1939}} when {{Britain}} declared war on {{Germany}}
+- British {{India}} was automatically at war without {{Indian consultation}}
+- Subhash Chandra {{Bose}} sought support of {{Axis powers}} for {{Indian independence}}
+- Mahatma {{Gandhi}} launched {{Individual Satyagraha}} in {{1940}}
+- Cripps {{Mission}} arrived in {{1942}} with {{limited proposals}}
+- Quit India {{Movement}} was launched on {{August 8, 1942}}
+- Congress {{workers}} were imprisoned en masse in {{1942-1944}}
+- Japanese {{forces}} advanced towards {{India}} through {{Southeast Asia}}
+- {{INA}} led by {{Bose}} fought alongside {{Japanese}} in {{Imphal}} and {{Kohima}}
+- War {{expenditure}} led to {{economic hardships}} for {{common people}}
+- {{Ricotta}} policy and {{military recruitment}} affected {{Indian society}}
+- {{Bengal Famine}} of {{1943}} killed approximately {{30 lakh}} people
+
+---
+
+### August Offer (1940)
+- The August Offer was made by {{Lord Linlithgow}} on {{August 8, 1940}}
+- It promised {{expansion}} of {{the Viceroy's Executive Council}}
+- The offer included {{war advisory council}} with {{Indian members}}
+- It proposed {{post-war constitution-making}} through {{representative Indians}}
+- The offer was rejected by {{the Congress}} and {{the Muslim League}}
+- {{Jinnah}} called it {{"a post-dated cheque"}} on a failing bank
+- {{Nehru}} described it as {{"a snare"}}
+- The offer promised {{ Dominion Status}} but not {{complete independence}}
+- It suggested {{federal scheme}} after the war
+- Mahatma {{Gandhi}} responded with {{"empty shadows"}}
+- The offer failed to satisfy {{nationalist aspirations}}
+
+---
+
+### Individual Satyagraha (1940) and its Significance
+- Individual {{Satyagraha}} was launched by {{Mahatma Gandhi}} on {{October 17, 1940}}
+- It was {{individual}} not {{mass movement}} to avoid {{violence}}
+- Vinoba Bhave was the first {{Satyagrahi}} chosen by {{Gandhi}}
+- {{Achyut Patwardhan}} and {{Jai Prakash Narayan}} were other early Satyagrahis
+- The movement protested against {{the Wars Award Scheme}} that forced {{Indians}} to enlist
+- About {{25000}} volunteers participated including {{many women}}
+- {{Tehri}} and {{Patna}} saw significant protests
+- The movement was suspended in {{December 1941}} after {{Japan's entry}} into the war
+- Significance: {{Demonstrated anti-war sentiment}} and {{British autocracy}}
+- It kept {{nationalist consciousness alive}} during {{wartime}}
+- The movement exposed {{British hypocrisy}} of fighting {{democracy}} abroad while denying it to {{India}}
+
+---
+
+### Cripps Mission (1942): Significance and Consequences
+- Sir Stafford {{Cripps}} arrived in {{India}} on {{March 22, 1942}}
+- He was sent by {{Winston Churchill's wartime government}}
+- The mission proposed {{draft declaration}} of {{post-war India}}
+- Key proposals: {{Dominion Status}}, {{provincial option}}, {{new constitution}}
+- {{Provinces}} could either {{join}} the {{new Union}} or {{remain separate}}
+- The {{Muslim League}} supported {{the proposals}} for {{separate provinces}}
+- The {{Congress}} rejected {{the proposals}} as {{unacceptable}}
+- The proposals were rejected because: {{No immediate independence}}, {{province-based options}}
+- Mahatma {{Gandhi}} described it as {{"a post-mortem"}}
+- {{Jinnah}} called it {{"the latest of several attempts"}}
+- The mission failed to bridge the {{Hindu-Muslim divide}}
+- Consequences: {{Congress leaders}} imprisoned in {{1942}}, {{Quit India Movement}} followed
+
+---
+
+### Quit India (1942) or August Kranti
+- Quit India {{Resolution}} was passed by {{AICC}} on {{August 8, 1942}} at {{Gowalia Tank, Bombay}}
+- Mahatma {{Gandhi}} gave the clarion call: {{"Do or Die"}}
+- The movement aimed at {{compelling British withdrawal}} from {{India}}
+- Aruna Asaf {{Ali}} presided over the session in the absence of {{leaders}}
+- Mass {{protests}} erupted across {{India}} with {{millions participating}}
+- Railway {{tracks}} were uprooted in {{Bengal}}, {{Bihar}}, and {{Uttar Pradesh}}
+- Government {{buildings}} were attacked in {{many towns}}
+- {{Leaders}} including {{Gandhi, Nehru, and Patel}} were imprisoned
+- Mahatma {{Gandhi}} was detained at {{Poompuhar}} in {{Tamil Nadu}}
+- The movement continued for {{several weeks}} with {{violent clashes}}
+- {{Estimated casualties}} were about {{10000}} killed and {{60000}} imprisoned
+- British {{government}} suppressed the movement with {{military force}}
+- The movement marked the {{turning point}} in {{India's freedom struggle}}
+- Viceroy Linlithgow called it "{{by far the most serious rebellion since 1857}}"
+
+
+---
+
+### C R Formula or Rajaji Formula and Gandhi-Jinnah Talks (1944)
+- C Rajagopalachari {{(Rajaji)}} formulated the {{C R Formula}} in {{1944}}
+- The formula proposed: {{Hindu-Muslim unity}} based on {{geographical division}}
+- It suggested {{Pakistan}} being {{confined to Muslim-majority areas}} of {{Punjab}} and {{Sindh}}
+- {{North-West}} and {{North-East}} would have {{separate Dominion}}
+- {{Minorities}} would have {{full protection}} in {{both dominions}}
+- Gandhi-Jinnah {{Talks}} were held in {{September 1944}} in {{Bombay}}
+- Mahatma {{Gandhi}} met {{Muhammad Ali Jinnah}} for {{11 days}}
+- Gandhi argued: {{One nation}} with {{multi-religious population}}
+- Jinnah insisted: {{Two nations}} requiring {{separate homeland}}
+- The talks failed due to {{irreconcilable differences}}
+- {{Jinnah}} refused to abandon {{the demand for Pakistan}}
+- The formula was rejected by {{the Congress Working Committee}}
+- Both {{leaders}} maintained their {{fundamental positions}}
+
+---
+
+### Shimla Conference and Wavell Plan (1945)
+- Lord {{Wavell}} was {{Viceroy}} from {{1943}} to {{1947}}
+- He convened the {{Shimla Conference}} in {{June-July 1945}}
+- The conference aimed at {{forming new Executive Council}}
+- Wavell proposed {{equal representation}} for {{Hindus}} and {{Muslims}} in the {{Council}}
+- {{Jinnah}} insisted on {{only Muslim League}} nominating {{Muslim members}}
+- {{Nehru}} rejected {{communal basis}} for {{representations}}
+- The conference failed due to {{disagreement}} on {{Muslim League's monopoly}}
+- Wavell {{Plan}} proposed: {{Expanded Executive Council}}, {{post-war constitution}}
+- The plan was rejected by {{all parties}}
+- {{Impact}} of failure: {{Increased mistrust}} between {{communities}}
+- Viceroy's {{Council}} remained {{ unchanged}} till {{1946}}
+
+---
+
+### India National Army (INA) or Azad Hind Fauj and INA Trials: Significance
+- Subhash Chandra {{Bose}} established {{the Indian National Army (INA)}} in {{1943}}
+- {{INA}} was also known as {{Azad Hind Fauj}}
+- It was formed with {{Indian prisoners of war}} captured by {{Japanese}} in {{Southeast Asia}}
+- Azad Hind {{Government}} was proclaimed on {{October 21, 1943}} in {{Singapore}}
+- {{Bose}} gave the famous slogan: {{"Jai Hind"}}
+- The INA had three brigades: {{Gandhi Brigade, Nehru Brigade, and Subhas Brigade}}
+- INA fought in {{Imphal}} and {{Kohima}} campaigns in {{1944}}
+- {{Bhagat Singh}} was an INA officer though not the famous revolutionary
+- The INA was defeated in {{battle}} but inspired {{Indian soldiers}}
+- INA {{Trials}} began in {{November 1945}} at {{Red Fort, Delhi}}
+- {{Pro-Nehru}}, {{Pro-Communist}}, and {{Pro-Congress}} parties defended {{INA officers}}
+- The trials united {{Hindus and Muslims}} against {{British rule}}
+- Indian {{soldiers}} in {{British army}} refused to participate in {{INA trials}}
+- The trials sparked {{nationwide protests}} and {{hartals}}
+- INA's legacy: {{Breakdown of loyalty}} of {{Indian army}} to {{British}}
+- - {{Colonel Prem {{ Sahgal}}, {{Colonel Gurbaksh Singh Dhillon}}, and {{Major General Shah Nawaz Khan}} were tried }}
+
+---
+
+### Royal Indian Navy (RIN) Rating Mutiny (1946)
+- RIN {{Mutiny}} began on {{February 18, 1946}} in {{Bombay}}
+- It started due to {{bad food}}, {{racial discrimination}}, and {{poor conditions}}
+- {{40000}} sailors from {{22 ships}} and {{20 shore establishments}} participated
+- Indian National {{Flag}} was hoisted on {{HMS Talwar}}
+- {{Mutineers}} raised the slogan: {{"Take us to our goal, release the INA"}}
+- {{Communist Party}} and {{Kisan Sabha}} supported the mutineers
+- Mahatma {{Gandhi}} praised the mutiny as {{"mutiny of the mind"}}
+- {{British government}} used force to suppress the mutiny
+- About {{4000}} sailors were arrested
+- {{Suppression}} took {{4 days}} with {{martial law}} in {{Bombay}}
+- The mutiny showed {{Indian armed forces}} could no longer be relied upon
+- It accelerated {{British decision}} to {{quit India}}
+- {{Admiral}} {{Sir John Henry Godfrey}} was criticized for {{racist behavior}}
+- {{Impact}}: {{Final blow}} to {{British rule}} in {{India}}
+
+---
+
+### Second World War and Aftermath
+-  ended with {{Japan's surrender}} on {{September 2, 1945}}
+- Winston {{Churchill}} lost elections in {{July 1945}} to {{Clement Attlee}}
+- Labour {{Government}} in {{Britain}} was more sympathetic to {{Indian independence}}
+- {{Britain}} decided to {{quit India}} due to: {{Exhausted resources}}, {{Indian resistance}}
+- {{Wavell}} was replaced by {{Lord Mountbatten}} as {{Viceroy}}
+- {{Mountbatten}} arrived in {{India}} on {{March 24, 1946}}
+- Bank of {{England}} was {{bankrupt}} by {{wartime expenditure}}
+- Indian {{soldiers}} returning from {{WWII}} brought {{political awareness}}
+- Nationalist {{movements}} in {{Asia and Africa}} influenced {{Indian struggle}}
+
+---
+
+### Election of 1945
+- {{Elections}} were held in {{early 1946}} under {{the 1935 Act}}
+- Indian National {{Congress}} won {{majority}} of {{general seats}}
+- Muslim {{League}} won {{all Muslim constituencies}} in {{British India}}
+- {{Congress}} formed governments in {{8 provinces}}
+- {{League}} formed governments in {{Bengal}} and {{Punjab}} (coalitions)
+- {{Results}} showed {{clear mandate}} for {{each community}}
+- Coalition {{governments}} failed due to {{communal tensions}}
+- No {{representation}} for {{scheduled castes}} and {{tribals}} in {{League}}
+- The elections proved: {{No single party}} could represent {{all Indians}}
+- League's {{landslide}} strengthened {{Jinnah's demand}} for {{Pakistan}}
+
+---
+
+### Cabinet Mission (1946): Significance and Consequences
+- Cabinet {{Mission}} arrived in {{India}} on {{March 24, 1946}}
+- It comprised {{Sir Pethick-Lawrence}}, {{Sir Stafford Cripps}}, and {{Lord Pathet Lawrence}}
+- The mission proposed: {{Three-tier federation}}, {{Grouping of provinces}}
+- Group {{A}}: {{Hindu-majority provinces}}
+- {{Group B}}: {{Muslim-majority provinces}} (excluding {{Assam}})
+- {{Group C}}: {{Assam}} and {{Bengal}} (for {{minority interests}})
+- Union {{government}} would handle {{defence, foreign affairs, and communications}}
+- {{Provinces}} would have {{residual powers}}
+- {{Congress}} accepted {{the plan}} with {{reservations}}
+- {{League}} accepted {{the plan}} on {{June 6, 1946}} (after initial rejection)
+- League's {{acceptance}} broke down after {{direct action Day}} in {{January 1947}}
+- {{Consequences}}: {{Interim Government}} formed, {{but failed}} due to {{deadlock}}
+- {{Mountbatten}} accelerated {{the partition plan}} due to {{mission's failure}}
+
+---
+
+### Mountbatten Plan (1947) or 3rd June Plan and Responses to it
+- {{Mountbatten}} announced {{the 3rd June Plan}} on {{June 3, 1947}}
+- The plan proposed: {{Partition}} of {{British India}} into {{two dominions}}
+- {{Punjab}} would be {{divided}} along {{communal lines}}
+- {{Bengal}} would be {{divided}} along {{communal lines}}
+- Border {{Commission}} under {{Sir Cyril Radcliffe}} would demarcate {{boundaries}}
+- {{States}} would have to {{choose}} between {{India}} or {{Pakistan}}
+- {{Congress}} accepted {{the plan}} with {{sorrow}}
+- {{League}} accepted {{the plan}} as {{validation}} of {{Pakistan demand}}
+- Sikh {{League}} opposed {{the plan}} as {{injustice}} to {{Sikhs}}
+- Maharaja of {{Kashmir}}拖延 {{decision}} before {{accession}} to {{India}}
+- Princely {{states}} were given {{deadline of August 15, 1947}}
+- {{Mountbatten}} expedited {{transfer of power}} to {{August 15, 1947}}
+- {{Hindi}} states faced {{communal riots}} during {{partition}}
+
+---
+
+### Role of British Imperial Power in Complicating the Process of Transfer of Power (UPSC Mains 2019)
+- UPSC Mains {{2019}} examined {{British role}} in {{complicating transfer}}
+- Divide and rule {{policy}} created {{communal divisions}}
+- Separate {{Electorates}} introduced by {{the Minto-Morley Reforms}} of {{1909}}
+- Communal {{Award}} of {{1933}} institutionalized {{minority politics}}
+- Muslim {{League}} was patronized by {{British}} to counter {{Congress}}
+- Cripps {{Mission}} and {{Cabinet Mission}} proposals were {{rejected}} when {{accepted}}
+- British {{hesitation}} to {{transfer power}} to {{united India}}
+- Winston {{Churchill}} opposed {{Indian independence}} till {{1945}}
+- Lord Wavell's {{policies}} were seen as {{partial}} to {{Muslim League}}
+- Montagu-Chelmsford {{Reforms}} and {{Government of India Acts}} delayed {{full independence}}
+- British {{intelligence}} reports fueled {{communal tensions}}
+- Royal Indian Navy {{Mutiny}} was suppressed {{brutally}} by {{British officers}}
+- {{Mountbatten}} accelerated {{partition}} to avoid {{dealing with united India}}
+- {{British left}} but left {{communal animosity}} unresolved
+
+---
+
+## 8. Indian National Movement – Phase II (1918-1939)
+
+---
+
+### Dawn of Gandhian Era
+- Mahatma {{Gandhi}} returned to {{India}} from {{South Africa}} in {{1915}}
+- He observed {{Indian conditions}} for {{two years}} before launching {{movements}}
+- Gandhi first organized {{Champaran Satyagraha}} in {{1917}}
+- Kheda {{Satyagraha}} followed in {{1918}}
+- Rowlatt {{Act}} protests in {{1919}} marked {{mass mobilization}}
+- Jallianwala Bagh {{massacre}} in {{April 1919}} shocked {{the nation}}
+- Non-Cooperation {{Movement}} began in {{1920}}
+- Gandhi transformed {{the Congress}} into {{mass organization}}
+- The era witnessed {{shifts}} from {{moderate}} to {{extremist}} politics
+
+---
+
+### Gandhiji's Early Career and Truth Experiments in South Africa
+- Gandhi went to {{South Africa}} in {{1893}} to work as a {{lawyer}}
+- He experienced {{racial discrimination}} at {{Durban}} on his first day
+- Gandhi organized {{the Natal Indian Congress}} in {{1894}}
+- He championed rights of {{Indian merchants}} in {{South Africa}}
+- Phoenix {{Settlement}} was established in {{1904}} near {{Durban}}
+- Tolstoy {{Farm}} was founded in {{1910}} near {{Johannesburg}}
+- Gandhi developed {{Satyagraha}} meaning {{truth-force}} or {{soul-force}}
+- He launched {{Satyagraha campaign}} against {{pass laws}} in {{1913}}
+- {{11,000 Indian miners}} went on {{strike}} under his leadership
+- Gandhi was imprisoned in {{South Africa}} for {{three times}}
+- His experiences shaped his {{philosophy of non-violence}}
+- He wrote {{"Hind Swaraj"}} in {{1909}} on {{way to South Africa}}
+- Gandhi returned to {{India}} in {{1915}} with {{rich experience}}
+**Key Techniques:**
+- Truth and {{non-violence}}
+- Willingness to {{suffer}}
+- No hatred towards {{opponent}}
+- Only for {{courageous}}
+
+---
+
+### Gandhi's Initial Satyagraha after Arriving in India
+**1. Champaran Satyagraha ({{1917}}):**
+- {{Raj Kumar Shukla}} invited Gandhi
+- Opposed {{Tinkathia system}} - {{3/20th}} of land for indigo
+- {{Bengal Tenancy Act}} worsened exploitation ({{raised to 5/20th}})
+- Gandhi demanded {{25%}} compensation (compromise)
+- Gandhi titled {{"Mahatma"}} and {{"Bapu"}}
+
+**2. Ahmedabad Mill Strike ({{1918}}):**
+- {{35%}} wage hike demand (from {{50%}})
+- Gandhi undertook {{fast unto death}}
+- {{Anasuya Behn}} - key mediator
+- - Founded {{Ahmedabad {{ Textile Labour Association}} }}
+
+**3. Kheda Satyagraha ({{1918}}):**
+- Crop failure and plague
+- {{Sardar Vallabhbhai Patel}} mobilized peasants
+- {{Land revenue waived}} for current and following year
+
+- Rowlatt {{Satyagraha}} (1919): Gandhi led {{protest against Rowlatt Act}}
+- He organized {{Hartal}} across {{India}} on {{April 6, 1919}}
+- Jallianwala Bagh {{massacre}} occurred on {{April 13, 1919}} in {{Amritsar}}
+- General {{Dyer}} ordered {{firing}} on {{unarmed civilians}}
+- {{Bhagat Singh}} was influenced by these events (though born in {{1907}})
+- Gandhi called for {{non-cooperation}} in {{response}} to {{Jallianwala Bagh}}
+- These movements established {{Gandhi}} as {{mass leader}}
+
+---
+
+### Gandhi's Major Ideologies
+
+- {{Truth}} (Satya)
+- {{Non-violence}} (Ahimsa)
+- {{Satyagraha}} - firm grasp of truth
+- {{Khadi}} and {{village industries}}
+- Trusteeship theory
+- {{Sarvodaya}} - welfare for all
+- {{Basic education}} (Nai Talim)
+
+- {{Ahimsa}} (Non-violence): {{Violence}} was {{inferior}} to {{non-violence}}
+- {{Satyagraha}} (Truth-force): {{Pursuit of truth}} through {{peaceful resistance}}
+- {{Sarvodaya}} (Welfare of all): {{Progress of all}} including {{lowest}}
+- {{Trusteeship}}: {{Wealthy}} should hold {{property}} as {{trust}} for {{society}}
+- {{Swadeshi}}: {{Use of Indian goods}} made in {{Indian villages}}
+- {{Khadi}}: {{Hand-spun cotton cloth}} for {{village employment}}
+- Civil {{Disobedience}}: {{Peaceful violation}} of {{unjust laws}}
+- {{Non-Cooperation}}: {{Withdrawal}} of {{cooperation}} from {{British institutions}}
+- Religious {{Toleration}}: {{Harmony}} between {{all religions}}
+- {{Charkha}}: {{Symbol of self-reliance}} and {{cottage industry}}
+- Constructive {{Programme}}: {{Building nation}} through {{village industries}}
+- Shanti {{Sainik}}: {{Peace soldier}} concept for {{non-violent warriors}}
+
+---
+
+### The Khilafat and Non-Cooperation Movement (1919 to 1922)
+
+---
+
+#### Khilafat Movement
+- Khilafat {{Movement}} started in {{1919}} to protect {{the Ottoman Caliphate}}
+- Muhammad {{Ali}} and {{Shaukat Ali}} led the {{movement}}
+- All India Khilafat {{Committee}} was formed in {{1919}}
+- The movement demanded: {{Restoration}} of {{Ottoman Caliphate}} territories
+- Gandhi saw {{Khilafat}} as {{opportunity}} for {{Hindu-Muslim unity}}
+- {{Non-Cooperation}} with {{Khilafat Movement}} merged into {{national movement}}
+- Khilafat issue faded - {{Mustafa Kamal Pasha}} deposed Sultan ({{November 1922}})
+- The movement lost momentum after {{Treaty of Lausanne}} in {{1923}}
+- Turkey became {{secular republic}} under {{Mustafa Kemal Ataturk}}
+
+---
+
+#### Non-Cooperation Movement
+
+**Origin:**
+- {{Hind Swaraj}} ({{1909}}) - British rule through Indian cooperation
+- - {{Jallianwala Bagh {{ massacre}} ({{April 13, {{1919}}}}) }}
+- {{Rowlatt Act}} (1919)
+- Turkey's treatment of Khalifa
+
+**Launch:**
+- Started {{August 1, {{1920}}}}}
+- Calcutta Congress ({{September 1920}}) approved by {{Lala Lajpat Rai}}
+- Nagpur Session ({{December 1920}}) ratified
+
+**Programs:**
+- {{Students}} left British institutions
+- {{Lawyers}} withdrew - {{Motilal Nehru, C.R. Das}}
+- {{Jamia Millia Islamia}}, {{Kashi Vidyapith}}, {{Bihar Vidyapith}} founded
+- {{Khadi}} and {{charkha}} promoted
+
+**Withdrawal ({{1922}}):**
+- - {{Chauri Chaura {{ incident}} ({{February 4, {{1922}}}}) }}
+- Gandhi withdrew {{Non-Cooperation Movement}}
+
+---
+
+### Swaraj Party (1923)
+- Swaraj {{Party}} was founded by {{Motilal Nehru}} and {{C.R. Das}} in {{1923}}
+- It was also called {{The Congress-Khilafat Swaraj Party}}
+- The party believed in {{entering legislative councils}} to {{ obstruct British governance}}
+- Motilal {{Nehru}} was {{President}} of {{the Congress}} in {{1920}}
+- C.R. {{Das}} served as {{Mayor}} of {{Calcutta}} in {{1924}}
+- The party contested {{elections}} under {{the Motilal Nehru Report}}
+- Hindu-Muslim {{unity}} was central to {{the party's ideology}}
+- The party won {{most seats}} in {{1923 legislative elections}}
+- {{Swarajists}} worked within {{councils}} to {{embarrass the government}}
+- {{Dyarchy}} system was opposed by {{the party}}
+- {{Gandhi}} supported {{the party's council entry}} strategy
+- The party split in {{1925}} over {{council participation}}
+- {{Pro-changers}} like {{Motilal Nehru}} supported {{council entry}}
+- {{No-changers}} like {{Gandhi}} opposed {{any council participation}}
+
+---
+
+### The Simon Commission (1928)
+- Announced {{November 8, {{1927}}}} by {{Stanley Baldwin}}
+- Report published {{May 1930}}
+- {{All 7 members}} were white - no Indian
+- Black flags and "{{Go back, Simon}}"
+- Proposed: {{Abolish diarchy}}, {{federal union}}, {{expand franchise}}, {{Indianize army}}
+- {{Lord Birkenhead}} challenged politicians to produce agreed constitution
+
+- Simon {{Commission}} arrived in {{India}} in {{1928}}
+- It was named after {{Sir John Simon}} who led the {{British commission}}
+- The commission had {{all British members}} (no Indian representation)
+- "Simon, go {{back"}} was the slogan of {{Indian protests}}
+- Lala Lajpat {{Rai}} led protests in {{Lahore}} against {{the commission}}
+- Lajpat {{Rai}} died in {{1928}} due to {{police lathicharge}}
+- Bhagat {{Singh}} and {{Rajguru}} avenged {{Lajpat Rai's death}} by {{killing Saunders}}
+- The {{commission}} was boycotted by {{all Indian parties}}
+- Simon {{Commission}} led to {{the Nehru Report}} of {{1928}}
+- Simon {{Commission}} proposals formed basis of {{the Government of India Act, 1935}}
+
+---
+
+### The Nehru Report (1928)
+- Drafted by {{All Parties Conference}} committee
+- Chaired by {{Motilal Nehru}}, Secretary: {{Jawaharlal Nehru}}
+- Demanded {{Dominion Status}}
+- {{No separate electorates}} - major opposition
+- {{Jawaharlal Nehru}} wanted {{Purna Swaraj}} (disagreed with father)
+- {{Joint electorates}} with {{reservation}} for {{minorities}} were suggested
+- {{Fundamental rights}} and {{universal adult suffrage}} were advocated
+- {{Nehru}} and {{subaltern}} were the {{key contributors}}
+- {{Jinnah}} rejected {{the report}} as {{unacceptable}} to {{Muslims}}
+- Muslim {{League}} demanded: {{Separate electorates}} and {{weightage}}
+- Young {{generation}} led by {{Subhash Chandra Bose}} rejected {{Dominion Status}}
+- {{Independence}} not {{Dominion Status}} was their demand
+- {{Communal Award}} later rejected Nehru Report's recommendations
+- The report was a landmark in {{constitutional discussions}}
+
+---
+
+### Demand of Purna Swaraj (1929)
+- Lahore {{Congress}} ({{December 1929}}) under {{Jawaharlal Nehru}}
+- Formal demand for {{Purna Swaraj}} (Complete Independence)
+- Indian flag {{unfurled}} at {{Ravi Bank}} at midnight {{December 31, {{1929}}}}
+- January 26, {{{{1930}}}} celebrated as {{Freedom Day}}
+- Gandhi to lead {{Civil Disobedience Movement}}
+- The demand shifted national goal from {{Swaraj}} to Purna Swaraj
+- {{Gandhi}} endorsed {{complete independence}} as {{nation's aim}}
+- {{Nehru}} described {{Purna Swaraj}} as {{birthright}} of {{Indians}}
+- The declaration influenced {{future constitutional developments}}
+
+---
+
+### Civil Disobedience Movement of 1930
+- Gandhi's march: {{Sabarmati Ashram}} to {{Dandi coast}}
+- Started {{March 12, {{1930}}} with {{78}} members}}
+- Reached {{Dandi}} {{April 6, {{1930}}}}}
+- Eleven {{demands}} submitted to Viceroy {{Irwin}} ({{January 31, {{1930}}}}
+- Most stirring: {{Salt tax abolition}}
+- {{Salt laws violated}} across India
+
+**Participation:**
+- {{C. Rajagopalachari}} led Tamil Nadu march
+- {{K. Kelappan}} in Malabar
+- {{Women}} - {{Kamla Nehru, Swarup Rani}}
+- {{Khan Abdul Ghaffar Khan}} - {{Khudai Khidmatgar}} (NWFP)
+- {{Rani Gaidinliu}} (age {{13}}) - Manipur
+
+**Repression:**
+- {{60,000}} people jailed
+- Congress proclaimed unconstitutional
+
+---
+
+### Non-Cooperation Vs Civil Disobedience
+
+| Aspect | NCM | CDM |
+
+|--------|-----|-----|
+
+| {{Period}} | {{1920-1922}} | 1930-1934 |
+
+| {{Method}} | {{Boycott}} | Violate laws |
+
+| {{Cause}} | {{Jallianwala Bagh}} | Simon Commission |
+
+| {{Goal}} | {{Swaraj}} | Purna Swaraj |
+
+
+
+- {{Non-Cooperation}} was about {{withdrawing support}} from {{British institutions}}
+- Civil {{Disobedience}} was about {{actively breaking unjust laws}}
+- {{Non-Cooperation}} started in {{1920}} after {{Jallianwala Bagh}}
+- Civil {{Disobedience}} started in {{1930}} after {{Purna Swaraj declaration}}
+- {{Non-Cooperation}} was {{gradual}} while {{Civil Disobedience}} was {{direct action}}
+- {{Non-Cooperation}} boycotted {{government schools}} and {{courts}}
+- Civil {{Disobedience}} included {{salt making}}, {{forest law violation}}
+- {{Non-Cooperation}} was suspended after {{Chauri Chaura}} in {{1922}}
+- Civil {{Disobedience}} was suspended after {{Gandhi-Irwin Pact}} in {{1931}}
+- Both {{movements}} were {{non-violent}} under {{Gandhi's leadership}}
+- {{Non-Cooperation}} mobilized {{educated middle class}}
+- Civil {{Disobedience}} mobilized {{masses}} including {{peasants}} and {{workers}}
+
+---
+
+### Gandhi – Irwin Pact or Delhi Pact (March 1931) and its Significance
+- Gandhi-Irwin {{Pact}} was signed on {{March 5, 1931}} in {{Delhi}}
+- It ended {{the Civil Disobedience Movement}}
+- Mahatma {{Gandhi}} represented {{the Congress}}
+- Lord {{Irwin}} represented {{the British Government}}
+- Key terms: {{Release of political prisoners}}, {{Right to make salt}}
+- PM {{Modi}} described Gandhi-Irwin Pact as {{diplomatic achievement}}
+- {{British}} agreed to {{restore coastal salt monopoly}} to {{limited extent}}
+- {{Gandhi}} agreed to attend {{Second Round Table Conference}}
+- {{Significance}}: {{First formal agreement}} between {{Congress}} and {{British}}
+- {{Criticism}}: {{No inquiry}} into {{Jallianwala Bagh}} massacre
+- {{No fundamental rights}} or {{Swaraj}} promised
+- Lord {{Irwin}} was succeeded by {{Lord Willingdon}}
+
+---
+
+### Karachi Session (March 1931)
+- Karachi Congress {{session}} was held in {{March 1931}}
+-  Sardar Vallabhbhai {{Patel}} was {{President}} of {{the session}}
+- The session passed {{the Karachi Resolution}} on {{Fundamental Rights}}
+- Key rights: {{Freedom of speech}}, {{Freedom of press}}, {{Freedom of assembly}}
+- Right to {{vote}} and {{right to contest}} for {{all citizens}}
+- Equality before {{law}} regardless of {{religion}}, {{caste}}, or {{sex}}
+- Protection of {{culture}} and {{language}} of {{minorities}}
+- Labour {{rights}}: {{Minimum wage}}, {{8-hour working day}}
+- Agricultural {{reforms}}: {{Land to tillers}}
+- {{Resolution}} influenced {{future constitution}} of {{India}}
+- {{Nehru}} described it as {{"India's Declaration of Rights"}}
+- Karachi {{Resolution}} was drafted by {{Jawaharlal Nehru}}
+
+---
+
+### Second Round Table Conference, its Significances and Impacts
+- Second Round Table {{Conference}} was held in {{London}} from {{September to December 1931}}
+- Mahatma {{Gandhi}} represented {{the Congress}} as {{sole representative}}
+- Other {{delegates}}: {{Dr. Ambedkar}}, {{Sir Tejbhadur Sapru}}
+- {{British Labour Party}} was sympathetic but {{Conservatives}} opposed
+- {{Federal scheme}} was discussed but {{communal problem}} remained unsolved
+- {{Gandhi}} demanded: {{Complete independence}}, {{National government}}
+- {{British}} refused to {{commit}} to {{Swaraj}}
+- {{Minorities}} demanded: {{Separate electorates}}, {{reservations}}
+- Conference {{failed}} to reach {{any major agreement}}
+- {{Gandhi}} returned to {{India}} in {{December 1931}}
+- {{Civil Disobedience Movement}} resumed upon Gandhi's return
+- {{Significance}}: {{Exposure}} of {{British intransigence}}
+
+---
+
+### Communal Award (1932) and Poona Pact (1932)
+- Communal {{Award}} was announced by {{Prime Minister Ramsay MacDonald}} on {{August 16, 1932}}
+- It provided: {{Separate electorates}} for {{Muslims}}, {{Sikhs}}, {{Christians}}, {{Depressed Classes}}
+- Depressed {{Classes}} were given {{separate representation}}
+- Mahatma {{Gandhi}} opposed {{separate electorates}} for {{Depressed Classes}}
+- Gandhi undertook {{fast unto death}} in {{Pune}} from {{September 20, 1932}}
+- Poona {{Pact}} was signed on {{September 24, 1932}} between {{Gandhi}} and {{Dr. Ambedkar}}
+- Key terms: {{Joint electorates}} for {{Depressed Classes}}
+- Reserved {{seats}} for {{Depressed Classes}} in {{provincial legislatures}}
+- Number of reserved {{seats}} increased from {{71 to 78}}
+- Poona {{Pact}} ensured {{representation}} without {{separation}}
+- {{Gandhi}} broke his fast after {{the pact}}
+- {{Ambedkar}} accepted {{joint electorates}} as {{pragmatic solution}}
+
+---
+
+### Gandhi's Harijan Campaign and Thoughts on Caste
+- {{Harijan}} means {{"People of God"}} – Gandhi's term for {{Dalits}}
+- Gandhi launched {{Harijan Campaign}} in {{1932}} to {{eradicate untouchability}}
+- He started {{weekly journal}} called {{"Harijan"}} in {{1933}}
+- {{Gandhi}} undertook {{fasts}} and {{tours}} for {{Harijan welfare}}
+- He advocated: {{Temple entry}} for {{Harijans}}, {{Inter-caste dinners}}
+- Indian National {{Congress}} supported {{Gandhi's campaign}}
+- Gandhi believed: {{Caste system}} was {{corruption}} of {{Varnashrama}}
+- Original {{Varna}} system was based on {{occupation}}, not {{birth}}
+- He worked for: {{Social equality}}, {{educational opportunities}} for {{Harijans}}
+- {{National integration}} through {{Harijan upliftment}} was his goal
+- Critics like {{Ambedkar}} opposed {{Gandhi's approach}}
+- {{Ambedkar}} wanted: {{Political rights}} not {{religious reform}}
+
+---
+
+### The Government of India Act of 1935
+- Government of India Act, {{1935}} was enacted by {{British Parliament}}
+- It provided: {{Provincial autonomy}}, {{Federal structure}}
+- {{Diarchy}} was abolished at {{provincial level}}
+- Responsible {{government}} was introduced in {{provinces}}
+- Bicameral {{legislature}} at {{centre}} with {{Federation of India}}
+- Federal {{subjects}}: {{Defence}}, {{Foreign affairs}}, {{Currency}}
+- Provincial {{subjects}}: {{Health}}, {{Education}}, {{Agriculture}}
+- {{Reserved subjects}}: {{Law and order}}, {{Police}} (with {{Governor}})
+- {{Franchise}}: {{Limited}} with {{property qualifications}}
+- Communal {{representation}} was continued with {{separate electorates}}
+- All India {{Federation}} never materialized due to {{princely states' refusal}}
+- {{Act}} was implemented in {{1937}} with {{provincial elections}}
+- Indian National {{Congress}} formed {{ ministries}} in {{8 provinces}}
+- {{Act}} provided {{experience}} of {{self-governance}}
+
+---
+
+### Elections of 1937
+- {{Elections}} were held in {{January-February 1937}} under {{the 1935 Act}}
+- {{Congress}} won {{majority}} in {{7 out of 11 provinces}}
+- {{Provinces}}: {{Madras}}, {{Bombay}}, {{United Provinces}}, {{Central Provinces}}, {{Bihar}}, {{Orissa}}, {{Assam}}
+- {{Muslim League}} won {{majority}} of {{Muslim seats}} but {{not majority}} overall
+- Communist {{Party}} performed poorly due to {{anti-Congress stance}}
+- {{Justice Party}} retained power in {{Madras}} (changed to {{Dravida Kazhagam}} later)
+- Swaraj {{Party}} merged with {{Congress}} in {{some provinces}}
+- Congress {{ministries}} took office in {{July 1937}}
+- They worked for: {{Land reforms}}, {{Debt relief}}, {{Labour welfare}}
+- Congress {{ministries}} resigned in {{1939}} after {{war without consultation}}
+- {{Elections}} showed {{Congress's mass appeal}} across {{religious lines}}
+
+---
+
+## 7. Indian National Movement – Phase I (1905-1917)
+
+---
+
+### Partition of Bengal (1905) and Reactionary Policies of Curzon (1899 – 1905)
+- Lord {{Curzon}} was {{Viceroy}} from {{1899}} to {{1905}}
+- Bengal {{Partition}} was announced on {{December 19, 1903}}
+- {{Bengal}} was divided into {{Bengal (Hindu-majority)}} and {{East Bengal & Assam (Muslim-majority)}}
+- {{Capital}} of {{Bengal}} was shifted from {{Calcutta}} to {{Dhaka}}
+- Partition was justified as {{administrative convenience}}
+- Actual aim: {{Divide}} Hindus and Muslims, {{ weaken nationalist movement}}
+- Swadeshi {{Movement}} and {{Anushilan Samiti}} emerged as {{responses}}
+- {{Tagore}} composed {{"Amar Shonar Bangla"}} during this period
+- {{Partition}} was revoked in {{1911}} by {{King George V}} at {{Delhi Durbar}}
+- Curzon's {{policies}} also included: {{University Commission}}, {{Arctic}}
+- Lord {{Minto}} succeeded {{Curzon}} as {{Viceroy}}
+- Moderate {{leaders}} like {{Gokhale}} protested {{the partition}}
+
+- {{October 16, {{1905}}}} - {{Day of Sorrow}} observed
+- Rakhis {{tied}} to symbolize {{Hindu-Muslim unity}}
+- {{Bande Mataram}} widely sung
+- Tricolor {{flag}} with {{red, green, yellow}}, {{8 lotuses}}, {{crescent}}
+
+---
+
+### Swadeshi Movement (1905)
+- Swadeshi {{Movement}} began in {{1905}} after {{Bengal Partition}}
+- It advocated: {{Use of Indian-made goods}}, {{Boycott of British products}}
+- {{Boycott}} of {{Manchester cloth}}, {{British educational institutions}}
+- {{Self-reliance}} became {{central theme}} of {{the movement}}
+- Bal Gangadhar {{Tilak}} took {{Swadeshi}} to {{Maharashtra}}
+- Lal Bal {{Pal}} (Lala Lajpat Rai, Bal Gangadhar Tilak, Bipin Chandra Pal) led {{the movement}}
+- Anushilan {{Samiti}} organized {{physical training}} and {{martial drills}}
+- {{Jugantar}} newspaper promoted {{Swadeshi ideology}}
+- {{Charkha}} (spinning wheel) became {{symbol}} of {{self-sufficiency}}
+- Cultural {{nationalism}} was promoted through {{Bengali language}} and {{heritage}}
+- National {{education}} was emphasized with {{Bhasha}} and {{Sanskrit}}
+- Anushilan {{Samiti}} had branches in {{Calcutta}}, {{Dacca}}, {{Bengal}}
+
+**Decline:**
+- {{Surat Split}} ({{1907}})
+- Tilak {{imprisoned}} ({{1908}}) for {{6 years}}
+- Government repression
+- Lack of Muslim participation
+
+
+---
+
+### Impact of Swadeshi Movement
+- Political {{consciousness}} awakened among {{middle classes}}
+- {{Boycott}} led to {{decline}} in {{British trade}} by {{30%}}
+- Indigenous {{industries}} grew in {{Bengal}}
+- Spinning and {{weaving}} became {{popular}} in {{villages}}
+- {{National education}} institutions like {{Bhasha}} schools emerged
+- Political {{organizations}} spread to {{other provinces}}
+- {{Madras}} saw {{Swadeshi Movement}} with {{V.O. Chidambaram Pillai}}
+- {{Bombay}} had {{Swadeshi movement}} with {{Gopal Krishna Gokhale}}
+- {{Punjab}} witnessed {{Swadeshi}} with {{Lala Lajpat Rai}}
+- Regional {{languages}} were promoted for {{nationalist awakening}}
+- Raja Ravi {{Shanker}} and {{Nandalal Bose}} promoted {{Indian art}}
+- {{Impact}} was {{short-lived}} due to {{moderate suppression}}
+- {{Extremist phase}} of {{national movement}} began
+- V.D. {{Savarkar}} declared {{"Hindutva"}} during {{Swadeshi Movement}}
+
+---
+
+### Muslim League (1906)
+- All India Muslim {{League}} was founded in {{1906}} at {{Dacca (Dhaka)}}
+- Nawab Salimullah {{Khan}} proposed {{the League's formation}}
+- Founding {{members}}: {{Aga Khan III}}, {{Mohammad Ali Jauhar}}, {{Liaquat Ali Khan}}
+- Initial aims: {{Protect Muslim interests}}, {{Seek separate electorates}}, {{Service training and loyalty}} for British Raj
+- {{British}} supported {{League}} as {{counterweight}} to {{Congress}}
+- {{Lucknow Pact}} of {{1916}} brought {{League}} and {{Congress}} together
+- Fourteen {{Points}} of {{Jinnah}} (1929) later formalized {{League's demands}}
+- Pakistan {{demand}} was raised in {{Lahore Resolution}} of {{1940}}
+- League's {{growth}} was gradual: {{1916 to 1930}}
+- {{Jinnah}} returned to {{India}} in {{1934}} and took over {{leadership}}
+- {{League}} became {{mass party}} after {{1937 elections}}
+- Minto Morley {{Reforms}} of {{1909}} introduced {{separate electorates}}
+- {{League}} claimed to represent {{all Muslims}} of {{India}}
+- League's {{politics}} were {{communal}} versus {{Congress's secular nationalism}}
+
+---
+
+### Surat Split (1907) and its Impact
+- {{Moderates}} vs {{Extremists}} divided
+- {{Dadabhai Naoroji}} president ({{1906}}) - prevented split
+- {{Surat session}} ({{1907}}) - open confrontation
+- {{Tilak}} vs {{Ras Behari Bose}} for presidency
+- Congress divided for {{9 years}} until {{Lucknow Pact}} ({{1916}})
+
+- Surat {{Split}} occurred at {{the Congress session}} in {{Surat}} in {{1907}}
+- It divided {{the Congress}} into {{Moderates}} and {{Extremists}}
+- {{Moderates}} were led by {{Gopal Krishna Gokhale}}
+- {{Extremists}} were led by {{Bal Gangadhar Tilak}}
+- Dispute: {{Inclusion}} of {{Swadeshi}} and {{Bengal Partition}} in {{Congress agenda}}
+- {{Moderates}} wanted {{constitutional methods}} only
+- {{Extremists}} supported {{mass agitation}} and {{direct action}}
+- {{Tilak}} was expelled from {{Congress}} for {{"political cowardice"}}
+- {{Extremists}} formed {{different organizations}} after {{split}}
+- {{Impact}}: {{National movement}} weakened for {{decade}}
+- {{British}} exploited {{division}} through {{Morley-Minto Reforms}}
+- {{Split}} ended in {{1915-1916}} when {{Extremists rejoined Congress}}
+- Lucknow {{Pact}} of {{1916}} reunited {{Moderates}} and {{Extremists}}
+- Surat {{Split}} taught lesson of {{party unity}}
+
+---
+
+### Rise of Militant and Revolutionary Nationalism
+
+- Militant {{nationalism}} emerged after {{1905}} due to {{Swadeshi Movement}}
+- Revolutionary {{nationalism}} developed parallel to {{militant nationalism}}
+- Revolutionary {{groups}}: {{Anushilan Samiti}} (1902), {{Jugantar}} (1906
+- Anushilan {{Samiti}} was founded by {{Barin Ghosh}}, {{Aurobindo Ghosh}}
+- {{Jugantar}} was founded by {{Rash Behari Bose}}, {{Baran Ira}}
+- Targets of {{revolution}}: {{British officials}}, {{Pritish economic policies}}
+- Prominent {{revolutionaries}}: {{Bhagat Singh}}, {{Rajguru}}, {{Sukhdev}}
+- Bhagat {{Singh}} was born in {{1907}} in {{Khatr Kalan, Punjab}}
+- Assembly Bomb {{Case}} (1929): {{Bhagat Singh}} threw bomb in {{Central Legislative Assembly}}
+- Lahore Conspiracy {{Case}} resulted in {{execution}} of {{Bhagat Singh, Rajguru, Sukhdev}} on {{March 23, 1931}}
+- {{Revolutionaries}} were inspired by {{Western anarchist}} and {{socialist ideas}}
+- Revolutionary {{literature}}: {{Bande Mataram}}, {{Talwar}}
+- {{Impact}}: {{Inspired masses}} despite {{violent methods}}
+
+---
+
+### Comparison between Revolutionary and Extremist
+
+| Aspect | Revolutionary | Extremist |
+
+|--------|--------------|-----------|
+
+| {{Method}} | {{Violent}} | Non-violent but aggressive |
+
+| {{Goal}} | {{Complete overthrow}} | Swaraj within empire |
+
+| {{Examples}} | {{Bhagat Singh, Azad}} | Tilak, Lajpat Rai, Pal |
+
+| {{Actions}} | {{Kakori, Chittagong raid}} | Swadeshi, Boycott |
+
+
+- {{Extremists}} believed in {{non-violent}} mass {{agitation}}
+- {{Revolutionaries}} advocated {{violent overthrow}} of {{British rule}}
+- {{Extremists}} were part of {{mainstream Congress}}
+- {{Revolutionaries}} operated {{outside Congress}} in {{secret societies}}
+- {{Extremists}} like {{Tilak}} used {{festivals}} and {{press}} for {{mobilization}}
+- {{Revolutionaries}} like {{Bhagat Singh}} used {{bombs}} and {{assassinations}}
+- Extremist {{philosophy}}: {{Swadeshi}}, {{Self-rule}} through {{mass participation}}
+- Revolutionary {{philosophy}}: {{Anarchism}}, {{Socialism}}, {{Revolutionary violence}}
+- {{Extremists}} were eventually absorbed into {{Congress mainstream}}
+- {{Revolutionaries}} remained {{separate}} but influenced {{national movement}}
+- {{Both}} opposed {{British rule}} but differed in {{methods}}
+- British {{suppression}} united {{both}} temporarily in {{later movements}}
+
+---
+
+### Morley-Minto Reforms (1909) and Responses
+- Morley-Minto {{Reforms}} were enacted in {{1909}} through {{Indian Councils Act}}
+- Lord {{Morley}} was {{Secretary of State}} for {{India}}
+- Lord {{Minto}} was {{Viceroy}} during {{the reforms}}
+- Key feature: {{Separate electorates}} for {{Muslims}} (first introduced)
+- Elected {{members}} increased in {{Imperial Legislative Council}}
+- Non-official {{majority}} in {{Legislative Councils}}
+- Provincial Legislative {{Councils}} had {{more elected members}}
+- Debate {{powers}} given to {{councils}} but {{no legislative power}}
+- Muslim {{League}} accepted {{separate electorates}}
+- {{Congress}} (Moderates) rejected {{communal representation}}
+- Swadeshi {{movement}} leaders opposed {{the reforms}}
+- {{Impact}}: {{Politicized}} more {{Indians}} but {{divided nation}}
+- {{Morley}} wrote: {{"Minto has done nothing but mischief"}}
+- Lord {{Minto}} was known for {{communal politics}}
+
+---
+
+### First World War (1914-1919), its Impact and Responses
+- World War {{I}} began in {{1914}} when {{Britain}} declared war on {{Germany}}
+- {{British India}} was automatically at war
+- Indian {{soldiers}} (about {{1.4 million}}) fought for {{Britain}} in {{Europe}}, {{Africa}}, {{Middle East}}
+- Indian {{troops}} included {{Gurkhas}}, {{Sikhs}}, {{Rajputs}}, {{Jats}}
+- War {{expenditure}} led to {{economic burden}} on {{India}}
+- Deficit {{financing}} caused {{inflation}} and {{hardship}}
+- {{Resources}} diverted from {{Indian needs}} to {{war efforts}}
+- Labour {{shortage}} affected {{industries}}
+- Post-war {{disillusionment}} due to {{broken promises}} of {{self-governance}}
+- {{Gandhi}} returned from {{South Africa}} in {{1915}}
+- Political {{activity}} increased after {{the war}}
+- Montagu-Chelmsford {{Reforms}} of {{1919}} came as {{response}}
+- Jallianwala {{Bagh}} massacre occurred in {{1919}}
+
+---
+
+### Impact of the First World War on the Indian National Movement
+- {{War}} created {{economic hardships}} leading to {{inflation}}
+- Food {{shortage}} and {{famine}} affected {{common people}}
+- {{Ex-soldiers}} returned with {{new ideas}} of {{freedom}}
+- Industrial {{growth}} occurred due to {{war demands}}
+- Defence of India {{Act}} and {{Rowlatt Act}} were enacted as {{repressive measures}}
+- {{Gandhi}} emerged as {{mass leader}} after {{the war}}
+- {{Moderate}} and {{Extremist}} factions {{reunited}} in {{Congress}}
+- {{Home Rule Movement}} gained momentum
+- Nationalist {{leaders}} expected {{swaraj}} after {{war contribution}}
+- Montagu {{Declaration}} of {{1917}} promised {{increasing association}} of {{Indians}}
+- {{Hindustan Socialist Republican Association}} (HSRA) was formed
+- Russian {{Revolution}} of {{1917}} inspired {{Indian socialists}}
+- {{Anarchists}} and {{Communists}} gained influence
+- {{Champaran}}, {{Kheda}} movements showed {{Gandhi's methods}}
+
+---
+
+### Home Rule Movement
+- Home Rule {{Movement}} was launched in {{1916}} by {{Annie Besant}}
+- Annie {{Besant}} was Irish-born {{theosophist}} and {{Congress leader}}
+- She founded {{the Home Rule League}} in {{September 1916}}
+- Bal Gangadhar {{Tilak}} started {{the Home Rule League of India}} in {{1916}}
+- {{Demand}}: {{Self-governance}} within {{British Empire}}
+- {{Movement}} aimed at: {{Political education}}, {{mass participation}}
+- {{Besant}} was imprisoned in {{1917}} for {{sedition}}
+- Gopal Krishna {{Gokhale}} supported {{Besant's release}}
+- Tilak's {{League}} operated in {{Maharashtra}}, {{Karnataka}}, {{Central Provinces}}
+- Besant's {{League}} operated in {{Madras Presidency}}
+- War {{time}} restrictions affected {{movement's activities}}
+- {{Impact}}: {{Awakened political consciousness}} among {{masses}}
+- Home {{Rule}} was considered {{precursor}} to {{Swaraj}}
+- {{League}} disbanded after {{arrival}} of {{Gandhi's movements}}
+
+---
+
+### Lucknow Pact (December 1916), its Significance and Impacts
+- Lucknow {{Pact}} was signed between {{Congress}} and {{Muslim League}} in {{December 1916}}
+- {{Session}} was held at {{Lucknow}} under {{president}} {{Ambika Prasad Mazumdar}}
+- {{Congress}} accepted {{separate electorates}} for {{Muslims}}
+- Muslim {{League}} agreed to {{joint electorates}} with {{constitutional methods}}
+- {{Self-government}} demand was {{united}}
+- Both {{parties}} agreed to: {{Legislative reforms}}, {{war representation}}
+- {{Significance}}: {{First major Hindu-Muslim unity}} in {{national movement}}
+- {{Jinnah}} was called {{"Ambassador of Hindu-Muslim unity"}}
+- Moderate and {{Extremist}} reunion also happened at {{Lucknow}}
+- {{Impact}}: {{Strengthened national movement}}
+- {{Briton's Divide and Rule}} became harder to implement
+- League's {{reputation}} grew among {{Muslim masses}}
+- {{Gandhi}} praised {{the pact}} as {{step towards Swaraj}}
+- {{Communal tensions}} however continued underneath
+
+---
+
+### Montagu Chelmsford Reforms (1919)
+- Montagu-Chelmsford {{Reforms}} were enacted through {{Government of India Act, 1919}}
+- Edwin {{Montagu}} was {{Secretary of State}} for {{India}}
+- Lord {{Chelmsford}} was {{Viceroy}} from {{1916}} to {{1921}}
+- Montagu {{Declaration}} of {{1917}} announced {{policy of gradual self-governance}}
+- Key feature: {{Dyarchy}} in {{provinces}}
+- {{Reserved subjects}}: {{Governor}}, {{Executive Councillors}} (British)
+- Transferred {{subjects}}: {{Chief Minister}}, {{elected ministers}}
+- Bicameral {{legislature}} at {{centre}} with {{Duke of Connaught}}
+- {{Premier}} at {{centre}} was {{Member}} of {{Viceroy's Executive Council}}
+- {{Franchise}}: {{Limited}} with {{property qualifications}} (about {{1 crore}} voters)
+- Communal {{representation}} continued with {{separate electorates}}
+- Simon {{Commission}} (1928) criticized {{the reforms}}
+- {{Dyarchy}} failed and was abolished in {{1935 Act}}
+- {{Montagu}} described {{the reforms}} as {{"stepping stone" to {{Swaraj}}}}
+
+---
+
+### Contribution of Chandrasekhar Azad
+- Chandrasekhar {{Azad}} was born in {{Bhadari}} village, {{Madhya Pradesh}} on {{July 22, 1906}}
+- Real name: {{Shashadhar Krishna}}
+- {{Azad}} means {{"Free"}}
+- He joined {{the Non-Cooperation Movement}} at {{age 15}}
+- He was imprisoned and {{beaten severely}} by {{British police}}
+- {{Azad}} was trained in {{martial arts}} and {{weaponry}} by {{revolutionaries}}
+- - He organized {{ {{the Hindustan Socialist Republican Association (HSRA)}} }}
+- {{Partners}} in HSRA: {{Bhagat Singh}}, {{Rajguru}}, {{Sukhdev}}, {{Ashfaqulla Khan}}
+- {{Azad}} escaped from {{the Allahabad High Court}} in {{1931}} when {{Bhagat Singh}} was being tried
+- He threw {{grenade}} at {{police}} during {{the escape}}
+- {{Azad}} was {{cornered}} by {{police}} in {{Alfred Park, Allahabad}} on {{February 27, 1931}}
+- He fought {{till last bullet}} and died by {{shooting himself}}
+- Last {{words}}: {{"Zindabad"}}, {{"Bharat Mata ki Jai"}}
+- {{Contribution}}: {{Inspired youth}} through {{daring acts}}
+- {{Legacy}}: {{Symbol of sacrifice}} for {{Indian independence}}
+
+---
+
+## 6. Emergence of Indian Nationalism
+
+---
+
+### Rise of Indian Nationalism and Factors Responsible
+- Indian {{nationalism}} emerged in {{late 19th century}} as {{unifying force}}
+
+- Socio-religious reform movements created {{awareness of past glory and unity}}
+- Western education introduced {{ideas of liberty, equality, fraternity}}
+- Racial discrimination by {{British officials}} created resentment
+- Communication revolution: {{Railways, telegraphs}} united India
+- Bureaucratic exploitation: {{Civil service discrimination}}
+- Incidents like {{Vernacular Press Act (1878)}}, {{Ilbert Bill controversy (1883)}}
+
+---
+
+#### Political Factors:
+- British {{unification}} of {{India}} created {{common political space}}
+- Uniform {{administration}} spread across {{all regions}}
+- {{Railway}} and {{telegraph}} connected {{India}}
+- {{Discontent}} with {{British policies}} unified {{people}}
+
+---
+
+#### Socio-Religious Factors:
+- Socio-religious reform {{movements}} awakened {{national consciousness}}
+- Western {{education}} introduced {{Enlightenment ideas}}
+- {{Press}} and {{newspapers}} spread {{nationalist ideas}}
+- {{Rediscovery}} of {{Indian heritage}} boosted {{pride}}
+
+---
+
+#### Economic Factors:
+- British economic {{exploitation}} hurt {{Indian merchants}} and {{peasants}}
+- {{Deindustrialization}} ruined {{Indian artisans}}
+- Land {{revenue}} policies impoverished {{farmers}}
+- {{Rise}} of {{Indian capitalist class}} demanded {{political power}}
+
+---
+
+#### Intellectual Factors:
+- Liberal {{intellectuals}} like {{Dadabhai Naoroji}} analyzed {{British exploitation}}
+- Dadabhai's "Poverty of {{India"}} exposed {{economic drain}}
+- Raja Ram Mohan {{Roy}} pioneered {{social reform}} and {{political awareness}}
+- Identity {{formation}} occurred through {{cultural nationalism}}
+
+---
+
+### Early Political Organisations in India and their Achievements
+
+
+- Landholder's Society ({{1837}}) - first political association by {{Dwarakanath Tagore}}
+- British Indian Association ({{1851}}) founded by {{Jashwant Roy and Radhakanta Deb}}
+- Indian Association ({{1877}}) founded by {{Anandmohan Bose and Surendranath Banerjee}}
+- Arya Samaj ({{1875}}) by {{Dayananda Saraswati}} promoted Vedic nationalism
+- Ilbert Bill agitation ({{1883}}) - against racial immunity of British judges
+
+---
+
+#### East India Association (1867):
+- Founded by {{Dadabhai Naoroji}} in {{London}}
+- {{Objective}}: Represent {{Indian concerns}} to {{British Parliament}}
+- {{Achievement}}: {{First political organization}} at {{national level}}
+
+---
+
+#### Indian Association (1876):
+- Founded by {{Surendranath Banerjee}} and {{Ananda Mohan Bose}} in {{Calcutta}}
+- {{Objective}}: Unify {{Indians}} across {{regions}} and {{castes}}
+- {{Achievement}}: {{Mobilized public opinion}} against {{British policies}}
+
+---
+
+#### National Indian Association (1867):
+- Founded by {{Annie Besant}} in {{Madras}}
+- {{Objective}}: Promote {{social reform}} and {{political education}}
+- {{Achievement}}: {{Spread nationalist ideas}} through {{meetings}}
+
+---
+
+#### Indian National Congress (1885):
+- Founded by {{Allan Octavian Hume}} with {{Dadabhai Naoroji and Womesh Chandra {{Bonnerjee}}}} in {{Bombay}}
+- First {{session}} on {{December 28, 1885}} with {{72 delegates}}
+- First {{President}}: {{Womesh Chandra Bonnerjee}}
+- {{Objective}}: {{Unify Indians}} for {{political rights}}
+- {{Achievement}}: Became {{foremost nationalist organization}}
+- First session at {{Gokuldas Tejpal Sanskrit College, Bombay (1885)}}
+- President: {{Womesh Chandra Bonnerjee}}; 72 delegates attended
+- Nationalist demand: {{Self-government within British Commonwealth}}}
+
+---
+
+#### Muslim League (1906):
+- Founded by {{Nawab Salimullah Khan}} at {{Dacca}}
+- {{Objective}}: Protect {{Muslim interests}} in {{British India}}
+- {{Achievement}}: {{Represented Muslim politics}} in {{India}}
+
+---
+
+### Foundation of Indian National Congress
+
+---
+
+#### Genesis:
+- Allan Octavian Hume (A.O. {{Hume)}} (British civil servant) conceived {{the Congress}}
+- He was inspired by {{British political parties}}
+- {{Support}} from {{Viceroy Lord Dufferin}}
+- {{Objective}}: Create {{safety valve}} for {{Indian grievances}}
+
+---
+
+#### First Session (1885):
+- Held at {{Bombay}} (now {{Mumbai}}) from {{December 28-31, 1885}}
+- - Venue: {{Gokuldas {{ Tejpal Sanskrit College}} }}
+- {{72 delegates}} from {{various provinces}} attended
+- Womesh Chandra {{Bonnerjee}} was {{first President}}
+- Dadabhai {{Naoroji}} and {{Badruddin Tyabji}} were {{key figures}}
+
+---
+
+#### Early Leadership:
+- {{Moderates}} dominated initially: {{Dadabhai Naoroji}}, {{Gopal Krishna Gokhale}}, {{Ferozeshah Mehta}}
+- {{Methods}}: {{Petitions}}, {{memoranda}}, {{press campaigns}}
+- {{Demands}}: {{Civil rights}}, {{administrative reforms}}, {{Indianization of services}}
+
+---
+
+#### Moderate Phase (1885-1905):
+- {{Congress}} believed in {{loyalty}} to {{British Crown}}
+- {{Goal}}: {{Self-governance}} within {{British Empire}}
+- {{Methods}}: {{Constitutional approach}}
+- {{Achievements}}: {{Awakened political consciousness}}
+
+---
+
+### Approaches and Limitations of Moderate Phase (1885 -1905)
+
+---
+
+#### Moderate Approach:
+- Constitutional {{methods}}: {{Petitions}}, {{representations}}, {{deputations}}
+- {{Faith}} in {{British sense of justice}} and {{fair play}}
+- {{Demand}} for {{reforms}} not {{revolution}}
+- Press {{campaigns}} through {{newspapers}} and {{pamphlets}}
+
+---
+
+#### Moderate Achievements:
+- Pressure {{tactics}} forced {{British}} to {{recognize Indian demands}}
+- {{暴露}} British {{economic exploitation}} through {{Dadabhai's drain theory}}
+- {{National education}} movement launched
+- {{Press freedom}} expanded
+- {{Unification}} of {{various castes}} and {{religions}}
+
+---
+
+#### Moderate Limitations:
+- {{Limited mass support}}: {{Only educated elite}} participated
+- {{Fear}} of {{British power}} prevented {{radical action}}
+- No organizational {{structure}} in {{villages}}
+- Lack of {{programme}} for {{peasants}} and {{workers}}
+- {{Acceptance}} of {{British rule}} as {{legitimate}}
+- {{Moderates}} called {{"Safe men"}}
+- {{Extremists}} criticized {{moderates}} for {{"Policy of mendicancy"}}
+- {{Moderate phase}} ended after {{Partition of Bengal}} (1905)
+
+---
+
+## 5. Analysis of British Policies in India (1757-1947)
+
+---
+
+### Stages of Colonialism in India
+- Stage 1 {{(1600-1757)}}: {{Commercial exploitation}} through {{East India Company}}
+- Stage 2 {{(1757-1857)}}: {{Territorial conquest}} and {{consolidation}}
+- Stage 3 {{(1858-1947)}}: {{Crown rule}} with {{exploitation}} and {{"development"}}
+
+---
+
+### Extension of British Paramountcy
+- Battle of {{Plassey}} (1757): {{Robert Clive}} defeated {{Siraj-ud-Daulah}}
+- Battle of {{Buxar}} (1764): {{Hector Munro}} defeated {{Mir Qasim}}
+- Treaty of {{Allahabad}} (1765): {{Diwani rights}} granted to {{Company}}
+- {{Subsidiary Alliance}} (1798): {{Nawab of Oudh}} first to accept
+- Doctrine of {{Lapse}} (1848): {{Lord Dalhousie}} annexed {{Satara}}, {{Jhansi}}
+-  annexation of princely {{states}} through {{various methods}}
+- Treaty of {{Amritsar}} (1846): {{Ceded Kashmir}} to {{Sikh Empire}}
+- {{Round}} and {{Treaty}} system extended {{British control}}
+
+---
+
+### British Foreign Policy in India
+- {{"Masterly Inactivity"}} in {{Afghanistan}} (Lord Lawrence)
+- "Forward {{Policy"}} under {{Lord Lytton}} in {{Afghanistan}}
+- "Great {{Game"}} with {{Russia}} in {{Central Asia}}
+- Subsidiary {{Alliance}} system in {{Indian states}}
+- Divide and {{Rule}} in {{communal politics}}
+- {{Opposition}} to {{national movements}} worldwide
+- {{Support}} for {{business interests}} abroad
+- Strategic {{depth}} concept in {{Afghanistan policy}}
+
+---
+
+### Development of Press
+- {{First Indian newspaper}}: {{"Bengal Gazette"}} by {{James Augustus Hickey}} (1780)
+- {{Hickey}} was called {{"Father of Indian Press"}}
+- {{Zamindar Press}} started by {{Raja Ram Mohan Roy}} (1821)
+- Brahmo {{Samaj}} publications promoted {{reform}}
+- {{Amrita Bazar Patrika}} started by {{Sisir Kumar Ghosh}} (1868)
+- The {{Hindu}} started in {{1878}}
+- {{Sansad}} and {{Hitavad}} promoted {{nationalism}}
+- {{Vande Mataram}} by {{Aurobindo Ghosh}} (1905)
+- Vernacular Press {{Act}} (1878): {{Censorship}} of {{Indian publications}}
+- Press {{controls}} led to {{Nationalist journalism}}
+- Gopal Krishna {{Gokhale}} praised {{Indian press}} as {{"guardian of liberty"}}
+
+---
+
+### Evolution of Civil Services in India
+- {{Permanent Settlement}} (1793): {{Lord Cornwallis}} introduced
+- {{Covenanted Civil Service}}: {{British only}} (till 1833)
+- East India Company's {{patronage}} ended after {{1853 Charter Act}}
+- {{Open competition}} introduced by {{Wood's Dispatch}} (1854)
+- {{Imperial Civil Service}} created under {{India Act}} (1861)
+- Northbrook's {{Statute of Victoria (1870)}} allowed Indians in civil service
+- {{Civil Service Act}} (1886): {{British preference}} continued
+- Aitchison's {{Senate (1887)}}} recommended Indian participation in services
+- Leech Commission {{({{1886-87)}})}} reported {{Indians held only 1/5th of positions}}
+- Public Service Commission established by {{Montagu-Chelmsford Reforms (1919)}}
+- Public Service {{Commission}} established in {{1926}}
+- {{All India Services}} created under {{Government of India Act}} (1935)
+- Indian Civil Service {{(ICS)}}: {{Sought after}} by {{elites}}
+- Lower {{services}} Indianized {{gradually}}
+- Drain of {{wealth}} through {{high salaries}} paid to {{British}}
+
+---
+
+### Development of Local Bodies under British Rule
+- {{Municipal Corporations}} established in {{Calcutta}} (1726), {{Madras}} (1687), {{Bombay}} (1672)
+- Lord {{Ripon}} introduced {{Local Self Government " Magna Carta of Local Government"}} resolution in {{1882}}
+- Municipalities {{Act}} passed in {{various provinces}}
+- District {{Boards}} created for {{rural administration}}
+- Local {{bodies}} had {{limited powers}} and {{elected members}}
+- Viceroy Lord {{Dufferin}} encouraged {{municipal government}}
+- British {{rationale}}: {{Training}} Indians in {{self-governance}}
+- Actual {{purpose}}: {{Relieve}} British {{financial burden}}
+- Constitutional {{reforms}} gave {{more powers}} to {{local bodies}}
+- Health, sanitation, {{roads}} were {{local body responsibilities}}
+
+---
+
+### British Policy towards Indian States
+- {{Subsidiary Alliance}} (1798): {{Nizam of Hyderabad}} first to accept
+- Doctrine of {{Lapse}} (1848): {{Lord Dalhousie}} annexed {{7 states}}
+- Paramountcy {{principle}}: {{British Crown}} as {{supreme}} over {{states}}
+- British {{Residents}} placed in {{courts}} of {{princely states}}
+- Non-interference {{policy}} in {{internal affairs}} of {{states}}
+- Princely {{states}} had {{no direct relation}} with {{British Crown}}
+- Lord {{Wellesley}} pioneered {{subsidiary alliance}}
+- {{States}} forced to {{accept British troops}} and {{pay maintenance}}
+- {{Loss}} of {{external sovereignty}} for {{princely rulers}}
+- {{States}} had {{no army}} or {{foreign policy}}
+
+---
+
+### Economic Policies of the British (UPSC 2014)
+- UPSC {{2014}} asked about {{British economic policies}} impact
+- Economic {{policies}} aimed at {{benefit of Britain}}
+- Permanent {{Settlement}} (1793): {{Zamindars}} became {{property owners}}
+- Ryotwari {{System}} (Madras): {{Cultivators}} recognized as {{owners}}
+- {{Mahalwari System}} (Punjab): {{Village communities}} collectively responsible
+- Land {{Revenue}} extracted at {{high rates}}
+- Tax {{farming}} and {{middlemen}} exploited {{peasants}}
+- Free {{trade}} policy {{destroyed}} {{Indian industries}}
+- Machine-made {{goods}} from {{Britain}} flooded {{Indian markets}}
+- {{Deindustrialization}}: {{Loss}} of {{traditional crafts}}
+- Drain {{theory}} of {{Dadabhai Naoroji}}: {{Wealth transferred to Britain}}
+- Plantation {{agriculture}} for {{British profits}}
+- {{Famines}} due to {{export of foodgrains}}
+
+---
+
+### Revenue Policies, Indian Agriculture and British Rule
+
+| {{System}} | Region | Features |
+
+|--------|------------|---------------|
+
+| {{Zamindari}} | {{Bengal, Bihar, Orissa}} | Permanent settlement (1793), Zamindars as owners |
+
+--
+| {{Mahalwari}} | {{Punjab, NWFP}} | Village communities collectively responsible |
+
+--
+| {{Ryotwari}} | {{Madras, Bombay}} | Individual peasants as owners |
+
+--
+
+- Permanent Settlement: {{Lord Cornwallis (1786-1793)}} fixed land revenue permanently
+- Ryotwari: {{Thomas Munro}} introduced in Madras ({{1820}})
+-  Mahalwari: {{Holt Mackenzie (1833)}} introduced in Punjab
+
+- Land {{revenue}} was {{main source}} of {{British income}}
+- Revenue {{rates}} were {{50-90%}} of {{production}}
+- {{Zamindars}} became {{absentee landlords}}
+- {{Ryots}} faced {{eviction}} and {{indebtedness}}
+- {{Commercialization}} of {{agriculture}}: {{Cash crops}} for {{export}}
+- Canal {{irrigation}} in {{Punjab}} and {{Sindh}}
+- {{Indigo}} cultivation for {{British textile industry}}
+- {{Jute}} cultivation in {{Bengal}} for {{export}}
+- {{Cotton}} cultivation for {{Manchester mills}}
+- Agricultural {{distress}} due to {{low prices}} and {{high rents}}
+- Punjab Land Alienation {{Act}} (1900): {{Protected zamindars}}, {{disadvantaged tenants}}
+- {{Famines}} killed {{millions}} in {{Bengal}} ({{1770, 1783, 1866, 1876, 1899, 1943}})
+- British {{officials}} like {{William Digby}} documented {{famine atrocities}}
+
+---
+
+### Decline of Traditional Artisanal Industry (UPSC 2017, 2024)
+- UPSC {{2017}} and {{2024}} asked about {{decline}} of {{artisan industry}}
+- Traditional {{crafts}} employed {{millions}} of {{artisans}}
+- Cotton {{textiles}}, {{silk}}, {{calico}} were {{world-renowned}}
+- Manchester {{goods}} entered {{Indian markets}} after {{1813}}
+- British {{textiles}} were {{cheaper}} due to {{machine production}}
+- Tariff {{protection}} removed by {{British}}
+- {{Export}} of {{raw cotton}} increased, {{import}} of {{cloth}} increased
+- Handloom {{weavers}} faced {{ruin}} and {{migration}} to {{agriculture}}
+- Calico {{weavers}} of {{Bengal}} lost {{livelihoods}}
+- {{Silk weavers}} of {{Bengal}} and {{Kashmir}} affected
+- {{Pottery}}, {{glass-making}}, {{metal work}} declined
+- {{Artisans}} became {{agricultural laborers}}
+- Rural {{economy}} became {{dependent}} on {{agriculture}}
+- {{Loss}} of {{skill}} and {{craft tradition}}
+
+---
+
+### Deindustrialisation and Ruralisation of the Indian Economy
+- {{Deindustrialization}} meant {{decline}} of {{manufacturing}}
+- Industrial {{share}} of {{GDP}} fell from {{18%}} to {{11%}}
+- {{Manufacturing}} declined while {{agriculture}} increased
+- {{Capital}} moved from {{industry}} to {{land}}
+- {{Ruralization}}: {{Economy became purely agrarian}}
+- {{Village economy}} collapsed as {{artisan markets}} disappeared
+- {{Moneylenders}} exploited {{distressed artisans}}
+- {{Zamindars}} became {{dominant}} over {{cultivators}}
+- {{Poverty}} increased as {{employment opportunities}} reduced
+- {{Railways}} carried {{British goods}} to {{interior markets}}
+- {{Banking}} services were {{inadequate}} for {{Indian businesses}}
+- Indian {{capital}} was {{diverted}} to {{British investments}}
+- Structural {{transformation}} made {{economy vulnerable}} to {{famines}}
+- - Textile exports: {{ {{Cotton piece goods imports increased from 0.2 million yards (1814) to 1,678 million yards (1945)}} }}
+- Artisan displacement: {{Millions of weavers}} rendered unemployed
+- Factory growth: {{Modern factories only 0.6% of workforce}} by 1947
+
+---
+
+### Sudden Spurt in Famines in Colonial India (UPSC 2022)
+- UPSC {{2022}} asked about {{famines}} under {{British rule}}
+- {{Famines}} increased in {{frequency}} after {{British conquest}}
+- Major {{famines}}: {{Bengal Famine}} of {{1770}}, {{Chalisa Famine}} ({{1783-84}}), {{Doji Bara Famine}} ({{1791-92)}}
+- {{Great Famine}} of {{1876-78}} killed {{50 lakh}} people
+- {{Famine}} of {{1899-1900}} killed {{10 lakh}} people
+- {{Bengal Famine}} of {{1943}} killed {{30 lakh}} people
+- {{Causes}}: {{Export of foodgrains}}, {{hoarding}}, {{failure}} of {{monsoon}}
+- {{Destruction}} of {{village economy}} made {{people vulnerable}}
+- Forced {{commercialization}} of {{agriculture}} reduced {{food security}}
+- Revenue {{demands}} forced {{sale}} of {{grain}}
+- British {{policies}} worsened {{famine conditions}}
+- Famine {{Commission}} established in {{1880}} after {{Orissa famine}}
+- Famine {{relief}} was {{inadequate}} and {{delayed}}
+
+---
+
+### Development of Modern Means of Communication and Technology
+- {{Railways}} introduced in {{1853}} ({{Bombay to Thane}})
+- Railway {{network}} extended to {{65,000 km}} by {{1947}}
+- {{Roads}} built for {{military purposes}} and {{trade}}
+- Grand Trunk {{Road}} improved by {{British}}
+- {{Telegraph}} introduced in {{1851}}
+- Posts and {{telegraphs}} connected {{India}}
+- {{Steamships}} replaced {{traditional boats}}
+- Postal {{system}} expanded to {{villages}}
+- English {{education}} spread {{Western knowledge}}
+- Printing {{press}} enabled {{newspaper}} and {{book publication}}
+- Western {{medicine}} introduced through {{hospitals}}
+- Military {{technology}} gave {{British advantage}} over {{Indian rulers}}
+
+---
+
+### Social Policies
+- Social {{reform}} aimed at {{modernizing Indian society}}
+- {{Sati Prohibition Act}} (1829): {{Banned sati}} practice
+- Widow Remarriage {{Act}} (1856): {{Legalized widow remarriage}}
+- Child Marriage Restraint {{Act}} (1929): {{Minimum marriage age}}
+- {{Abolition}} of {{thuggee}} and {{dacoits}} by {{Lord William Bentinck}}
+- Education {{policy}}: {{Western education}} promoted by {{Macaulay's Minutes}}
+- Vernacular Press {{Act}} (1878): {{Restricted Indian press}}
+- Arms {{Act}} (1878): {{Disarmed Indians}}
+- Criminal Tribes {{Act}} (1871): {{Stigmatized certain communities}}
+- Age of Consent {{Act}} (1891): {{Prevented child marriage}}
+- Caste disabilities {{removal}} attempted by {{British officials}}
+- Christian {{missionaries}} encouraged {{conversions}}
+- Orthodox {{opposition}} to {{social reforms}} from {{conservatives}}
+- Women's {{education}} promoted by {{British}}
+
+
+
+---
+
+### Social Reforms Initiated by Various Governors and Viceroys
+- Lord William Bentinck {{(1833-1835)}}: {{Abolished sati}}, {{suppressed thuggee}}
+- Lord Dalhousie {{(1848-1856)}}: {{Built railways}}, {{established universities}}
+- Lord Ripon {{(1880-1884)}}: {{Expanded local self-government}}, {{sympathetic to reforms}}
+- Lord Curzon {{(1899-1905)}}: {{Established Victoria Memorial}}, {{museums}}
+- Lord Minto {{(1905-1910)}}: {{Complicated communal politics}}
+- Lord Hardinge {{(1910-1913)}}: {{Promoted Indian participation}} in {{administration}}
+- Lord Chelmsford {{(1916-1921)}}: {{Montagu-Chelmsford Reforms}}
+- Lord Wavell {{(1943-1947)}}: {{Attempted political compromise}}
+- Lord Mountbatten {{(1947)}}: {{Transferred power}} to {{Indian leaders}}
+- {{Governor Generals}} like {{Warren Hastings}} promoted {{administration}} reforms
+
+---
+
+## 4. Socio-Religious Reform Movements
+
+---
+
+### Introduction
+- Socio-religious reform {{movements}} emerged in {{early 19th century}}
+- {{Target}}: {{Social evils}} and {{religious superstitions}}
+- {{Philosophy}}: {{Reform through reason}} and {{education}}
+- {{Impact}}: {{Transformed Indian society}} and {{prepared ground}} for {{nationalism}}
+
+---
+
+### Nature of Socio-Religious Movements
+- Reformist {{movements}} sought to {{modify}} existing {{religious practices}}
+- Revivalist {{movements}} sought to {{restore}} original {{religious principles}}
+- {{Both}} used {{reason}}, {{education}}, and {{persuasion}}
+- {{Focus}} on {{caste equality}}, {{women's rights}}, {{education}}
+- {{Inspired}} by {{Western ideas}} of {{rationalism}} and {{humanism}}
+- Linked {{religion}} with {{social progress}}
+
+---
+
+### Reasons for Socio-Religious Reform Movements
+- {{Criticism}} by {{British}} and {{missionaries}} of {{Indian practices}}
+- {{Awareness}} of {{Western ideas}} through {{education}}
+- Caste {{oppression}} and {{untouchability}} needed {{reform}}
+- Women's {{oppression}} through {{sati}}, {{child marriage}}
+- {{Superstitions}} and {{religious exploitation}}
+- {{Desire}} for {{social change}} among {{newly educated class}}
+- {{Need}} to {{defend}} {{Indian culture}} against {{colonial critique}}
+- {{Economic changes}} created {{social mobility}} aspirations
+
+---
+
+### Hindu Reform Movements
+
+---
+
+#### Brahmo Samaj (1828):
+- Founded by {{Raja Ram Mohan Roy}} in {{Calcutta}}
+- {{Principles}}: {{Monotheism}}, {{rejection of idol worship}}, {{rational religion}}
+- Brahmo {{Samaj}} opposed {{caste discrimination}}
+- Sati {{abolition}} campaign led by {{Roy}} in {{1829}}
+- Raja Ram Mohan {{Roy}} is known as {{"Father of Indian Renaissance"}}
+- He founded {{Atmiya Sabha}} in {{1814}} before {{Brahmo Samaj}}
+- Debendra Nath {{Tagore}} and {{Keshab Chandra Sen}} were later {{leaders}}
+- Brahmo {{Samaj}} influenced {{modern Indian thought}}
+- Adhar Chandra {{Mukherjee}} noted {{Brahmo impact}}
+
+---
+
+#### Arya Samaj (1875):
+- Founded by {{Swami Dayananda Saraswati}} (born {{Mool Shankar Tiwari}}) in {{1875}}
+- {{Aim}}: Return to {{Vedas}} and {{original Vedic principles}}
+- {{Rejection}}: {{Idol worship}}, {{caste by birth}}, {{unnecessary rituals}}
+- Shuddhi {{movement}}: Reconversion of {{forced converts}} to {{Hinduism}}
+- {{Cow protection}} campaign
+- {{Education}}: Established {{Dayananda Anglo-Vedic (DAV)}} colleges
+- Lala Lajpat {{Rai}} and {{Lala Hans Raj}} were {{DAV founders}}
+- {{Satyarth Prakash}} (1875) was {{Dayananda's}} main work
+- Arya {{Samaj}} spread to {{Punjab}}, {{UP}}, {{Maharashtra}}
+
+---
+
+#### Ramakrishna Mission and Swami Vivekananda (1897):
+- Ramakrishna {{Paramahamsa}} (born {{Gadadhar Chattopadhyay}}) taught at {{ Dakshineswar Temple}}
+- {{Philosophy}}: {{All religions are paths to God}}
+- Sarada {{Devi}} (Ramakrishna's wife) was {{spiritual partner}}
+- Swami {{Vivekananda}} (born {{Narendranath Datta}}) was {{chief disciple}}
+- Ramakrishna {{Mission}} founded in {{May 1897}}
+- {{Goals}}: {{Social service}}, {{education}}, {{spreading Vedanta}}
+- Monastic {{order}} and {{ lay followers}}
+- {{Work}}: {{Educational institutions}}, {{medical facilities}}, {{disaster relief}}
+- {{Narendra}} took {{monastic vows}} from {{Ramakrishna}}
+- Rahara {{Math}} established as {{headquarters}}
+- {{Vivekananda}} represented {{India}} at {{Parliament of Religions, Chicago}} in {{1893}}
+- Famous {{speech}}: {{"Sisters and Brothers of America"}}
+
+**Young Bengal Movement:**
+- {{Henry Vivian Derozio}} - first nationalist poet
+- {{Hindu College, Kolkata}} - birthplace
+- "{{French Revolution}} inspiration"
+- Advocated: liberty, equality, freedom
+
+**Prarthana Samaj ({{1867}}):**
+- Dr. Atma Ram {{Pandurang}} founded in {{Bombay}}
+- - {{Mahadev Govind {{ Ranade, R.G. Bhandarkar}} - leaders }}
+- Not strict ban on idol worship
+
+**Jyotiba Phule - Satyashodhak Samaj:**
+- Founded {{Satyashodhak Samaj}} ({{1873}})
+- Symbol: {{Rajah Bali}} vs {{Brahmins' Rama}}
+- - Book: {{Sarvajanik {{ Satyadharma, Ghulamgiri}} }}
+- {{First school for girls}} ({{Bhidewada, Pune}}) ({{1848}})
+
+---
+
+#### Other Hindu Reform Movements:
+- Prarthana {{Samaj}} (1867) in {{Bombay}}: {{Atmaram Pandurang}} and {{Keshab Chandra Sen}}
+- Sarvajanik {{Education}} movement: {{Gopal Krishna Gokhale}}
+- Shri Aurobindo {{Ghosh}} promoted {{Nationalist philosophy}} and {{Yoga}}
+- {{Swami Sivananda}} established {{Divine Life Society}} (1936)
+- Mahatma {{Gandhi's}} reform activities through {{constructive programme}}
+
+
+
+---
+
+### Muslim Reform Movements
+
+| {{Deoband}} | Aligarh |
+
+|---------|---------|
+
+| {{Religious renewal}} | Western education |
+
+--
+| {{Revivalist}} | Reformist |
+
+--
+| {{Against modern education}} | Modern education focus |
+
+--
+| {{Encourage Jihad}} | British cooperation |
+
+--
+
+
+---
+
+#### Aligarh Movement:
+- Led by {{Sir Syed Ahmed Khan}} (1817-1898)
+- {{Founded}} {{Muhammadan Anglo-Oriental College}} at {{Aligarh}} in {{1875}}
+- Aligarh Muslim {{University}} established in {{1920}}
+- {{Goal}}: Modernize {{Muslim education}} and {{remove superstitions}}
+- Aligarh {{Movement}} opposed {{rigid orthodoxy}}
+- {{Scientific approach}} to {{Islam}} promoted
+- {{Tahzib-ul-Akhlaq}} (Refinement of Morals) journal started
+- Sir {{Syed}} wrote {{"Review on Dr. Hunter's Indian Musalmans"}}
+- Muhammadan Educational {{Conference}} founded in {{1886}}
+- Supported {{British}} rule as {{protection}} against {{Hindu majority}}
+
+---
+
+#### Deoband Movement:
+- Founded at {{Darul Uloom Deoband}} in {{1866}} by {{Muhammad Qasim Nanautavi}}
+- {{Objective}}: Produce {{ulama}} (scholars) to guide {{Muslim community}}
+- {{Reaction}} to {{British}} and {{Christian}} influence
+- {{Conservative}} in {{religious matters}}, {{cooperative}} in {{politics}}
+- Darul {{Uloom}} trained {{religious teachers}}
+- {{Impact}}: Spread {{Islamic education}} across {{India}}
+- {{Jamiat-ul-Ulama}} formed in {{1919}}
+
+---
+
+#### Wahabi Movement:
+- {{Origin}}: {{Shah Waliullah Dehlawi}} (1703-1762) influenced
+- {{Wahabism}}: Strict {{monotheism}}, {{rejection}} of {{innovations}}
+- Saiyyid Ahmad {{Khan}} led {{early Wahabi movement}}
+- {{Target}}: {{British rule}} and {{un-Islamic practices}}
+- Warrior {{aspects}} in {{North-West Frontier}}
+- Kashmiri {{Muhammad}} and {{Wilayat Ali}} led {{Wahabi uprisings}}
+
+---
+
+#### Ahmadiyya Movement:
+- Founded by {{Mirza Ghulam Ahmad}} in {{1889}} at {{Qadian}}
+- {{Claims}}: Ahmad was {{prophetic figure}} and {{Mahdi}}
+- {{Peaceful}} approach to {{propagation}}
+- {{Controversial}} among {{mainstream Muslims}}
+
+---
+
+### Sikh Reform Movements
+- Gurudwara Reform {{Movement}} - against {{Udasi Sikh mahants}}
+- Sikh Gurudwara Amendment {{Act}} ({{1925}}) - {{Shiromani Gurudwara Prabandhak Committee}}
+- Nirankari {{Movement}} ({{1851}}) by {{Baba Dyaldas}}
+- {{Akali Campaign}} ({{1920}}) - clean up corrupt management
+- {{Khalsa College}} ({{1892}}) - Amritsar
+
+- Singh Sabha {{Movement}} started in {{1873}} in {{Amritsar}}
+- {{Objective}}: Reform {{Sikhism}}, remove {{corruptions}}
+- Guru Granth {{Sahib}} as {{sole authority}}
+- {{Khalsa}} identity emphasized
+- SGPC (Shiromani Gurdwara Prabandhak {{Committee)}} established in {{1920}}
+- Akali {{Movement}} led {{Gurdwara reform}}
+- Tat {{Khalsa}} movement promoted {{original Sikh principles}}
+- Guru Gobind {{Singh}} had established {{Khalsa Panth}} in {{1699}}
+
+- Khanghawi: {{Kahan Singh}} opposed widow remarriage and inter-caste dining
+- SGPC ({{1920}}) took over control of gurdwaras from British-aligned mahants
+
+---
+
+### Parsi Reform Movements
+- {{Parsees}} had {{small community}} in {{Bombay}}
+- Rast {{Goftar}} newspaper promoted {{Parsi reforms}}
+- Madhavji {{Jjbhoy}} and {{Pherozeshah Mehta}} led {{reform efforts}}
+- {{Widow remarriage}} and {{women's education}} promoted
+- Parsi {{Punch}} was {{humorous magazine}} with {{social commentary}}
+- Rahnuma Mazdayasnan {{Sabha}} ({{1851}}) by {{Nauroji Furdonji, Dadabhai Naoroji}}
+- Newspaper: {{Rast Goftar}} (Truth-teller)
+- - Against {{orthodox {{ practices, child marriage}} }}
+- Restoration of {{Zoroastrian purity}}
+- Against {{extravagant functions}}
+Rast GO GETT ({{1863}}) founded by {{Maneckji Nusserwanji Dhunjeebhoy}} promoted Parsi religious unity
+
+---
+
+### Fight Against Caste Based Exploitation
+- Justice {{Party}} ({{1925}}) - {{Periyar}}
+- Vaikom {{Satyagraha}} ({{1924}}) - {{T.K. Madhavan, K. Kelappan}}
+- All India Harijan {{Sangh}} ({{1932}}) - {{Gandhi}}
+- All India Scheduled Castes {{Federation}} ({{1942}}) - {{Ambedkar}}
+
+- Caste {{discrimination}} was {{deep-rooted}} in {{Hindu society}}
+- {{Untouchables}} faced {{worst forms}} of {{discrimination}}
+- {{Mahatma Gandhi}} championed {{Harijan}} cause
+- Dr. B.R. {{Ambedkar}} fought for {{Dalit rights}}
+- Jyotirao {{Phule}} established {{Satyashodhak Samaj}} in {{1873}}
+- {{Phule's}} work: {{'Gulamgiri' (1871)}} comparing Brahminism to American slavery
+- {{Satyashodhak}} means {{"Truth-seeking"}}
+- {{Phule}} opposed {{caste hierarchy}} and {{Brahmins' dominance}}
+- {{Phule}} championed {{Shudras}} and {{Ati-Shudras}}
+- {{Work}}: {{Gulamgiri}} (Slavery), {{Ishwara}}
+- {{Temple entry movements}} for {{Dalits}} organized
+- Mahad (Chowdar Tank) {{Satyagraha}} (1927): {{Dalits}} demanded {{water rights}}
+- Kalaram Temple Entry {{Movement}} (1930): {{Entry to temples}} for {{Dalits}}
+
+- Narayana Guru's {{Sree Narayana Dharma Paripalana Yogam (SNDP) (1903)}} in Kerala
+- Social reformers: {{Baba Amte}} worked for {{Dalit rights and tribal welfare}}
+- Vishishtadvaita philosophy: {{Ramanuja}} advocated temple entry for Dalits
+- Nandanar movement: {{Temple entry movement in Tamil Nadu}}
+
+
+---
+
+### Issues and Role of Women in Socio-Religious Movements
+
+**Legislative Measures:**
+
+| {{Act}} | Year | Features |
+
+|-----|------|----------|
+
+| {{Bengal Sati Regulation}} | {{1829}} | Banned Sati |
+
+| {{Hindu Widows Remarriage Act}} | {{1856}} | Legalized remarriage |
+
+| {{Native Marriage Act}} | {{1872}} | Prohibition (limited) |
+
+| {{Age of Consent Act}} | {{1891}} | Girl child below 12 |
+
+| {{Sharda Act}} | {{1929}} | Marriage age: 14 girls, 18 boys |
+
+
+- {{Women}} faced {{multiple forms}} of {{oppression}}
+- {{Sati}} practice (widow burning) prevalent in {{Bengal}} and {{Rajputana}}
+- Child {{marriage}} common with {{negative effects}} on {{health}} and {{education}}
+- {{Purdah}} (seclusion) restricted {{women's mobility}}
+- No widow {{remarriage}} due to {{social stigma}}
+- No {{education}} for {{women}} due to {{conservative attitudes}}
+- Women {{reformers}}: {{Raja Ram Mohan Roy}}, {{Ishwarchandra Vidyasagar}}, {{Dayananda Saraswati}}
+- Widow Remarriage {{Act}} (1856): {{Legalized widow remarriage}}
+- Age of Consent {{Act}} (1891): {{Prevented child marriage}}
+- Women's {{education}} promoted by {{Mahatma Jyotirao Phule}}, {{Pandita Ramabai}}
+- Pandita {{Ramabai}} founded {{Sharada Sadan}} for {{widow education}}
+- Karmaveer B.R. {{Ambedkar}} championed {{women's rights}} within {{Dalit community}}
+- Sarojini {{Naidu}} and {{Anasuya Sarabhai}} worked for {{women's welfare}}
+- {{Savitribai Phule}} - {{First school for girls}} ({{1848}})
+- - {{Sarla Devi {{ Chaudhrani}} - {{Bharat Stree Mahamandal}} ({{1910}}) }}
+- - {{Margaret Cousins}} {{ - {{All India Women's Conference}} ({{1927}}) }}
+- Women's India Association ({{1927}}) founded by {{Sarojini Naidu, Annie Besant, Margaret Cousins}}
+All India Women's Conference ({{1927}}) established by {{Mahatma Gandhi}}
+Mother India: {{Katherine Mayo}} criticized Hindu patriarchal society in {{1927}}
+Tarabai Shinde published {{'Stree Purush Tulana' (1882)}} comparing women and men
+Mumtaz Ali's {{'Huqooq-e-Niswan' (1880)}} advocated women's rights
+Begum Rokeya's {{Aurat (1895)}} demanded women's education and equality
+
+---
+
+### Common Features of Socio-Religious Reform Movements
+- {{Criticism}} of {{social evils}} through {{rational arguments}}
+- {{Use}} of {{religious texts}} to support {{reforms}}
+- {{Emphasis}} on {{education}} and {{awareness}}
+- {{Leadership}} by {{educated elite}} and {{social reformers}}
+- {{Landing}} movements from {{colonial critiques}} of {{Indian society}}
+- Western {{ideas}} adapted to {{Indian context}}
+- {{Focus}} on {{individual reformation}} for {{social change}}
+- {{Publishing}} of {{periodicals}} and {{pamphlets}}
+- {{Debates}} and {{discussions}} in {{public forums}}
+- {{Rejection}} of {{religious superstition}} and {{exploitation}}
+- Religious {{resurgence}} - Hinduism as {{rational, tolerant faith}}
+- {{Empowered marginalized}} - women, untouchables
+- Scientific temperament
+- Critiqued caste system
+- Promoted tolerance
+- National awakening
+- Development of literature
+
+---
+
+### Impact of Socio-Religious Movements (UPSC 2019)
+- UPSC {{2019}} examined {{impact}} of {{socio-religious movements}}
+- {{Social evils}} like {{sati}}, {{child marriage}} reduced
+- Women's {{education}} expanded with {{women's schools}} and {{colleges}}
+- Widow {{remarriage}} became {{acceptable}}
+- Caste {{discrimination}} challenged though {{not eliminated}}
+- National {{consciousness}} awakened through {{reform}}
+- Political {{awareness}} grew through {{social reform}}
+- Modern {{education}} promoted with {{English}} and {{vernacular schools}}
+- {{Press}} and {{publishing}} spread {{reform ideas}}
+- {{Preparation}} for {{national movement}} through {{organized public opinion}}
+- {{Unity}} created across {{castes}} and {{religions}} for {{national cause}}
+
+---
+
+### Limitation and Conclusion
+- Limited {{reach}} to {{masses}} due to {{elite leadership}}
+- Conservative {{opposition}} slowed {{reform progress}}
+- {{Partial success}} in {{caste discrimination}} abolition
+- Women's {{status}} improved but {{not equal}}
+- {{Reformers}} dependent on {{colonial support}}
+- {{Religious orthodoxy}} remained strong
+- {{Villages}} largely {{untouched}} by {{reforms}}
+- {{Conclusion}}: {{Significant milestones}} achieved, {{more needed}} after {{independence}}
+
+---
+## SECTION 5: ANALYSIS OF BRITISH POLICIES
+
+---
+
+### Stages of Colonialism
+
+- Stage 1: {{Trade/Commercial (1757-1813)}} - export of primary goods
+- Stage 2: {{Transformation (1813-1858)}} - missionary activities, free trade
+- Stage 3: {{Resource extraction (1858-1947)}} - systematic economic drain
+
+---
+
+### British Foreign Policy
+
+- Policy of Ring Fence ({{1765-1813)}} - buffer zones between territories
+- Subsidiary Alliance ({{1798 onwards)}} - Indian kings maintain British troops
+- Doctrine of Lapse ({{1848-1856)}} - annexation if no adopted heir
+- Policy of Masterly Inactivity ({{1864 onwards)}} - non-interference in Afghanistan
+- Forward Policy ({{1885 onwards)}} - direct control over buffer states
+
+---
+
+### Revenue Policies
+
+| {{System}} | {{Region}} | Features |
+
+|--------|------------|---------------|
+
+| {{Zamindari}} | {{Bengal, Bihar, Orissa}} | Permanent settlement (1793), Zamindars as owners |
+
+| {{Mahalwari}} | {{Punjab, NWFP}} | Village communities collectively responsible |
+
+| {{Ryotwari}} | {{Madras, Bombay}} | Individual peasants as owners |
+
+
+- Permanent Settlement: {{Lord Cornwallis (1786-1793)}} fixed land revenue permanently
+- Ryotwari: {{Thomas Munro}} introduced in Madras ({{1820}})
+-  Mahalwari: {{Holt Mackenzie (1833)}} introduced in Punjab
+
+---
+
+### Economic Policies
+
+- Deindustrialization: Share of world manufacturing fell from {{24.5% (1750) to 2.8% (1900)}}
+- Drain Theory: Dadabhai Naoroji calculated {{drain at 1/3 of revenue}}
+- Land revenue extraction: {{50-90%}} of gross rental extracted from peasants
+- Timber export: {{Deodar forests}} exploited for railway sleepers
+- Mine regulations: {{Coal Mines Act (1843)}}, {{Mines Act (1881)}}
+
+---
+
+### Deindustrialization Statistics
+
+- - Textile exports: {{ {{Cotton piece goods imports increased from 0.2 million yards (1814) to 1,678 million yards (1945)}} }}
+- Artisan displacement: {{Millions of weavers}} rendered unemployed
+- Factory growth: {{Modern factories only 0.6% of workforce}} by 1947
+
+---
+
+### Famines
+
+- Great Bengal Famine ({{1769-70)}}: {{10 million deaths}}
+- Famine Commission ({{1880)}} led by {{Sir Richard Strachey}}
+- Famine Code ({{1883)}} established administrative response system
+- Deccan Famine ({{1876-78)}}: {{5 million deaths}}, caused by drought and revenue demands
+- Famine Inquiry Commission ({{1945)}} identified policy failures
+
+---
+
+### Development of Press
+
+- First newspaper: {{Bengal Gazette (1780)}} by {{James Augustus Hickey}}
+- Hickey's Bengal Gazette opposed {{Warren Hastings' policies}}
+- Raja Ram Mohan Roy's {{Mirat-ul-Akbar (1821)}}} promoted social reforms
+- Gulam Muhammad's {{Shamsul Akhbar (1830)}}} criticized government
+- Vernacular Press Act ({{1878)}} curbed vernacular newspapers
+- Indian Press Act ({{1910)}} required newspapers to deposit security
+
+---
+
+### Evolution of Civil Services
+
+-  Cornwallis introduced {{Permanent Settlement (1793)}} establishing zamindari revenue system
+- Northbrook's {{Statute of Victoria (1870)}} allowed Indians in civil service
+- Aitchison's {{Senate (1887)}} recommended Indian participation in services
+- Leech Commission ({{1886-87)}}) reported {{Indians held only 1/5th of positions}}
+- Public Service Commission established by {{Montagu-Chelmsford Reforms (1919)}}
+
+---
+
+### Development of Local Bodies
+
+- Lord Ripon's {{Local Self Government Resolution (1882)}} - " Magna Carta of Local Government"
+- Municipal Corporations Act ({{1882)}} in major cities
+- District boards and taluka boards established {{late 19th century}}
+- Not constitutionally guaranteed until {{74th Amendment (1992)}}
+
+---
+
+## 3. The Revolt of 1857
+
+---
+
+### Causes behind 1857 Revolt
+
+---
+
+#### Political Causes:
+- {{Annexation policies}} of {{Lord Dalhousie}} (Doctrine of Lapse) humiliation
+- {{Princely states}} annexed: {{Satara}} (1843), {{Jhansi}} (1854), {{Nagpur}} (1854), {{Awadh}} (1856)
+- {{Subsidiary Alliance}} forced on {{Nawab of Oudh}} {{Wajid Ali Shah}} overthrown ({{1856}})
+- {{Disrespect}} to {{Mughal Emperor}} Bahadur Shah Zafar
+- {{Pension}} cuts for {{royal families}} {{Rani Jindan's pension}} cut from {{15,000 to 1,200 pounds}}
+- British {{expansionism}} threatened {{Indian rulers' sovereignty}}
+- {{White superiority}} myth
+
+---
+
+#### Administrative Causes:
+- Racial {{discrimination}} against {{Indian soldiers}}
+- Low {{pay}} compared to {{British soldiers}}
+- Religious {{insult}} through {{greased cartridges}}
+- {{Introduction}} of {{new land revenue}} systems
+- {{Displacement}} of {{traditional elites}} by {{British officials}}
+- {{Absence}} of {{Indian representation}} in {{governance}}
+- {{Indian aristocracy}} lost privileges
+- Inam {{Commission}} seized {{20,000}} properties in {{Bombay}}
+- {{No higher posts}} for Indians
+- Complex {{legal}} system
+
+---
+
+#### Economic Causes:
+- Heavy land {{revenue}} demands by {{British}}
+- Land {{revenue}} paid even in {{famine years}}
+- {{Deindustrialisation}} of {{traditional industries}} by {{British goods}}
+- Drain of {{wealth}} to {{Britain}}
+- Economic {{exploitation}} of {{peasants}} and {{artisans}}
+- {{Loss}} of {{employment}} for {{traditional craftsmen}}
+- {{High tariffs}} on Indian goods
+- {{Plantation exploitation}} - indigo, jute, tea, coffee
+- Economic drain
+
+**Military:**
+- Afghan War {{debacle}} ({{1838-42}}) - {{only one soldier survived}}
+- {{General Service Enlistment Act}} ({{1856}}) - overseas service
+- Greased {{cartridges}} - {{cow and pig fat}}
+
+---
+
+#### Socio-Religious Causes:
+- {{Interference}} with {{religious practices}}
+- {{Promotion}} of {{Christianity}} by {{missionaries}}
+- Social {{reforms}} (widow remarriage) opposed by {{conservatives}}
+- {{Disregard}} for {{Indian customs}} and {{traditions}}
+- Forced {{conversions}} alleged by {{missionaries}}
+- {{Disrespect}} to {{cow}} and {{religious sentiments}}
+
+---
+
+#### Immediate Cause:
+- {{Greased cartridges}} made from {{cow fat}} (Hindus) and {{pig fat}} (Muslims)
+- Enfield {{rifle}} required {{biting}} of {{cartridge}}
+- {{Sepoys}} in {{Mangal Pandey's regiment}} refused {{cartridges}}
+- Mangal {{Pandey}} attacked {{British officers}} on {{March 29, 1857}}
+- Mangal {{Pandey}} was executed on {{April 8, 1857}}
+
+---
+
+### Beginning and Spread of the Revolt
+
+
+
+- Mangal {{Pandey}} - {{34th Native Infantry}} ({{March 29, {{1857}}) {{Location}}: {{Barrackpore}} near {{Calcutta}}}}
+- {{85 cavalry}} sepoys sentenced at {{Meerut}} ({{May 10, {{1857}})}}
+- Bahadur Shah {{Zafar}} crowned {{Emperor of Delhi}}
+- {{Bakht Khan}} held real power
+- Delhi {{recaptured}} {{September 20, {{1857}}} by {{Henry Bernard, BG Wilson}}}}
+- Bahadur {{Shah}} deported to {{Rangoon}}
+
+**Regional Leaders:**
+- {{Kunwar Singh}} (Bihar) - {{80 years old}}, guerrilla warfare
+- Rani Lakshmi {{Bai}} - {{Jhansi}}
+- {{Tatia Tope}} - {{Central India}}, {{70-80 thousand}} army
+
+---
+
+---
+
+### Weaknesses of the Revolt
+
+- {{Localized}} - not nationwide
+- - {{Northern and {{ Central India}} only }}
+- {{Madras and Bombay armies}} remained loyal
+- No unified {{command}} or {{central leadership}}
+- {{Personal rivalries}} among leaders
+- No unified ideology
+- Inferior {{weapons}} vs {{British modern rifles}}
+- Naval {{dominance}} - {{British}}
+
+---
+
+---
+
+### Aftermaths
+
+**Positive:**
+- {{East India Company}} abolished ({{August 1858}})
+- - {{Queen Victoria's {{ Proclamation}} ({{November 1, {{1858}}}}) }}
+- {{Right of adoption}} guaranteed
+- {{Freedom of religion}} granted
+- {{Bengal Rent Act}} ({{1859}}) - {{12 years}} occupancy rights
+- {{Universities}} at {{Calcutta, Madras}}
+- {{Indian Penal Code}} ({{1858}})
+- {{Indian High Courts Act}} ({{1861}})
+
+**Negative:**
+- {{Racial hostility}} increased
+- Policy of Divide and {{Rule}} - {{Hindus vs Muslims}}
+- Replacement of conquest with economic exploitation
+- {{Muslim Renaissance}} setback
+- Army {{restructuring}} - Indians reduced from {{2.4 lakhs to 1.4 lakhs}}, Europeans increased from {{45,000 to 65,000}}
+
+---
+
+---
+
+### Nature of the Revolt
+
+**Views:**
+- {{British}}: "{{Military revolt"}} (Sir {{John Lawrence, Seeley}})
+- - {{V.D. Savarkar}}: {{ "{{First War of Independence}}" }}
+- - {{S.N. Sen}}: {{ "{{Started for religion, goes into war of independence}}" }}
+- - {{Jawaharlal Nehru}}: {{ "{{Much more than military mutiny}}" }}
+- - {{Stanley Wolpert}}: {{ "{{Far more than mutiny, yet much less than first war of independence}}" }}
+- - {{Dr. Tarachand}}: {{ "{{Middle class character}}" }}
+
+---
+
+
+
+## SECTION 2: Peasant, Tribal and Other Movements
+
+---
+
+---
+
+### Civil Uprisings - Causes
+
+- Loss to peasants and {{zamindars}} from {{land revenue systems}}
+- Destruction of {{handicrafts}} - {{Manchester cloth imports}}
+- Forced to {{agriculture}} - {{pressure on land}}
+- Encroachment on tribal land
+- British {{arrogance}} and {{cultural disdain}}
+
+---
+
+---
+
+### Peasants' Movements
+
+**19th Century Characteristics:**
+- Local issues, local oppressors
+- No {{anti-colonialism}} - just {{grievance redressal}}
+- No formal organization
+- Led by peasants themselves
+
+**20th Century Characteristics:**
+- {{Congress and Communist Party}} leadership
+- Anti-colonial consciousness
+- All India Kisan {{Sabha}} - {{Sahajanand Saraswati}}
+
+**Key Movements:**
+
+| {{Movement}} | Year | Leader | Region |
+
+|----------|------|--------|--------|
+
+| {{Deccan Riots}} | {{1875}} | - | Maharashtra |
+
+| {{Pabna Rebellion}} | {{1873-76}} | - | Bengal |
+
+| {{Indigo Revolt}} | {{1859}} | - | Bengal |
+
+| {{Bardoli Satyagraha}} | {{1928}} | {{Sardar Patel}} | Gujarat |
+
+--
+
+**Important Reformers:**
+- Mahatma Jotirao {{Phule}} - {{"Cultivators Whipcord"}}
+- - {{Dr. B.R. {{ Ambedkar}} - {{Chirner Satyagraha}}, {{Independent Labour Party}} ({{1936}}) }}
+
+---
+
+---
+
+### Tribal Movements
+
+- {{Settled agriculture}} disrupted
+- Forced as {{laborers}} in {{mines}}
+- {{Forest policies}} - {{Indian Forest Act}} ({{1878}})
+
+**Major Tribal Uprisings:**
+
+| {{Movement}} | Year | Leader | Region |
+
+|----------|------|--------|--------|
+
+| {{Pahariyas' Rebellion }} | {{1778}} | - | Raj Mahal Hills |
+
+| {{Kol Uprising}} | {{1831}} | {{Buddho Bhagat}} | Chottanagpur |
+
+--
+| {{Santhal Rebellion}} | {{1855-56}} | {{Sidhu, Kanhu}} | Bihar |
+
+--
+| {{Ho and Munda}} | {{1827-1920}} | {{Birsa Munda}} | Singhbhum, Ranchi |
+
+--
+| {{Kondh Uprisings}} | {{1837-1914}} | {{Chakra Bisnoi}} | Orissa |
+
+--
+| {{Bhil Revolts}} | {{1817-1913}} | - | Western Ghats |
+
+| {{Bastar Revolt}} | {{1910}} | - | Jagdalpur |
+
+| {{Rampa Revolts}} | {{1916-24}} | {{Alluri Sitarama Raju}} | Andhra Pradesh |
+
+--
+
+**North-East Movements:**
+- {{Ahoms' Revolt}} ({{1828-33}}) - Assam
+- {{Kukis' Revolt}} ({{1917-19}}) - Manipur
+- Naga {{Movement}} ({{1905-31}}) - {{Jadonang}}, {{Gaidinliu}}
+- Heraka {{Cult}} ({{1930s}}) - {{Gaidinliu}}
+
+---
+
+---
+
+### Military Uprisings (UPSC 2019)
+
+- {{Unequal treatment}} - lower pay, fewer promotions
+- No extra {{pay}} for {{overseas service}}
+- - {{General Service {{ Enlistment Act}} ({{1856}}) }}
+- Religious {{concerns}} - {{Vellore Mutiny}} ({{1806}}) - {{turban to hat}}
+
+**Major Sepoy Mutinies:**
+
+| {{Mutiny}} | Year | Location |
+
+|--------|------|----------|
+
+| {{Bengal Sepoy Mutiny}} | {{1764}} | Bengal |
+
+| {{Vellore Mutiny}} | {{1806}} | Vellore |
+
+| {{47th Native Infantry}} | {{1824}} | - |
+
+| {{34th, 22nd, 66th, 37th N.I.}} | {{1844-1852}} | Various |
+
+
+---
+
+## SECTION 1: Transition to the 18th Century
+
+---
+
+---
+
+### Advent of Europeans
+
+- Vasco da {{Gama}} - {{Calicut}} ({{1498}}) via {{Cape of Good Hope}}
+- {{Age of Exploration}} ({{15th century}})
+- Blocked {{Ottoman land routes}}
+- Royal {{backing}} for {{exploration}}
+- {{Compass and astrolabe}} navigation
+- {{Joint Stock Companies}} - shared risk
+
+---
+
+---
+
+### Portuguese Rule ({{1498-1961}})
+
+- Vasco da {{Gama}} ({{1498}}) - {{Cannanore, Cochin, Calicut}}
+- Francisco de {{Almeida}} - {{First Viceroy}} ({{1505-1509}}) - {{Blue Water Policy}}
+- {{Afonso de Albuquerque}} ({{1509-1515}}) - {{Goa}} captured ({{1510}})
+- Nino de {{Cunha}} ({{1529-1538}}) - capital to {{Goa}}
+- - {{Introduction of: {{ tobacco, cashew nuts, printing press}} ({{1556}}) }}
+
+**Decline:**
+- {{Rise of Maratha}} - captured {{Salsette and Bassein}} ({{1739}})
+- {{Religious conversion}} policies
+- Rise of British and Dutch competitors
+
+---
+
+---
+
+### Dutch Rule ({{1605-1824}})
+
+- {{Dutch Parliament Charter}} ({{March 1602}}) - {{VOC}} established
+- {{Masulipatnam}} ({{1605}}) - first factory
+- Battle of {{Bidara}} ({{1759}}) - defeated by {{English}}
+
+---
+
+---
+
+### British Rule ({{1600-1947}})
+
+- {{East India Company}} established ({{1600}})
+- {{Sir Thomas Roe}} - farman from {{Jahangir}} ({{1615}})
+- {{Factory}} at {{Surat}} ({{1613}})
+- {{Madras}} leased ({{1639}})
+- {{Bombay}} received as {{Catherine of Braganza's dowry}} ({{1662}})
+- {{Golden Farman}} from {{Golconda Sultan}} ({{1632}})
+- - {{Magna Carta {{ of Company}} - {{Farrukhsiyar's farman}} ({{1717}}) }}
+
+---
+
+---
+
+### French Rule ({{1664-1954}})
+
+- French East India {{Company}} founded ({{1664}}) by {{Colbert}}
+- {{François Caron}} - established {{Surat}} ({{1667}})
+- {{Chandernagore}} ({{1673}}) - permission from {{Shaista Khan}}
+
+---
+
+---
+
+### Danish Rule
+
+- {{Danish East India Company}} ({{1616}})
+- Factory at {{Tranquebar}} ({{1620}})
+- Sold to {{British}} ({{1845}})
+
+---
+
+---
+
+### Comparison of Imperialists
+
+| Aspect | Portuguese | British | French | Dutch |
+
+|--------|------------|---------|--------|-------|
+
+| {{Period}} | {{1498-1961}} | {{1600-1947}} | {{1664-1954}} | 1605-1824 |
+
+| {{Focus}} | {{Trade, missionary}} | {{Economic exploitation}} | {{Trade}} | Spice trade |
+
+| {{Language}} | {{Portuguese}} | {{English}} | {{French}} | Dutch |
+
+
+---
+
+---
+
+### Why Britain Dominant?
+
+**Advantages:**
+- {{Dynamic Company structure}} - elected directors
+- {{Royal Navy}} - largest and most advanced
+- Industrial {{Revolution}} - {{textile, metallurgy, steam power}}
+- {{Stable government}} - no {{French Revolution}} instability
+- Debt {{markets}} via {{Bank of England}}
+- Strong {{leadership}} - {{Robert Clive, Warren Hastings, Cornwallis}}
+
+**Exploiting India:**
+- Power {{vacuum}} after {{Mughal decline}}
+- {{Internal divisions}} among Indian rulers
+- {{Military inferiority}} of Indian rulers
+- Diplomatic {{tactics}} - {{Doctrine of Lapse, Subsidiary Alliance}}
+
+---
+
+---
+
+### Socio-Economic Condition (18th Century)
+
+**Social:**
+- Caste {{system}} - {{Brahmin, Kshatriya, Vaishya, Shudra, Avarna}}
+- {{Women lacked individuality}} - except {{Ahilya Bai}} ({{1766-96}})
+- {{Literacy rate}} - not lower than British period
+- {{Maktabs and pathshalas}} widespread
+
+**Economic:**
+- {{Pre-colonial economy}} - distinct from colonial
+- Exports: indigo, saltpetre, opium, rice
+- {{Dependence on Company}} grew
+- Zamindars' wealth accumulation
+
+---
+
+---
+
+### Decline of Mughal Empire
+
+- {{Aurangzeb's death}} ({{1707}}) - successors weak
+- Nadir Shah's {{invasion}} ({{1739}}) - {{Delhi sacked}}
+- {{Ahmad Shah Abdali}} invasions ({{1757}}) - {{Panipat}} ({{1761}})
+- {{Financial issues}} - insufficient jagirs
+- Weak military administration
+- Size of {{empire}} - {{Delhi too far}}
+- {{No innovation}} in science/technology
+
+---
+
+---
+
+### Rise of Regional States
+
+**Maratha Rise:**
+- Shivaji's {{leadership}} - {{guerrilla warfare}}
+- {{Eknath}} - {{Maratha language pride}}
+- {{Geography}} - Maharashtra's location
+- {{Chauth and Sardeshmukhi}} collections
+
+**Anglo-Maratha Wars:**
+
+| {{War}} | Year | Result |
+
+|-----|------|--------|
+
+| {{First}} | {{1775-82}} | Treaty of Salbai (1782) |
+
+--
+| {{Second}} | {{1803-05}} | Treaty of Bassein (1802) |
+
+--
+| {{Third}} | {{1817-18}} | End of Maratha Confederacy |
+
+--
+
+**Fall of Marathas:**
+- War of {{succession}} after {{Shivaji}}
+- Weak tax administration
+- {{Subsidiary Alliance}} - {{Treaty of Bassein}} ({{1802}})
+
+---
+
+---
+
+### Panipat as Battlefield (UPSC 2014)
+
+| {{Battle}} | Year | Parties | Result |
+
+|--------|------|---------|--------|
+
+| {{First}} | {{1526}} | {{Babur vs Ibrahim Lodi}} | Mughal Empire founded |
+
+--
+| {{Second}} | {{1556}} | {{Akbar vs Hemu}} | Mughal rule continued |
+
+--
+| {{Third}} | {{1761}} | {{Marathas vs Ahmad Shah Abdali}} | Maratha ambitions ended |
+
+--
+
+**Strategic Importance:**
+- {{Yamuna River}} - troop transportation
+- {{Grand Trunk Road}} - trade route
+- {{Natural gateway}} from north and northwest
+- {{Flat terrain}} - suited for {{cavalry}}
+- Shorter monsoon
+
+---
+
+---
+
+### Wars, Treaties and Consolidation
+
+**Battles:**
+
+| {{Battle}} | Year | Result |
+
+|--------|------|--------|
+
+| {{Plassey}} | {{1757}} | Robert Clive defeated Siraj-ud-daula |
+
+| {{Buxar}} | {{1764}} | Clive defeated Nawab of Bengal, Awadh, Mughal|
+
+| {{Treaty of Allahabad}} | {{1765}} | Diwani Rights - Bengal, Bihar, Orissa |
+
+
+
+**Annexation Methods:**
+- {{Ring Fence}} ({{1765-1813}})
+- {{Subsidiary Alliance}} ({{1798 onwards}}) - {{Nizam of Hyderabad}} first
+- {{Doctrine of Lapse}} ({{1848-1859}})
+- Doctrine of Misgovernance ({{1848-1856}}) - {{Awadh}}
+
+---
+
+---
+
+### Administration before 1857
+
+- {{Company}} governed through {{Boards: Trade, Revenue, Military}}
+- Dual {{Government}} ({{1765-72}}) - {{Clive's system}} caused {{corruption}}
+- Regulating {{Act}} ({{1773}}) - {{Warren Hastings, Cornwallis reforms}}
+- {{Pitt's India Act}} ({{1784}})
+- Charter Acts: 1793, 1813, 1833, 1853
+
+---
+
+**Summary:** This comprehensive Modern India Active Recall document covers all 11 sections from the PDF with {{Layered Active Recall}} format for fast revision and memorization.
+
+
+
+
+</textarea>
+
+<!-- ==========================================
+     END OF YOUR CONTENT
+=========================================== -->
+
+
+<button id="menu-toggle" class="hidden"
+        onclick="toggleSidebar()">☰</button>
+
+<aside id="sidebar">
+
+    <div class="sidebar-controls">
+        <button onclick="changeSize(1)">Zoom +</button>
+        <button onclick="changeSize(-1)">Zoom -</button>
+
+        <button onclick="toggleTheme()">Theme</button>
+        <button onclick="location.reload()">Reload</button>
+
+        <button onclick="massReveal(true)">Show All</button>
+        <button onclick="massReveal(false)">Hide All</button>
+
+        <button class="full-width"
+                onclick="toggleCurrentSection()">
+            Toggle Visible Section
+        </button>
+    </div>
+
+    <div id="toc"></div>
+
+</aside>
+
+<main id="reader-frame" class="hidden">
+    <div id="content-target"></div>
+</main>
+
+
+<script>
+
+const contentTarget =
+    document.getElementById('content-target');
+
+const tocTarget =
+    document.getElementById('toc');
+
+const sidebar =
+    document.getElementById('sidebar');
+
+let currentSize = 13;
+
+
+function toggleSidebar() {
+    sidebar.classList.toggle('open');
+}
+
+
+function toggleTheme() {
+    const b = document.body;
+
+    b.setAttribute(
+        'data-theme',
+        b.getAttribute('data-theme') === 'dark'
+            ? 'light'
+            : 'dark'
+    );
+}
+
+
+function changeSize(n) {
+    currentSize += n;
+    document.body.style.fontSize = currentSize + 'px';
+}
+
+
+/* MAIN RENDER FUNCTION */
+
+function render(rawText) {
+
+    const lines = rawText.split('\n');
+
+    let html = '';
+    let tocItems = [];
+    let currentSecId = 0;
+
+    const extractWords = (str) => {
+        return str
+            .replace(/[{}]/g, '')
+            .replace(/[#*•-]/g, '')
+            .trim()
+            .split(/\s+/)
+            .slice(0, 5)
+            .join(' ');
+    };
+
+    html += `<div class="section-block"
+                  id="block-${currentSecId}">`;
+
+    lines.forEach((line, index) => {
+
+        const text = line.trim();
+
+        if (!text) return;
+
+        if (text.startsWith('##')) {
+
+            html += `<h2>${text.replace('##','')}</h2>`;
+
+        } else if (text.startsWith('#')) {
+
+            html += `<h1>${text.replace('#','')}</h1>`;
+
+            tocItems.push({
+                id: `block-${currentSecId}`,
+                label: extractWords(text) || "Section"
+            });
+
+        } else if (text.startsWith('---')) {
+
+            currentSecId++;
+
+            html += `</div><hr>
+                     <div class="section-block"
+                     id="block-${currentSecId}">`;
+
+            let nextText = "";
+
+            for (let j = index + 1; j < lines.length; j++) {
+                if (lines[j].trim()) {
+                    nextText = lines[j].trim();
+                    break;
+                }
+            }
+
+            tocItems.push({
+                id: `block-${currentSecId}`,
+                label: extractWords(nextText) ||
+                       "Block " + currentSecId
+            });
+
+        } else if (/^[-*•]/.test(text)) {
+
+            html += `<li>${text.replace(/^[-*•]\s*/, '')}</li>`;
+
+        } else {
+
+            html += `<p>${text}</p>`;
+
+        }
+
+    });
+
+    html += '</div>';
+
+    contentTarget.innerHTML = recursiveMask(html);
+
+    tocTarget.innerHTML = tocItems.map(item =>
+        `<a href="#${item.id}"
+            class="toc-link"
+            onclick="toggleSidebar()">
+            ${item.label}...
+        </a>`
+    ).join('');
+
+    document.getElementById('reader-frame')
+        .classList.remove('hidden');
+
+    document.getElementById('menu-toggle')
+        .classList.remove('hidden');
+
+    attachPillLogic();
+}
+
+
+/* RECURSIVE MASKING */
+
+function recursiveMask(str) {
+
+    let buffer = str;
+
+    const maskRegex = /\{\{([^{}]+)\}\}/g;
+
+    while (buffer.includes('{{')) {
+
+        let next = buffer.replace(
+            maskRegex,
+            (match, inner) => {
+                return `<span class="mask-pill">
+                            <span class="mask-content">${inner}</span>
+                        </span>`;
+            }
+        );
+
+        if (next === buffer) break;
+
+        buffer = next;
+    }
+
+    return buffer;
+}
+
+
+/* INDIVIDUAL MASK CLICK */
+
+function attachPillLogic() {
+
+    document.querySelectorAll('.mask-pill')
+        .forEach(pill => {
+
+            pill.onclick = (e) => {
+                e.stopPropagation();
+                pill.classList.toggle('revealed');
+            };
+
+        });
+}
+
+
+/* SHOW / HIDE ALL */
+
+function massReveal(reveal) {
+
+    document.querySelectorAll('.mask-pill')
+        .forEach(p => {
+
+            reveal
+                ? p.classList.add('revealed')
+                : p.classList.remove('revealed');
+
+        });
+}
+
+
+/* TOGGLE CURRENT SECTION */
+
+function toggleCurrentSection() {
+
+    const sections =
+        document.querySelectorAll('.section-block');
+
+    let activeSection = null;
+    let minOffset = Infinity;
+
+    sections.forEach(sec => {
+
+        const rect = sec.getBoundingClientRect();
+        const offset = Math.abs(rect.top);
+
+        if (offset < minOffset) {
+            minOffset = offset;
+            activeSection = sec;
+        }
+
+    });
+
+    if (activeSection) {
+
+        const pills =
+            activeSection.querySelectorAll('.mask-pill');
+
+        const shouldReveal =
+            !pills[0]?.classList.contains('revealed');
+
+        pills.forEach(p => {
+
+            shouldReveal
+                ? p.classList.add('revealed')
+                : p.classList.remove('revealed');
+
+        });
+    }
+}
+
+
+/* ==========================================
+   AUTOMATICALLY LOAD EMBEDDED TEXT
+=========================================== */
+
+render(
+    document.getElementById('embedded-text').value
+);
+
+</script>
+
+</body>
+</html>

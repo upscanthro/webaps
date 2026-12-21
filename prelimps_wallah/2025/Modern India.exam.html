@@ -2336,7 +2336,10 @@
             if(inp.checked) li.classList.add('option-selected');
             if(locked) { inp.disabled = true; li.classList.add('is-disabled'); }
             inp.addEventListener('change', () => {
-                li.classList.toggle('option-selected', inp.checked);
+                optionsListEl.querySelectorAll('li').forEach(otherLi => {
+                    const otherInp = otherLi.querySelector('input');
+                    otherLi.classList.toggle('option-selected', !!(otherInp && otherInp.checked));
+                });
                 saveCurrentSelection();
                 saveAutosave();
             });

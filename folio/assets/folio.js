@@ -1861,23 +1861,116 @@ function decorate(t) {
         .join("");
       position(menu, r.getBoundingClientRect());
     }, 10);
-  let start;
-  el.ontouchstart = (e) => {
-    start = e.touches.length === 1 ? e.touches[0] : null;
+  installReaderSwipe(el);
+}
+function installReaderSwipe(el) {
+  if (!el || el.dataset.swipeBound) return;
+  el.dataset.swipeBound = "1";
+  const reader = el.closest("#reader");
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  const cue = document.createElement("div");
+  cue.className = "folioSwipeCue";
+  cue.hidden = true;
+  reader.querySelector(".folioSwipeCue")?.remove();
+  reader.append(cue);
+
+  let drag = null;
+  let motion;
+  const enabled = () =>
+    pref.gestures !== false &&
+    (reader.classList.contains("full") ||
+      matchMedia("(max-width: 760px)").matches) &&
+    !reader.hidden && !document.querySelector("dialog[open]") &&
+    (window.visualViewport?.scale ?? 1) <= 1.01;
+
+  const canGo = dir => {
+    const button = reader.querySelector('[data-do="' + dir + '"]');
+    return button && !button.disabled &&
+      button.getAttribute("aria-disabled") !== "true";
   };
-  el.ontouchend = (e) => {
-    if (
-      !start ||
-      getSelection().toString() ||
-      e.target.closest("button,input,textarea") ||
-      pref.gestures === false
-    )
-      return;
-    let dx = e.changedTouches[0].clientX - start.clientX,
-      dy = e.changedTouches[0].clientY - start.clientY;
-    if (Math.abs(dx) > 95 && Math.abs(dy) < 40 && start.clientX > 28 && start.clientX < innerWidth - 28)
-      act(dx > 0 ? "prev" : "next");
-  };
+  const selected = () => Boolean(window.getSelection()?.toString());
+  function slide(node, x, opacity = 1) {
+    if (reduced.matches || !node?.animate) return;
+    return node.animate([
+      {transform: "translateX(" + x + "px)", opacity},
+      {transform: "translateX(0)", opacity: 1}
+    ], {duration: 190, easing: "cubic-bezier(.2,.8,.25,1)"});
+  }
+  function cancel() {
+    const d = drag;
+    drag = null;
+    cue.hidden = true;
+    if (!d?.locked) return;
+    el.style.transform = "";
+    motion = slide(el, d.offset);
+  }
+
+  el.addEventListener("touchstart", e => {
+    cancel();
+    if (!enabled() || e.touches.length !== 1 || selected() ||
+        e.target.closest("button,a,input,textarea,select,label,summary," +
+          "table,pre,[contenteditable],[role=button],[data-no-swipe]")) return;
+    const t = e.touches[0];
+    const rect = el.getBoundingClientRect();
+    // Reserve both edges for system back/forward gestures.
+    if (t.clientX < rect.left + 28 || t.clientX > rect.right - 28) return;
+    motion?.cancel();
+    drag = {
+      id: t.identifier, x: t.clientX, y: t.clientY,
+      topic: cur, offset: 0, locked: false,
+      threshold: Math.max(64, Math.min(115, rect.width * 0.22))
+    };
+  }, {passive: true});
+
+  el.addEventListener("touchmove", e => {
+    const d = drag;
+    if (!d) return;
+    const t = e.touches[0];
+    if (e.touches.length !== 1 || t.identifier !== d.id ||
+        selected() || !enabled() || !e.cancelable) return cancel();
+    const dx = t.clientX - d.x, dy = t.clientY - d.y;
+    if (!d.locked) {
+      if (Math.max(Math.abs(dx), Math.abs(dy)) < 12) return;
+      // Once a gesture starts vertically, never turn it into navigation.
+      if (Math.abs(dx) < 1.7 * Math.abs(dy)) return cancel();
+      d.locked = true;
+    }
+    e.preventDefault();
+    const dir = dx < 0 ? "next" : "prev";
+    const allowed = canGo(dir);
+    const ready = allowed && Math.abs(dx) >= d.threshold &&
+      Math.abs(dx) > 1.4 * Math.abs(dy);
+    d.offset = Math.sign(dx) * Math.min(allowed ? 76 : 16,
+      Math.abs(dx) * (allowed ? 0.42 : 0.12));
+    if (!reduced.matches) el.style.transform = "translateX(" + d.offset + "px)";
+    cue.hidden = false;
+    cue.dataset.side = dir;
+    cue.classList.toggle("ready", ready);
+    const label = dir === "next" ? "← Next topic" : "Previous topic →";
+    cue.textContent = !allowed ? (dir === "next" ? "Last topic" : "First topic")
+      : ready ? "Release · " + label : label;
+  }, {passive: false});
+
+  el.addEventListener("touchend", e => {
+    const d = drag, t = e.changedTouches[0];
+    if (!d?.locked || e.touches.length || !t || t.identifier !== d.id ||
+        !enabled() || selected() || cur !== d.topic) return cancel();
+    const dx = t.clientX - d.x, dy = t.clientY - d.y;
+    const dir = dx < 0 ? "next" : "prev";
+    if (Math.abs(dx) < d.threshold || Math.abs(dx) <= 1.4 * Math.abs(dy) ||
+        !canGo(dir)) return cancel();
+
+    drag = null;
+    cue.hidden = true;
+    el.style.transform = "";
+    act(dir); // Same single action as the desktop arrow.
+    if (cur === d.topic) return;
+    const incoming = reader.querySelector(".scroll");
+    slide(incoming, dir === "next" ? 64 : -64, 0.65);
+    notify(dir === "next" ? "← Next topic" : "Previous topic →");
+  }, {passive: true});
+
+  el.addEventListener("touchcancel", cancel, {passive: true});
 }
 function interval(t, r) {
   let v = simpleInterval(t, r),

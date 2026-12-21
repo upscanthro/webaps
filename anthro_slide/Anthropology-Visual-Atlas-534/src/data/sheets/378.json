@@ -1,0 +1,318 @@
+{
+  "n": 378,
+  "title": "The foot becomes a lever",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "378-point0",
+      "key": "point0",
+      "name": "Heel",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Heel",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "An enlarged calcaneus takes the initial load in ordinary walking.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "378-point1",
+      "key": "point1",
+      "name": "Arches",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Arches",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Longitudinal and transverse arches distribute weight and help the foot act as a propulsive lever.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "378-point2",
+      "key": "point2",
+      "name": "Hallux",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hallux",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The big toe aligns with the other toes. Shorter lateral toes reduce grasping capacity.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "378-point3",
+      "key": "point3",
+      "name": "Calcaneus",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Calcaneus",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Load at heel strike",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "378-point4",
+      "key": "point4",
+      "name": "Arches",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Arches",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shock absorption and weight transfer",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "378-point5",
+      "key": "point5",
+      "name": "First toe",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "First toe",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Aligned with direction of push-off",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "378-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Heel strike → arch support → aligned hallux → toe-off",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "378-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "- ### Changes in Foot due to assumption of Erect Posture:- {#h.19c6y18}\n- With the assumption of erect posture and bipedal walk, the hind limb is no longer a grasping organ but locomotory organ.\n- As such changes necessary for modifying this grasping foot into an organ capable of supporting the weight of the body is fairly clear.\n- The great toe and its supporting metatarsal bones must be brought into the line of the long axis of the foot; for a divergent toe, sticking out like a thumb would be a hindrance to ground walking, since it would be stubbed almost constantly. Therefore, all the toes are in a line.\n- The big toe is no more opposable since the foot as a whole is not a grasping organ. Because of this, it also became shorter than the thumb.\n- The four lesser toes being no longer used for grasping now underwent a process of shortening and degeneration.\n- The great toe is not separated from other toes and all the metatarsal are bound together by a common ligament.\n- The weight of the body is transmitted from heel to great toe during walking. Therefore the foot has been modified with the development of transverse and longitudinal arches which help to absorb shocks.\n- Elongation and strengthening of the calcaneus is another modification so that the weight is easily transmitted.\n- The talus bone is also enlarged and wedge shaped to serve the purpose of transmitting the weight to the great toe while walking.\n- [Image Link](https://www.google.com/url?q=https://cdn.britannica.com/95/55495-050-6170B58C/differences-human-being-gorilla-structure-femurs-legs.jpg&sa=D&source=editors&ust=1797554772061998&usg=AOvVaw2fJJDNSpMt39PxHJsJyPhF)",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h4",
+      "- ### Changes in Foot due to assumption of Erect Posture:- {#h.19c6y18}",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- With the assumption of erect posture and bipedal walk, the hind limb is no longer a grasping organ but locomotory organ.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- As such changes necessary for modifying this grasping foot into an organ capable of supporting the weight of the body is fairly clear.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The great toe and its supporting metatarsal bones must be brought into the line of the long axis of the foot; for a divergent toe, sticking out like a thumb would be a hindrance to ground walking, since it would be stubbed almost constantly. Therefore, all the toes are in a line.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The big toe is no more opposable since the foot as a whole is not a grasping organ. Because of this, it also became shorter than the thumb.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The four lesser toes being no longer used for grasping now underwent a process of shortening and degeneration.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The great toe is not separated from other toes and all the metatarsal are bound together by a common ligament.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The weight of the body is transmitted from heel to great toe during walking. Therefore the foot has been modified with the development of transverse and longitudinal arches which help to absorb shocks.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Elongation and strengthening of the calcaneus is another modification so that the weight is easily transmitted.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The talus bone is also enlarged and wedge shaped to serve the purpose of transmitting the weight to the great toe while walking.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "img",
+      "",
+      2
+    ],
+    [
+      "pre0",
+      "- [Image Link](https://www.google.com/url?q=https://cdn.britannica.com/95/55495-050-6170B58C/differences-human-being-gorilla-structure-femurs-legs.jpg&sa=D&source=editors&ust=1797554772061998&usg=AOvVaw2fJJDNSpMt39PxHJsJyPhF)",
+      null,
+      0
+    ]
+  ],
+  "external": [
+    [
+      "Reference",
+      "https://cdn.britannica.com/95/55495-050-6170B58C/differences-human-being-gorilla-structure-femurs-legs.jpg"
+    ]
+  ],
+  "tables": {}
+}

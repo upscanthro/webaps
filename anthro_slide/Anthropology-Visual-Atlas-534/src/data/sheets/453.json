@@ -1,0 +1,385 @@
+{
+  "n": 453,
+  "title": "Neolithic tools and techniques",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Neolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "453-point0",
+      "key": "point0",
+      "name": "Celts",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Celts",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chipping, pecking, grinding and polishing produce durable cutting edges for woodworking.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "453-point1",
+      "key": "point1",
+      "name": "Regional forms",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Regional forms",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shouldered or tanged celts provide a useful contrast with rounded or pointed butt forms.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "453-point2",
+      "key": "point2",
+      "name": "Processing",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Processing",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Querns and rubbers indicate grinding. Ring stones require contextual evidence to establish use.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "453-point3",
+      "key": "point3",
+      "name": "Ground axe",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ground axe",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cutting edge parallel to handle plane",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "453-point4",
+      "key": "point4",
+      "name": "Adze",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Adze",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Edge across handle plane",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "453-point5",
+      "key": "point5",
+      "name": "Quern",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Quern",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Grinding and food processing",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "453-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Grinding and polishing → celts • querns → plant processing",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "453-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Neolithic Age\nOverview\nThe period between 8000 B.C. and 4000 B.C. has been accepted to be of **Neolithic age. **\nThis is the last period of the Stone Age.\nThis period was the beginning of Agriculture in India. Climate\nThe period is marked by a warm and dry climate, favourable for settlements. Discovery\nThe Neolithic culture in India has been known since the middle of the 19th century.\nIn 1842, Captain Meadows Taylor picked up the first Neolithic tool, a polished stone axe, in Lingasugur in Raichur District, Karnataka.\nIn 1872,William Fraser ****discovered the first Neolithic settlement in Bellary District, Karnataka.\nLater, **Robert Bruce Foote **discovered more than 200 Neolithic sites in South India. Material Culture (Write material used/usage)\nTools and Weapons\nThe Neolithic Stone tools are generally identified by the presence of smooth ground and polished tool surfaces.\nThese tools could be divided into** celt, chisel, ring-stone and quern**.\nThe Neolithic celt can be broadly divided into axe and adze.\nTanged or Shouldered celt:\nIt was used for cutting through the skin and sinews of animals captured during hunting.\nChisel\nChisel could have been used in cutting across the fiber of the wood in the carpentry works, like making of the canoes.\nRing-stones:\nRing stones seem to have been used as weights for digging sticks in primitive agriculture. It is also suggested to have been served as maceheads.\n**Querns: **\nQuerns are comparatively large stone slabs with flattish or concave surfaces. for grinding grain to make flour.\nBasalt, dolerite and epidieratewere the raw materials frequently used by the Neolithic",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Neolithic Age",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      2
+    ],
+    [
+      "p0",
+      "Overview",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The period between 8000 B.C. and 4000 B.C. has been accepted to be of **Neolithic age. **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "This is the last period of the Stone Age.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "This period was the beginning of Agriculture in India. Climate",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The period is marked by a warm and dry climate, favourable for settlements. Discovery",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The Neolithic culture in India has been known since the middle of the 19th century.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "In 1842, Captain Meadows Taylor picked up the first Neolithic tool, a polished stone axe, in Lingasugur in Raichur District, Karnataka.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "In 1872,William Fraser ****discovered the first Neolithic settlement in Bellary District, Karnataka.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Later, **Robert Bruce Foote **discovered more than 200 Neolithic sites in South India. Material Culture (Write material used/usage)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Tools and Weapons",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The Neolithic Stone tools are generally identified by the presence of smooth ground and polished tool surfaces.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "These tools could be divided into** celt, chisel, ring-stone and quern**.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The Neolithic celt can be broadly divided into axe and adze.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "li0",
+      "Tanged or Shouldered celt:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It was used for cutting through the skin and sinews of animals captured during hunting.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Chisel",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Chisel could have been used in cutting across the fiber of the wood in the carpentry works, like making of the canoes.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Ring-stones:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Ring stones seem to have been used as weights for digging sticks in primitive agriculture. It is also suggested to have been served as maceheads.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Querns: **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Querns are comparatively large stone slabs with flattish or concave surfaces. for grinding grain to make flour.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "p0",
+      "Basalt, dolerite and epidieratewere the raw materials frequently used by the Neolithic",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

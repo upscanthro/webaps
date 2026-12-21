@@ -1,0 +1,322 @@
+{
+  "n": 410,
+  "title": "Primate behaviour in the field",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "410-point0",
+      "key": "point0",
+      "name": "Goodall • Gombe",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Goodall • Gombe",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Long observation of identified chimpanzees documented tool use and changing social relationships.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "410-point1",
+      "key": "point1",
+      "name": "Dolhinow • langurs",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dolhinow • langurs",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Responses to maternal loss reveal the importance of bonds beyond the mother–infant pair.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "410-point2",
+      "key": "point2",
+      "name": "Group living",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Group living",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Predator detection and collective defence can favour groups despite competition for food.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "410-point3",
+      "key": "point3",
+      "name": "Goodall",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Goodall",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tanzania, chimpanzees",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "410-point4",
+      "key": "point4",
+      "name": "Dolhinow",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dolhinow",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "India, langur social relationships",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "410-point5",
+      "key": "point5",
+      "name": "Baboons",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Baboons",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Group vigilance against predators",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "410-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Goodall · chimpanzees • Dolhinow · langurs → learning in social groups",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "410-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "1.5 Primate Behavior; Tertiary and Quaternary fossil primates; Living Major Primates; Part-III\nPrimate Behavior;\nA large part of Primates behavior is learned rather than innate. Despite the diversity in behavioral pattern of primates, primatologists like:\n**Jane goodall( chimpanzee) **In 1960 Jane Goodall pioneered the study of chimpanzees in the wild, showing the world how similar chimpanzee behavior is to that of humans, and helping to demonstrate the close evolutionary relationship of the two species.\n**Birute Mary Galdikas **an experts on orungutan\nDian Fossey an expert on gorillas.\n**Dolhinow (Indian langur monkey)\n**An experimental study of mother loss in the Indian langur monkey. Langur monkeys normally have many important caregivers from birth.\nGeorge Schallar(Mountain Gorilla) Studied Mountain Gorilla in African Jungles, gave insights about gorilla and its true nature, which was far gentler, friendlier and more cooperative than popular lore suggested. The great apes typically live in bands of five to 27 members, under the leadership of one mature male gorilla.\nC. R. Carpenter (Gibbon and Howler Monkey) Carpenter’s research of wild primate behavior during the 1930s was, and continued to be in the early 2000s, widely recognized within the primatological community as the first scientific primate field studies. He studied behavior and social relations of the Howling Monkey\nIdentified the following Primate Behaviour:\nGroup Living\nFor benefits like defence against predators, enhanced food gathering, intensive social learning, assistance and rearing offspring and increased reproductive opportunities.\nExample: Baboons live within a group for their entire life whereas the social unit of chimpanzees is ever-changing.\nFor Primates particularly those that are diurnal, group life may be crucial for survival.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h10",
+      "1.5 Primate Behavior; Tertiary and Quaternary fossil primates; Living Major Primates; Part-III",
+      null,
+      0
+    ],
+    [
+      "h20",
+      "Primate Behavior;",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "A large part of Primates behavior is learned rather than innate. Despite the diversity in behavioral pattern of primates, primatologists like:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**Jane goodall( chimpanzee) **In 1960 Jane Goodall pioneered the study of chimpanzees in the wild, showing the world how similar chimpanzee behavior is to that of humans, and helping to demonstrate the close evolutionary relationship of the two species.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**Birute Mary Galdikas **an experts on orungutan",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Dian Fossey an expert on gorillas.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**Dolhinow (Indian langur monkey)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**An experimental study of mother loss in the Indian langur monkey. Langur monkeys normally have many important caregivers from birth.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "George Schallar(Mountain Gorilla) Studied Mountain Gorilla in African Jungles, gave insights about gorilla and its true nature, which was far gentler, friendlier and more cooperative than popular lore suggested. The great apes typically live in bands of five to 27 members, under the leadership of one mature male gorilla.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "C. R. Carpenter (Gibbon and Howler Monkey) Carpenter’s research of wild primate behavior during the 1930s was, and continued to be in the early 2000s, widely recognized within the primatological community as the first scientific primate field studies. He studied behavior and social relations of the Howling Monkey",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Identified the following Primate Behaviour:",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Group Living",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "For benefits like defence against predators, enhanced food gathering, intensive social learning, assistance and rearing offspring and increased reproductive opportunities.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Example: Baboons live within a group for their entire life whereas the social unit of chimpanzees is ever-changing.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "For Primates particularly those that are diurnal, group life may be crucial for survival.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

@@ -1,0 +1,354 @@
+{
+  "n": 389,
+  "title": "How variation arises",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "389-point0",
+      "key": "point0",
+      "name": "Recombination",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Recombination",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Crossing over and independent assortment reshuffle inherited variants.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "389-point1",
+      "key": "point1",
+      "name": "Mutation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mutation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sequence changes and chromosome alterations include deletion, duplication, inversion and translocation.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "389-point2",
+      "key": "point2",
+      "name": "Heredity",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Heredity",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Only transmissible variation can contribute directly to inherited evolutionary change.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "389-point3",
+      "key": "point3",
+      "name": "Deletion or duplication",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Deletion or duplication",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Material lost or repeated",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "389-point4",
+      "key": "point4",
+      "name": "Inversion",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Inversion",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Segment flips orientation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "389-point5",
+      "key": "point5",
+      "name": "Translocation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Translocation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Segment moves to another chromosome",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "389-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mutation creates alleles → recombination reshuffles → inheritance transmits",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "389-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Recombination or Variation\nRecombination that is, new genotypes from already existing genesis of several types :\nThe production of gene combinations containing the same indi­vidual two different alleles of the same gene, or the production of heterozygous individuals (meiosis);\nThe random mixing of chromosomes from two parents during sexual reproduc­tion to produce a new individual;\nThe exchange between chromosomal pairs of particular alleles during meiosis, called crossing over, to produce new gene combinations.\nChromosomal mutations such as deletion, duplication, inversion, translocation and polyploidy also result in variation.\n**Mutation **(PYQ 2019)\nAlteration in the chemistry of genes (DNA) is able to change its phenotypic(observable physical properties) effect; this is called point mutation or gene mutation.\nMutation can produce drastic changes which may be deleterious or harmful and lethal or can remain insignificant.\nThere are equal chances of a gene to mutate back to normal.\nMost of the mutant genes are recessive to normal genes and these are able to express phenotypically only in homozygous conditions. Thus, gene mutation tends to produce variations in the offspring.\nFor example: Sickle cell anemia, Muscle Hypertrophy: Its a condition in which people and even children become very muscular and look like bodybuilders - without exercising.\nHeredity\nThe transmission occurring in the variations from the parents to their offsprings is a primary mechanism in the evolution.\nThe organisms which possess hereditary properties are favoured in the struggle for existence.\nBy this, the offspring benefit from the characteristics of parents.\nImage Link",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "li0",
+      "Recombination or Variation",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Recombination that is, new genotypes from already existing genesis of several types :",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The production of gene combinations containing the same indi­vidual two different alleles of the same gene, or the production of heterozygous individuals (meiosis);",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The random mixing of chromosomes from two parents during sexual reproduc­tion to produce a new individual;",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The exchange between chromosomal pairs of particular alleles during meiosis, called crossing over, to produce new gene combinations.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Chromosomal mutations such as deletion, duplication, inversion, translocation and polyploidy also result in variation.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "**Mutation **(PYQ 2019)",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Alteration in the chemistry of genes (DNA) is able to change its phenotypic(observable physical properties) effect; this is called point mutation or gene mutation.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Mutation can produce drastic changes which may be deleterious or harmful and lethal or can remain insignificant.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "There are equal chances of a gene to mutate back to normal.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Most of the mutant genes are recessive to normal genes and these are able to express phenotypically only in homozygous conditions. Thus, gene mutation tends to produce variations in the offspring.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "For example: Sickle cell anemia, Muscle Hypertrophy: Its a condition in which people and even children become very muscular and look like bodybuilders - without exercising.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "li0",
+      "Heredity",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The transmission occurring in the variations from the parents to their offsprings is a primary mechanism in the evolution.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The organisms which possess hereditary properties are favoured in the struggle for existence.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "By this, the offspring benefit from the characteristics of parents.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "img",
+      "",
+      2
+    ],
+    [
+      "p0",
+      "Image Link",
+      null,
+      0
+    ]
+  ],
+  "external": [
+    [
+      "Image Link",
+      "https://missingfactor.weebly.com/uploads/1/2/4/6/12461667/7924421_orig.jpg"
+    ]
+  ],
+  "tables": {}
+}

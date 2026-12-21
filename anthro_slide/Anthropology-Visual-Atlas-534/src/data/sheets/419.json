@@ -1,0 +1,394 @@
+{
+  "n": 419,
+  "title": "African apes • Gorilla and Pan",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "419-point0",
+      "key": "point0",
+      "name": "Gorilla",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Gorilla",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Marked sexual dimorphism. Many groups include an adult silverback, females and young.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "419-point1",
+      "key": "point1",
+      "name": "Pan troglodytes",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pan troglodytes",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Communities divide into temporary feeding and travelling parties before rejoining.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "419-point2",
+      "key": "point2",
+      "name": "Pan paniscus",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pan paniscus",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bonobos live south of the Congo River. Female associations play an important role in group life.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "419-point3",
+      "key": "point3",
+      "name": "Gorilla",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Gorilla",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Silverback and group defence",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "419-point4",
+      "key": "point4",
+      "name": "Chimpanzee",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chimpanzee",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pan troglodytes",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "419-point5",
+      "key": "point5",
+      "name": "Bonobo",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bonobo",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pan paniscus",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "419-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Silverback groups ↔ chimpanzee fission–fusion ↔ bonobo social ties",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "419-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Homininae\nGorillini( Gorilla)\n**Geographical Location: **\nThe largest of the living primates confined to forested regions of central Africa.\n**Characteristics: **\nExhibit marked sexual dimorphism;\nMales can weigh up to 400 pounds, females 200 pounds.\nPrimarily terrestrial, employing a semi-quadrupedal posture called knuckle-walking.\nLive in groups that consist of one large silverback male, a few adult females, and their sub adult offspring.\nHominini\nPan\nChimpanzees (Pan troglodytes)\n**Geographical Location: **\nFound in equatorial Africa.\n**Characteristics: **\nAnatomically similar to gorillas particularly in limb proportions and upper-body shape.\nLocomotion includes knuckle-walking on the ground and brachiation in the trees.\nEat a variety of plant and animal foods.\nLarge communities of as many as 50 individuals.\nBonobos (Pan paniscus)\n**Geographical Location: **\nOnly found in an area south of the Zaire river.\n**Characteristics: **\nTheir population is believed to only number a few thousand individuals.\nExploit many of the same foods as chimps, including occasional small mammals.\nMale-female bonds constitute the societal core.\nBonobo sexuality includes frequent copulations and occurs throughout the female's estrous cycle.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h60",
+      "Homininae",
+      null,
+      0
+    ],
+    [
+      "h60",
+      "Gorillini( Gorilla)",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Geographical Location: **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The largest of the living primates confined to forested regions of central Africa.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Characteristics: **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Exhibit marked sexual dimorphism;",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Males can weigh up to 400 pounds, females 200 pounds.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Primarily terrestrial, employing a semi-quadrupedal posture called knuckle-walking.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Live in groups that consist of one large silverback male, a few adult females, and their sub adult offspring.",
+      null,
+      0
+    ],
+    [
+      "h60",
+      "Hominini",
+      null,
+      0
+    ],
+    [
+      "h61",
+      "Pan",
+      null,
+      0
+    ],
+    [
+      "h60",
+      "Chimpanzees (Pan troglodytes)",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Geographical Location: **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Found in equatorial Africa.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Characteristics: **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Anatomically similar to gorillas particularly in limb proportions and upper-body shape.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Locomotion includes knuckle-walking on the ground and brachiation in the trees.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Eat a variety of plant and animal foods.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Large communities of as many as 50 individuals.",
+      null,
+      0
+    ],
+    [
+      "h60",
+      "Bonobos (Pan paniscus)",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Geographical Location: **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Only found in an area south of the Zaire river.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Characteristics: **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Their population is believed to only number a few thousand individuals.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Exploit many of the same foods as chimps, including occasional small mammals.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Male-female bonds constitute the societal core.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Bonobo sexuality includes frequent copulations and occurs throughout the female's estrous cycle.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

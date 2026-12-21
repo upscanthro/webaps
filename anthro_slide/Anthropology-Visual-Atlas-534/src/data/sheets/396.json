@@ -1,0 +1,308 @@
+{
+  "n": 396,
+  "title": "Gause • competitive exclusion",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "396-point0",
+      "key": "point0",
+      "name": "G. F. Gause",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "G. F. Gause",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Species competing for the same limiting resource under constant conditions cannot coexist indefinitely in identical niches.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "396-point1",
+      "key": "point1",
+      "name": "Paramecium",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Paramecium",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare growth in separate cultures with growth under direct competition.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "396-point2",
+      "key": "point2",
+      "name": "Coexistence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Coexistence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Different diets, feeding sites or times reduce competition. Finch beaks illustrate resource differentiation.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "396-point3",
+      "key": "point3",
+      "name": "Competition",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Competition",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Overlap in limiting needs",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "396-point4",
+      "key": "point4",
+      "name": "Exclusion",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Exclusion",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "One competitor disappears locally",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "396-point5",
+      "key": "point5",
+      "name": "Partitioning",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Partitioning",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Use different foods, places or times",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "396-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shared limiting resource → competition → exclusion or niche separation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "396-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Gause’s rule\nThe law is named after** Soviet biologist Georgii Gause **although it was formulated first by American biologist **Joseph Grinnell **\nAlso known as the competitive exclusion principle, this refers to the proposition that the populations of two competing species cannot remain at stable levels over time.\n**When two species compete for control over a limited amount of resources, the dominant species will take advantage over its weak competitor. This will cause the weaker species to get excluded from its previous territory and its population to drop over time. **\nAdaptive radiation by one or both species may then occur over a period of time with the result that they come to occupy a separate niche within the tropical level, Thus, minimising the extent of competition.\nImage Link\n**Example **\nAdaptive radiation is seen in finches of Galapagos Island. which have undergone great diversification in their feeding habit.\n** Criticism:**\nGause speaks in terms of structural adaptation but not in terms of physiological, biotic and organic adaptation.\n**Example: **Grey squirrels have replaced Red squirrels in Britain. The population of red squirrels decreased substantially due to competitive exclusion.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Gause’s rule",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The law is named after** Soviet biologist Georgii Gause **although it was formulated first by American biologist **Joseph Grinnell **",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Also known as the competitive exclusion principle, this refers to the proposition that the populations of two competing species cannot remain at stable levels over time.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "**When two species compete for control over a limited amount of resources, the dominant species will take advantage over its weak competitor. This will cause the weaker species to get excluded from its previous territory and its population to drop over time. **",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Adaptive radiation by one or both species may then occur over a period of time with the result that they come to occupy a separate niche within the tropical level, Thus, minimising the extent of competition.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "p0",
+      "Image Link",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Example **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Adaptive radiation is seen in finches of Galapagos Island. which have undergone great diversification in their feeding habit.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "** Criticism:**",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Gause speaks in terms of structural adaptation but not in terms of physiological, biotic and organic adaptation.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**Example: **Grey squirrels have replaced Red squirrels in Britain. The population of red squirrels decreased substantially due to competitive exclusion.",
+      null,
+      0
+    ]
+  ],
+  "external": [
+    [
+      "Image Link",
+      "https://content.bartleby.com/tbms-images/9781337392938/Chapter-54/images/92938-54-17tyu-question-digital_image001.png"
+    ]
+  ],
+  "tables": {}
+}

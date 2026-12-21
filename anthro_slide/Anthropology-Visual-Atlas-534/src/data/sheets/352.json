@@ -1,0 +1,364 @@
+{
+  "n": 352,
+  "title": "Institutions and everyday practice",
+  "paper": 1,
+  "unit": "1.3",
+  "topic": "Branches of anthropology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "352-point0",
+      "key": "point0",
+      "name": "Household",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Household",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kinship and family organise descent, residence, marriage and everyday obligations.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "352-point1",
+      "key": "point1",
+      "name": "Power and exchange",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Power and exchange",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Resource transfers can redistribute wealth, create alliances or establish authority.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "352-point2",
+      "key": "point2",
+      "name": "Religion and ecology",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Religion and ecology",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ritual links shared beliefs to institutions. Ecological studies connect livelihoods with local environments.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "352-point3",
+      "key": "point3",
+      "name": "Kinship",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kinship",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Marriage, family, descent",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "352-point4",
+      "key": "point4",
+      "name": "Political relations",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Political relations",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Authority, law, social control",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "352-point5",
+      "key": "point5",
+      "name": "Biocultural lens",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Biocultural lens",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Health and environmental adaptation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "352-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Family → economy → authority → religion • compare in context",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "352-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "As a result of which simple forms change into complex ones, homogeneity moves to heterogeneity and the state of uncertainty goes towards certainty. Sub Branches:\n**Familial Anthropology: **\nIt deals with the comparative study of families of different cultures and societies.\nIt studies the origin of the family, its forms and functions in different societies.\nIt also studies different forms of marriage, ways of acquiring mates and marriage payments in different societies.\nEconomic Anthropology:\nEconomic activities play an important role in social organization.\nStudies the economic organization of human societies ranging from preliterate food-collecting economy to a modern industrial economy.\n**Religion Anthropology: **\nIt deals with beliefs and practices related to supernatural powers and forces which play an important role in shaping the culture of a group.\nPolitical Anthropology:\nThe political system prevailing in society plays an important role in shaping the ways of life of the people.\nIt deals with the types and forms of government, state as well as stateless political organizations, regulations including mores and norms as well as customs and laws, nature of sanctions including punishment and rewards, etc.\n**Ecological Anthropology: **\nThe environment plays an important role in shaping the culture of the people.\nIt studies the inter-relationship between humans, the environment, and culture.\n**Medical Anthropology: **\nIt deals with a bio-cultural understanding of humans and their works in relation to health and disease.\nLocal beliefs regarding health and disease, treatment and preventive measures. Scope:\nThe study of society as a whole in social Anthropology provides it but understanding then the study of specific problems as in Sociology.\nSocial cultural anthropology has wide scope; it studies culture and Civilization institutions like family kinship, political organization understanding of customs, traditional religion belief based on systematic observation and does not do comparative analysis.\nThe Comprehensive approach is the most important characteristic; it also studies the origin and development of social organisation. Thus, it examines every aspect of a single culture and every aspect of a single society. **Unique funeral rituals of Parsis:**They believe burying or cremating the dead pollutes nature and traditionally relied on birds of prey to devour corpses.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "li1",
+      "As a result of which simple forms change into complex ones, homogeneity moves to heterogeneity and the state of uncertainty goes towards certainty. Sub Branches:",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Familial Anthropology: **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It deals with the comparative study of families of different cultures and societies.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It studies the origin of the family, its forms and functions in different societies.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It also studies different forms of marriage, ways of acquiring mates and marriage payments in different societies.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Economic Anthropology:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Economic activities play an important role in social organization.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Studies the economic organization of human societies ranging from preliterate food-collecting economy to a modern industrial economy.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Religion Anthropology: **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It deals with beliefs and practices related to supernatural powers and forces which play an important role in shaping the culture of a group.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Political Anthropology:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The political system prevailing in society plays an important role in shaping the ways of life of the people.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It deals with the types and forms of government, state as well as stateless political organizations, regulations including mores and norms as well as customs and laws, nature of sanctions including punishment and rewards, etc.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Ecological Anthropology: **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The environment plays an important role in shaping the culture of the people.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It studies the inter-relationship between humans, the environment, and culture.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Medical Anthropology: **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It deals with a bio-cultural understanding of humans and their works in relation to health and disease.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Local beliefs regarding health and disease, treatment and preventive measures. Scope:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The study of society as a whole in social Anthropology provides it but understanding then the study of specific problems as in Sociology.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Social cultural anthropology has wide scope; it studies culture and Civilization institutions like family kinship, political organization understanding of customs, traditional religion belief based on systematic observation and does not do comparative analysis.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The Comprehensive approach is the most important characteristic; it also studies the origin and development of social organisation. Thus, it examines every aspect of a single culture and every aspect of a single society. **Unique funeral rituals of Parsis:**They believe burying or cremating the dead pollutes nature and traditionally relied on birds of prey to devour corpses.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

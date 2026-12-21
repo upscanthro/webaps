@@ -1,0 +1,334 @@
+{
+  "n": 369,
+  "title": "Language loss and documentation",
+  "paper": 1,
+  "unit": "1.3",
+  "topic": "Branches of anthropology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "369-point0",
+      "key": "point0",
+      "name": "Documentation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Documentation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Salvage anthropology recorded threatened linguistic and cultural practices, especially in North America.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "369-point1",
+      "key": "point1",
+      "name": "Field records",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Field records",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Collect speech, stories, translations and contexts of use. Record who speaks to whom.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "369-point2",
+      "key": "point2",
+      "name": "Continuity",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Continuity",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Community use, teaching and intergenerational transmission determine whether a language remains spoken.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "369-point3",
+      "key": "point3",
+      "name": "Salvage work",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Salvage work",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Boas and Indigenous North America",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "369-point4",
+      "key": "point4",
+      "name": "Multilingual setting",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Multilingual setting",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "New Guinea language diversity",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "369-point5",
+      "key": "point5",
+      "name": "Documentation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Documentation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Audio, transcription, translation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "369-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Record speech → preserve oral traditions → support transmission",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "369-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "- Salvage anthropology refers to the practice of doing field-work including participant observation in order to preserve cultures before they go extinct.\n- Salvage ethnography is the recording of the practices and folklore of cultures threatened with extinction, including as a result of modernization.\n- It is generally associated with the American anthropologist Franz Boas; he and his students aimed to record vanishing Native American cultures.\n- The film Nanook of the North is classified by the scientific community as “salvage ethnography,” which just means that Flaherty was trying to capture a vanishing way of life that had already partially died out by that time in the interest of preserving its memory before it completely disappeared.\n**Scope: **\nIt mainly belongs to socio-cultural anthropology and deals with how language is related to various aspects of sociocultural anthropology.\nIt examines the origin of evolution and variation of languages as part of human culture.\nIt examines the structure of language, its use, origin, development, and classification in relation to specific cultures.\nFor example, in New Guinea, there is a tribe of indigenous people who speak one language. It is what makes that people unique. It is its \"index\" language. The tribe may speak other languages from New Guinea, but this unique language gives the tribe its cultural identity.\nLinguistic anthropologists may also take an interest in language as it relates to socialization. It can be applied to infancy, childhood, or a foreigner being enculturated.\nThe anthropologist would likely study a society and the way that language is used to socialize its young.\nIn terms of a language's effect on the world, the rate of spread of a language and its influence on a society or multiple societies is an important indicator that anthropologists will study. For example, the use of English as an international language can have wide-ranging implications for the world's societies. This can be compared to the effects of colonization or imperialism and the import of language to various countries, islands, and continents all over the world.\nIt studies language as an integral aspect of social life as it is the primary medium of communication and social interaction without which the major social institutions (the family, the law, the polity, and the economy) cannot function in any society.\nIt helps to document the disappearing languages, particularly tribal languages or languages spoken by only a few numbers of people.\nContemporary linguistic anthropology is considered to be both descriptive and analytical **Sub Branches **\nHistorical or comparative linguistic\nIt studies Origin, comparison, and classification as well as dynamic of language overtime in cultural context",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "th0",
+      "- Salvage anthropology refers to the practice of doing field-work including participant observation in order to preserve cultures before they go extinct.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Salvage ethnography is the recording of the practices and folklore of cultures threatened with extinction, including as a result of modernization.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- It is generally associated with the American anthropologist Franz Boas; he and his students aimed to record vanishing Native American cultures.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The film Nanook of the North is classified by the scientific community as “salvage ethnography,” which just means that Flaherty was trying to capture a vanishing way of life that had already partially died out by that time in the interest of preserving its memory before it completely disappeared.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Scope: **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It mainly belongs to socio-cultural anthropology and deals with how language is related to various aspects of sociocultural anthropology.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It examines the origin of evolution and variation of languages as part of human culture.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It examines the structure of language, its use, origin, development, and classification in relation to specific cultures.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "For example, in New Guinea, there is a tribe of indigenous people who speak one language. It is what makes that people unique. It is its \"index\" language. The tribe may speak other languages from New Guinea, but this unique language gives the tribe its cultural identity.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Linguistic anthropologists may also take an interest in language as it relates to socialization. It can be applied to infancy, childhood, or a foreigner being enculturated.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The anthropologist would likely study a society and the way that language is used to socialize its young.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "In terms of a language's effect on the world, the rate of spread of a language and its influence on a society or multiple societies is an important indicator that anthropologists will study. For example, the use of English as an international language can have wide-ranging implications for the world's societies. This can be compared to the effects of colonization or imperialism and the import of language to various countries, islands, and continents all over the world.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It studies language as an integral aspect of social life as it is the primary medium of communication and social interaction without which the major social institutions (the family, the law, the polity, and the economy) cannot function in any society.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It helps to document the disappearing languages, particularly tribal languages or languages spoken by only a few numbers of people.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Contemporary linguistic anthropology is considered to be both descriptive and analytical **Sub Branches **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Historical or comparative linguistic",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It studies Origin, comparison, and classification as well as dynamic of language overtime in cultural context",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

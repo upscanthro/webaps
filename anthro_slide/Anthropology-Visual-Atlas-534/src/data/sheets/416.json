@@ -1,0 +1,387 @@
+{
+  "n": 416,
+  "title": "Platyrrhines • monkeys of the Americas",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "416-point0",
+      "key": "point0",
+      "name": "Platyrrhines",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Platyrrhines",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Central and South American monkeys exhibit wide variation in diet, body size and locomotion.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "416-point1",
+      "key": "point1",
+      "name": "Callitrichids",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Callitrichids",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Marmosets and tamarins commonly bear twins and have claw-like nails on most digits.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "416-point2",
+      "key": "point2",
+      "name": "Beyond callitrichids",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Beyond callitrichids",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare capuchin manipulation and spider monkey suspension. A prehensile tail is restricted to some groups.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "416-point3",
+      "key": "point3",
+      "name": "Callitrichids",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Callitrichids",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Marmosets and tamarins",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "416-point4",
+      "key": "point4",
+      "name": "Capuchins",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Capuchins",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Manipulation and food processing",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "416-point5",
+      "key": "point5",
+      "name": "Spider monkeys",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Spider monkeys",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Prehensile tail and suspension",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "416-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Marmosets and tamarins → twins and claws • other lineages → varied tails and diets",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "416-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "ANTHROPOIDS\nMonkey\nMonkeys represent about 70% of all primates\nMonkeys are divided into two large groups separated by geographic area as well as several million years of evolutionary history:\n**New world monkeys (Platyrrhini) **\nOld world monkeys (Catarhini)\nNew World Monkeys\n**Geographical Location: **\nAlmost exclusively arboreal and found in southern Mexico and central and south America.\nCharacteristics:\nGive birth to twins, have claws, live in families composed of a mated pair or a female and two adult males, plus the offspring.\n**Males are involved with infant care. **\nSome of the cebidae family possess prehensile, and most live in groups of both sexes and ages, or as monogamous pairs with subadults.\nThey are dichotomized into two families:\nMarmosets and Tamarins (Callitrichids)\nThey are the smallest of the New World monkeys.\nThey are arboreal quadrupeds having claws on all their digits.\nTheir diet consists largely of insects, although marmosets eat gums from trees, and tamarins eat fruits. Socially, these small monkeys live in family groups usually composed of a mated pair, or a female and two adult males, and their offspring.\nUnlike other primates, marmosets and tamarins usually give birth to twins, and they’re among the few primate species in which males are extensively involved in infant care.\nCebidae ( (all other New World Monkeys)\nThe family Cebidae is composed of eleven primate genera which further encompass a wide range of animals.\nCebidae are larger in size in comparison to Callitrichids. Cebidae are only primates characterized with prehensile tail\nMost cebid exhibit quadrupedal locomotion; but some (such as muriquis and spider monkeys) are semi-brachiator\nThe members of Cebidae reside in communities (exception: night monkeys).\nNew World monkeys are diurnal with only one exception (Aotus), and some never come to the ground. Like Old World monkeys, all except one species (the owl monkey) are diurnal.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "ANTHROPOIDS",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Monkey",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Monkeys represent about 70% of all primates",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Monkeys are divided into two large groups separated by geographic area as well as several million years of evolutionary history:",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**New world monkeys (Platyrrhini) **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Old world monkeys (Catarhini)",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "h40",
+      "New World Monkeys",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Geographical Location: **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Almost exclusively arboreal and found in southern Mexico and central and south America.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Characteristics:",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Give birth to twins, have claws, live in families composed of a mated pair or a female and two adult males, plus the offspring.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Males are involved with infant care. **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Some of the cebidae family possess prehensile, and most live in groups of both sexes and ages, or as monogamous pairs with subadults.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They are dichotomized into two families:",
+      null,
+      0
+    ],
+    [
+      "h52",
+      "Marmosets and Tamarins (Callitrichids)",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "They are the smallest of the New World monkeys.",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "They are arboreal quadrupeds having claws on all their digits.",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "Their diet consists largely of insects, although marmosets eat gums from trees, and tamarins eat fruits. Socially, these small monkeys live in family groups usually composed of a mated pair, or a female and two adult males, and their offspring.",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "Unlike other primates, marmosets and tamarins usually give birth to twins, and they’re among the few primate species in which males are extensively involved in infant care.",
+      null,
+      0
+    ],
+    [
+      "h52",
+      "Cebidae ( (all other New World Monkeys)",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "The family Cebidae is composed of eleven primate genera which further encompass a wide range of animals.",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "Cebidae are larger in size in comparison to Callitrichids. Cebidae are only primates characterized with prehensile tail",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "Most cebid exhibit quadrupedal locomotion; but some (such as muriquis and spider monkeys) are semi-brachiator",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "The members of Cebidae reside in communities (exception: night monkeys).",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "New World monkeys are diurnal with only one exception (Aotus), and some never come to the ground. Like Old World monkeys, all except one species (the owl monkey) are diurnal.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

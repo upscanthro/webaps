@@ -1,0 +1,366 @@
+{
+  "n": 483,
+  "title": "Indian Iron Age • north and south",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Metal ages",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "483-point0",
+      "key": "point0",
+      "name": "North",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "North",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Painted Grey Ware occurs at sites in the upper Ganga–Yamuna region, including Hastinapur.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "483-point1",
+      "key": "point1",
+      "name": "South",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "South",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Iron weapons and implements occur in megalithic burial contexts, frequently with black-and-red ware.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "483-point2",
+      "key": "point2",
+      "name": "Comparison",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Comparison",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "One category foregrounds ceramic style, the other monument form. Neither is identical with the technology itself.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "483-point3",
+      "key": "point3",
+      "name": "Hastinapur",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hastinapur",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Upper Ganga region",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "483-point4",
+      "key": "point4",
+      "name": "PGW",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "PGW",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Fine grey pottery with painted designs",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "483-point5",
+      "key": "point5",
+      "name": "South",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "South",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cists, iron implements, ceramics",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "483-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Painted Grey Ware in the north ↔ southern megaliths and black-and-red ware",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "483-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Features of the Iron Age of India.\nIron Age refers to the period of human culture succeeding the Bronze Age, characterised by ferrous metallurgy as the dominant metalworking technology. It spans from around 1500-500 BCE.\nClimate\nThe period is marked by a warm and dry climate, favourable for settlements. Material Culture\nIron implements are found extensively, including axes, sickles and arrowheads. These were harnessed to clear forests, work on farms, and settle permanent colonies.\nBesides them, bone objects and beads are also found. Bone objects include bangles, needles, combs etc.\nRegional Variations\nIron Age of India can be divided into Northern (Gangetic region) and Southern zones.\n1.Northern Zone\nThe most distinctive feature here is the Painted Grey Ware.\nIt has a thin fabric of very well levigated clay. It is fired uniformly grey by heating in well oxygenated kilns, thus showing a high technological level. The shapes are however limited in variety-straight sided bowls, dishes and lotas.\nVery few thick black lines are used for decoration.\n2. Southern Zone\nThe Iron Age here corresponds with the Megalithic culture.\nAs per R.E.M. Wheeler, megaliths refer to the monuments built of rough, large, undressed blocks of stones, associated with burials to fulfil funerary or religious functions.\nThe burials found so far can be grouped as shown below\nFrom all burial sites, black and redware pottery is found. Social Life\nIron Age shows a village character with a large-scale colonisation and multiple specialised craft activities.\nPeople Ined in mud houses with thatched roofs. Rice, wheat and barley were the chief cultivated cereals. Sheep, canle and horse were the main domesticated animals. To conclude, it is the development of a complex management and social order that gave rise to the Iron Age",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Features of the Iron Age of India.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Iron Age refers to the period of human culture succeeding the Bronze Age, characterised by ferrous metallurgy as the dominant metalworking technology. It spans from around 1500-500 BCE.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Climate",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The period is marked by a warm and dry climate, favourable for settlements. Material Culture",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Iron implements are found extensively, including axes, sickles and arrowheads. These were harnessed to clear forests, work on farms, and settle permanent colonies.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Besides them, bone objects and beads are also found. Bone objects include bangles, needles, combs etc.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      3
+    ],
+    [
+      "p0",
+      "Regional Variations",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Iron Age of India can be divided into Northern (Gangetic region) and Southern zones.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "p0",
+      "1.Northern Zone",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The most distinctive feature here is the Painted Grey Ware.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "It has a thin fabric of very well levigated clay. It is fired uniformly grey by heating in well oxygenated kilns, thus showing a high technological level. The shapes are however limited in variety-straight sided bowls, dishes and lotas.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Very few thick black lines are used for decoration.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "p0",
+      "2. Southern Zone",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The Iron Age here corresponds with the Megalithic culture.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "As per R.E.M. Wheeler, megaliths refer to the monuments built of rough, large, undressed blocks of stones, associated with burials to fulfil funerary or religious functions.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The burials found so far can be grouped as shown below",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      2
+    ],
+    [
+      "p0",
+      "From all burial sites, black and redware pottery is found. Social Life",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Iron Age shows a village character with a large-scale colonisation and multiple specialised craft activities.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "People Ined in mud houses with thatched roofs. Rice, wheat and barley were the chief cultivated cereals. Sheep, canle and horse were the main domesticated animals. To conclude, it is the development of a complex management and social order that gave rise to the Iron Age",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

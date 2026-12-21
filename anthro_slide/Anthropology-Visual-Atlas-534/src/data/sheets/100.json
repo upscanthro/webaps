@@ -1,0 +1,789 @@
+{
+  "n": 100,
+  "title": "Avoidance and joking",
+  "paper": 1,
+  "unit": "2.5",
+  "topic": "Kinship",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER I     /     2.5     /     KINSHIP",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER I     /     2.5     /     KINSHIP",
+          "subtitle"
+        ],
+        [
+          1455.46,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "100    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          87.08,
+          52,
+          1,
+          "#ffffff",
+          "Avoidance and joking",
+          "title"
+        ],
+        [
+          989.78,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Affinal tension • Licensed teasing",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "100-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Avoidance and joking",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 107,
+          "crop": [
+            50.54,
+            6,
+            364.92,
+            242
+          ],
+          "bounds": [
+            -688.9,
+            4.08,
+            786.14,
+            987.44
+          ]
+        }
+      ],
+      "id": "100-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "Symmetrical joking permits mutual reciprocal teasing",
+      "lines": [
+        [
+          16,
+          28.57,
+          22.23,
+          3,
+          "#006f64",
+          "Symmetrical joking permits mutual reciprocal teasing",
+          "heading"
+        ],
+        [
+          16,
+          61.83,
+          17.5,
+          0,
+          "#152c41",
+          "Both parties can direct jokes at each other within",
+          "body"
+        ],
+        [
+          16,
+          83.17,
+          17.5,
+          0,
+          "#152c41",
+          "agreed conventions, although equal formal",
+          "body"
+        ],
+        [
+          16,
+          104.53,
+          17.5,
+          0,
+          "#152c41",
+          "permission may still coexist with unequal practical",
+          "body"
+        ],
+        [
+          16,
+          125.88,
+          17.5,
+          0,
+          "#152c41",
+          "consequences.",
+          "body"
+        ],
+        [
+          16,
+          152.22,
+          18,
+          1,
+          "#006f64",
+          "symmetrical joking relation",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "100-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "Joking and avoidance regulate potential tensions",
+      "lines": [
+        [
+          8,
+          25.69,
+          21.12,
+          1,
+          "#225698",
+          "Joking and avoidance regulate potential tensions",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Prescribed familiarity or restraint can maintain ties",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "where closeness, mutual dependence, or",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "competing claims create grounds for conflict in",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "particular kin relationships.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#225698",
+          "On Joking Relationships",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M524 171L1031 171\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "100-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "Avoidance regulates exposure across social boundaries",
+      "lines": [
+        [
+          8,
+          28.72,
+          24.97,
+          3,
+          "#68428f",
+          "Avoidance regulates exposure across social boundaries",
+          "heading"
+        ],
+        [
+          8,
+          68.59,
+          21,
+          0,
+          "#152c41",
+          "Specified relatives may limit direct speech, touch,",
+          "body"
+        ],
+        [
+          8,
+          94.21,
+          21,
+          0,
+          "#152c41",
+          "proximity or name use, managing relations",
+          "body"
+        ],
+        [
+          8,
+          119.83,
+          21,
+          0,
+          "#152c41",
+          "between linked groups through recognized modes",
+          "body"
+        ],
+        [
+          8,
+          145.45,
+          21,
+          0,
+          "#152c41",
+          "of distance and respect.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#68428f",
+          "affinal avoidance",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 174L1561 174\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "100-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Joking relationships can manage structural tension",
+      "lines": [
+        [
+          8,
+          30.33,
+          27,
+          3,
+          "#97530f",
+          "Joking relationships can manage structural tension",
+          "heading"
+        ],
+        [
+          8,
+          68.59,
+          21,
+          0,
+          "#152c41",
+          "Permitted teasing or restraint can mediate ties",
+          "body"
+        ],
+        [
+          8,
+          94.21,
+          21,
+          0,
+          "#152c41",
+          "involving intimacy alongside potential antagonism,",
+          "body"
+        ],
+        [
+          8,
+          119.83,
+          21,
+          0,
+          "#152c41",
+          "as when affinity creates overlapping expectations",
+          "body"
+        ],
+        [
+          8,
+          145.45,
+          21,
+          0,
+          "#152c41",
+          "between groups.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#97530f",
+          "On Joking Relationships",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M524 384L1031 384\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "100-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Joking rights permit bounded disrespect",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#006f64",
+          "Joking rights permit bounded disrespect",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "A culturally sanctioned relation allows teasing that",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "would otherwise offend, with participants",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "expected to recognize the license and limits of the",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "permitted performance.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#006f64",
+          "Radcliffe-Brown's joking relationship",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 381L1561 381\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "100-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        504,
+        87
+      ],
+      "name": "Affinal tension",
+      "lines": [
+        [
+          174.07,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Affinal tension",
+          "heading"
+        ],
+        [
+          170.91,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "In-law relationship",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L531 646C534.87 646 538 642.87 538 639L538 569C538 565.13 534.87 562 531 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M36 637L37 637C38.11 637 39 636.11 39 635L39 573C39 571.89 38.11 571 37 571L36 571C34.89 571 34 571.89 34 573L34 635C34 636.11 34.89 637 36 637\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "100-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        548,
+        561,
+        504,
+        87
+      ],
+      "name": "Formal distance",
+      "lines": [
+        [
+          166.94,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Formal distance",
+          "heading"
+        ],
+        [
+          205.77,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Avoidance",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M555 646L1045 646C1048.87 646 1052 642.87 1052 639L1052 569C1052 565.13 1048.87 562 1045 562L555 562C551.13 562 548 565.13 548 569L548 639C548 642.87 551.13 646 555 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M550 637L551 637C552.11 637 553 636.11 553 635L553 573C553 571.89 552.11 571 551 571L550 571C548.89 571 548 571.89 548 573L548 635C548 636.11 548.89 637 550 637\" fill=\"#225698\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "100-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        1062,
+        561,
+        504,
+        87
+      ],
+      "name": "Licensed teasing",
+      "lines": [
+        [
+          161.77,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Licensed teasing",
+          "heading"
+        ],
+        [
+          168.84,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Joking relationship",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1069 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1069 562C1065.13 562 1062 565.13 1062 569L1062 639C1062 642.87 1065.13 646 1069 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M1064 637L1065 637C1066.11 637 1067 636.11 1067 635L1067 573C1067 571.89 1066.11 571 1065 571L1064 571C1062.89 571 1062 571.89 1062 573L1062 635C1062 636.11 1062.89 637 1064 637\" fill=\"#68428f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "100-step3"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Affinal avoidance can organize intergenerational respect",
+      "lines": [
+        [
+          15,
+          35.83,
+          22.57,
+          3,
+          "#225698",
+          "Affinal avoidance can organize intergenerational respect",
+          "heading"
+        ],
+        [
+          15,
+          71.98,
+          21.5,
+          0,
+          "#152c41",
+          "Rules between certain in-laws establish",
+          "body"
+        ],
+        [
+          15,
+          98.21,
+          21.5,
+          0,
+          "#152c41",
+          "boundaries of interaction, whose local forms",
+          "body"
+        ],
+        [
+          15,
+          124.45,
+          21.5,
+          0,
+          "#152c41",
+          "vary by gender, age, residence and",
+          "body"
+        ],
+        [
+          15,
+          150.67,
+          21.5,
+          0,
+          "#152c41",
+          "expectations of modesty or respect.",
+          "body"
+        ],
+        [
+          15,
+          223.22,
+          18,
+          1,
+          "#225698",
+          "comparative mother-in-law avoidance",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "100-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "A. R. Radcliffe-Brown",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#006f64",
+          "A. R. Radcliffe-Brown",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Joking and avoidance · On Joking",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "Relationships (1940) · Connects patterned",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "conduct to institutionalized combinations of",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "separation and interdependence.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "100-detail2"
+    },
+    {
+      "key": "detail3",
+      "type": "fact",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "Affinal relations in documented Australian societies",
+      "lines": [
+        [
+          15,
+          37.61,
+          24.82,
+          3,
+          "#68428f",
+          "Affinal relations in documented Australian societies",
+          "heading"
+        ],
+        [
+          15,
+          71.98,
+          21.5,
+          0,
+          "#152c41",
+          "Radcliffe-Brown and later ethnographers ·",
+          "body"
+        ],
+        [
+          15,
+          98.21,
+          21.5,
+          0,
+          "#152c41",
+          "Illustrates regulated proximity and interaction",
+          "body"
+        ],
+        [
+          15,
+          124.45,
+          21.5,
+          0,
+          "#152c41",
+          "between certain kin.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1078 892L1555 892C1560.53 892 1565 887.53 1565 882L1565 671C1565 665.47 1560.53 661 1555 661L1078 661C1072.47 661 1068 665.47 1068 671L1068 882C1068 887.53 1072.47 892 1078 892\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "100-detail3"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          72.27,
+          36.93,
+          25,
+          1,
+          "#ffffff",
+          "Radcliffe-Brown compared two ways of managing ambivalent ties. The relationship specifies who may joke with whom.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "100-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper I    /    2.5     •     Bank entries 59, 203, 255",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper I    /    2.5     •     Bank entries 59, 203, 255",
+          "source"
+        ],
+        [
+          1211.96,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper I dimension bank   /   100",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "100-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

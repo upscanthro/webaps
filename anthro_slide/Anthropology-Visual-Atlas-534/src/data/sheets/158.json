@@ -1,0 +1,866 @@
+{
+  "n": 158,
+  "title": "Penetrance and expressivity",
+  "paper": 1,
+  "unit": "9.2",
+  "topic": "Inheritance",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER I     /     9.2     /     INHERITANCE",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER I     /     9.2     /     INHERITANCE",
+          "subtitle"
+        ],
+        [
+          1456.83,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "158    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          87,
+          51.9,
+          1,
+          "#ffffff",
+          "Penetrance and expressivity",
+          "title"
+        ],
+        [
+          1046.91,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Variant • Environment",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "158-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Penetrance and expressivity",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 159,
+          "crop": [
+            50.54,
+            6,
+            364.92,
+            242
+          ],
+          "bounds": [
+            -1057.67,
+            -487.6,
+            417.38,
+            495.76
+          ]
+        }
+      ],
+      "id": "158-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "Polygenic inheritance refers primarily to genes",
+      "lines": [
+        [
+          16,
+          31.07,
+          25.4,
+          3,
+          "#006f64",
+          "Polygenic inheritance refers primarily to genes",
+          "heading"
+        ],
+        [
+          16,
+          62.22,
+          18,
+          0,
+          "#152c41",
+          "Many loci can contribute to one trait, while",
+          "body"
+        ],
+        [
+          16,
+          84.18,
+          18,
+          0,
+          "#152c41",
+          "multifactorial inheritance explicitly includes",
+          "body"
+        ],
+        [
+          16,
+          106.14,
+          18,
+          0,
+          "#152c41",
+          "environmental influences and their interactions",
+          "body"
+        ],
+        [
+          16,
+          128.1,
+          18,
+          0,
+          "#152c41",
+          "with genetic variation where supported by",
+          "body"
+        ],
+        [
+          16,
+          150.06,
+          18,
+          0,
+          "#152c41",
+          "evidence. · polygenic and multifactorial distinction",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "158-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "Autosomal recessive traits require two variants",
+      "lines": [
+        [
+          8,
+          26.31,
+          21.91,
+          1,
+          "#225698",
+          "Autosomal recessive traits require two variants",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "A recessive phenotype generally requires two",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "disease-associated alleles at a locus, which can",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "be identical or different pathogenic alleles in",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "compound heterozygotes.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#225698",
+          "CFTR-associated cystic fibrosis",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M524 171L1031 171\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "158-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "Genotype can correlate with environmental exposure",
+      "lines": [
+        [
+          8,
+          29.79,
+          26.31,
+          3,
+          "#68428f",
+          "Genotype can correlate with environmental exposure",
+          "heading"
+        ],
+        [
+          8,
+          68.59,
+          21,
+          0,
+          "#152c41",
+          "Inherited traits or family history can affect selected",
+          "body"
+        ],
+        [
+          8,
+          94.21,
+          21,
+          0,
+          "#152c41",
+          "activities and environments, making observed",
+          "body"
+        ],
+        [
+          8,
+          119.83,
+          21,
+          0,
+          "#152c41",
+          "genetic differences partly associated with",
+          "body"
+        ],
+        [
+          8,
+          145.45,
+          21,
+          0,
+          "#152c41",
+          "patterned exposure in some designs.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#68428f",
+          "gene–environment correlation",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 174L1561 174\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "158-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Stature shows widespread common-variant architecture",
+      "lines": [
+        [
+          8,
+          28.43,
+          24.6,
+          3,
+          "#97530f",
+          "Stature shows widespread common-variant architecture",
+          "heading"
+        ],
+        [
+          8,
+          68.59,
+          21,
+          0,
+          "#152c41",
+          "Large association studies identify many genomic",
+          "body"
+        ],
+        [
+          8,
+          94.21,
+          21,
+          0,
+          "#152c41",
+          "signals related to adult height, while age, nutrition",
+          "body"
+        ],
+        [
+          8,
+          119.83,
+          21,
+          0,
+          "#152c41",
+          "and disease can modify realized growth and",
+          "body"
+        ],
+        [
+          8,
+          145.45,
+          21,
+          0,
+          "#152c41",
+          "between-cohort means.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#97530f",
+          "Yengo and colleagues (2022)",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M524 384L1031 384\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "158-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Multifactorial traits involve combined causal influences",
+      "lines": [
+        [
+          8,
+          28.87,
+          25.16,
+          3,
+          "#006f64",
+          "Multifactorial traits involve combined causal influences",
+          "heading"
+        ],
+        [
+          8,
+          68.59,
+          21,
+          0,
+          "#152c41",
+          "Variation can reflect several inherited factors",
+          "body"
+        ],
+        [
+          8,
+          94.21,
+          21,
+          0,
+          "#152c41",
+          "together with nutrition, behaviour or other",
+          "body"
+        ],
+        [
+          8,
+          119.83,
+          21,
+          0,
+          "#152c41",
+          "exposures, so genotype at one locus rarely",
+          "body"
+        ],
+        [
+          8,
+          145.45,
+          21,
+          0,
+          "#152c41",
+          "predicts the phenotype reliably.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#006f64",
+          "quantitative and complex trait genetics",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 384L1561 384\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "158-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        298.4,
+        87
+      ],
+      "name": "Variant",
+      "lines": [
+        [
+          110.88,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Variant",
+          "heading"
+        ],
+        [
+          107.21,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Genotype",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L325.4 646C329.27 646 332.4 642.87 332.4 639L332.4 569C332.4 565.13 329.27 562 325.4 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M36 637L37 637C38.11 637 39 636.11 39 635L39 573C39 571.89 38.11 571 37 571L36 571C34.89 571 34 571.89 34 573L34 635C34 636.11 34.89 637 36 637\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "158-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        342.4,
+        561,
+        298.4,
+        87
+      ],
+      "name": "Trait appears?",
+      "lines": [
+        [
+          72.39,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Trait appears?",
+          "heading"
+        ],
+        [
+          99.6,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Penetrance",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M349.4 646L633.8 646C637.67 646 640.8 642.87 640.8 639L640.8 569C640.8 565.13 637.67 562 633.8 562L349.4 562C345.53 562 342.4 565.13 342.4 569L342.4 639C342.4 642.87 345.53 646 349.4 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M344.4 637L345.4 637C346.51 637 347.4 636.11 347.4 635L347.4 573C347.4 571.89 346.51 571 345.4 571L344.4 571C343.29 571 342.4 571.89 342.4 573L342.4 635C342.4 636.11 343.29 637 344.4 637\" fill=\"#225698\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "158-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        650.8,
+        561,
+        298.4,
+        87
+      ],
+      "name": "Degree",
+      "lines": [
+        [
+          111.17,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Degree",
+          "heading"
+        ],
+        [
+          95.74,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Expressivity",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M657.8 646L942.2 646C946.07 646 949.2 642.87 949.2 639L949.2 569C949.2 565.13 946.07 562 942.2 562L657.8 562C653.93 562 650.8 565.13 650.8 569L650.8 639C650.8 642.87 653.93 646 657.8 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M652.8 637L653.8 637C654.91 637 655.8 636.11 655.8 635L655.8 573C655.8 571.89 654.91 571 653.8 571L652.8 571C651.69 571 650.8 571.89 650.8 573L650.8 635C650.8 636.11 651.69 637 652.8 637\" fill=\"#68428f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "158-step3"
+    },
+    {
+      "key": "step4",
+      "type": "step",
+      "box": [
+        959.2,
+        561,
+        298.4,
+        87
+      ],
+      "name": "Other genes",
+      "lines": [
+        [
+          84.15,
+          32.38,
+          22,
+          1,
+          "#97530f",
+          "Other genes",
+          "heading"
+        ],
+        [
+          108.1,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Modifiers",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M966.2 646L1250.6 646C1254.47 646 1257.6 642.87 1257.6 639L1257.6 569C1257.6 565.13 1254.47 562 1250.6 562L966.2 562C962.33 562 959.2 565.13 959.2 569L959.2 639C959.2 642.87 962.33 646 966.2 646\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/><path d=\"M961.2 637L962.2 637C963.31 637 964.2 636.11 964.2 635L964.2 573C964.2 571.89 963.31 571 962.2 571L961.2 571C960.09 571 959.2 571.89 959.2 573L959.2 635C959.2 636.11 960.09 637 961.2 637\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "158-step4"
+    },
+    {
+      "key": "step5",
+      "type": "step",
+      "box": [
+        1267.6,
+        561,
+        298.4,
+        87
+      ],
+      "name": "Environment",
+      "lines": [
+        [
+          81.55,
+          32.38,
+          22,
+          1,
+          "#b83a25",
+          "Environment",
+          "heading"
+        ],
+        [
+          108.65,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Exposure",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1274.6 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1274.6 562C1270.73 562 1267.6 565.13 1267.6 569L1267.6 639C1267.6 642.87 1270.73 646 1274.6 646\" fill=\"#fbede8\" fill-rule=\"evenodd\"/><path d=\"M1269.6 637L1270.6 637C1271.71 637 1272.6 636.11 1272.6 635L1272.6 573C1272.6 571.89 1271.71 571 1270.6 571L1269.6 571C1268.49 571 1267.6 571.89 1267.6 573L1267.6 635C1267.6 636.11 1268.49 637 1269.6 637\" fill=\"#b83a25\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "158-step5"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Traits can combine different genetic levels",
+      "lines": [
+        [
+          15,
+          35.64,
+          22.33,
+          1,
+          "#225698",
+          "Traits can combine different genetic levels",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "A monogenic disorder can have variable",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "severity because modifier genes and",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "exposures affect expression, linking",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "detectable Mendelian segregation with",
+          "body"
+        ],
+        [
+          15,
+          173.91,
+          21.5,
+          0,
+          "#152c41",
+          "complex clinical variation.",
+          "body"
+        ],
+        [
+          15,
+          223.22,
+          18,
+          1,
+          "#225698",
+          "cystic fibrosis severity modifiers",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "158-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "R. A. Fisher",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#006f64",
+          "R. A. Fisher",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Continuous traits from Mendelian factors ·",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "The Correlation Between Relatives on the",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "Supposition of Mendelian Inheritance (1918) ·",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "Connects multiple loci to quantitative",
+          "body"
+        ],
+        [
+          15,
+          173.91,
+          21.5,
+          0,
+          "#152c41",
+          "variation.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "158-detail2"
+    },
+    {
+      "key": "detail3",
+      "type": "fact",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "MELAS families",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#68428f",
+          "MELAS families",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "mtDNA heteroplasmy · Illustrates maternal",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "transmission with variable variant burden.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1078 892L1555 892C1560.53 892 1565 887.53 1565 882L1565 671C1565 665.47 1560.53 661 1555 661L1078 661C1072.47 661 1068 665.47 1068 671L1068 882C1068 887.53 1072.47 892 1078 892\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "158-detail3"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          140.61,
+          36.93,
+          25,
+          1,
+          "#ffffff",
+          "Penetrance counts how many carriers express a trait. Expressivity describes variation among those who do.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "158-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper I    /    9.2     •     Bank entries 80, 29, 99",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper I    /    9.2     •     Bank entries 80, 29, 99",
+          "source"
+        ],
+        [
+          1212.68,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper I dimension bank   /   158",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "158-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

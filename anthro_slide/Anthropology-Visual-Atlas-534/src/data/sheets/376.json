@@ -1,0 +1,295 @@
+{
+  "n": 376,
+  "title": "Balancing the head and trunk",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "376-point0",
+      "key": "point0",
+      "name": "Spinal curves",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Spinal curves",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cervical and lumbar curves help align the trunk above the feet.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "376-point1",
+      "key": "point1",
+      "name": "Vertebral load",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Vertebral load",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Vertebral bodies generally enlarge towards the lumbar region as the load they support increases.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "376-point2",
+      "key": "point2",
+      "name": "Skull base",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Skull base",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "A more inferior foramen magnum positions the head over the spine and reduces balancing effort.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "376-point3",
+      "key": "point3",
+      "name": "Cervical and lumbar",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cervical and lumbar",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Secondary curves",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "376-point4",
+      "key": "point4",
+      "name": "Thoracic and sacral",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Thoracic and sacral",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Primary curves",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "376-point5",
+      "key": "point5",
+      "name": "Foramen magnum",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Foramen magnum",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Opening for the spinal cord",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "376-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Foramen magnum beneath skull → curved spine → load over pelvis",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "376-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "## Skeletal changes due to erect posture,bipedalism and its implications {#h.1v1yuxt}\n- Changes in spinal cord\n- Spinal cord developed for distinctive curves- cervical, thoracic, lumber and sacral.\n- These curves allow the erectness of the spine.\n- From top to bottom the vertebra gradually increases in size; this gives the human vertebral column its characteristic cone shape which is more stable in load bearing function.\n- Change in Skull\n- In a quadrilateral animal, the foramen Magnum is situated more dorsally.\n- In human beings it has shifted forward and downward at the center of the Skull.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h4",
+      "## Skeletal changes due to erect posture,bipedalism and its implications {#h.1v1yuxt}",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Changes in spinal cord",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Spinal cord developed for distinctive curves- cervical, thoracic, lumber and sacral.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- These curves allow the erectness of the spine.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- From top to bottom the vertebra gradually increases in size; this gives the human vertebral column its characteristic cone shape which is more stable in load bearing function.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "th0",
+      "- Change in Skull",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- In a quadrilateral animal, the foramen Magnum is situated more dorsally.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- In human beings it has shifted forward and downward at the center of the Skull.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      2
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

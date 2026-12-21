@@ -1,0 +1,374 @@
+{
+  "n": 412,
+  "title": "Primate origins in geological time",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "412-point0",
+      "key": "point0",
+      "name": "Early candidates",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Early candidates",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Purgatorius is often discussed close to the origins of the primate lineage. Its precise position is debated.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "412-point1",
+      "key": "point1",
+      "name": "Older terminology",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Older terminology",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "“Tertiary” combines the Paleogene and Neogene. Keep its five familiar epochs in chronological order.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "412-point2",
+      "key": "point2",
+      "name": "Quaternary",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Quaternary",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pleistocene precedes Holocene. The boundary reflects geological history rather than a universal cultural transition.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "412-point3",
+      "key": "point3",
+      "name": "Paleogene",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Paleogene",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Paleocene → Eocene → Oligocene",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "412-point4",
+      "key": "point4",
+      "name": "Neogene",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Neogene",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Miocene → Pliocene",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "412-point5",
+      "key": "point5",
+      "name": "Quaternary",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Quaternary",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pleistocene → Holocene",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "412-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Paleocene → Eocene → Oligocene → Miocene → Pliocene → Quaternary",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "412-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tertiary and Quaternary fossil primates;\nPrimates have lived during the past 65 million years, the Cenozoic era,which has seven epochs.\nDuring the Cenozoic, most land masses had tropical or subtropical climates.\nThe mesozoic era had ended with a massive worldwide extinction of plants and animals, including the dinosaurs. Thereafter, mammals replaced reptiles as the dominant large land animals.\nTrees and flowering plants soon proliferated, supplying arboreal foods for the primates that eventually evolved to fill the new niches. Anthropologists are concerned with the Cenozoic era, which includes two periods:\nTertiary and\nQuaternary. Each of these periods is subdivided into epochs.\n**The Tertiary had five epochs: **\n**Paleocene, **\n**Eocene, **\n**Oligocene, **\n**Miocene, and **\nPliocene. **The Quaternary includes just two epochs: **\n**Pleistocene and **\nHolocene Understanding Geological Time Scale:\nTransition\nEarliest primate- Purgatorius, a small mammal that lived on a diet of fruit and insects, was a tree dweller, evolved from insectivore stock before or during the cretaceous period.\nAltiatlasius, which lived some 57 or 56 million years ago, to be the first true primate.\nPresent-day ecosystems are for the most part populated by animals, plants, and single-celled organisms that survived and redeployed after the great extinction event at the end of the Mesozoic.\nAccording to the** arboreal theory**, primates became primates by adapting to arboreal life.\nThe primate traits and trends as adaptations to life high up in the trees.\nA key feature was the importance of sight over smell. The** visual predation hypothesis** suggests that key primate traits developed because they facilitated the capture of insects.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Tertiary and Quaternary fossil primates;",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Primates have lived during the past 65 million years, the Cenozoic era,which has seven epochs.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "During the Cenozoic, most land masses had tropical or subtropical climates.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The mesozoic era had ended with a massive worldwide extinction of plants and animals, including the dinosaurs. Thereafter, mammals replaced reptiles as the dominant large land animals.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Trees and flowering plants soon proliferated, supplying arboreal foods for the primates that eventually evolved to fill the new niches. Anthropologists are concerned with the Cenozoic era, which includes two periods:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Tertiary and",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Quaternary. Each of these periods is subdivided into epochs.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**The Tertiary had five epochs: **",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Paleocene, **",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Eocene, **",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Oligocene, **",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Miocene, and **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Pliocene. **The Quaternary includes just two epochs: **",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Pleistocene and **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Holocene Understanding Geological Time Scale:",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "h30",
+      "Transition",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Earliest primate- Purgatorius, a small mammal that lived on a diet of fruit and insects, was a tree dweller, evolved from insectivore stock before or during the cretaceous period.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Altiatlasius, which lived some 57 or 56 million years ago, to be the first true primate.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Present-day ecosystems are for the most part populated by animals, plants, and single-celled organisms that survived and redeployed after the great extinction event at the end of the Mesozoic.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "According to the** arboreal theory**, primates became primates by adapting to arboreal life.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The primate traits and trends as adaptations to life high up in the trees.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "A key feature was the importance of sight over smell. The** visual predation hypothesis** suggests that key primate traits developed because they facilitated the capture of insects.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

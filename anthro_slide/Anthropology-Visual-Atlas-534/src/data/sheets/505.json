@@ -1,0 +1,322 @@
+{
+  "n": 505,
+  "title": "Assemblies, medicine and ritual",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Tribal contributions",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "505-point0",
+      "key": "point0",
+      "name": "Assemblies",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Assemblies",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The notes compare collective decision-making with Buddhist sanghas. Similar organisation alone cannot establish borrowing.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "505-point1",
+      "key": "point1",
+      "name": "Healing",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Healing",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Datun, roots and turmeric offer examples of shared material practices and local plant knowledge.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "505-point2",
+      "key": "point2",
+      "name": "Interpretation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Interpretation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Distinguish documented exchange from claims of exclusive origin or proven medical effectiveness.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "505-point3",
+      "key": "point3",
+      "name": "Political comparison",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Political comparison",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Collective deliberation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "505-point4",
+      "key": "point4",
+      "name": "Plant knowledge",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Plant knowledge",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Datun, roots and turmeric",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "505-point5",
+      "key": "point5",
+      "name": "Evidence needed",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Evidence needed",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dated contact and routes of transmission",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "505-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Collective deliberation ↔ healing traditions ↔ local religious practices",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "505-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tribal folklore contain anecdotes and legends from hindu epics like Ramayana and Mahabharata\nExample: the Gonds consider themselves descendants of Ravana and Mundas consider themselves descendants of Manu.\nThe early Buddhist Sanghas were modelled on the tribal pattern of social interaction that stressed gender equality and respect for all members.\nMembers of the Sanghas sought to emulate their egalitarian outlook and democratic functioning Contribution to Agriculture\nTribals also played an important role in the development of agricultural practices - such as rotational cropping, fertility maintenance through alternating the cultivation of grains with leaving land fallow or using it for pasture.\nUse of iron was learnt by the Aryans from the Asura tribe. Similarly, the skill of raising rice crops and practice of magico-religious way of dealing with diseases are inherited from tribes.\nTribals of Orissa were instrumental in developing a variety of strains of rice. Contribution to Medicine\nTribal medicine also entered the Ayurveda of Aryans.\nDental care products like datun, roots and condiments like turmeric used in cooking and ointments are also Tribal discoveries, as are many fruit trees and vines.\nAyurvedic cures for arthritis and night blindness owe their origin to Tribal knowledge.\nAryans incorporated the herbs, decoctions, calcined powders, extractions, mixtures and pastes used by the tribals into their medical systems. Savaras were experts in magical practices.\nThey rendered their services to the Aryans. Their magical formulae were so useful to the Aryans that they incorporated some of them into Atharvana Veda.\nTribals like those of Parvatakas, Sabaras (Savaras), Santhals, Gonds and so on were experts in herbal medicine. They used to supply Sarpagandhi, Aswagandhi, Pippali, animal fats to Aryans and others.\nAll this established intercommunication between Aryan and indigenous medical systems. Vedic culture had become a composite of Aryan and non-Aryan cultures. Contribution to religion\nThe interplay of little and great traditions led to the processes of universalisation and parochialisation.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "Tribal folklore contain anecdotes and legends from hindu epics like Ramayana and Mahabharata",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Example: the Gonds consider themselves descendants of Ravana and Mundas consider themselves descendants of Manu.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The early Buddhist Sanghas were modelled on the tribal pattern of social interaction that stressed gender equality and respect for all members.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Members of the Sanghas sought to emulate their egalitarian outlook and democratic functioning Contribution to Agriculture",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Tribals also played an important role in the development of agricultural practices - such as rotational cropping, fertility maintenance through alternating the cultivation of grains with leaving land fallow or using it for pasture.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Use of iron was learnt by the Aryans from the Asura tribe. Similarly, the skill of raising rice crops and practice of magico-religious way of dealing with diseases are inherited from tribes.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Tribals of Orissa were instrumental in developing a variety of strains of rice. Contribution to Medicine",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Tribal medicine also entered the Ayurveda of Aryans.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Dental care products like datun, roots and condiments like turmeric used in cooking and ointments are also Tribal discoveries, as are many fruit trees and vines.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Ayurvedic cures for arthritis and night blindness owe their origin to Tribal knowledge.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Aryans incorporated the herbs, decoctions, calcined powders, extractions, mixtures and pastes used by the tribals into their medical systems. Savaras were experts in magical practices.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "They rendered their services to the Aryans. Their magical formulae were so useful to the Aryans that they incorporated some of them into Atharvana Veda.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Tribals like those of Parvatakas, Sabaras (Savaras), Santhals, Gonds and so on were experts in herbal medicine. They used to supply Sarpagandhi, Aswagandhi, Pippali, animal fats to Aryans and others.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "All this established intercommunication between Aryan and indigenous medical systems. Vedic culture had become a composite of Aryan and non-Aryan cultures. Contribution to religion",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The interplay of little and great traditions led to the processes of universalisation and parochialisation.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

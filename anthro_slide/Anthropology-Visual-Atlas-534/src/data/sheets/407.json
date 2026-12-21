@@ -1,0 +1,332 @@
+{
+  "n": 407,
+  "title": "Brachiation and upright walking",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "407-point0",
+      "key": "point0",
+      "name": "True brachiation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "True brachiation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Gibbons swing below branches using long forelimbs, mobile shoulders and hook-like hands.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "407-point1",
+      "key": "point1",
+      "name": "Assisted suspension",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Assisted suspension",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Spider monkeys can use a prehensile tail as an additional support.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "407-point2",
+      "key": "point2",
+      "name": "Bipedalism",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bipedalism",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Humans rely on an aligned hallux and load-bearing foot. Occasional upright steps occur in other primates.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "407-point3",
+      "key": "point3",
+      "name": "Gibbon",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Gibbon",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hand-over-hand swinging",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "407-point4",
+      "key": "point4",
+      "name": "Spider monkey",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Spider monkey",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tail as additional anchor",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "407-point5",
+      "key": "point5",
+      "name": "Human",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Human",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lower limbs support progression",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "407-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Gibbon · arm swing ↔ spider monkey · tail support ↔ human · legs",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "407-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "**Brachiation **\nIt is a suspensory behaviour in which hands are used as main locomotory organs. It is of following type:\nPrimitive brachiation\nHere, the animal uses both hands alternatively and turns 180 Deg While progressing through a branch.\nTrue brachiation\nIn this there is a flight in the air and the animal jumps from one branch to the other.\nIn such cases both the hands are used (It is a cheat Locomotor pattern of Apes though All Apes are not equally efficient in brachiation.\nGibbons are most efficient brecciated among all Apes because:\n- Very small size of the body - Extremely long forelimb in comparison to Hindlimb - Shortening of the posterior part of the body, converts the body into a compact mass, consisting mainly of trunk which can rotate more easily due to increased centrifugal force. - The collarbone and the nature of attachment of head with the shoulder blade facilitate free rotation of the arm in the overhead position and capable of all round movement\nSemiBrachiation\nWhen some quadrupeds such as Spider Monkey and wooly monkey use their prehensile tail in addition to their hands to suspend and move forward to the branches of the tree\n.\nBipedalism In a man's foot heel the big toe is well developed and not opposable. Also there are two arches on the foot helping in distribution of load while standing.\nThus, skeletal changes in various primates are due to terrestrial arboreal adaptation.\nConsequently, they exploit different kinds of habitat which resulted in diversification of primates.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h4",
+      "**Brachiation **",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "It is a suspensory behaviour in which hands are used as main locomotory organs. It is of following type:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Primitive brachiation",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Here, the animal uses both hands alternatively and turns 180 Deg While progressing through a branch.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "True brachiation",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "In this there is a flight in the air and the animal jumps from one branch to the other.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "In such cases both the hands are used (It is a cheat Locomotor pattern of Apes though All Apes are not equally efficient in brachiation.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Gibbons are most efficient brecciated among all Apes because:",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "p0",
+      "- Very small size of the body - Extremely long forelimb in comparison to Hindlimb - Shortening of the posterior part of the body, converts the body into a compact mass, consisting mainly of trunk which can rotate more easily due to increased centrifugal force. - The collarbone and the nature of attachment of head with the shoulder blade facilitate free rotation of the arm in the overhead position and capable of all round movement",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "SemiBrachiation",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "When some quadrupeds such as Spider Monkey and wooly monkey use their prehensile tail in addition to their hands to suspend and move forward to the branches of the tree",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "p0",
+      ".",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Bipedalism In a man's foot heel the big toe is well developed and not opposable. Also there are two arches on the foot helping in distribution of load while standing.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Thus, skeletal changes in various primates are due to terrestrial arboreal adaptation.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Consequently, they exploit different kinds of habitat which resulted in diversification of primates.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

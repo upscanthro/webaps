@@ -1,0 +1,321 @@
+{
+  "n": 532,
+  "title": "Onge and Nolia • testing parallels",
+  "paper": 2,
+  "unit": "1.3",
+  "topic": "Ethnoarchaeology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "532-point0",
+      "key": "point0",
+      "name": "Onge",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Onge",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The notes compare small cutting implements used for decoration with microliths. Similar use does not prove local continuity.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "532-point1",
+      "key": "point1",
+      "name": "Nolia",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Nolia",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Circular houses and hardened floors on the Andhra–Odisha coast provide construction analogies.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "532-point2",
+      "key": "point2",
+      "name": "Fishing",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Fishing",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Observe boats, nets and choices about metal fasteners. Separate functional resemblance from demonstrated transmission.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "532-point3",
+      "key": "point3",
+      "name": "Onge",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Onge",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Andaman Islands",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "532-point4",
+      "key": "point4",
+      "name": "Nolia",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Nolia",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Andhra–Odisha coast",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "532-point5",
+      "key": "point5",
+      "name": "Test",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Test",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Continuity or independent similarity?",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "532-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Body decoration ↔ microliths • hardened floors ↔ fishing technology • test local continuity",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "532-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Parallel\n**Onges of Andaman and Nicobar\n**\nThese are going to be decorating their body with microliths.\nThey also used microliths for tattooing purposes.\nBut no Mesolithic site has been discovered from here this could be regarded as a parallel to the Prehistoric. Fishing\nSurvival and Parallel\nNolia of Andhra Pradesh and Odisha border\nSurvival\nThey built their houses in a circular shape with circular house is an early practice of prehistoric culture\nThe burn the floor to make it harder which is seen in the Prehistoric period is a survival form then\nParallel\nThese tribes are deeply fisherman using fishing net and fishing boat\nThe boats are devoid of iron they considered iron as in auspicious",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "Parallel",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**Onges of Andaman and Nicobar",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "li2",
+      "These are going to be decorating their body with microliths.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "They also used microliths for tattooing purposes.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "But no Mesolithic site has been discovered from here this could be regarded as a parallel to the Prehistoric. Fishing",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Survival and Parallel",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Nolia of Andhra Pradesh and Odisha border",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Survival",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "They built their houses in a circular shape with circular house is an early practice of prehistoric culture",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "The burn the floor to make it harder which is seen in the Prehistoric period is a survival form then",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Parallel",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "These tribes are deeply fisherman using fishing net and fishing boat",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "The boats are devoid of iron they considered iron as in auspicious",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

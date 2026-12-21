@@ -1,0 +1,886 @@
+{
+  "n": 204,
+  "title": "Trauma and taphonomy",
+  "paper": 1,
+  "unit": "12",
+  "topic": "Applications",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER I     /     12     /     APPLICATIONS",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER I     /     12     /     APPLICATIONS",
+          "subtitle"
+        ],
+        [
+          1451.85,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "204    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          87.08,
+          52,
+          1,
+          "#ffffff",
+          "Trauma and taphonomy",
+          "title"
+        ],
+        [
+          1029.63,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Healing • Site disturbance",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "204-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Trauma and taphonomy",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 210,
+          "crop": [
+            50.54,
+            6,
+            364.92,
+            242
+          ],
+          "bounds": [
+            -320.14,
+            -487.6,
+            1154.91,
+            495.76
+          ]
+        }
+      ],
+      "id": "204-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "Trauma interpretation assesses timing",
+      "lines": [
+        [
+          16,
+          27.59,
+          21,
+          1,
+          "#006f64",
+          "Trauma interpretation assesses timing",
+          "heading"
+        ],
+        [
+          16,
+          51.53,
+          21,
+          1,
+          "#006f64",
+          "and possible mechanism",
+          "heading"
+        ],
+        [
+          16,
+          76.31,
+          17,
+          0,
+          "#152c41",
+          "Signs of healing and fracture characteristics assist",
+          "body"
+        ],
+        [
+          16,
+          97.05,
+          17,
+          0,
+          "#152c41",
+          "assessment of injuries before, around or after death,",
+          "body"
+        ],
+        [
+          16,
+          117.79,
+          17,
+          0,
+          "#152c41",
+          "while cause and manner may require pathology and",
+          "body"
+        ],
+        [
+          16,
+          138.53,
+          17,
+          0,
+          "#152c41",
+          "other evidence. · forensic skeletal trauma",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "204-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "Taphonomy contextualizes decomposition and disturbance",
+      "lines": [
+        [
+          8,
+          27.72,
+          23.7,
+          3,
+          "#225698",
+          "Taphonomy contextualizes decomposition and disturbance",
+          "heading"
+        ],
+        [
+          8,
+          68.59,
+          21,
+          0,
+          "#152c41",
+          "Evaluating burning, weathering, scavenging and",
+          "body"
+        ],
+        [
+          8,
+          94.21,
+          21,
+          0,
+          "#152c41",
+          "water movement helps distinguish",
+          "body"
+        ],
+        [
+          8,
+          119.83,
+          21,
+          0,
+          "#152c41",
+          "postdepositional changes from patterns potentially",
+          "body"
+        ],
+        [
+          8,
+          145.45,
+          21,
+          0,
+          "#152c41",
+          "relevant to events around death and burial.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#225698",
+          "forensic taphonomy",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M524 174L1031 174\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "204-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "Trauma interpretation separates timing and cause",
+      "lines": [
+        [
+          8,
+          25.41,
+          20.78,
+          1,
+          "#68428f",
+          "Trauma interpretation separates timing and cause",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Bone healing, fracture morphology and",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "postdepositional context help distinguish",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "antemortem, perimortem and postmortem change,",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "with causal interpretation limited by the actual",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "evidence.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#68428f",
+          "skeletal trauma timing",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 171L1561 171\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "204-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Disaster identification integrates several disciplines",
+      "lines": [
+        [
+          8,
+          30.07,
+          26.67,
+          3,
+          "#97530f",
+          "Disaster identification integrates several disciplines",
+          "heading"
+        ],
+        [
+          8,
+          68.2,
+          20.5,
+          0,
+          "#152c41",
+          "Anthropologists support sorting, profile",
+          "body"
+        ],
+        [
+          8,
+          93.21,
+          20.5,
+          0,
+          "#152c41",
+          "construction and recovery · dental, genetic,",
+          "body"
+        ],
+        [
+          8,
+          118.22,
+          20.5,
+          0,
+          "#152c41",
+          "fingerprint and documentary specialists combine",
+          "body"
+        ],
+        [
+          8,
+          143.22,
+          20.5,
+          0,
+          "#152c41",
+          "findings to identify victims according to agreed",
+          "body"
+        ],
+        [
+          8,
+          168.23,
+          20.5,
+          0,
+          "#152c41",
+          "standards.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#97530f",
+          "INTERPOL disaster victim identification",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M524 384L1031 384\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "204-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Bone only partially constrains soft tissue",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#006f64",
+          "Bone only partially constrains soft tissue",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Adiposity, hair and ear form are incompletely",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "constrained by the skull, requiring restrained",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "choices and explicit limits when faces are shown",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "to the public.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#006f64",
+          "scientific limits of approximation",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 381L1561 381\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "204-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        365,
+        87
+      ],
+      "name": "Healing",
+      "lines": [
+        [
+          19.55,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "1",
+          "heading"
+        ],
+        [
+          158.58,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Healing",
+          "heading"
+        ],
+        [
+          144.25,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Antemortem",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L392 646C395.87 646 399 642.87 399 639L399 569C399 565.13 395.87 562 392 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M72 603C72 594.72 65.28 588 57 588C48.72 588 42 594.72 42 603C42 611.28 48.72 618 57 618C65.28 618 72 611.28 72 603\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M401 603L415.6 603\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "204-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        423,
+        561,
+        365,
+        87
+      ],
+      "name": "Fresh-bone response",
+      "lines": [
+        [
+          17.96,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "2",
+          "heading"
+        ],
+        [
+          83.74,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Fresh-bone response",
+          "heading"
+        ],
+        [
+          146.06,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Near death?",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M430 646L781 646C784.87 646 788 642.87 788 639L788 569C788 565.13 784.87 562 781 562L430 562C426.13 562 423 565.13 423 569L423 639C423 642.87 426.13 646 430 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M461 603C461 594.72 454.28 588 446 588C437.72 588 431 594.72 431 603C431 611.28 437.72 618 446 618C454.28 618 461 611.28 461 603\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M421 603L413.06 607.24L413.06 598.76L421 603\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M790 603L804.6 603\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "204-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        812,
+        561,
+        365,
+        87
+      ],
+      "name": "Dry break",
+      "lines": [
+        [
+          17.84,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "3",
+          "heading"
+        ],
+        [
+          147.12,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Dry break",
+          "heading"
+        ],
+        [
+          134.31,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Later damage?",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M819 646L1170 646C1173.87 646 1177 642.87 1177 639L1177 569C1177 565.13 1173.87 562 1170 562L819 562C815.13 562 812 565.13 812 569L812 639C812 642.87 815.13 646 819 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M850 603C850 594.72 843.28 588 835 588C826.72 588 820 594.72 820 603C820 611.28 826.72 618 835 618C843.28 618 850 611.28 850 603\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M810 603L802.06 607.24L802.06 598.76L810 603\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M1179 603L1193.6 603\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "204-step3"
+    },
+    {
+      "key": "step4",
+      "type": "step",
+      "box": [
+        1201,
+        561,
+        365,
+        87
+      ],
+      "name": "Site disturbance",
+      "lines": [
+        [
+          17.59,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "4",
+          "heading"
+        ],
+        [
+          111.51,
+          32.38,
+          22,
+          1,
+          "#97530f",
+          "Site disturbance",
+          "heading"
+        ],
+        [
+          146.72,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Taphonomy",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1208 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1208 562C1204.13 562 1201 565.13 1201 569L1201 639C1201 642.87 1204.13 646 1208 646\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/><path d=\"M1239 603C1239 594.72 1232.28 588 1224 588C1215.72 588 1209 594.72 1209 603C1209 611.28 1215.72 618 1224 618C1232.28 618 1239 611.28 1239 603\" fill=\"#97530f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1199 603L1191.06 607.24L1191.06 598.76L1199 603\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "204-step4"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Controlled excavation preserves spatial evidence",
+      "lines": [
+        [
+          15,
+          38.53,
+          25.99,
+          3,
+          "#225698",
+          "Controlled excavation preserves spatial evidence",
+          "heading"
+        ],
+        [
+          15,
+          71.98,
+          21.5,
+          0,
+          "#152c41",
+          "Mapping layers, body position and associated",
+          "body"
+        ],
+        [
+          15,
+          98.21,
+          21.5,
+          0,
+          "#152c41",
+          "objects makes it possible to assess",
+          "body"
+        ],
+        [
+          15,
+          124.45,
+          21.5,
+          0,
+          "#152c41",
+          "disturbance and associations rather than",
+          "body"
+        ],
+        [
+          15,
+          150.67,
+          21.5,
+          0,
+          "#152c41",
+          "treating recovered remains as isolated",
+          "body"
+        ],
+        [
+          15,
+          176.91,
+          21.5,
+          0,
+          "#152c41",
+          "laboratory material.",
+          "body"
+        ],
+        [
+          15,
+          223.22,
+          18,
+          1,
+          "#225698",
+          "excavation of clandestine burials",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "204-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "William Bass",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#006f64",
+          "William Bass",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Skeletal analysis and decomposition ·",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "Research and field manuals · Provides",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "foundations for recovery and comparative",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "taphonomy.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "204-detail2"
+    },
+    {
+      "key": "detail3",
+      "type": "fact",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "Degraded bone or teeth from a disaster site",
+      "lines": [
+        [
+          15,
+          35.44,
+          22.07,
+          1,
+          "#68428f",
+          "Degraded bone or teeth from a disaster site",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Molecular identification · Separates direct",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "identification and maternal-line or relative",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "evidence.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1078 892L1555 892C1560.53 892 1565 887.53 1565 882L1565 671C1565 665.47 1560.53 661 1555 661L1078 661C1072.47 661 1068 665.47 1068 671L1068 882C1068 887.53 1072.47 892 1078 892\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "204-detail3"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          100.72,
+          36.93,
+          25,
+          1,
+          "#ffffff",
+          "Healing supports injury before death. A fresh-bone fracture can occur after death while bone still retains moisture.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "204-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper I    /    12     •     Bank entries 299, 56, 77",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper I    /    12     •     Bank entries 299, 56, 77",
+          "source"
+        ],
+        [
+          1208.89,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper I dimension bank   /   204",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "204-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

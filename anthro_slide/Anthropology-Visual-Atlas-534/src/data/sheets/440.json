@@ -1,0 +1,345 @@
+{
+  "n": 440,
+  "title": "Belan Valley and Bhimbetka",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Palaeolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "440-point0",
+      "key": "point0",
+      "name": "Belan sequence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Belan sequence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Uttar Pradesh’s Belan Valley preserves successive occupations extending into the Mesolithic.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "440-point1",
+      "key": "point1",
+      "name": "Material culture",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Material culture",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare blades and other retouched pieces with the local environment and settlement evidence.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "440-point2",
+      "key": "point2",
+      "name": "Bhimbetka",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bhimbetka",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Successive levels in central Indian shelters allow comparison across periods at one locality.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "440-point3",
+      "key": "point3",
+      "name": "Belan",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Belan",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mirzapur–Prayagraj region",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "440-point4",
+      "key": "point4",
+      "name": "Lohanda Nala",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lohanda Nala",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bone object, figurine reading debated",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "440-point5",
+      "key": "point5",
+      "name": "Bhimbetka",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bhimbetka",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shelter III F-23",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "440-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Stratified occupations → compare tools and subsistence across phases",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "440-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "1 Belan Valley(Its a mesolithic site also)\nBelan valley is an archaeological site located in Uttar Pradesh.\nIt was excavated in 1980 by GR. Sharma, along the river Belan in Allahabad.\nFour layers of depositions were mapped, out of which the second layer from the top has yielded Upper Palacolithic\nClimate\nThe region experienced the last phase of pluvial and inter-pluvial climate associated with the Pleistocene epoch. Material Culture\nMaterial Culture\nA variety of blade tools have been excavated, including micro and macro blades, backed blades, and shouldered blade\nSocial Life\nBased on the tools found, the economy was built on hunting-gathering.\nBesides the tools, a small artificial stone structure has been unearthed.\nIt has a circular platform of sand store blocks, in the centre of which is a natural concretion having a series of etched concentric triangles. This struct has been referred as the 'shrine,\" and indicates a religious element.\nA female figurine made on bone has also been found. However, some believe it to be a fishing harpoon.\nConclusion\nBelan valley's importance lies in the fact that it was among the first Indian sites to yield a clear Upper Palaeolith tradition, thus fixing the chronology of Indian Palaeolithic culture.\n2. Bhimbetka (refer Middle Paleolithic)\nIt was discovered by **V.S. Wakankar (1957). **\nBetween 1973-1976,** V.N. Misra **excavated one of its largest cave shelters, numbered III F-23. This shelter has yielded eight cultural formations, out of which the fourth layer from top represents Upper Palaeolithic.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "1 Belan Valley(Its a mesolithic site also)",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Belan valley is an archaeological site located in Uttar Pradesh.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "It was excavated in 1980 by GR. Sharma, along the river Belan in Allahabad.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Four layers of depositions were mapped, out of which the second layer from the top has yielded Upper Palacolithic",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Climate",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The region experienced the last phase of pluvial and inter-pluvial climate associated with the Pleistocene epoch. Material Culture",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Material Culture",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "A variety of blade tools have been excavated, including micro and macro blades, backed blades, and shouldered blade",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "li0",
+      "Social Life",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Based on the tools found, the economy was built on hunting-gathering.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Besides the tools, a small artificial stone structure has been unearthed.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "It has a circular platform of sand store blocks, in the centre of which is a natural concretion having a series of etched concentric triangles. This struct has been referred as the 'shrine,\" and indicates a religious element.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "A female figurine made on bone has also been found. However, some believe it to be a fishing harpoon.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Conclusion",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Belan valley's importance lies in the fact that it was among the first Indian sites to yield a clear Upper Palaeolith tradition, thus fixing the chronology of Indian Palaeolithic culture.",
+      null,
+      0
+    ],
+    [
+      "h30",
+      "2. Bhimbetka (refer Middle Paleolithic)",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "It was discovered by **V.S. Wakankar (1957). **",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Between 1973-1976,** V.N. Misra **excavated one of its largest cave shelters, numbered III F-23. This shelter has yielded eight cultural formations, out of which the fourth layer from top represents Upper Palaeolithic.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

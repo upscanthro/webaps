@@ -1,0 +1,413 @@
+{
+  "n": 423,
+  "title": "Brain, arms, legs and feet",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "423-point0",
+      "key": "point0",
+      "name": "Brain",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Brain",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Larger average brain size is one difference. Organisation and development also matter.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "423-point1",
+      "key": "point1",
+      "name": "Upper limbs",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Upper limbs",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Long arms support climbing and suspension in many apes. Human hands specialise in precise manipulation.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "423-point2",
+      "key": "point2",
+      "name": "Lower limbs",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lower limbs",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Long legs, inward-sloping femora, an aligned hallux and arches support habitual upright travel.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "423-point3",
+      "key": "point3",
+      "name": "Hand",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hand",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Precision and power grips",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "423-point4",
+      "key": "point4",
+      "name": "Knee",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Knee",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Valgus angle in humans",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "423-point5",
+      "key": "point5",
+      "name": "Foot",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Foot",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Arch and aligned great toe",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "423-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Reach and grasp ↔ balance and propulsion • compare limb proportions",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "423-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Brain\nBrain in man is not only much larger than that of apes but also highly developed.\nThe weight of man’s brain is three times as heavy as that of a gorilla, the largest ape.\nThe frontal region of the human brain is especially developed and the cerebral cortex presents a much more complex development than that of the apes.\nThe brain case in the man is largest ranging from 1300 to 1450 cc.\nThe average cranial capacity of gorilla is 549, chimpanzee 400, orangutan 416 and gibbon 98 cc respectively.\nArms\nMan\nApes\n- The lower arm is a movable lever and hence shortened.\n- In apes the arms are greatly elongated, an adaptation to the habit of hanging and walking in branches.\n- In apes upper arms act as movable levers and hence the length is short.\nLegs\nMan\nApes\n- In man femur (Thigh Bone) is long, slender and elongated.\n- The ridges for muscle development in femur are greatly developed in man than in the apes. The linea aspera, a rough ridge on the back side of the femur is characteristic to the man.it has resulted due to great development of the extensor muscle which play an important part in erect posture and the bipedal gait.\n- The femur (Thigh Bone) of ape is short, thick and curved.\n- The ridges for muscle development in femur are not developed.\nFoot\nThe foot of man has witnessed a remarkable change due to its new mode of locomotion. The foot supports the weight of the body and helps in walking and standing erect.\nIn apes the foot is used both for locomotion and grasping of the tree branches.\nThe great toe in man is not opposable.\nThe lateral toes are reduced in size and the fifth one rudimentary. Language & Speech\nMan is distinguished from the apes mainly by his ability of articulating speech. But there are some scientists who have felt that the use of some sort of language among apes.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "Brain",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Brain in man is not only much larger than that of apes but also highly developed.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The weight of man’s brain is three times as heavy as that of a gorilla, the largest ape.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The frontal region of the human brain is especially developed and the cerebral cortex presents a much more complex development than that of the apes.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The brain case in the man is largest ranging from 1300 to 1450 cc.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The average cranial capacity of gorilla is 549, chimpanzee 400, orangutan 416 and gibbon 98 cc respectively.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "p0",
+      "Arms",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Man",
+      null,
+      816
+    ],
+    [
+      "th0",
+      "Apes",
+      null,
+      816
+    ],
+    [
+      "td0",
+      "- The lower arm is a movable lever and hence shortened.",
+      null,
+      816
+    ],
+    [
+      "td0",
+      "- In apes the arms are greatly elongated, an adaptation to the habit of hanging and walking in branches.",
+      null,
+      816
+    ],
+    [
+      "td0",
+      "- In apes upper arms act as movable levers and hence the length is short.",
+      null,
+      816
+    ],
+    [
+      "p0",
+      "Legs",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Man",
+      null,
+      818
+    ],
+    [
+      "th0",
+      "Apes",
+      null,
+      818
+    ],
+    [
+      "td0",
+      "- In man femur (Thigh Bone) is long, slender and elongated.",
+      null,
+      818
+    ],
+    [
+      "td0",
+      "- The ridges for muscle development in femur are greatly developed in man than in the apes. The linea aspera, a rough ridge on the back side of the femur is characteristic to the man.it has resulted due to great development of the extensor muscle which play an important part in erect posture and the bipedal gait.",
+      null,
+      818
+    ],
+    [
+      "td0",
+      "- The femur (Thigh Bone) of ape is short, thick and curved.",
+      null,
+      818
+    ],
+    [
+      "td0",
+      "- The ridges for muscle development in femur are not developed.",
+      null,
+      818
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "p0",
+      "Foot",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The foot of man has witnessed a remarkable change due to its new mode of locomotion. The foot supports the weight of the body and helps in walking and standing erect.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "In apes the foot is used both for locomotion and grasping of the tree branches.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The great toe in man is not opposable.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The lateral toes are reduced in size and the fifth one rudimentary. Language & Speech",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Man is distinguished from the apes mainly by his ability of articulating speech. But there are some scientists who have felt that the use of some sort of language among apes.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {
+    "816": [
+      [
+        "Man",
+        "Apes"
+      ],
+      [
+        "The lower arm is a movable lever and hence shortened.",
+        "In apes the arms are greatly elongated, an adaptation to the habit of hanging and walking in branches.\nIn apes upper arms act as movable levers and hence the length is short."
+      ]
+    ],
+    "818": [
+      [
+        "Man",
+        "Apes"
+      ],
+      [
+        "In man femur (Thigh Bone)  is long, slender and elongated.\nThe ridges for muscle development in femur are greatly developed in man than in the apes. The linea aspera, a rough ridge on the back side of the femur is characteristic to the man.it has resulted due to great development of the extensor muscle which play an important part in erect posture and the bipedal gait.",
+        "The femur (Thigh Bone) of ape is short, thick and curved.\nThe ridges for muscle development in femur are not developed."
+      ]
+    ]
+  }
+}

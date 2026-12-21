@@ -1,0 +1,346 @@
+{
+  "n": 354,
+  "title": "From measurement to populations",
+  "paper": 1,
+  "unit": "1.3",
+  "topic": "Branches of anthropology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "354-point0",
+      "key": "point0",
+      "name": "Early physical anthropology",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Early physical anthropology",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Broca’s comparative programme relied on measurement and skeletal observations.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "354-point1",
+      "key": "point1",
+      "name": "Historical typologies",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Historical typologies",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Early racial classifications used selected traits to construct fixed groups. Human variation overlaps across populations.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "354-point2",
+      "key": "point2",
+      "name": "Indian fieldwork",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Indian fieldwork",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "D. N. Majumdar combined anthropometry and ethnography to relate bodily variation to community context.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "354-point3",
+      "key": "point3",
+      "name": "Measurement",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Measurement",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Body dimensions and skull form",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "354-point4",
+      "key": "point4",
+      "name": "Problem with types",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Problem with types",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Variation within and across populations",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "354-point5",
+      "key": "point5",
+      "name": "D. N. Majumdar",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "D. N. Majumdar",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Measurements + community history",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "354-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Broca → anthropometry → variation • historical racial types are obsolete",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "354-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "(b) Biological Anthropology\nDefinition:\nBiological Anthropology is also known as physical anthropology.\nIt deals with the biological origin, evolution and variations of human beings. It is interested in the comparative study of the past, present and future of human life from a biological point of view.\nPhysical Anthropology is the oldest branch of anthropology that is primarily concerned with human evolution within the context of culture. Biological science has made a huge contribution to Physical anthropology of these organic evolution and principles of genetics are significant. Thoughts of anthropologist:\nPaul Broca defines Biological Anthropology as “the science whose objective is the study of humanity considered as a whole in its parts and in relationship to the rest of nature”.\nIn course of time the study of physical anthropology became more specialized and scholars like Weiner, Ashley Montagu, Hooton, Barnett, and Zuckerman contributed towards the study and development of the varied sub-fields of physical anthropological studies.\nThe modern trend in physical anthropology started from the beginning of the 19th century.\nFranz Boas (1858-1942) laid emphasis on the study of human races in terms of culture.\nThe problem of race has been treated from the different angles by anthropologists like:\nHuxley and Haddon (We Europeans, 1935),\n**Dahlberg **(Race, Reason and Rubbish, 1942),\nAshley- Montagu (Man's Most Dangerous Myth, 1945),\n**Washburn (**The Races of Europe, 1945),\n**Boyd **(Genetics and the Races of Man, 1950).\nThe UNESCO statement on the nature of Race and Race differences (1952) has presented an integrated view of a number of physical anthropologists and geneticists, which has resulted in a publication like. The Race Question in Modern Science, in the year 1956, in the study and analysis of Race. (Sarkar: 1997)\n**Iravathi karve **studied Anthropometric Measurements Of The Marathas.\n**DN Majumdar **combined anthropometric surveys with ethnographic investigations. **He tried to coordinate between the cultural anthropology and physical anthropology. ** Sub Branches:\nThere are many sub-branches/fields in biological anthropology. They are Primatology, Paleoanthropology, Human Genetics, Forensic Anthropology, Serology (ABO Blood Group), Dermatoglyphics, etc.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "(b) Biological Anthropology",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Definition:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Biological Anthropology is also known as physical anthropology.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It deals with the biological origin, evolution and variations of human beings. It is interested in the comparative study of the past, present and future of human life from a biological point of view.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Physical Anthropology is the oldest branch of anthropology that is primarily concerned with human evolution within the context of culture. Biological science has made a huge contribution to Physical anthropology of these organic evolution and principles of genetics are significant. Thoughts of anthropologist:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Paul Broca defines Biological Anthropology as “the science whose objective is the study of humanity considered as a whole in its parts and in relationship to the rest of nature”.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "In course of time the study of physical anthropology became more specialized and scholars like Weiner, Ashley Montagu, Hooton, Barnett, and Zuckerman contributed towards the study and development of the varied sub-fields of physical anthropological studies.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The modern trend in physical anthropology started from the beginning of the 19th century.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Franz Boas (1858-1942) laid emphasis on the study of human races in terms of culture.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The problem of race has been treated from the different angles by anthropologists like:",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "Huxley and Haddon (We Europeans, 1935),",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "**Dahlberg **(Race, Reason and Rubbish, 1942),",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "Ashley- Montagu (Man's Most Dangerous Myth, 1945),",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "**Washburn (**The Races of Europe, 1945),",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "**Boyd **(Genetics and the Races of Man, 1950).",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The UNESCO statement on the nature of Race and Race differences (1952) has presented an integrated view of a number of physical anthropologists and geneticists, which has resulted in a publication like. The Race Question in Modern Science, in the year 1956, in the study and analysis of Race. (Sarkar: 1997)",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**Iravathi karve **studied Anthropometric Measurements Of The Marathas.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**DN Majumdar **combined anthropometric surveys with ethnographic investigations. **He tried to coordinate between the cultural anthropology and physical anthropology. ** Sub Branches:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "There are many sub-branches/fields in biological anthropology. They are Primatology, Paleoanthropology, Human Genetics, Forensic Anthropology, Serology (ABO Blood Group), Dermatoglyphics, etc.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

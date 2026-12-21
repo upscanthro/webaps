@@ -1,0 +1,343 @@
+{
+  "n": 479,
+  "title": "From Clactonian flakes to polished celts",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Chalcolithic and megalithic cultures",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "479-point0",
+      "key": "point0",
+      "name": "Clactonian and Levallois",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Clactonian and Levallois",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Contrast direct flake removals with deliberate preparation of core convexities and platform.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "479-point1",
+      "key": "point1",
+      "name": "Retouch and hafting",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Retouch and hafting",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Modify a blank’s edge, then fix it to a shaft or handle. Different techniques can coexist.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "479-point2",
+      "key": "point2",
+      "name": "Polishing",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Polishing",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chipping → pecking → grinding → polishing. Compare with pressure flaking of small inserts.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "479-point3",
+      "key": "point3",
+      "name": "Levallois",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Levallois",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Prepared flake removal",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "479-point4",
+      "key": "point4",
+      "name": "Mousterian",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mousterian",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Variable retouched flake industries",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "479-point5",
+      "key": "point5",
+      "name": "Microliths",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Microliths",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Backed inserts and pressure flaking",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "479-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Core preparation → controlled removal → retouch • grinding shapes a cutting edge",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "479-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "- Clactonian Technique\n- It originally involves use of anvil technique to produce large flake tools.\n- From the name of the type site Clacton-on-sea, this technology is known as Clactonian method.\n- In this case a naturally flattened surface is used as striking platform of the hammer; such flakes will have a prominent bulb of percussion on the main flake surface near the striking platform, and the angle between the main flake surface and the striking platform is always greater than 90 degree or roughly 120 degree\n- Levalloisian Technique\n- The stone tool-making Levallois technique involves preparing a raw block of stone by striking pieces off the edges until it is shaped something like a turtle shell: flat on the bottom and humped on the top.\n- Mousterian Technique\n- The Mousterian stone tool production type is considered a technological step forward consisting of a transition from Lower Paleolithic hand-held Acheulean hand axes to hafted tools.\n- Hafted tools are stone points or blades mounted on wooden shafts and wielded as spears or perhaps bow and arrow.\nFluting technique- Mesolithic tool culture is characterised by the use of small chipped stone pieces called microliths.\n- These were prepared by pressure flaking or fluting technique. Microliths were either geometric or non-geometric in shape. They were used as composite tools, attached to arrows, harpoons and blades.\n**Neolithic Grinding and Polishing **- This technique is the characteristic feature of making the Neolithic tools.\n- Though the Neolithic stone tools are shaped by applying various methods of percussion flaking and pecking, the rough flaking or pecking surfaces are further worked by grinding and polishing technique to produce smooth and polished surfaces.\n- Neolithic culture is characterized by the making of smoothed surface stone tools generally known as celts. These smooth surface tools are produced by grinding and polishing method/technique.\n- This technique has four stages like chipping, pecking, grinding and finally polishing\nConclusion:- Stone tools are the only preserved archaeological remains of prehistoric man while many of their handiworks are lost in course of time.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "th0",
+      "- Clactonian Technique",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- It originally involves use of anvil technique to produce large flake tools.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- From the name of the type site Clacton-on-sea, this technology is known as Clactonian method.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- In this case a naturally flattened surface is used as striking platform of the hammer; such flakes will have a prominent bulb of percussion on the main flake surface near the striking platform, and the angle between the main flake surface and the striking platform is always greater than 90 degree or roughly 120 degree",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "th0",
+      "- Levalloisian Technique",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The stone tool-making Levallois technique involves preparing a raw block of stone by striking pieces off the edges until it is shaped something like a turtle shell: flat on the bottom and humped on the top.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      2
+    ],
+    [
+      "th0",
+      "- Mousterian Technique",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The Mousterian stone tool production type is considered a technological step forward consisting of a transition from Lower Paleolithic hand-held Acheulean hand axes to hafted tools.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Hafted tools are stone points or blades mounted on wooden shafts and wielded as spears or perhaps bow and arrow.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "th0",
+      "Fluting technique- Mesolithic tool culture is characterised by the use of small chipped stone pieces called microliths.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- These were prepared by pressure flaking or fluting technique. Microliths were either geometric or non-geometric in shape. They were used as composite tools, attached to arrows, harpoons and blades.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "**Neolithic Grinding and Polishing **- This technique is the characteristic feature of making the Neolithic tools.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Though the Neolithic stone tools are shaped by applying various methods of percussion flaking and pecking, the rough flaking or pecking surfaces are further worked by grinding and polishing technique to produce smooth and polished surfaces.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Neolithic culture is characterized by the making of smoothed surface stone tools generally known as celts. These smooth surface tools are produced by grinding and polishing method/technique.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- This technique has four stages like chipping, pecking, grinding and finally polishing",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Conclusion:- Stone tools are the only preserved archaeological remains of prehistoric man while many of their handiworks are lost in course of time.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

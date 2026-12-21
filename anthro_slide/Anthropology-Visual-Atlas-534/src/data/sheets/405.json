@@ -1,0 +1,321 @@
+{
+  "n": 405,
+  "title": "Life in the canopy",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "405-point0",
+      "key": "point0",
+      "name": "Shoulder",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shoulder",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Retention of a clavicle and mobile shoulder permits reaching in several directions.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "405-point1",
+      "key": "point1",
+      "name": "Grip",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Grip",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Opposable digits and sensitive pads help animals hold branches of different sizes.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "405-point2",
+      "key": "point2",
+      "name": "Vision and learning",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Vision and learning",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Depth perception guides landing. Extended development allows young primates to master routes.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "405-point3",
+      "key": "point3",
+      "name": "Clavicle",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Clavicle",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shoulder mobility",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "405-point4",
+      "key": "point4",
+      "name": "Tactile pads",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tactile pads",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Contact and grip",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "405-point5",
+      "key": "point5",
+      "name": "Binocular vision",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Binocular vision",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Judge the next branch",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "405-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mobile shoulder + grasping digits + depth perception → safe branch travel",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "405-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "1.5 Primate Adaptations; (Arboreal and Terrestrial) Primate Taxonomy; Part II\nPrimate Adaptations;\nGeneral Adaptation:\nPrimates have diversified in arboreal and terrestrial habitats (trees, bushes and land) and retain many characteristics facilitating adaptations to these environments:\nRetention of the collar bone in the pectoral girdle.\nShoulder joints with a high degree of movement in all directions.\nPossession of five digits on the fore and hind limbs with opposable thumbs and big toes facilitating them in grasping objects and climbing trees.\nPresence of nails on the fingers and toes in most species.\nOrbits encircled in a bony rim facilitating rotation of eyeballs in the socket.\nTrend towards a reduced snout and flattened face supposedly leading to the development of vision at the expense of olfaction.\nComplex visual system with stereoscopic vision, high visual acuity and color vision – all contributing to quicker movements on the trees.\nDifferentiation of the enlarged cerebral cortex.\nReduction in the number of teeth compared to primitive mammals.\nLonger gestation and developmental period; and",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h10",
+      "1.5 Primate Adaptations; (Arboreal and Terrestrial) Primate Taxonomy; Part II",
+      null,
+      0
+    ],
+    [
+      "h20",
+      "Primate Adaptations;",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "General Adaptation:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Primates have diversified in arboreal and terrestrial habitats (trees, bushes and land) and retain many characteristics facilitating adaptations to these environments:",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Retention of the collar bone in the pectoral girdle.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Shoulder joints with a high degree of movement in all directions.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Possession of five digits on the fore and hind limbs with opposable thumbs and big toes facilitating them in grasping objects and climbing trees.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Presence of nails on the fingers and toes in most species.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Orbits encircled in a bony rim facilitating rotation of eyeballs in the socket.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Trend towards a reduced snout and flattened face supposedly leading to the development of vision at the expense of olfaction.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Complex visual system with stereoscopic vision, high visual acuity and color vision – all contributing to quicker movements on the trees.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Differentiation of the enlarged cerebral cortex.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Reduction in the number of teeth compared to primitive mammals.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Longer gestation and developmental period; and",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

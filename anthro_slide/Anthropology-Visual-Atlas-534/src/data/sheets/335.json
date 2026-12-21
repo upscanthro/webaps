@@ -1,0 +1,274 @@
+{
+  "n": 335,
+  "title": "Anthropology across time and place",
+  "paper": 1,
+  "unit": "1.1",
+  "topic": "Scope and development",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "335-point0",
+      "key": "point0",
+      "name": "Biological variation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Biological variation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Physiology, genes, nutritional history and evolution explain variation within and between populations.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "335-point1",
+      "key": "point1",
+      "name": "Social life",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Social life",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Language, politics, religion and family organise routine behaviour and exceptional ceremonies.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "335-point2",
+      "key": "point2",
+      "name": "Comparison",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Comparison",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "An Indian religious community and fossil evidence from the UAE pose different questions about the same species.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "335-point3",
+      "key": "point3",
+      "name": "Study of humanity",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Study of humanity",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Anthropos + logos",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "335-point4",
+      "key": "point4",
+      "name": "Biological record",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Biological record",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Genes, growth, diet, fossils",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "335-point5",
+      "key": "point5",
+      "name": "Cultural record",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cultural record",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Language, politics, ritual, family",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "335-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Biology × language × everyday life → human diversity",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "335-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "1.1 Meaning, scope and development of Anthropology:\nMeaning:\nAnthropology is the study of origin, development and nature of the human species, the study of anthropology is concerned both with the biological features that make us human (such as physiology, genetic makeup, nutritional history and evolution) and with s**ocial aspects (such as language, culture, politics, family and religion). **\nWhether studying a religious community in India, or human evolutionary fossils in the UAE, anthropologists are concerned with many aspects of people’s lives: the everyday practices as well as the more dramatic rituals, ceremonies and processes which define us as human beings. Thus, Anthropology can be understood as the study of science of human beings that is the study of humanity.\nHolistic Science\nAs a matter of fact Anthropology is a comparative and integrated discipline that examines all societies and fields and models as well as simple and complex.\nThis is also considered as a Holistic Science as it also studies the whole of human condition past present and future as well as Biology society language and culture.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h10",
+      "1.1 Meaning, scope and development of Anthropology:",
+      null,
+      0
+    ],
+    [
+      "h20",
+      "Meaning:",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Anthropology is the study of origin, development and nature of the human species, the study of anthropology is concerned both with the biological features that make us human (such as physiology, genetic makeup, nutritional history and evolution) and with s**ocial aspects (such as language, culture, politics, family and religion). **",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Whether studying a religious community in India, or human evolutionary fossils in the UAE, anthropologists are concerned with many aspects of people’s lives: the everyday practices as well as the more dramatic rituals, ceremonies and processes which define us as human beings. Thus, Anthropology can be understood as the study of science of human beings that is the study of humanity.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Holistic Science",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "As a matter of fact Anthropology is a comparative and integrated discipline that examines all societies and fields and models as well as simple and complex.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "This is also considered as a Holistic Science as it also studies the whole of human condition past present and future as well as Biology society language and culture.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

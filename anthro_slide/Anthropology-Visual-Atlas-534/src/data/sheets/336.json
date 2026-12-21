@@ -1,0 +1,286 @@
+{
+  "n": 336,
+  "title": "Six views of humanity",
+  "paper": 1,
+  "unit": "1.1",
+  "topic": "Scope and development",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "336-point0",
+      "key": "point0",
+      "name": "Early definitions",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Early definitions",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Aristotle’s “gossip” and Kant’s account of origins contrast with Jacobs and Stern’s developmental emphasis.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "336-point1",
+      "key": "point1",
+      "name": "Kroeber • 1876–1960",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kroeber • 1876–1960",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Humanistic science meets scientific inquiry into the humanities.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "336-point2",
+      "key": "point2",
+      "name": "Benedict and Mead",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Benedict and Mead",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Benedict stressed respect for difference. Mead stressed looking, listening and recording before judging.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "336-point3",
+      "key": "point3",
+      "name": "Jacobs and Stern",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Jacobs and Stern",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Physical, social and cultural development",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "336-point4",
+      "key": "point4",
+      "name": "Kant",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kant",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "18th-century pragmatic anthropology",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "336-point5",
+      "key": "point5",
+      "name": "Mead • 1901–78",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mead • 1901–78",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Observe, listen, record surprises",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "336-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kant · origins → Kroeber · synthesis → Benedict · difference → Mead · observation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "336-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Scholar Definition\n**Aristotle: **He was a Greek philosopher, considered as the first anthropologist who coined, defined and explained the term anthropology.\nHe defined Anthropology, as the “gossip” that revolves around man and the anthropologist as the gossiper who talks about himself.\nAnthropology is the scientific study of the** physical, social and cultural development and behaviour **of human being since their appearance on earth: M Jacob and B T Stern\n**Immanuel Kant:**He was a German philosopher,who published a book titled ‘Anthropology’ in the 18th CE.\nHe found Anthropology as a study which describes and explains the animal’s origin, social as well as cultural development and progress of man.\nAccording to Anthropologist **Alfred L.Kroeber (1876-1960), **“Anthropology is the most humanistic of sciences and the most scientific of the humanities.”\nAccording to AnthropologistRuth Benedict (1887-1948),“The purpose of anthropology is to make the world safe for human differences.”\nAnthropologist Margaret Mead (1901-1978), “Anthropology demands the open-mindedness with which one must look and listen, record in astonishment and wonder at that which one would not have been able to guess.”",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Scholar Definition",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "**Aristotle: **He was a Greek philosopher, considered as the first anthropologist who coined, defined and explained the term anthropology.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "He defined Anthropology, as the “gossip” that revolves around man and the anthropologist as the gossiper who talks about himself.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Anthropology is the scientific study of the** physical, social and cultural development and behaviour **of human being since their appearance on earth: M Jacob and B T Stern",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "**Immanuel Kant:**He was a German philosopher,who published a book titled ‘Anthropology’ in the 18th CE.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "He found Anthropology as a study which describes and explains the animal’s origin, social as well as cultural development and progress of man.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "According to Anthropologist **Alfred L.Kroeber (1876-1960), **“Anthropology is the most humanistic of sciences and the most scientific of the humanities.”",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "According to AnthropologistRuth Benedict (1887-1948),“The purpose of anthropology is to make the world safe for human differences.”",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Anthropologist Margaret Mead (1901-1978), “Anthropology demands the open-mindedness with which one must look and listen, record in astonishment and wonder at that which one would not have been able to guess.”",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

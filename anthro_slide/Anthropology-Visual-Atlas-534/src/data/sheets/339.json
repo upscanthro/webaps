@@ -1,0 +1,304 @@
+{
+  "n": 339,
+  "title": "Ritual, cognition and health",
+  "paper": 1,
+  "unit": "1.1",
+  "topic": "Scope and development",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "339-point0",
+      "key": "point0",
+      "name": "Cognition",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cognition",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Robots and chimpanzees provide contrasting tests of which behaviours humans attribute to minds.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "339-point1",
+      "key": "point1",
+      "name": "Religion",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Religion",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Solstice gatherings, digital worship and collective ceremonies link physical settings to social belonging.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "339-point2",
+      "key": "point2",
+      "name": "Health",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Health",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Exercise, genetics and care involve biological evidence alongside public understandings of risk.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "339-point3",
+      "key": "point3",
+      "name": "Mind",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mind",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Risk perception during epidemics",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "339-point4",
+      "key": "point4",
+      "name": "Worship",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Worship",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare sacred sites with online practice",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "339-point5",
+      "key": "point5",
+      "name": "Health campaigns",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Health campaigns",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tuberculosis and diabetes outreach",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "339-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Observe a ritual → identify shared meanings → design care",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "339-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cognitive:\nAnthropologists also consider the mind in a variety of ways, such as contemplating how imagination gave rise to belief systems or what misspellings reveal about culture is studied by cognitive anthropologist through culturalevolution.\nSome sociocultural anthropologists compare robots and chimpanzees to evaluate theory of mind. Others ponder how our difficulty evaluating abstract threats influences coronavirus risk perception.\nReligion:\nanthropologists study religion in its many forms and practices.\n**This includes celebrating solstice sites, analyzing online worshipping during COVID-19, and exploring the link between algorithms and astrology in \"digital divination.\" **\nThey might explore how ritual brings people together, as in a Sufi ritual in Istanbul.\nSociocultural anthropologists may document the role of snake and cows among Hindus in India.\nHealth:\nWhen it comes to health issues, anthropologists can help design culturally specific strategies for combating epidemics, tuberculosis, and diabetes.\nThey can offer insight into the evolution of exercise and the impacts of changes in human diets.\nThey can provide guidance on controversies in genetics and medicine, such as the DNA-editing tool CRISPR or pig organ transplants. Examples",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "li0",
+      "Cognitive:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Anthropologists also consider the mind in a variety of ways, such as contemplating how imagination gave rise to belief systems or what misspellings reveal about culture is studied by cognitive anthropologist through culturalevolution.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Some sociocultural anthropologists compare robots and chimpanzees to evaluate theory of mind. Others ponder how our difficulty evaluating abstract threats influences coronavirus risk perception.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Religion:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "anthropologists study religion in its many forms and practices.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "**This includes celebrating solstice sites, analyzing online worshipping during COVID-19, and exploring the link between algorithms and astrology in \"digital divination.\" **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "They might explore how ritual brings people together, as in a Sufi ritual in Istanbul.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Sociocultural anthropologists may document the role of snake and cows among Hindus in India.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Health:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "When it comes to health issues, anthropologists can help design culturally specific strategies for combating epidemics, tuberculosis, and diabetes.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They can offer insight into the evolution of exercise and the impacts of changes in human diets.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They can provide guidance on controversies in genetics and medicine, such as the DNA-editing tool CRISPR or pig organ transplants. Examples",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

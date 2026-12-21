@@ -1,0 +1,859 @@
+{
+  "n": 140,
+  "title": "Glottochronology",
+  "paper": 1,
+  "unit": "7",
+  "topic": "Language",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER I     /     7     /     LANGUAGE",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER I     /     7     /     LANGUAGE",
+          "subtitle"
+        ],
+        [
+          1455.43,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "140    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          87.08,
+          52,
+          1,
+          "#ffffff",
+          "Glottochronology",
+          "title"
+        ],
+        [
+          992.35,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Basic vocabulary • Split estimate",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "140-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Glottochronology",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 142,
+          "crop": [
+            50.54,
+            6,
+            364.92,
+            242
+          ],
+          "bounds": [
+            -320.14,
+            -487.6,
+            1154.91,
+            495.76
+          ]
+        }
+      ],
+      "id": "140-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "Two branches compound expected retention",
+      "lines": [
+        [
+          16,
+          32.17,
+          26.8,
+          3,
+          "#006f64",
+          "Two branches compound expected retention",
+          "heading"
+        ],
+        [
+          16,
+          62.61,
+          18.5,
+          0,
+          "#152c41",
+          "If languages split t time units ago and share a",
+          "body"
+        ],
+        [
+          16,
+          85.18,
+          18.5,
+          0,
+          "#152c41",
+          "retention rate with independent losses, expected",
+          "body"
+        ],
+        [
+          16,
+          107.76,
+          18.5,
+          0,
+          "#152c41",
+          "jointly inherited cognates follow c = r raised to 2t.",
+          "body"
+        ],
+        [
+          16,
+          152.22,
+          18,
+          1,
+          "#006f64",
+          "two-branch glottochronological model",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "140-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "Core vocabulary aims to reduce borrowing bias",
+      "lines": [
+        [
+          8,
+          26.34,
+          21.94,
+          1,
+          "#225698",
+          "Core vocabulary aims to reduce borrowing bias",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Words for common body parts, kin or everyday",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "actions are often chosen for stability, though no",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "lexical list guarantees identical replacement rates",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "or borrowing resistance.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#225698",
+          "Swadesh basic vocabulary lists",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M524 171L1031 171\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "140-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "Lexicostatistics measures similarity through",
+      "lines": [
+        [
+          8,
+          25.59,
+          21,
+          1,
+          "#68428f",
+          "Lexicostatistics measures similarity through",
+          "heading"
+        ],
+        [
+          8,
+          49.53,
+          21,
+          1,
+          "#68428f",
+          "selected vocabulary",
+          "heading"
+        ],
+        [
+          8,
+          83.47,
+          21,
+          0,
+          "#152c41",
+          "A standardized list of basic concepts permits",
+          "body"
+        ],
+        [
+          8,
+          109.09,
+          21,
+          0,
+          "#152c41",
+          "comparison of inherited forms across languages,",
+          "body"
+        ],
+        [
+          8,
+          134.71,
+          21,
+          0,
+          "#152c41",
+          "while glottochronology adds a model translating",
+          "body"
+        ],
+        [
+          8,
+          160.33,
+          21,
+          0,
+          "#152c41",
+          "proportions into elapsed time.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#68428f",
+          "Swadesh approach",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 188.88L1561 188.88\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "140-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Documented histories test constant rate assumptions",
+      "lines": [
+        [
+          8,
+          29.52,
+          25.97,
+          3,
+          "#97530f",
+          "Documented histories test constant rate assumptions",
+          "heading"
+        ],
+        [
+          8,
+          68.2,
+          20.5,
+          0,
+          "#152c41",
+          "Different populations can maintain or replace",
+          "body"
+        ],
+        [
+          8,
+          93.21,
+          20.5,
+          0,
+          "#152c41",
+          "ordinary vocabulary at markedly different rates,",
+          "body"
+        ],
+        [
+          8,
+          118.22,
+          20.5,
+          0,
+          "#152c41",
+          "making universal glottochronological constants",
+          "body"
+        ],
+        [
+          8,
+          143.22,
+          20.5,
+          0,
+          "#152c41",
+          "vulnerable to well-dated comparative",
+          "body"
+        ],
+        [
+          8,
+          168.23,
+          20.5,
+          0,
+          "#152c41",
+          "counterexamples.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#97530f",
+          "Bergsland and Vogt",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M524 384L1031 384\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "140-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Retention estimates the survival of lexical items",
+      "lines": [
+        [
+          8,
+          26.18,
+          21.75,
+          1,
+          "#006f64",
+          "Retention estimates the survival of lexical items",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "The model uses a retention parameter r per unit",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "time for a language lineage, whose value may be",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "estimated from independently dated comparisons.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#006f64",
+          "classical lexical clock",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 381L1561 381\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "140-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        365,
+        87
+      ],
+      "name": "Basic vocabulary",
+      "lines": [
+        [
+          19.55,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "1",
+          "heading"
+        ],
+        [
+          107.17,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Basic vocabulary",
+          "heading"
+        ],
+        [
+          143.71,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Swadesh list",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L392 646C395.87 646 399 642.87 399 639L399 569C399 565.13 395.87 562 392 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M72 603C72 594.72 65.28 588 57 588C48.72 588 42 594.72 42 603C42 611.28 48.72 618 57 618C65.28 618 72 611.28 72 603\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M401 603L415.6 603\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "140-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        423,
+        561,
+        365,
+        87
+      ],
+      "name": "Cognate pairs",
+      "lines": [
+        [
+          17.96,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "2",
+          "heading"
+        ],
+        [
+          124.3,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Cognate pairs",
+          "heading"
+        ],
+        [
+          122.01,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Common descent",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M430 646L781 646C784.87 646 788 642.87 788 639L788 569C788 565.13 784.87 562 781 562L430 562C426.13 562 423 565.13 423 569L423 639C423 642.87 426.13 646 430 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M461 603C461 594.72 454.28 588 446 588C437.72 588 431 594.72 431 603C431 611.28 437.72 618 446 618C454.28 618 461 611.28 461 603\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M421 603L413.06 607.24L413.06 598.76L421 603\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M790 603L804.6 603\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "140-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        812,
+        561,
+        365,
+        87
+      ],
+      "name": "Retention rate",
+      "lines": [
+        [
+          17.84,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "3",
+          "heading"
+        ],
+        [
+          123.64,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Retention rate",
+          "heading"
+        ],
+        [
+          118.34,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Model assumption",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M819 646L1170 646C1173.87 646 1177 642.87 1177 639L1177 569C1177 565.13 1173.87 562 1170 562L819 562C815.13 562 812 565.13 812 569L812 639C812 642.87 815.13 646 819 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M850 603C850 594.72 843.28 588 835 588C826.72 588 820 594.72 820 603C820 611.28 826.72 618 835 618C843.28 618 850 611.28 850 603\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M810 603L802.06 607.24L802.06 598.76L810 603\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M1179 603L1193.6 603\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "140-step3"
+    },
+    {
+      "key": "step4",
+      "type": "step",
+      "box": [
+        1201,
+        561,
+        365,
+        87
+      ],
+      "name": "Split estimate",
+      "lines": [
+        [
+          17.59,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "4",
+          "heading"
+        ],
+        [
+          126.04,
+          32.38,
+          22,
+          1,
+          "#97530f",
+          "Split estimate",
+          "heading"
+        ],
+        [
+          100.17,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Sensitive to borrowing",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1208 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1208 562C1204.13 562 1201 565.13 1201 569L1201 639C1201 642.87 1204.13 646 1208 646\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/><path d=\"M1239 603C1239 594.72 1232.28 588 1224 588C1215.72 588 1209 594.72 1209 603C1209 611.28 1215.72 618 1224 618C1232.28 618 1239 611.28 1239 603\" fill=\"#97530f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1199 603L1191.06 607.24L1191.06 598.76L1199 603\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "140-step4"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Numerical results should show uncertainty",
+      "lines": [
+        [
+          15,
+          35.61,
+          22.29,
+          1,
+          "#225698",
+          "Numerical results should show uncertainty",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Sampling variation, uncertain cognacy and",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "unclear rate estimates all change the inferred",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "time, so report sensitivity or intervals rather",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "than a precise split date.",
+          "body"
+        ],
+        [
+          15,
+          223.22,
+          18,
+          1,
+          "#225698",
+          "comparative statistical modelling",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "140-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "Morris Swadesh",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#006f64",
+          "Morris Swadesh",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Basic vocabulary and lexical dating ·",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "Lexicostatistical research (1950s) · Develops",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "lists and relationships between similarity and",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "estimated divergence.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "140-detail2"
+    },
+    {
+      "key": "detail3",
+      "type": "fact",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "Contact-induced vocabulary sharing",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#68428f",
+          "Contact-induced vocabulary sharing",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Historical linguistics · Highlights why",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "borrowed forms cannot be coded as inherited",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "cognates.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1078 892L1555 892C1560.53 892 1565 887.53 1565 882L1565 671C1565 665.47 1560.53 661 1555 661L1078 661C1072.47 661 1068 665.47 1068 671L1068 882C1068 887.53 1072.47 892 1078 892\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "140-detail3"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          91.55,
+          36.93,
+          25,
+          1,
+          "#ffffff",
+          "Swadesh’s clock assumes comparable rates. Borrowing and unequal replacement can distort a calculated split date.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "140-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper I    /    7     •     Bank entries 101",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper I    /    7     •     Bank entries 101",
+          "source"
+        ],
+        [
+          1211.73,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper I dimension bank   /   140",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "140-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

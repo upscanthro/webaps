@@ -1,0 +1,913 @@
+{
+  "n": 270,
+  "title": "Field sites that generated concepts",
+  "paper": 2,
+  "unit": "4",
+  "topic": "Indian anthropology",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER II     /     4     /     INDIAN ANTHROPOLOGY",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER II     /     4     /     INDIAN ANTHROPOLOGY",
+          "subtitle"
+        ],
+        [
+          1453.56,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "270    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          85.5,
+          50,
+          1,
+          "#ffffff",
+          "Field sites that generated concepts",
+          "title"
+        ],
+        [
+          1145.56,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Juang • Rampura",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "270-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Field sites that generated concepts",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 278,
+          "crop": [
+            50.54,
+            6,
+            364.92,
+            242
+          ],
+          "bounds": [
+            -1057.67,
+            -487.6,
+            417.38,
+            495.76
+          ]
+        }
+      ],
+      "id": "270-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "Four field concepts",
+      "lines": [
+        [
+          16,
+          29.96,
+          24,
+          1,
+          "#97530f",
+          "Four field concepts",
+          "heading"
+        ],
+        [
+          16,
+          60.01,
+          19,
+          0,
+          "#152c41",
+          "Bose studied absorption, Vidyarthi linked",
+          "body"
+        ],
+        [
+          16,
+          83.19,
+          19,
+          0,
+          "#152c41",
+          "sacred activities to place, Dube examined",
+          "body"
+        ],
+        [
+          16,
+          106.37,
+          19,
+          0,
+          "#152c41",
+          "Shamirpet and Srinivas analysed mobility and",
+          "body"
+        ],
+        [
+          16,
+          129.55,
+          19,
+          0,
+          "#152c41",
+          "dominance. Match the method and locality to",
+          "body"
+        ],
+        [
+          16,
+          152.73,
+          19,
+          0,
+          "#152c41",
+          "the argument each scholar made.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "270-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "Scale of analysis",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#225698",
+          "Scale of analysis",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "A village monograph begins with the settlement. A",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "sacred-complex study follows pilgrims and",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "specialists across places. A study of incorporation",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "traces changing relations across communities over",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "time.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 171L1031 171\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "270-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "Applied critiques",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#68428f",
+          "Applied critiques",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "K.S. Singh studied Birsa Munda’s movement. P.K.",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "Bhowmick worked with Lodha communities under",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "denotification stigma. N.K. Bose examined cultural",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "incorporation.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 171L1561 171\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "270-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Dube",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#97530f",
+          "Dube",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Indian village as a social system · Indian Village",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "(1955). Shamirpet illustrates economic and ritual",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "interdependence within an externally connected",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "setting. Juang of Odisha studied by Bose - —",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "showed their transition, integration",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 381L1031 381\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "270-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "N. K. Bose",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#006f64",
+          "N. K. Bose",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Tribal incorporation and civilizational contact · The",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "Hindu Method of Tribal Absorption (1941). Shows",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "the role of production and occupational interaction",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "· useful alongside unequal incorporation.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 381L1561 381\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "270-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Juang",
+      "lines": [
+        [
+          155.29,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Juang",
+          "heading"
+        ],
+        [
+          143.27,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "N. K. Bose",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L402.5 646C406.37 646 409.5 642.87 409.5 639L409.5 569C409.5 565.13 406.37 562 402.5 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M36 637L37 637C38.11 637 39 636.11 39 635L39 573C39 571.89 38.11 571 37 571L36 571C34.89 571 34 571.89 34 573L34 635C34 636.11 34.89 637 36 637\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "270-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        419.5,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Maler",
+      "lines": [
+        [
+          158.1,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Maler",
+          "heading"
+        ],
+        [
+          127.08,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "L. P. Vidyarthi",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M426.5 646L788 646C791.87 646 795 642.87 795 639L795 569C795 565.13 791.87 562 788 562L426.5 562C422.63 562 419.5 565.13 419.5 569L419.5 639C419.5 642.87 422.63 646 426.5 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M421.5 637L422.5 637C423.61 637 424.5 636.11 424.5 635L424.5 573C424.5 571.89 423.61 571 422.5 571L421.5 571C420.39 571 419.5 571.89 419.5 573L419.5 635C419.5 636.11 420.39 637 421.5 637\" fill=\"#225698\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "270-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        805,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Shamirpet",
+      "lines": [
+        [
+          133.3,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Shamirpet",
+          "heading"
+        ],
+        [
+          142.79,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "S. C. Dube",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M812 646L1173.5 646C1177.37 646 1180.5 642.87 1180.5 639L1180.5 569C1180.5 565.13 1177.37 562 1173.5 562L812 562C808.13 562 805 565.13 805 569L805 639C805 642.87 808.13 646 812 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M807 637L808 637C809.11 637 810 636.11 810 635L810 573C810 571.89 809.11 571 808 571L807 571C805.89 571 805 571.89 805 573L805 635C805 636.11 805.89 637 807 637\" fill=\"#68428f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "270-step3"
+    },
+    {
+      "key": "step4",
+      "type": "step",
+      "box": [
+        1190.5,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Rampura",
+      "lines": [
+        [
+          140.45,
+          32.38,
+          22,
+          1,
+          "#97530f",
+          "Rampura",
+          "heading"
+        ],
+        [
+          127.53,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "M. N. Srinivas",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1197.5 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1197.5 562C1193.63 562 1190.5 565.13 1190.5 569L1190.5 639C1190.5 642.87 1193.63 646 1197.5 646\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/><path d=\"M1192.5 637L1193.5 637C1194.61 637 1195.5 636.11 1195.5 635L1195.5 573C1195.5 571.89 1194.61 571 1193.5 571L1192.5 571C1191.39 571 1190.5 571.89 1190.5 573L1190.5 635C1190.5 636.11 1191.39 637 1192.5 637\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "270-step4"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "M.N. Srinivas (1916–1999)",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#225698",
+          "M.N. Srinivas (1916–1999)",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Sanskritization, Westernization, dominant",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "caste, field view vs book view, vote banks,",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "secularisation · British influence:",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "structural-functionalism, segmentation and",
+          "body"
+        ],
+        [
+          15,
+          173.91,
+          21.5,
+          0,
+          "#152c41",
+          "social structure, fieldwork method",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "270-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "Indian",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#006f64",
+          "Indian",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "M.N. Srinivas (Rampura), S.C. Dube",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "(Shamirpet), A.R. Desai, Andre Béteille",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "(Sripuram), D.N. Majumdar, McKim Marriott.",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "Vidyarthi’s Maler study links ecology —",
+          "body"
+        ],
+        [
+          15,
+          173.91,
+          21.5,
+          0,
+          "#152c41",
+          "society and ritual in the nature–man–spirit",
+          "body"
+        ],
+        [
+          15,
+          200.14,
+          21.5,
+          0,
+          "#152c41",
+          "complex",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "270-detail2"
+    },
+    {
+      "key": "map",
+      "type": "map",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "Regional comparison",
+      "lines": [
+        [
+          145.21,
+          99.1,
+          13,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          235.98,
+          70.28,
+          14,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          258,
+          72.66,
+          17.5,
+          1,
+          "#152c41",
+          "Odisha · Juang",
+          "label"
+        ],
+        [
+          169.21,
+          60.01,
+          13,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          234.59,
+          111.28,
+          14,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          258,
+          113.66,
+          17.5,
+          1,
+          "#152c41",
+          "Rajmahal · Maler",
+          "label"
+        ],
+        [
+          63.92,
+          145.08,
+          13,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          234.48,
+          152.28,
+          14,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          258,
+          154.66,
+          17.5,
+          1,
+          "#152c41",
+          "Shamirpet · Dube",
+          "label"
+        ],
+        [
+          41.3,
+          206.01,
+          13,
+          1,
+          "#ffffff",
+          "4",
+          "label"
+        ],
+        [
+          234.27,
+          193.28,
+          14,
+          1,
+          "#ffffff",
+          "4",
+          "label"
+        ],
+        [
+          258,
+          195.66,
+          17.5,
+          1,
+          "#152c41",
+          "Mysore region · Srinivas",
+          "label"
+        ],
+        [
+          1,
+          23.17,
+          23,
+          1,
+          "#0d2845",
+          "Regional comparison",
+          "label"
+        ],
+        [
+          368.2,
+          22.06,
+          14,
+          2,
+          "#364f63",
+          "Approximate sites",
+          "label"
+        ]
+      ],
+      "vectors": "<svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1068 873L1287 873L1287 694L1068 694L1068 873\" fill=\"#e1f2f4\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1544.6 738.9L1541.7 732.14L1536.95 732.38L1534.6 734.59L1537.71 743.2L1534.05 738.37L1536.78 742.92L1533.13 742.6L1531.14 746.64L1501.79 751.47L1499.47 758.22L1503.81 762.48L1500.89 765.07L1493 747.9L1467.18 749.59L1459.26 745.42L1460.76 735.82L1443.77 729.29L1428.22 739.16L1402.4 739.34L1402.89 754.84L1395.15 747.67L1384.57 751.47L1382.04 744.46L1372.87 743.22L1377.39 734.34L1369.59 731.43L1369.67 720.32L1354.15 722.65L1368.4 691.82L1367.52 680.87L1355.92 670.13L1342.41 671.17L1338.35 660.28L1320.98 660.84L1295.65 678.07L1268.56 672.04L1255.01 683.88L1251.58 674.79L1221.33 677.26L1176.62 649.14L1165.25 652.7L1138.36 637.98L1134.21 623.73L1146.99 622.23L1138.77 612.18L1140.79 603.13L1130.3 589.89L1108.71 586.27L1104.39 576.14L1088.2 571.09L1097.19 567.94L1093.38 555.72L1081.7 554.31L1079.58 544.4L1093.38 532.22L1110.4 534.11L1116.7 526.41L1155.44 514.68L1154.44 507.65L1161.91 501.85L1158.44 483.71L1151.15 481.69L1181.98 479.16L1187.52 455.22L1216 456.99L1218.53 441.97L1231.64 433.38L1242.64 432.69L1244.2 439.48L1271.71 450.01L1279.76 462.75L1277.78 478.44L1329.8 488.85L1340.93 506.76L1400.24 508.89L1439.88 519.82L1502.34 506.23L1519.89 495.56L1513.73 487.62L1518.86 480.12L1539.45 483.5L1582.67 462.51L1610.95 461.5L1595.87 446.48L1565.66 449.72L1561.06 444.58L1574.51 425.13L1587.76 428.74L1604.59 422.18L1621.58 398.75L1613.01 391.36L1622.35 385.47L1654.18 382.13L1677.25 387.9L1699.29 425.51L1735.36 436.23L1739.59 449.8L1781.83 443.06L1763.21 479.34L1748.89 476.7L1738.32 482.4L1742.31 499.2L1733.69 508.97L1726.2 503.62L1724.18 509.98L1704.99 515.14L1706.27 522.24L1689.41 518.1L1659.97 539.98L1649.93 540.2L1626.19 552.76L1634.96 544.96L1626.69 543.48L1639.09 532.28L1634.1 526.61L1600.28 548.05L1586.36 548.27L1586.37 556.7L1600.56 559.93L1602.8 570.49L1621.11 562.96L1643.53 567.84L1641.45 573.72L1613.74 581.44L1603.35 595.53L1615.58 603.45L1622.17 622.01L1634.82 633.17L1608.18 625.95L1608.1 627.76L1612.7 630.6L1621.25 630.28L1635.36 642.5L1622.19 649.51L1620.65 648.49L1618.13 648.38L1617.57 648.54L1616.98 649.88L1615.59 649.59L1614.32 650.73L1627.04 649.01L1632.42 653.47L1634.88 654.31L1637.19 654.35L1629.22 658.49L1635.29 657.69L1628.82 662.66L1631.27 667.55L1625.76 666.29L1631.11 672.9L1619.06 674.72L1622.61 677.36L1614.17 691.58L1607.48 690.39L1612.05 694.81L1602.2 697.33L1603.97 699.38L1604.92 699.64L1609.12 698.97L1608.66 706.38L1604.64 703.55L1596.77 715.73L1591.48 714.02L1587.23 716.62L1591.09 718.98L1572.66 728.68L1572.33 734.19L1544.6 738.9\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1163 815.73L1163.62 816.94L1162.77 816.13L1163 815.73\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1069.67 869.1L1069.96 868.49L1069.73 869.3L1069.67 869.1\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1072.36 865.74L1072.44 865.81L1072.38 865.93L1072.36 865.74\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1049.39 759.51L1025.69 741.6L1039.88 738.53L1043.6 732.29L1028.65 735.19L1019.7 728.37L1024.28 723.39L1016.93 723.81L1023.42 718.19L1050.27 717.27L1032.47 686.06L1041.75 675.88L1059.21 676.58L1091.38 640.56L1090.14 632.02L1099.43 627.02L1083.68 616.13L1086.94 607.47L1081.28 602.48L1087.09 598.2L1104.45 601.2L1130.3 589.89L1147.04 621.44L1134.21 623.73L1138.36 637.98L1164.32 650.57L1153.2 666.39L1219.79 692.5L1244.83 694.75L1245.87 677.12L1251.58 674.79L1257.36 689.56L1289.34 689.77L1286.52 678.78L1320.98 660.84L1338.35 660.28L1342.41 671.17L1351.94 673.51L1349.59 686.5L1338.36 684.55L1326.75 691.87L1315.21 723.68L1305.94 721.08L1300.82 745.48L1293.72 725.41L1285.98 734.13L1280.86 726.46L1296.3 711.33L1265.66 707.22L1263.76 696.44L1249.03 691.97L1245.76 700.95L1256.05 707.34L1245 714.57L1253.23 718.7L1257.2 749.39L1252.34 742.63L1247.68 750.11L1247.03 743.06L1243.68 740.11L1246.64 743.96L1232.31 752.72L1226.66 767.99L1213.35 770.51L1179.31 807.3L1156 817.41L1151.07 879.7L1144.79 879.86L1140.31 889.23L1145.21 890.81L1146.5 892.61L1134.53 893.29L1124.79 904.98L1113.05 895.44L1077.49 813.29L1068.28 769.68L1067.31 752.05L1073.83 747.77L1066.58 745.26L1067.43 742.75L1069.42 743.1L1071.35 742.42L1071.23 741.75L1065.38 740.77L1062.53 741.79L1062.02 754.13L1049.39 759.51\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1254.39 750.37L1255.23 749.97L1255.19 750.38L1254.39 750.37\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1251.48 746.98L1252.46 746.05L1252.18 747.43L1251.48 746.98\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1246.35 749.24L1246.12 746.6L1246.44 746.48L1246.35 749.24\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1246.19 746.27L1245.6 746.23L1245.97 745.59L1246.19 746.27\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1023.42 718.19L1008.84 723.24L1009.46 721.19L1005.08 714.92L1006.15 713.24L999.36 712.35L1000.09 707.84L996.16 703.31L942.64 710.07L943.93 696.41L961.02 686.16L932.57 654.65L969.84 660.07L994.09 654.91L999.85 639.27L1029.79 630.7L1031.82 618.4L1041.21 614.86L1036.36 606.84L1050.04 606.41L1056.34 578.78L1091.42 571.92L1104.39 576.14L1118.7 595.14L1104.45 601.2L1082.88 599.65L1083.83 616.49L1099.43 627.02L1090.14 632.02L1091.38 640.56L1059.21 676.58L1041.75 675.88L1032.47 686.06L1050.27 717.27L1023.42 718.19\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1274.48 733.09L1275.42 734.43L1273.58 733.77L1274.48 733.09\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1272.98 732.77L1273.67 732.89L1273.14 733.4L1272.98 732.77\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1274.48 730.02L1273.34 729.82L1272.68 729.06L1273.94 729.47L1274.48 730.02\" fill=\"#f4e9ce\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1274.48 730.02L1273.94 729.47L1272.68 729.06L1273.34 729.82Z\" fill=\"none\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1256.77 745.94L1257.77 748.19L1256.84 747.37L1256.77 745.94\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1271.56 745.69L1272.28 744.99L1271.46 746.78L1271.56 745.69\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1272.2 744.44L1271.65 745.31L1271.87 744.73L1272.2 744.44\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1273.53 746.57L1274.72 745.69L1273.96 746.41L1273.53 746.57\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1272.28 745.69L1273.33 745.26L1272.52 746.13L1272.28 745.69\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1274.87 740.11L1275.32 740.62L1275.1 741.44L1274.87 740.11\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1278.97 742.85L1279.04 742.01L1279.21 742.29L1278.97 742.85\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1279.18 741.52L1278.52 742.31L1278.97 740.81L1279.18 741.52\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1273.72 745.05L1273.3 744.59L1274.8 743.1L1273.72 745.05\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1280.1 740.52L1281.39 742.37L1279.68 743.94L1280.1 740.52\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1275.58 739.87L1277.57 739.99L1275.31 745.07L1275.58 739.87\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1278.32 743.15L1278.74 743.32L1278.43 743.64L1278.32 743.15\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1270.62 728.12L1271 746.47L1267.86 739.35L1258.67 748.96L1253.23 718.7L1245 714.57L1256.05 707.34L1245.76 700.95L1249.03 691.97L1263.76 696.44L1265.66 707.22L1296.3 711.33L1280.76 725.21L1285.98 734.13L1293.72 725.41L1294.48 759.49L1289.68 740.11L1284.88 734.59L1278.57 738.25L1274.95 726.55L1270.62 728.12\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1275.19 740.11L1275.26 739.43L1275.42 739.94L1275.19 740.11\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1280.66 739.36L1281.55 739.56L1280.55 739.68L1280.66 739.36\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1284.37 739.78L1285.64 739.49L1285.62 740.37L1284.37 739.78\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1273.19 735.04L1273.73 736.81L1272.98 736.17L1273.19 735.04\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><path d=\"M1227.01 749.59C1227.01 743.51 1222.09 738.59 1216.01 738.59C1209.94 738.59 1205.01 743.51 1205.01 749.59C1205.01 755.66 1209.94 760.59 1216.01 760.59C1222.09 760.59 1227.01 755.66 1227.01 749.59\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 720.5C1319 713.87 1313.63 708.5 1307 708.5C1300.37 708.5 1295 713.87 1295 720.5C1295 727.13 1300.37 732.5 1307 732.5C1313.63 732.5 1319 727.13 1319 720.5\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1252.3 710.5C1252.3 704.42 1247.38 699.5 1241.3 699.5C1235.23 699.5 1230.3 704.42 1230.3 710.5C1230.3 716.58 1235.23 721.5 1241.3 721.5C1247.38 721.5 1252.3 716.58 1252.3 710.5\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 761.5C1319 754.87 1313.63 749.5 1307 749.5C1300.37 749.5 1295 754.87 1295 761.5C1295 768.13 1300.37 773.5 1307 773.5C1313.63 773.5 1319 768.13 1319 761.5\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1147.11 795.57C1147.11 789.5 1142.19 784.57 1136.11 784.57C1130.04 784.57 1125.11 789.5 1125.11 795.57C1125.11 801.65 1130.04 806.57 1136.11 806.57C1142.19 806.57 1147.11 801.65 1147.11 795.57\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 802.5C1319 795.87 1313.63 790.5 1307 790.5C1300.37 790.5 1295 795.87 1295 802.5C1295 809.13 1300.37 814.5 1307 814.5C1313.63 814.5 1319 809.13 1319 802.5\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1124.7 856.5C1124.7 850.42 1119.77 845.5 1113.7 845.5C1107.62 845.5 1102.7 850.42 1102.7 856.5C1102.7 862.58 1107.62 867.5 1113.7 867.5C1119.77 867.5 1124.7 862.58 1124.7 856.5\" fill=\"#97530f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 843.5C1319 836.87 1313.63 831.5 1307 831.5C1300.37 831.5 1295 836.87 1295 843.5C1295 850.13 1300.37 855.5 1307 855.5C1313.63 855.5 1319 850.13 1319 843.5\" fill=\"#97530f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "270-map"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          127.62,
+          36.93,
+          25,
+          1,
+          "#ffffff",
+          "Bose studied incorporation, Vidyarthi ecological and ritual relations, Dube the village and Srinivas local power.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "270-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper II    /    4     •     Bank entries 122, 152, 294     •     Indian society bank A1",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper II    /    4     •     Bank entries 122, 152, 294     •     Indian society bank A1",
+          "source"
+        ],
+        [
+          1225.24,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper II answer bank   /   270",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "270-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

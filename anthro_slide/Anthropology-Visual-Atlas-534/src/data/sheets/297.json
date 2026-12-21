@@ -1,0 +1,931 @@
+{
+  "n": 297,
+  "title": "Development and displacement",
+  "paper": 2,
+  "unit": "6.3",
+  "topic": "Development and forests",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER II     /     6.3     /     DEVELOPMENT AND FORESTS",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER II     /     6.3     /     DEVELOPMENT AND FORESTS",
+          "subtitle"
+        ],
+        [
+          1454.01,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "297    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          85.5,
+          50,
+          1,
+          "#ffffff",
+          "Development and displacement",
+          "title"
+        ],
+        [
+          1049.3,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Dam reservoir • Relocation",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "297-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Development and displacement",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 312,
+          "crop": [
+            46.09,
+            6,
+            373.82,
+            242
+          ],
+          "bounds": [
+            -711.39,
+            -253.71,
+            799.63,
+            753.64
+          ]
+        }
+      ],
+      "id": "297-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "Locate three projects",
+      "lines": [
+        [
+          16,
+          29.96,
+          24,
+          1,
+          "#97530f",
+          "Locate three projects",
+          "heading"
+        ],
+        [
+          16,
+          59.61,
+          18.5,
+          0,
+          "#152c41",
+          "Sardar Sarovar on the Narmada affects river and",
+          "body"
+        ],
+        [
+          16,
+          82.18,
+          18.5,
+          0,
+          "#152c41",
+          "farmland access. Odisha’s Rourkela steel project",
+          "body"
+        ],
+        [
+          16,
+          104.76,
+          18.5,
+          0,
+          "#152c41",
+          "illustrates industrial land acquisition. Coal mining",
+          "body"
+        ],
+        [
+          16,
+          127.33,
+          18.5,
+          0,
+          "#152c41",
+          "in Singrauli adds repeated displacement and",
+          "body"
+        ],
+        [
+          16,
+          149.9,
+          18.5,
+          0,
+          "#152c41",
+          "environmental costs across project boundaries.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "297-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "Displacement examples",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#225698",
+          "Displacement examples",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Gender: loss of commons/NTFP, compensation to",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "'head of household', loss of bargaining space,",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "migration, alcoholism, trafficking risk · Narmada",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "Mahila Mandal, Jalsindhi/Manibeli.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 171L1031 171\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "297-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "Cases",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#68428f",
+          "Cases",
+          "heading"
+        ],
+        [
+          8,
+          64.41,
+          19.5,
+          0,
+          "#152c41",
+          "Sardar Sarovar → Bhil and Bhilala. Polavaram → Koya",
+          "body"
+        ],
+        [
+          8,
+          88.2,
+          19.5,
+          0,
+          "#152c41",
+          "and Konda Reddi. Rourkela and Bokaro → industrial",
+          "body"
+        ],
+        [
+          8,
+          111.98,
+          19.5,
+          0,
+          "#152c41",
+          "displacement. Common resources — Formal",
+          "body"
+        ],
+        [
+          8,
+          135.78,
+          19.5,
+          0,
+          "#152c41",
+          "acquisition records can understate dependence on",
+          "body"
+        ],
+        [
+          8,
+          159.57,
+          19.5,
+          0,
+          "#152c41",
+          "forest products, riverbank farming and grazing routes.",
+          "body"
+        ],
+        [
+          8,
+          183.35,
+          19.5,
+          0,
+          "#152c41",
+          "Build a seasonal use map alongside the land register.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 171L1561 171\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "297-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Narmada Valley Project",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#97530f",
+          "Narmada Valley Project",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "(Sardar Sarovar Dam), mining in",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "Jharkhand/Odisha, numerous other dam/industrial",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "projects. Niyamgiri — Odisha, 2013 → Gram",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "Sabhas considered Dongria Kondh religious and",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "community rights in the proposed bauxite mining",
+          "body"
+        ],
+        [
+          8,
+          193.69,
+          21,
+          0,
+          "#152c41",
+          "area.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 381L1031 381\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "297-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Massive Displacement & Land Alienation",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#006f64",
+          "Massive Displacement & Land Alienation",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Acquisition of vast tracts of tribal ancestral lands",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "(agricultural, forest) for mines, factories,",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "townships, dams (e.g., Subarnarekha project,",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "numerous coal mines).",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 381L1561 381\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "297-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        365,
+        87
+      ],
+      "name": "Dam reservoir",
+      "lines": [
+        [
+          19.55,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "1",
+          "heading"
+        ],
+        [
+          123.5,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Dam reservoir",
+          "heading"
+        ],
+        [
+          159.41,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Narmada",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L392 646C395.87 646 399 642.87 399 639L399 569C399 565.13 395.87 562 392 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M72 603C72 594.72 65.28 588 57 588C48.72 588 42 594.72 42 603C42 611.28 48.72 618 57 618C65.28 618 72 611.28 72 603\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M401 603L415.6 603\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "297-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        423,
+        561,
+        365,
+        87
+      ],
+      "name": "Mine lease",
+      "lines": [
+        [
+          17.96,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "2",
+          "heading"
+        ],
+        [
+          141.63,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Mine lease",
+          "heading"
+        ],
+        [
+          160.51,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Singrauli",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M430 646L781 646C784.87 646 788 642.87 788 639L788 569C788 565.13 784.87 562 781 562L430 562C426.13 562 423 565.13 423 569L423 639C423 642.87 426.13 646 430 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M461 603C461 594.72 454.28 588 446 588C437.72 588 431 594.72 431 603C431 611.28 437.72 618 446 618C454.28 618 461 611.28 461 603\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M421 603L413.06 607.24L413.06 598.76L421 603\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M790 603L804.6 603\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "297-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        812,
+        561,
+        365,
+        87
+      ],
+      "name": "Industrial corridor",
+      "lines": [
+        [
+          17.84,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "3",
+          "heading"
+        ],
+        [
+          102.84,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Industrial corridor",
+          "heading"
+        ],
+        [
+          160.56,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Rourkela",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M819 646L1170 646C1173.87 646 1177 642.87 1177 639L1177 569C1177 565.13 1173.87 562 1170 562L819 562C815.13 562 812 565.13 812 569L812 639C812 642.87 815.13 646 819 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M850 603C850 594.72 843.28 588 835 588C826.72 588 820 594.72 820 603C820 611.28 826.72 618 835 618C843.28 618 850 611.28 850 603\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M810 603L802.06 607.24L802.06 598.76L810 603\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M1179 603L1193.6 603\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "297-step3"
+    },
+    {
+      "key": "step4",
+      "type": "step",
+      "box": [
+        1201,
+        561,
+        365,
+        87
+      ],
+      "name": "Relocation",
+      "lines": [
+        [
+          17.59,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "4",
+          "heading"
+        ],
+        [
+          142.53,
+          32.38,
+          22,
+          1,
+          "#97530f",
+          "Relocation",
+          "heading"
+        ],
+        [
+          135.02,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Lost commons",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1208 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1208 562C1204.13 562 1201 565.13 1201 569L1201 639C1201 642.87 1204.13 646 1208 646\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/><path d=\"M1239 603C1239 594.72 1232.28 588 1224 588C1215.72 588 1209 594.72 1209 603C1209 611.28 1215.72 618 1224 618C1232.28 618 1239 611.28 1239 603\" fill=\"#97530f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1199 603L1191.06 607.24L1191.06 598.76L1199 603\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "297-step4"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Reconstruction",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#225698",
+          "Reconstruction",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "LARR 2013 → social impact assessment and",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "rehabilitation, with special safeguards under",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "§41. Count tenants, forest users and women.",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "Recheck income and common access after",
+          "body"
+        ],
+        [
+          15,
+          173.91,
+          21.5,
+          0,
+          "#152c41",
+          "relocation.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "297-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "Urbanisation/industrialisation",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#006f64",
+          "Urbanisation/industrialisation",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Rourkela, Bhilai, Bokaro, Jamshedpur",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "(Ho/Santhal), Dhanbad coal, Kolhan iron ore,",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "NALCO Damanjodi · tea-garden Adivasi",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "labour (Assam 'tea tribes') · N.K. Bose 'Hindu",
+          "body"
+        ],
+        [
+          15,
+          173.91,
+          21.5,
+          0,
+          "#152c41",
+          "method of tribal absorption' (Bose 1941) · S.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "297-detail2"
+    },
+    {
+      "key": "map",
+      "type": "map",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "Regional comparison",
+      "lines": [
+        [
+          14.7,
+          152.65,
+          13,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          235.98,
+          77.11,
+          14,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          258,
+          79.5,
+          17.5,
+          1,
+          "#152c41",
+          "Narmada · dam",
+          "label"
+        ],
+        [
+          161.27,
+          113.37,
+          13,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          234.59,
+          131.78,
+          14,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          258,
+          134.16,
+          17.5,
+          1,
+          "#152c41",
+          "Singrauli · mining",
+          "label"
+        ],
+        [
+          197.3,
+          145.53,
+          13,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          234.48,
+          186.45,
+          14,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          258,
+          188.83,
+          17.5,
+          1,
+          "#152c41",
+          "Rourkela · steel",
+          "label"
+        ],
+        [
+          1,
+          23.17,
+          23,
+          1,
+          "#0d2845",
+          "Regional comparison",
+          "label"
+        ],
+        [
+          368.2,
+          22.06,
+          14,
+          2,
+          "#364f63",
+          "Approximate sites",
+          "label"
+        ]
+      ],
+      "vectors": "<svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1068 873L1287 873L1287 694L1068 694L1068 873\" fill=\"#e1f2f4\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1754.07 791.55L1749.89 781.8L1743.05 782.14L1739.66 785.33L1744.15 797.75L1738.87 790.78L1742.79 797.35L1737.54 796.88L1734.67 802.71L1692.34 809.68L1689 819.41L1695.26 825.55L1691.05 829.28L1679.68 804.53L1642.44 806.97L1631.02 800.94L1633.19 787.11L1608.69 777.68L1586.27 791.92L1549.03 792.18L1549.74 814.53L1538.58 804.19L1523.33 809.67L1519.68 799.57L1506.45 797.78L1512.98 784.97L1501.72 780.78L1501.83 764.76L1479.47 768.12L1500.01 723.66L1498.74 707.87L1482.02 692.39L1462.54 693.88L1456.68 678.18L1431.63 678.99L1395.11 703.83L1356.04 695.14L1336.51 712.21L1331.56 699.1L1287.94 702.67L1223.47 662.12L1207.08 667.25L1168.3 646.03L1162.33 625.48L1180.74 623.32L1168.9 608.82L1171.81 595.77L1156.68 576.68L1125.55 571.46L1119.32 556.85L1095.99 549.58L1108.94 545.04L1103.45 527.41L1086.6 525.38L1083.56 511.09L1103.44 493.52L1127.99 496.26L1137.07 485.15L1192.94 468.24L1191.49 458.11L1202.26 449.74L1197.26 423.57L1186.75 420.66L1231.2 417.01L1239.19 382.5L1280.25 385.05L1283.9 363.39L1302.81 351.01L1318.67 350.01L1320.92 359.8L1360.58 374.99L1372.2 393.35L1369.34 415.98L1444.34 430.99L1460.4 456.81L1545.91 459.88L1603.08 475.65L1693.14 456.05L1718.45 440.67L1709.56 429.22L1716.96 418.41L1746.66 423.27L1808.96 393.02L1849.75 391.55L1828 369.89L1784.44 374.57L1777.81 367.15L1797.2 339.11L1816.31 344.32L1840.58 334.86L1865.08 301.08L1852.71 290.42L1866.19 281.92L1912.08 277.11L1945.35 285.42L1977.13 339.66L2029.15 355.12L2035.24 374.68L2096.15 364.97L2069.3 417.28L2048.65 413.47L2033.41 421.69L2039.17 445.91L2026.73 460L2015.94 452.28L2013.02 461.46L1985.35 468.9L1987.2 479.13L1962.89 473.17L1920.43 504.71L1905.95 505.03L1871.72 523.15L1884.37 511.9L1872.45 509.76L1890.32 493.62L1883.13 485.44L1834.36 516.36L1814.3 516.68L1814.31 528.83L1834.76 533.49L1838 548.71L1864.4 537.85L1896.73 544.88L1893.73 553.37L1853.78 564.5L1838.79 584.82L1856.43 596.24L1865.93 622.99L1884.17 639.09L1845.75 628.68L1845.64 631.3L1852.27 635.38L1864.6 634.92L1884.94 652.55L1865.95 662.65L1863.74 661.18L1860.11 661.02L1859.3 661.25L1858.45 663.18L1856.44 662.77L1854.6 664.42L1872.95 661.94L1880.71 668.37L1884.25 669.58L1887.58 669.63L1876.09 675.6L1884.84 674.45L1875.52 681.62L1879.04 688.67L1871.1 686.84L1878.82 696.38L1861.44 699L1866.56 702.81L1854.39 723.31L1844.74 721.6L1851.34 727.97L1837.14 731.6L1839.68 734.56L1841.06 734.94L1847.12 733.98L1846.44 744.66L1840.65 740.57L1829.3 758.13L1821.67 755.68L1815.55 759.42L1821.11 762.83L1794.53 776.81L1794.06 784.75L1754.07 791.55\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1040.01 821.27L1005.84 795.43L1026.3 791.01L1031.68 782.02L1010.11 786.2L997.21 776.36L1003.8 769.19L993.22 769.79L1002.57 761.68L1041.29 760.35L1015.62 715.36L1029.01 700.68L1054.19 701.69L1100.56 649.75L1098.77 637.43L1112.17 630.22L1089.45 614.52L1094.16 602.03L1085.99 594.84L1094.38 588.66L1119.41 592.99L1156.68 576.68L1180.81 622.18L1162.33 625.48L1168.3 646.03L1205.73 664.19L1189.71 686.99L1285.72 724.63L1321.83 727.89L1323.33 702.46L1331.56 699.1L1339.89 720.4L1386.01 720.71L1381.94 704.85L1431.63 678.99L1456.68 678.18L1462.54 693.88L1476.27 697.26L1472.88 716L1456.69 713.17L1439.95 723.73L1423.31 769.59L1409.94 765.84L1402.57 801.04L1392.33 772.1L1381.16 784.67L1373.78 773.6L1396.04 751.79L1351.87 745.87L1349.12 730.33L1327.89 723.88L1323.17 736.82L1338 746.04L1322.08 756.47L1333.94 762.41L1339.66 806.67L1332.66 796.93L1325.93 807.71L1325 797.54L1320.17 793.28L1324.44 798.84L1303.78 811.47L1295.63 833.49L1276.43 837.12L1227.35 890.17L1193.74 904.75L1186.64 994.57L1177.58 994.8L1171.12 1008.31L1178.18 1010.58L1180.05 1013.18L1162.78 1014.17L1148.74 1031.03L1131.81 1017.27L1080.53 898.81L1067.25 835.93L1065.85 810.51L1075.26 804.34L1064.81 800.72L1066.03 797.1L1068.89 797.61L1071.68 796.63L1071.51 795.66L1063.08 794.25L1058.96 795.72L1058.23 813.5L1040.01 821.27\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1002.57 761.68L981.54 768.97L982.44 766.01L976.13 756.97L977.67 754.55L967.88 753.26L968.93 746.76L963.26 740.22L886.08 749.97L887.96 730.28L912.6 715.5L871.57 670.06L925.31 677.88L960.27 670.44L968.59 647.89L1011.75 635.53L1014.69 617.79L1028.22 612.7L1021.23 601.12L1040.95 600.51L1050.03 560.66L1100.62 550.77L1119.32 556.85L1139.96 584.26L1119.41 592.99L1088.31 590.76L1089.68 615.04L1112.17 630.22L1098.77 637.43L1100.56 649.75L1054.19 701.69L1029.01 700.68L1015.62 715.36L1041.29 760.35L1002.57 761.68\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1273.34 695.37L1324.44 703.43L1322.95 726.49L1243.52 711.96L1189.67 685.68L1195.22 671.73L1215.86 660.8L1273.34 695.37\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><path d=\"M1096.5 803.14C1096.5 797.07 1091.57 792.14 1085.5 792.14C1079.43 792.14 1074.5 797.07 1074.5 803.14C1074.5 809.22 1079.43 814.14 1085.5 814.14C1091.57 814.14 1096.5 809.22 1096.5 803.14\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 727.33C1319 720.71 1313.63 715.33 1307 715.33C1300.37 715.33 1295 720.71 1295 727.33C1295 733.96 1300.37 739.33 1307 739.33C1313.63 739.33 1319 733.96 1319 727.33\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1244.36 763.86C1244.36 757.78 1239.44 752.86 1233.36 752.86C1227.29 752.86 1222.36 757.78 1222.36 763.86C1222.36 769.93 1227.29 774.86 1233.36 774.86C1239.44 774.86 1244.36 769.93 1244.36 763.86\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 782C1319 775.37 1313.63 770 1307 770C1300.37 770 1295 775.37 1295 782C1295 788.63 1300.37 794 1307 794C1313.63 794 1319 788.63 1319 782\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1280.5 796.02C1280.5 789.94 1275.57 785.02 1269.5 785.02C1263.43 785.02 1258.5 789.94 1258.5 796.02C1258.5 802.09 1263.43 807.02 1269.5 807.02C1275.57 807.02 1280.5 802.09 1280.5 796.02\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 836.67C1319 830.04 1313.63 824.67 1307 824.67C1300.37 824.67 1295 830.04 1295 836.67C1295 843.29 1300.37 848.67 1307 848.67C1313.63 848.67 1319 843.29 1319 836.67\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "297-map"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          54.65,
+          36.93,
+          25,
+          1,
+          "#ffffff",
+          "Map the loss of fields, commons and fishing access separately. A household can lose a livelihood without losing its house.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "297-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper II    /    6.3     •     Bank entries 108, 297     •     Tribal studies bank A3",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper II    /    6.3     •     Bank entries 108, 297     •     Tribal studies bank A3",
+          "source"
+        ],
+        [
+          1225.4,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper II answer bank   /   297",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "297-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

@@ -1,0 +1,377 @@
+{
+  "n": 344,
+  "title": "Culture and personality",
+  "paper": 1,
+  "unit": "1.2",
+  "topic": "Related disciplines",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "344-point0",
+      "key": "point0",
+      "name": "Boas",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Boas",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Explain individual behaviour through social experience and historical context.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "344-point1",
+      "key": "point1",
+      "name": "Benedict and Mead",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Benedict and Mead",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cultural patterns organise collective life. Socialisation links those patterns to personality.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "344-point2",
+      "key": "point2",
+      "name": "Linton and Kardiner",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Linton and Kardiner",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Basic personality structure connects shared childhood experiences with recurring adult dispositions.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "344-point3",
+      "key": "point3",
+      "name": "Bastian",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bastian",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Psychic unity of humankind",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "344-point4",
+      "key": "point4",
+      "name": "Benedict",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Benedict",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Patterns of Culture",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "344-point5",
+      "key": "point5",
+      "name": "Mead",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mead",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Culture and adolescent experience",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "344-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Individual learning ↔ cultural pattern • Benedict & Mead",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "344-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Anthropology and Psychology\nSimilarities\nBoth are concerned with human behaviour.\nPsychological Anthropology examines the relationship between human culture and behaviour.\nBoth try to understand man in the context of social behaviour, both are complementary to each other, psychological knowledge helps an anthropologist understand the root cause of human behaviour in different cultures.\nPsychology has a relationship with socio-cultural anthropology. Psychology means study of individual behaviour whereas socio-cultural anthropology concentrates on collective behaviour.\nBoth try to understand man in the context of social behavior. They are complimentary to each other. Psychology helps anthropology in understanding the root cause of human behaviour while anthropology helps psychology in calculating the influence of cultural environment on human behaviour.\nThe psychology aspect in anthropology is dealt by **scholars of Evolutionist,Historical Particularism and Cognitive, Culture Personality school. ** (1) Evolutionists: E. B. Tylor and L. H. Morgan used the concept of psychic unity by Adolf Bastian in order to explain the origin and evolution of culture of various institutions of society.\n(2) Franz Boas depended on sociocultural factors to explain the behaviour of man in society.\n** (3) Culture personality school **\n**Ruth Benedict **gave concept of culture pattern and tried to show the impact through collective behaviour. National character study: Every nation has typical character pattern of human behaviour that is national character.\n**Margaret Mead **pioneered the study of impact of culture on personality of an individual and society.\nRalph Linton and Abram Kardiner proposed the concept of personality structure of culture. Differences\nPsychology\n** Anthropology**\nIt is concerned with individual behaviour\nIt it focuses on group behaviour\nGive importance to clinical experiments.\nSocial anthropologist depend greatly on field work\nDevote particular attention, to emotion and motivation of individual\nIt study social relationship of individual to analyse Social Organisation",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Anthropology and Psychology",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Similarities",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Both are concerned with human behaviour.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Psychological Anthropology examines the relationship between human culture and behaviour.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Both try to understand man in the context of social behaviour, both are complementary to each other, psychological knowledge helps an anthropologist understand the root cause of human behaviour in different cultures.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Psychology has a relationship with socio-cultural anthropology. Psychology means study of individual behaviour whereas socio-cultural anthropology concentrates on collective behaviour.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Both try to understand man in the context of social behavior. They are complimentary to each other. Psychology helps anthropology in understanding the root cause of human behaviour while anthropology helps psychology in calculating the influence of cultural environment on human behaviour.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The psychology aspect in anthropology is dealt by **scholars of Evolutionist,Historical Particularism and Cognitive, Culture Personality school. ** (1) Evolutionists: E. B. Tylor and L. H. Morgan used the concept of psychic unity by Adolf Bastian in order to explain the origin and evolution of culture of various institutions of society.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "(2) Franz Boas depended on sociocultural factors to explain the behaviour of man in society.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "** (3) Culture personality school **",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "**Ruth Benedict **gave concept of culture pattern and tried to show the impact through collective behaviour. National character study: Every nation has typical character pattern of human behaviour that is national character.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "**Margaret Mead **pioneered the study of impact of culture on personality of an individual and society.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Ralph Linton and Abram Kardiner proposed the concept of personality structure of culture. Differences",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Psychology",
+      null,
+      496
+    ],
+    [
+      "h4",
+      "** Anthropology**",
+      null,
+      496
+    ],
+    [
+      "td0",
+      "It is concerned with individual behaviour",
+      null,
+      496
+    ],
+    [
+      "td0",
+      "It it focuses on group behaviour",
+      null,
+      496
+    ],
+    [
+      "td0",
+      "Give importance to clinical experiments.",
+      null,
+      496
+    ],
+    [
+      "td0",
+      "Social anthropologist depend greatly on field work",
+      null,
+      496
+    ],
+    [
+      "td0",
+      "Devote particular attention, to emotion and motivation of individual",
+      null,
+      496
+    ],
+    [
+      "td0",
+      "It study social relationship of individual to analyse Social Organisation",
+      null,
+      496
+    ]
+  ],
+  "external": [],
+  "tables": {
+    "496": [
+      [
+        "Psychology",
+        "Anthropology"
+      ],
+      [
+        "It is concerned with individual behaviour",
+        "It  it focuses on group behaviour"
+      ],
+      [
+        "Give  importance to clinical experiments.",
+        "Social anthropologist  depend greatly on field work"
+      ],
+      [
+        "Devote  particular attention, to emotion and motivation of individual",
+        "It  study social relationship of individual to analyse Social Organisation"
+      ]
+    ]
+  }
+}

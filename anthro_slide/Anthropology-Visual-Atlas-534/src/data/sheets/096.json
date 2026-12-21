@@ -1,0 +1,832 @@
+{
+  "n": 96,
+  "title": "Tallensi and complementary ties",
+  "paper": 1,
+  "unit": "2.5",
+  "topic": "Kinship",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER I     /     2.5     /     KINSHIP",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER I     /     2.5     /     KINSHIP",
+          "subtitle"
+        ],
+        [
+          1451.98,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "096    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          85.5,
+          50,
+          1,
+          "#ffffff",
+          "Tallensi and complementary ties",
+          "title"
+        ],
+        [
+          1016.9,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Father’s lineage • Personal support",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "096-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Tallensi and complementary ties",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 90,
+          "crop": [
+            50.54,
+            6,
+            364.92,
+            242
+          ],
+          "bounds": [
+            -688.9,
+            -733.44,
+            786.14,
+            249.92
+          ]
+        }
+      ],
+      "id": "096-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "Corporate groups organize collective resource claims",
+      "lines": [
+        [
+          16,
+          28.62,
+          22.31,
+          3,
+          "#006f64",
+          "Corporate groups organize collective resource claims",
+          "heading"
+        ],
+        [
+          16,
+          62.61,
+          18.5,
+          0,
+          "#152c41",
+          "Descent groups may hold land, livestock, ritual",
+          "body"
+        ],
+        [
+          16,
+          85.18,
+          18.5,
+          0,
+          "#152c41",
+          "property, or responsibilities across generations",
+          "body"
+        ],
+        [
+          16,
+          107.76,
+          18.5,
+          0,
+          "#152c41",
+          "while granting individuals differentiated rights of",
+          "body"
+        ],
+        [
+          16,
+          130.33,
+          18.5,
+          0,
+          "#152c41",
+          "access, management, and use. · Fortes's",
+          "body"
+        ],
+        [
+          16,
+          152.9,
+          18.5,
+          0,
+          "#152c41",
+          "corporate group analysis",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "096-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "Kin statuses entail rights and duties",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#225698",
+          "Kin statuses entail rights and duties",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Inheritance, sanction, respect, or care follows",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "socially recognized positions, making kinship",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "observable through rules and their institutional",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "consequences for associated persons.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#225698",
+          "Structure and Function in Primitive Society",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M524 171L1031 171\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "096-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "Fortes · 1945 and 1949",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#68428f",
+          "Fortes · 1945 and 1949",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "The Dynamics of Clanship among the Tallensi and",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "The Web of Kinship among the Tallensi distinguish",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "corporate descent organisation from a wider field",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "of kinship relations in northern Ghana.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 171L1561 171\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "096-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Exogamy creates ties across descent units",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#97530f",
+          "Exogamy creates ties across descent units",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "A descent rule identifies a group within which",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "marriage may be restricted, while alliance",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "mechanisms create obligations with those outside",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "the group.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#97530f",
+          "Lévi-Strauss's alliance theory",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M524 381L1031 381\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "096-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Joking and avoidance regulate potential tensions",
+      "lines": [
+        [
+          8,
+          25.69,
+          21.12,
+          1,
+          "#006f64",
+          "Joking and avoidance regulate potential tensions",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Prescribed familiarity or restraint can maintain ties",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "where closeness, mutual dependence, or",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "competing claims create grounds for conflict in",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "particular kin relationships.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#006f64",
+          "On Joking Relationships",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 381L1561 381\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "096-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Father’s lineage",
+      "lines": [
+        [
+          102.57,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Father’s lineage",
+          "heading"
+        ],
+        [
+          116.72,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Agnatic descent",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L402.5 646C406.37 646 409.5 642.87 409.5 639L409.5 569C409.5 565.13 406.37 562 402.5 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M36 637L37 637C38.11 637 39 636.11 39 635L39 573C39 571.89 38.11 571 37 571L36 571C34.89 571 34 571.89 34 573L34 635C34 636.11 34.89 637 36 637\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "096-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        419.5,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Corporate rights",
+      "lines": [
+        [
+          100.21,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Corporate rights",
+          "heading"
+        ],
+        [
+          105.7,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Ancestral property",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M426.5 646L788 646C791.87 646 795 642.87 795 639L795 569C795 565.13 791.87 562 788 562L426.5 562C422.63 562 419.5 565.13 419.5 569L419.5 639C419.5 642.87 422.63 646 426.5 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M421.5 637L422.5 637C423.61 637 424.5 636.11 424.5 635L424.5 573C424.5 571.89 423.61 571 422.5 571L421.5 571C420.39 571 419.5 571.89 419.5 573L419.5 635C419.5 636.11 420.39 637 421.5 637\" fill=\"#225698\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "096-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        805,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Mother’s kin",
+      "lines": [
+        [
+          121.46,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Mother’s kin",
+          "heading"
+        ],
+        [
+          99.84,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Complementary ties",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M812 646L1173.5 646C1177.37 646 1180.5 642.87 1180.5 639L1180.5 569C1180.5 565.13 1177.37 562 1173.5 562L812 562C808.13 562 805 565.13 805 569L805 639C805 642.87 808.13 646 812 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M807 637L808 637C809.11 637 810 636.11 810 635L810 573C810 571.89 809.11 571 808 571L807 571C805.89 571 805 571.89 805 573L805 635C805 636.11 805.89 637 807 637\" fill=\"#68428f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "096-step3"
+    },
+    {
+      "key": "step4",
+      "type": "step",
+      "box": [
+        1190.5,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Personal support",
+      "lines": [
+        [
+          96.73,
+          32.38,
+          22,
+          1,
+          "#97530f",
+          "Personal support",
+          "heading"
+        ],
+        [
+          114.17,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Mother’s brother",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1197.5 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1197.5 562C1193.63 562 1190.5 565.13 1190.5 569L1190.5 639C1190.5 642.87 1193.63 646 1197.5 646\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/><path d=\"M1192.5 637L1193.5 637C1194.61 637 1195.5 636.11 1195.5 635L1195.5 573C1195.5 571.89 1194.61 571 1193.5 571L1192.5 571C1191.39 571 1190.5 571.89 1190.5 573L1190.5 635C1190.5 636.11 1191.39 637 1192.5 637\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "096-step4"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Lineages trace demonstrable genealogical connections",
+      "lines": [
+        [
+          15,
+          36.39,
+          23.28,
+          3,
+          "#225698",
+          "Lineages trace demonstrable genealogical connections",
+          "heading"
+        ],
+        [
+          15,
+          71.98,
+          21.5,
+          0,
+          "#152c41",
+          "Members of a lineage ordinarily trace",
+          "body"
+        ],
+        [
+          15,
+          98.21,
+          21.5,
+          0,
+          "#152c41",
+          "recognized links to a named common",
+          "body"
+        ],
+        [
+          15,
+          124.45,
+          21.5,
+          0,
+          "#152c41",
+          "ancestor through a known sequence of",
+          "body"
+        ],
+        [
+          15,
+          150.67,
+          21.5,
+          0,
+          "#152c41",
+          "socially established parental relationships.",
+          "body"
+        ],
+        [
+          15,
+          223.22,
+          18,
+          1,
+          "#225698",
+          "Classic lineage distinction",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "096-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "Meyer Fortes",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#006f64",
+          "Meyer Fortes",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Corporate descent and filiation · The",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "Dynamics of Clanship among the Tallensi",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "(1945) · Corporate, political and ritual",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "functions",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "096-detail2"
+    },
+    {
+      "key": "detail3",
+      "type": "fact",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "A child and two sets of kin",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#68428f",
+          "A child and two sets of kin",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "A child belongs to a father’s patrilineage",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "while retaining significant ties to maternal",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "relatives. Gifts or support from the mother’s",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "brother do not create a second corporate",
+          "body"
+        ],
+        [
+          15,
+          173.91,
+          21.5,
+          0,
+          "#152c41",
+          "descent membership.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1078 892L1555 892C1560.53 892 1565 887.53 1565 882L1565 671C1565 665.47 1560.53 661 1555 661L1078 661C1072.47 661 1068 665.47 1068 671L1068 882C1068 887.53 1072.47 892 1078 892\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "096-detail3"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          202.83,
+          36.93,
+          25,
+          1,
+          "#ffffff",
+          "Fortes separated membership in one descent group from claims created through the other parent.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "096-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper I    /    2.5     •     Bank entries 158, 203, 289",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper I    /    2.5     •     Bank entries 158, 203, 289",
+          "source"
+        ],
+        [
+          1209.16,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper I dimension bank   /   096",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "096-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

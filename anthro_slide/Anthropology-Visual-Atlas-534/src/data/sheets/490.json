@@ -1,0 +1,333 @@
+{
+  "n": 490,
+  "title": "Cemetery H • changes after urbanism",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indus civilisation",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "490-point0",
+      "key": "point0",
+      "name": "Punjab • c. 1900–1300 BCE",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Punjab • c. 1900–1300 BCE",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cemetery H takes its name from a mortuary area at Harappa.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "490-point1",
+      "key": "point1",
+      "name": "Burials",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Burials",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Painted urns and secondary deposits contrast with extended inhumation in other Harappan contexts.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "490-point2",
+      "key": "point2",
+      "name": "Interpretation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Interpretation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Changes in mortuary practice coincide with regionalisation. A new burial style alone cannot identify migrants.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "490-point3",
+      "key": "point3",
+      "name": "Source range",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Source range",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "c. 1900–1300 BCE",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "490-point4",
+      "key": "point4",
+      "name": "Cemetery R-37",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cemetery R-37",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mature Harappan comparator",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "490-point5",
+      "key": "point5",
+      "name": "Cemetery H",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cemetery H",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Late Harappan mortuary tradition",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "490-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Punjab → painted urns and changing burial practice → regional traditions",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "490-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "## Cemetery H culture {#h.2nusc19}\n- The Cemetery H culture was a Bronze Age culture in the Punjab region in the northern part of the Indian subcontinent, from about 1900 BC until about 1300 BC. ** - It is regarded as a regional form of the late phase of the Harappan**** (Indus Valley) civilisation (alongside the Jhukar culture of Sindh and Rangpur culture of Gujarat), but also as the manifestation of a first wave of Indo-Aryan migrations, predating the migrations of the proto-Rig Vedic people.\n**\n- The distinguishing features of this culture include:\n- The use of cremation of human remains.\n- The bones were stored in painted pottery burial urns.\n- This is completely different from the Indus civilization where bodies were buried in wooden coffins.\n- The urn burials and the \"grave skeletons\" were nearly contemporaneous.\n- Reddish pottery, painted in black with antelopes, peacocks etc., sun or star motifs, with different surface treatments to the earlier period.\n- Expansion of settlements into the east.\n- Rice became a main crop.\n- Apparent breakdown of the widespread trade of the Indus civilization, with materials such as marine shells no longer used.\n- Continued use of mud brick for building.\n- Some of the designs painted on the Cemetery H funerary urns have been interpreted through the lens of Vedic mythology: for instance, peacocks with hollow bodies and a small human form inside, which has been interpreted as the souls of the dead, and a hound that can be seen as the hound of Yama, the god of death.\n- This may indicate the introduction of new religious beliefs during this period, but the archaeological evidence does not support the hypothesis that the Cemetery H people were the destroyers of the Harappan cities.\n- Archaeology: Cremation in** India is first attested in the Cemetery H culture, a practice previously described in the Vedas. **",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h4",
+      "## Cemetery H culture {#h.2nusc19}",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The Cemetery H culture was a Bronze Age culture in the Punjab region in the northern part of the Indian subcontinent, from about 1900 BC until about 1300 BC. ** - It is regarded as a regional form of the late phase of the Harappan**** (Indus Valley) civilisation (alongside the Jhukar culture of Sindh and Rangpur culture of Gujarat), but also as the manifestation of a first wave of Indo-Aryan migrations, predating the migrations of the proto-Rig Vedic people.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "**",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The distinguishing features of this culture include:",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The use of cremation of human remains.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The bones were stored in painted pottery burial urns.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- This is completely different from the Indus civilization where bodies were buried in wooden coffins.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The urn burials and the \"grave skeletons\" were nearly contemporaneous.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Reddish pottery, painted in black with antelopes, peacocks etc., sun or star motifs, with different surface treatments to the earlier period.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "th0",
+      "- Expansion of settlements into the east.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Rice became a main crop.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Apparent breakdown of the widespread trade of the Indus civilization, with materials such as marine shells no longer used.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Continued use of mud brick for building.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Some of the designs painted on the Cemetery H funerary urns have been interpreted through the lens of Vedic mythology: for instance, peacocks with hollow bodies and a small human form inside, which has been interpreted as the souls of the dead, and a hound that can be seen as the hound of Yama, the god of death.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- This may indicate the introduction of new religious beliefs during this period, but the archaeological evidence does not support the hypothesis that the Cemetery H people were the destroyers of the Harappan cities.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Archaeology: Cremation in** India is first attested in the Cemetery H culture, a practice previously described in the Vedas. **",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

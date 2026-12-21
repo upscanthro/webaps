@@ -1,0 +1,325 @@
+{
+  "n": 398,
+  "title": "Radiation and mosaic evolution",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "398-point0",
+      "key": "point0",
+      "name": "Adaptive radiation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Adaptive radiation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "An ancestral lineage diversifies as descendants occupy different ecological niches.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "398-point1",
+      "key": "point1",
+      "name": "Mosaic evolution",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mosaic evolution",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Different systems within a lineage change at different rates.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "398-point2",
+      "key": "point2",
+      "name": "Hominin case",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hominin case",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Australopithecines combined evidence of habitual bipedalism with small brains and retained climbing features.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "398-point3",
+      "key": "point3",
+      "name": "Radiation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Radiation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Galápagos finches and beak diversity",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "398-point4",
+      "key": "point4",
+      "name": "Mosaic change",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mosaic change",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Locomotion before large brains",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "398-point5",
+      "key": "point5",
+      "name": "Evidence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Evidence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare cranial and postcranial traits",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "398-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "One lineage → many niches • different traits → different rates",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "398-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Adaptive radiation (PYQ 2019)\nIt is the evolutionary spread and differentiation of the descendants of one type of animal of whatever level of classification.\nIt refers to the way a species evolves into progressively dissimilar organisms.\nImage Link\n**Example: ** Mammals adopted in the tertiary era wild dinosaurs did not and hence became extinct.\nMosaic evolution\nMosaic evolution: (or modular evolution) is the concept that evolutionary change takes place in some body parts or systems without simultaneous changes in other parts.\nAnother definition is the \"evolution of characters at various rates both within and between species\". Its place in evolutionary theory comes under long-term trends or macroevolution.\nBy its very nature, the evidence for this idea comes mainly from palaeontology. It is not claimed that this pattern is universal, but there are now a wide range of examples from many different taxa. Some examples:\nExample:\nThe patterns of development of the different elephant species. The Indian elephant underwent rapid early molar modification with little foreshortening of the forehead.\nThe African elephant underwent parallel changes but at different rates: the foreshortening of the forehead took place in an early stage of development, molar modification occurring later.\n- Hominid evolution: the early evolution of bipedalism in Australopithecines, and its modification of the pelvic girdle took place well before there was any significant change in the skull, or brain size. Eg: Archaeopteryx. Nearly 150 years ago Thomas Henry Huxley compared Archaeopteryx with a small theropod dinosaur, Compsognathus. These two fossils came from the Solnhofen limestone in Bavaria. He showed that the two were very similar, except for the front limbs and feathers of Archaeopteryx. Huxley's interest was in the basic affinity of birds and reptiles, which he united as the Sauropsida.The interest here is that the rest of the skeleton had not changed. - Evolution of the horse, in which the major changes took place at different times, not all simultaneously. - Mammalian evolution, especially during the Mesozoic provides a clear and well-understood example.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Adaptive radiation (PYQ 2019)",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It is the evolutionary spread and differentiation of the descendants of one type of animal of whatever level of classification.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It refers to the way a species evolves into progressively dissimilar organisms.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "p0",
+      "Image Link",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "**Example: ** Mammals adopted in the tertiary era wild dinosaurs did not and hence became extinct.",
+      null,
+      0
+    ],
+    [
+      "h30",
+      "Mosaic evolution",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Mosaic evolution: (or modular evolution) is the concept that evolutionary change takes place in some body parts or systems without simultaneous changes in other parts.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Another definition is the \"evolution of characters at various rates both within and between species\". Its place in evolutionary theory comes under long-term trends or macroevolution.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "By its very nature, the evidence for this idea comes mainly from palaeontology. It is not claimed that this pattern is universal, but there are now a wide range of examples from many different taxa. Some examples:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Example:",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The patterns of development of the different elephant species. The Indian elephant underwent rapid early molar modification with little foreshortening of the forehead.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The African elephant underwent parallel changes but at different rates: the foreshortening of the forehead took place in an early stage of development, molar modification occurring later.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "p0",
+      "- Hominid evolution: the early evolution of bipedalism in Australopithecines, and its modification of the pelvic girdle took place well before there was any significant change in the skull, or brain size. Eg: Archaeopteryx. Nearly 150 years ago Thomas Henry Huxley compared Archaeopteryx with a small theropod dinosaur, Compsognathus. These two fossils came from the Solnhofen limestone in Bavaria. He showed that the two were very similar, except for the front limbs and feathers of Archaeopteryx. Huxley's interest was in the basic affinity of birds and reptiles, which he united as the Sauropsida.The interest here is that the rest of the skeleton had not changed. - Evolution of the horse, in which the major changes took place at different times, not all simultaneously. - Mammalian evolution, especially during the Mesozoic provides a clear and well-understood example.",
+      null,
+      0
+    ]
+  ],
+  "external": [
+    [
+      "Image Link",
+      "https://biologydictionary.net/wp-content/uploads/2019/05/Adaptive-radiation-in-Gal%C3%A1pagos-finches.jpg"
+    ]
+  ],
+  "tables": {}
+}

@@ -1,0 +1,327 @@
+{
+  "n": 414,
+  "title": "Quaternary humans and Miocene apes",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "414-point0",
+      "key": "point0",
+      "name": "Miocene",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Miocene",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare early, middle and late ape assemblages. The fossil record includes lineages without living descendants.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "414-point1",
+      "key": "point1",
+      "name": "Pleistocene",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pleistocene",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Several Homo lineages coexisted while climates and geographic ranges changed repeatedly.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "414-point2",
+      "key": "point2",
+      "name": "Holocene",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Holocene",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Farming and settlement expanded at different times in different regions, alongside continuing foraging traditions.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "414-point3",
+      "key": "point3",
+      "name": "Miocene",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Miocene",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hominoid diversification",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "414-point4",
+      "key": "point4",
+      "name": "Pleistocene",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pleistocene",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dispersal and climatic cycles",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "414-point5",
+      "key": "point5",
+      "name": "Holocene",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Holocene",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Regional shifts in food production",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "414-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Miocene hominoids precede Pleistocene Homo diversification and Holocene lifeways",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "414-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Significance of various Quaternary epoch:\nPleistocene epoch: Evolution of the genus Homo during the Pleistocene and the extinction of large mammals at the end of the epoch.\nGigantopithecus, (Gigantopithecus blacki), genus of large extinct apes represented by a single species, Gigantopithecus blacki, which lived during the** Pleistocene Epoch** (2.6 million to 11,700 years ago) in southern China.\nGigantopithecus is considered to be a sister genus of Pongo (the genus that contains living orangutans) in the subfamily Ponginae of the family Hominidae.\nHolocene epoch: Holocene has witnessed all of humanity's recorded history and the rise and fall of all its civilizations.\nThe Holocene Epoch began 12,000 to 11,500 years ago at the close of the Paleolithic Ice Age and continues through today. Value Addition\n**Miocene Hominoids **\nThe earliest hominoid fossils date to the Miocene epoch (23–5 m.y.a.), which is divided into three parts:\nLower,\nMiddle, and\nUpper or late.\nThe early Miocene (23–16 m.y.a.) was a warm and wet period, when forests covered East Africa.\nHominoidea is the superfamily that includes fossil and living apes and humans.\nFor simplicity’s sake, the earliest hominoids are here called proto-apes, or simply apes.\nAlthough some of these may be ancestral to living apes, none is identical, or often even very similar, to modern apes.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Significance of various Quaternary epoch:",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Pleistocene epoch: Evolution of the genus Homo during the Pleistocene and the extinction of large mammals at the end of the epoch.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Gigantopithecus, (Gigantopithecus blacki), genus of large extinct apes represented by a single species, Gigantopithecus blacki, which lived during the** Pleistocene Epoch** (2.6 million to 11,700 years ago) in southern China.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Gigantopithecus is considered to be a sister genus of Pongo (the genus that contains living orangutans) in the subfamily Ponginae of the family Hominidae.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Holocene epoch: Holocene has witnessed all of humanity's recorded history and the rise and fall of all its civilizations.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The Holocene Epoch began 12,000 to 11,500 years ago at the close of the Paleolithic Ice Age and continues through today. Value Addition",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Miocene Hominoids **",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The earliest hominoid fossils date to the Miocene epoch (23–5 m.y.a.), which is divided into three parts:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Lower,",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Middle, and",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Upper or late.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The early Miocene (23–16 m.y.a.) was a warm and wet period, when forests covered East Africa.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Hominoidea is the superfamily that includes fossil and living apes and humans.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "For simplicity’s sake, the earliest hominoids are here called proto-apes, or simply apes.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Although some of these may be ancestral to living apes, none is identical, or often even very similar, to modern apes.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

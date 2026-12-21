@@ -1,0 +1,316 @@
+{
+  "n": 512,
+  "title": "Siwalik fossils and scientific revision",
+  "paper": 2,
+  "unit": "1.2",
+  "topic": "Siwaliks and Narmada",
+  "extension": true,
+  "fossil": true,
+  "parts": [
+    {
+      "id": "512-point0",
+      "key": "point0",
+      "name": "Old argument",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Old argument",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Thick enamel and reduced canines were treated as especially diagnostic of early human ancestry.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "512-point1",
+      "key": "point1",
+      "name": "New evidence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "New evidence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Larger samples exposed variation in tooth size. Facial structure provided a stronger comparative test.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "512-point2",
+      "key": "point2",
+      "name": "Lesson",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lesson",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Use multiple independent features and molecular timelines before assigning a fragment to a lineage.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "512-point3",
+      "key": "point3",
+      "name": "Initial evidence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Initial evidence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Fragmentary maxilla",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "512-point4",
+      "key": "point4",
+      "name": "Revised sample",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Revised sample",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "More complete craniofacial remains",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "512-point5",
+      "key": "point5",
+      "name": "Likely affinity",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Likely affinity",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ponginae",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "512-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "A fragment suggests a hypothesis → new specimens change the comparison → revise the tree",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "512-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Contribution of Siwalik fossils(Ramapithecus) to paleoanthropological knowledge.\nThough short-lived, India had its share of fame associated with Ramapithecus, the Miocene ape from the Siwaliks.\nAt the time of its discovery and soon after, Ramapithecus was widely known to be the ancestor of Australopithecus, the “ape of the South”, which in turn gave rise to our own genus Homo.\nFor a time in the 1960s and ’70s, Ramapithecus was thought to be a distinct genus that was the first direct ancestor of modern humans (Homo sapiens) before it became regarded as that of the orangutan ancestor Sivapithecus.\nDr. Simons has attributed Ramapithecus a very significant position in the line of human evolution.\n**Ramapithecus raised many important points which are highly effective in search of human ancestral patterns. **\nOn examining the nature and extent of teeth, some scholars described Ramapithecus as a weapon wielding terrestrial biped.\nRamapithecus, according to competent anthropologists, represents the oldest known ancestors of the human line.\nThe materials so far excavated in relation to Ramapithecus suggest a line between the Dryopithecus group belonging to early Miocene and later real hominids.\n**In consequence of recent findings and interpretations Ramapithecus has been widely considered as a candidate for the first hominid. **\n**It split up from the ape line 14 million years ago and marked the remarkable beginning of the hominid line. **\nThe main reason for giving Ramapithecus a true hominid status is the similarity of its teeth with that of the later hominids.\n**In discussing the status of Ramapithecus, Swartz and Jordan have remarked that when a creature is called hominid, it doesn’t mean that it is a modern man, but this term is used for clearly human-like forms. **\nRamapithecus was such a creature as understood by many authorities.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Contribution of Siwalik fossils(Ramapithecus) to paleoanthropological knowledge.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Though short-lived, India had its share of fame associated with Ramapithecus, the Miocene ape from the Siwaliks.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "At the time of its discovery and soon after, Ramapithecus was widely known to be the ancestor of Australopithecus, the “ape of the South”, which in turn gave rise to our own genus Homo.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "For a time in the 1960s and ’70s, Ramapithecus was thought to be a distinct genus that was the first direct ancestor of modern humans (Homo sapiens) before it became regarded as that of the orangutan ancestor Sivapithecus.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Dr. Simons has attributed Ramapithecus a very significant position in the line of human evolution.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**Ramapithecus raised many important points which are highly effective in search of human ancestral patterns. **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "On examining the nature and extent of teeth, some scholars described Ramapithecus as a weapon wielding terrestrial biped.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Ramapithecus, according to competent anthropologists, represents the oldest known ancestors of the human line.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The materials so far excavated in relation to Ramapithecus suggest a line between the Dryopithecus group belonging to early Miocene and later real hominids.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "**In consequence of recent findings and interpretations Ramapithecus has been widely considered as a candidate for the first hominid. **",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "**It split up from the ape line 14 million years ago and marked the remarkable beginning of the hominid line. **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The main reason for giving Ramapithecus a true hominid status is the similarity of its teeth with that of the later hominids.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**In discussing the status of Ramapithecus, Swartz and Jordan have remarked that when a creature is called hominid, it doesn’t mean that it is a modern man, but this term is used for clearly human-like forms. **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Ramapithecus was such a creature as understood by many authorities.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

@@ -1,0 +1,904 @@
+{
+  "n": 319,
+  "title": "Church, school and local language",
+  "paper": 2,
+  "unit": "8.1",
+  "topic": "Religion and tribes",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER II     /     8.1     /     RELIGION AND TRIBES",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER II     /     8.1     /     RELIGION AND TRIBES",
+          "subtitle"
+        ],
+        [
+          1456.43,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "319    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          85.5,
+          50,
+          1,
+          "#ffffff",
+          "Church, school and local language",
+          "title"
+        ],
+        [
+          1009.93,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Mission school • Local church leadership",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "319-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Church, school and local language",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 329,
+          "crop": [
+            49.58,
+            6,
+            366.84,
+            242
+          ],
+          "bounds": [
+            47.66,
+            -733.44,
+            1522.71,
+            249.92
+          ]
+        }
+      ],
+      "id": "319-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "Literacy and community",
+      "lines": [
+        [
+          16,
+          29.96,
+          24,
+          1,
+          "#97530f",
+          "Literacy and community",
+          "heading"
+        ],
+        [
+          16,
+          57.64,
+          16,
+          0,
+          "#152c41",
+          "Bible translation, Roman-script printing and mission",
+          "body"
+        ],
+        [
+          16,
+          77.16,
+          16,
+          0,
+          "#152c41",
+          "schools expanded written domains for several Naga and",
+          "body"
+        ],
+        [
+          16,
+          96.68,
+          16,
+          0,
+          "#152c41",
+          "Mizo languages. Church organisations became channels",
+          "body"
+        ],
+        [
+          16,
+          116.2,
+          16,
+          0,
+          "#152c41",
+          "for association. Compare this with the changing role of",
+          "body"
+        ],
+        [
+          16,
+          135.72,
+          16,
+          0,
+          "#152c41",
+          "customary councils and youth institutions.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "319-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "Christianity",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#225698",
+          "Christianity",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "education, health, Roman script, end of",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "headhunting, ethnic consciousness · costs –",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "morung/zawlbuk decline, loss of folk songs and",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "rice-beer rituals, festival regulation",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 171L1031 171\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "319-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "Literacy enabled new occupational mobility",
+      "lines": [
+        [
+          8,
+          27.89,
+          23.91,
+          1,
+          "#68428f",
+          "Literacy enabled new occupational mobility",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Education expanded entry to salaried employment",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "and public institutions for some Adivasis,",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "producing intra-community differentiation and new",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "forms of leadership. (Mission school graduates in",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "Chota Nagpur)",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 171L1561 171\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "319-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Mission schooling widened educational access",
+      "lines": [
+        [
+          8,
+          26.43,
+          22.06,
+          1,
+          "#97530f",
+          "Mission schooling widened educational access",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "School networks opened educational routes earlier",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "unavailable to many rural households, although",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "access differed by class, location, gender and",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "church affiliation. (Koh and Choudhary’s",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "Jharkhand education study (2019))",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 381L1031 381\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "319-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Print codified selected vernacular forms",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#006f64",
+          "Print codified selected vernacular forms",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Translation, dictionaries and religious print gave",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "some local languages written resources while",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "selecting particular dialectal forms and meanings",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "in institutional use. (Hoffmann’s Mundari",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "lexicography)",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 381L1561 381\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "319-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Mission school",
+      "lines": [
+        [
+          108.07,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Mission school",
+          "heading"
+        ],
+        [
+          144.63,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Education",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L402.5 646C406.37 646 409.5 642.87 409.5 639L409.5 569C409.5 565.13 406.37 562 402.5 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M36 637L37 637C38.11 637 39 636.11 39 635L39 573C39 571.89 38.11 571 37 571L36 571C34.89 571 34 571.89 34 573L34 635C34 636.11 34.89 637 36 637\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "319-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        419.5,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Roman script",
+      "lines": [
+        [
+          117.85,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Roman script",
+          "heading"
+        ],
+        [
+          132.46,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Orthography",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M426.5 646L788 646C791.87 646 795 642.87 795 639L795 569C795 565.13 791.87 562 788 562L426.5 562C422.63 562 419.5 565.13 419.5 569L419.5 639C419.5 642.87 422.63 646 426.5 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M421.5 637L422.5 637C423.61 637 424.5 636.11 424.5 635L424.5 573C424.5 571.89 423.61 571 422.5 571L421.5 571C420.39 571 419.5 571.89 419.5 573L419.5 635C419.5 636.11 420.39 637 421.5 637\" fill=\"#225698\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "319-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        805,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Print",
+      "lines": [
+        [
+          163.29,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Print",
+          "heading"
+        ],
+        [
+          138.69,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Translation",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M812 646L1173.5 646C1177.37 646 1180.5 642.87 1180.5 639L1180.5 569C1180.5 565.13 1177.37 562 1173.5 562L812 562C808.13 562 805 565.13 805 569L805 639C805 642.87 808.13 646 812 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M807 637L808 637C809.11 637 810 636.11 810 635L810 573C810 571.89 809.11 571 808 571L807 571C805.89 571 805 571.89 805 573L805 635C805 636.11 805.89 637 807 637\" fill=\"#68428f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "319-step3"
+    },
+    {
+      "key": "step4",
+      "type": "step",
+      "box": [
+        1190.5,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Local church leadership",
+      "lines": [
+        [
+          59.96,
+          32.38,
+          22,
+          1,
+          "#97530f",
+          "Local church leadership",
+          "heading"
+        ],
+        [
+          113,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Associational life",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1197.5 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1197.5 562C1193.63 562 1190.5 565.13 1190.5 569L1190.5 639C1190.5 642.87 1193.63 646 1197.5 646\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/><path d=\"M1192.5 637L1193.5 637C1194.61 637 1195.5 636.11 1195.5 635L1195.5 573C1195.5 571.89 1194.61 571 1193.5 571L1192.5 571C1191.39 571 1190.5 571.89 1190.5 573L1190.5 635C1190.5 636.11 1191.39 637 1192.5 637\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "319-step4"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Church associations supplied civic networks",
+      "lines": [
+        [
+          15,
+          34.88,
+          21.36,
+          1,
+          "#225698",
+          "Church associations supplied civic networks",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Congregations, schools and alumni networks",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "provided organizational resources that some",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "leaders used in wider struggles over",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "representation, recognition and regional",
+          "body"
+        ],
+        [
+          15,
+          173.91,
+          21.5,
+          0,
+          "#152c41",
+          "political power. (Chota Nagpur Adivasi",
+          "body"
+        ],
+        [
+          15,
+          200.14,
+          21.5,
+          0,
+          "#152c41",
+          "associations)",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "319-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "Worship changed through selective reworking",
+      "lines": [
+        [
+          15,
+          39.33,
+          27,
+          3,
+          "#006f64",
+          "Worship changed through selective reworking",
+          "heading"
+        ],
+        [
+          15,
+          71.98,
+          21.5,
+          0,
+          "#152c41",
+          "Converts modified participation in sacrifice,",
+          "body"
+        ],
+        [
+          15,
+          98.21,
+          21.5,
+          0,
+          "#152c41",
+          "feast and spirit-related practices according to",
+          "body"
+        ],
+        [
+          15,
+          124.45,
+          21.5,
+          0,
+          "#152c41",
+          "church rules, kin obligations and local",
+          "body"
+        ],
+        [
+          15,
+          150.67,
+          21.5,
+          0,
+          "#152c41",
+          "understandings of continuity. (Oraon and",
+          "body"
+        ],
+        [
+          15,
+          176.91,
+          21.5,
+          0,
+          "#152c41",
+          "Munda mission histories)",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "319-detail2"
+    },
+    {
+      "key": "map",
+      "type": "map",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "Regional comparison",
+      "lines": [
+        [
+          126.86,
+          115.22,
+          13,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          235.98,
+          77.11,
+          14,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          258,
+          79.5,
+          17.5,
+          1,
+          "#152c41",
+          "Kohima · Nagaland",
+          "label"
+        ],
+        [
+          100.39,
+          150.8,
+          13,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          234.59,
+          131.78,
+          14,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          258,
+          134.16,
+          17.5,
+          1,
+          "#152c41",
+          "Aizawl · Mizoram",
+          "label"
+        ],
+        [
+          85.14,
+          117.04,
+          13,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          234.48,
+          186.45,
+          14,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          258,
+          188.83,
+          17.5,
+          1,
+          "#152c41",
+          "Shillong · Meghalaya",
+          "label"
+        ],
+        [
+          1,
+          23.17,
+          23,
+          1,
+          "#0d2845",
+          "Regional comparison",
+          "label"
+        ],
+        [
+          368.2,
+          22.06,
+          14,
+          2,
+          "#364f63",
+          "Approximate sites",
+          "label"
+        ]
+      ],
+      "vectors": "<svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1068 873L1287 873L1287 694L1068 694L1068 873\" fill=\"#e1f2f4\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1186.69 871.25L1186.94 873.82L1184.94 870.04L1186.69 871.25\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1176.07 867.56L1177.86 870.91L1178.05 872.33L1176.07 867.56\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1272.33 960.56L1288.73 981.05L1298.59 1018.55L1278.75 1051.91L1285.11 1020.77L1264.1 931.98L1248.45 915.59L1244.74 931.69L1235.46 928.1L1221.33 947.36L1220.69 939.48L1211.3 946.01L1213.95 937.61L1206.18 943.36L1208.23 939.97L1209.2 932.61L1200.21 942.62L1207.06 913.98L1197.06 880.33L1194.57 890.01L1186.48 881.34L1192.82 883.09L1195.61 880.38L1191.1 870.55L1179.94 867.46L1180.67 872.7L1177.05 866.82L1178.93 859.06L1175.18 866.96L1162.54 847.73L1180.76 827.95L1183.47 794.72L1198.19 798.85L1216.51 748.35L1234.94 736.73L1252.77 739.84L1248.07 730.5L1260.56 713.36L1281.24 730.9L1282.63 748.28L1260.02 797.23L1284.64 793.53L1284.52 811.16L1296.91 815.78L1289.73 829.88L1304.29 831.85L1308.76 843.12L1326.67 839.29L1307.15 863.38L1269.29 872.78L1257 895.62L1285.31 935.22L1272.33 960.56\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1562.34 823.02L1557.74 812.29L1550.21 812.66L1546.48 816.18L1551.42 829.85L1545.61 822.18L1549.93 829.41L1544.14 828.9L1540.98 835.31L1494.38 842.98L1490.7 853.69L1497.59 860.46L1492.96 864.57L1480.44 837.31L1439.44 840L1426.87 833.36L1429.26 818.14L1402.29 807.76L1377.6 823.43L1336.61 823.71L1337.39 848.32L1325.1 836.94L1308.31 842.97L1304.29 831.85L1289.73 829.88L1296.91 815.78L1284.52 811.16L1284.64 793.53L1260.02 797.23L1282.63 748.28L1281.24 730.9L1262.83 713.85L1241.38 715.49L1234.93 698.21L1207.35 699.1L1167.14 726.45L1124.13 716.88L1102.63 735.68L1097.18 721.24L1049.16 725.17L978.18 680.53L960.13 686.17L917.44 662.81L910.86 640.19L931.14 637.81L918.1 621.85L921.31 607.48L904.65 586.46L870.37 580.72L863.52 564.63L837.82 556.62L852.09 551.62L846.04 532.22L827.49 529.98L824.14 514.25L846.03 494.91L873.06 497.92L883.05 485.69L944.56 467.07L942.97 455.92L954.82 446.71L949.33 417.9L937.75 414.69L986.69 410.68L995.48 372.68L1040.69 375.49L1044.71 351.64L1065.53 338.01L1082.99 336.91L1085.46 347.69L1129.13 364.41L1141.92 384.63L1138.78 409.54L1221.35 426.06L1239.03 454.49L1333.17 457.88L1396.11 475.24L1495.26 453.66L1523.12 436.72L1513.34 424.11L1521.48 412.21L1554.18 417.56L1622.78 384.26L1667.68 382.65L1643.74 358.8L1595.78 363.95L1588.48 355.78L1609.83 324.91L1630.86 330.64L1657.59 320.23L1684.56 283.04L1670.94 271.3L1685.78 261.94L1736.3 256.65L1772.93 265.8L1807.92 325.52L1865.19 342.54L1871.9 364.07L1938.96 353.38L1909.39 410.97L1886.66 406.77L1869.88 415.82L1876.22 442.49L1862.53 458L1850.65 449.51L1847.43 459.61L1816.97 467.8L1819.01 479.07L1792.24 472.5L1745.5 507.23L1729.56 507.58L1691.87 527.53L1705.8 515.15L1692.67 512.79L1712.35 495.02L1704.43 486.01L1650.74 520.05L1628.65 520.4L1628.66 533.78L1651.18 538.91L1654.75 555.67L1683.81 543.71L1719.4 551.45L1716.1 560.79L1672.11 573.05L1655.61 595.43L1675.03 607.99L1685.49 637.45L1705.57 655.17L1663.28 643.71L1663.15 646.59L1670.46 651.09L1684.04 650.58L1706.43 669.99L1685.52 681.11L1683.08 679.49L1679.09 679.32L1678.19 679.57L1677.26 681.69L1675.05 681.24L1673.03 683.05L1693.23 680.33L1701.77 687.4L1705.67 688.74L1709.33 688.79L1696.68 695.37L1706.32 694.11L1696.05 701.99L1699.93 709.75L1691.19 707.75L1699.69 718.25L1680.55 721.13L1686.19 725.33L1672.79 747.89L1662.17 746.01L1669.43 753.02L1653.8 757.02L1656.6 760.28L1658.11 760.7L1664.78 759.64L1664.04 771.4L1657.66 766.9L1645.17 786.23L1636.77 783.53L1630.03 787.65L1636.15 791.4L1606.89 806.8L1606.37 815.54L1562.34 823.02\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M776.2 855.74L738.58 827.3L761.1 822.43L767.02 812.53L743.28 817.13L729.07 806.3L736.34 798.4L724.68 799.07L734.98 790.14L777.6 788.67L749.34 739.14L764.08 722.97L791.8 724.09L842.86 666.9L840.89 653.34L855.64 645.41L830.63 628.13L835.81 614.37L826.82 606.46L836.06 599.65L863.61 604.41L904.65 586.46L931.22 636.55L910.86 640.19L917.44 662.81L958.65 682.8L941.01 707.91L1046.71 749.35L1086.46 752.93L1088.12 724.94L1097.18 721.24L1106.35 744.69L1157.13 745.03L1152.64 727.57L1207.35 699.1L1234.93 698.21L1241.38 715.49L1256.49 719.21L1252.77 739.84L1234.94 736.73L1216.51 748.35L1198.19 798.85L1183.47 794.72L1175.35 833.47L1164.08 801.61L1151.79 815.45L1143.66 803.26L1168.17 779.24L1119.54 772.73L1116.51 755.62L1093.14 748.52L1087.94 762.77L1104.27 772.92L1086.74 784.4L1099.8 790.94L1106.1 839.67L1098.39 828.94L1090.98 840.81L1089.95 829.62L1084.64 824.93L1089.34 831.05L1066.59 844.96L1057.62 869.2L1036.48 873.2L982.45 931.6L945.44 947.65L937.63 1046.53L927.66 1046.79L920.55 1061.67L928.32 1064.17L930.37 1067.03L911.36 1068.11L895.91 1086.68L877.27 1071.53L820.81 941.11L806.19 871.88L804.65 843.89L815 837.1L803.5 833.12L804.84 829.13L808 829.69L811.06 828.61L810.87 827.55L801.59 825.99L797.06 827.61L796.25 847.19L776.2 855.74\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1101.65 841.23L1102.97 840.59L1102.91 841.25L1101.65 841.23\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1097.02 835.85L1098.58 834.37L1098.14 836.55L1097.02 835.85\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1088.89 839.43L1088.52 835.25L1089.02 835.06L1088.89 839.43\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1088.62 834.72L1087.69 834.65L1088.27 833.64L1088.62 834.72\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1336.8 1114.2L1340.25 1127.25L1325.82 1131.44L1325.2 1120.42L1307.66 1116.61L1298.11 1099.57L1280.8 1081.26L1273.98 1084.06L1272.45 1078.04L1298.59 1018.55L1271.77 958.49L1285.31 935.22L1257 895.62L1269.29 872.78L1285.25 873.77L1295.12 862.21L1311.63 862.07L1313.77 877.63L1328.17 877.21L1321.51 913.46L1377.89 899.65L1408.47 948.85L1398.44 974.48L1369.83 971.04L1347.56 987.06L1350.54 1002.44L1355.78 1007.42L1354.47 1011.93L1358.52 1019.46L1358.51 1021.65L1343.02 1004.77L1321 1003.27L1323.51 987.88L1304.66 991.28L1291.36 1064.86L1302.67 1064.56L1313.31 1103.51L1336.8 1114.2\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1133.54 813.8L1135.02 815.93L1132.11 814.88L1133.54 813.8\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1131.16 813.29L1132.25 813.49L1131.41 814.29L1131.16 813.29\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1133.54 808.93L1131.73 808.61L1130.68 807.4L1132.69 808.05L1133.54 808.93\" fill=\"#f4e9ce\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1133.54 808.93L1132.69 808.05L1130.68 807.4L1131.73 808.61Z\" fill=\"none\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1105.43 834.2L1107.01 837.76L1105.53 836.46L1105.43 834.2\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1156.67 837.69L1159.01 840.2L1157.29 842.17L1156.67 837.69\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1157.29 835.13L1156.29 837.69L1156.92 833.93L1157.29 835.13\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1128.9 833.8L1130.04 832.68L1128.73 835.53L1128.9 833.8\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1129.91 831.81L1129.04 833.19L1129.39 832.27L1129.91 831.81\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1132.03 835.19L1133.91 833.8L1132.71 834.95L1132.03 835.19\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1130.04 833.8L1131.71 833.11L1130.43 834.5L1130.04 833.8\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1134.15 824.93L1134.86 825.76L1134.52 827.05L1134.15 824.93\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1140.66 829.29L1140.78 827.95L1141.05 828.39L1140.66 829.29\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1140.99 827.17L1139.94 828.44L1140.66 826.05L1140.99 827.17\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1132.32 832.78L1131.67 832.05L1134.04 829.69L1132.32 832.78\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1142.46 825.59L1144.5 828.53L1141.8 831.02L1142.46 825.59\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1135.28 824.56L1138.44 824.75L1134.84 832.81L1135.28 824.56\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1139.64 829.76L1140.3 830.04L1139.8 830.55L1139.64 829.76\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1127.41 805.91L1128 835.04L1123.03 823.74L1108.43 839L1099.8 790.94L1086.74 784.4L1104.27 772.92L1087.94 762.77L1093.14 748.52L1116.51 755.62L1119.54 772.73L1168.17 779.24L1143.51 801.28L1151.79 815.45L1164.08 801.61L1165.28 855.7L1157.66 824.93L1150.04 816.18L1140.03 821.99L1134.29 803.42L1127.41 805.91\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1134.66 824.93L1134.77 823.86L1135.02 824.67L1134.66 824.93\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1143.35 823.76L1144.76 824.07L1143.17 824.26L1143.35 823.76\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1149.24 824.41L1151.24 823.96L1151.22 825.35L1149.24 824.41\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1131.48 816.9L1132.35 819.69L1131.16 818.68L1131.48 816.9\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1157.13 745.03L1099.72 738.71L1120.34 717.79L1152.73 724.28L1160.96 736.1L1157.13 745.03\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1033.08 717.13L1089.35 726.01L1087.69 751.4L1000.25 735.39L940.96 706.47L947.08 691.1L969.8 679.08L1033.08 717.13\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><path d=\"M1208.67 765.71C1208.67 759.63 1203.74 754.71 1197.67 754.71C1191.59 754.71 1186.67 759.63 1186.67 765.71C1186.67 771.78 1191.59 776.71 1197.67 776.71C1203.74 776.71 1208.67 771.78 1208.67 765.71\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 727.33C1319 720.71 1313.63 715.33 1307 715.33C1300.37 715.33 1295 720.71 1295 727.33C1295 733.96 1300.37 739.33 1307 739.33C1313.63 739.33 1319 733.96 1319 727.33\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1183.48 801.29C1183.48 795.22 1178.56 790.29 1172.48 790.29C1166.41 790.29 1161.48 795.22 1161.48 801.29C1161.48 807.37 1166.41 812.29 1172.48 812.29C1178.56 812.29 1183.48 807.37 1183.48 801.29\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 782C1319 775.37 1313.63 770 1307 770C1300.37 770 1295 775.37 1295 782C1295 788.63 1300.37 794 1307 794C1313.63 794 1319 788.63 1319 782\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1168.33 767.53C1168.33 761.46 1163.41 756.53 1157.33 756.53C1151.26 756.53 1146.33 761.46 1146.33 767.53C1146.33 773.61 1151.26 778.53 1157.33 778.53C1163.41 778.53 1168.33 773.61 1168.33 767.53\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 836.67C1319 830.04 1313.63 824.67 1307 824.67C1300.37 824.67 1295 830.04 1295 836.67C1295 843.29 1300.37 848.67 1307 848.67C1313.63 848.67 1319 843.29 1319 836.67\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "319-map"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          47.3,
+          22.93,
+          25,
+          1,
+          "#ffffff",
+          "In Naga and Mizo settings, literacy and congregational networks reshaped identities while local music and customs entered",
+          "summary"
+        ],
+        [
+          746.39,
+          50.93,
+          25,
+          1,
+          "#ffffff",
+          "worship.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "319-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper II    /    8.1     •     Bank entries 10, 271     •     Tribal studies bank A7",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper II    /    8.1     •     Bank entries 10, 271     •     Tribal studies bank A7",
+          "source"
+        ],
+        [
+          1227.54,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper II answer bank   /   319",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "319-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

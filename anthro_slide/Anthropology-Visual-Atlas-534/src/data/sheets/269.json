@@ -1,0 +1,780 @@
+{
+  "n": 269,
+  "title": "Three approaches to tribal policy",
+  "paper": 2,
+  "unit": "4",
+  "topic": "Indian anthropology",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER II     /     4     /     INDIAN ANTHROPOLOGY",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER II     /     4     /     INDIAN ANTHROPOLOGY",
+          "subtitle"
+        ],
+        [
+          1452.78,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "269    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          85.5,
+          50,
+          1,
+          "#ffffff",
+          "Three approaches to tribal policy",
+          "title"
+        ],
+        [
+          1059.48,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Ghurye • Fürer-Haimendorf",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "269-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Three approaches to tribal policy",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 278,
+          "crop": [
+            50.54,
+            6,
+            364.92,
+            242
+          ],
+          "bounds": [
+            -688.9,
+            -487.6,
+            786.14,
+            495.76
+          ]
+        }
+      ],
+      "id": "269-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "Three policy positions",
+      "lines": [
+        [
+          16,
+          29.96,
+          24,
+          1,
+          "#97530f",
+          "Three policy positions",
+          "heading"
+        ],
+        [
+          16,
+          60.01,
+          19,
+          0,
+          "#152c41",
+          "Ghurye emphasised incorporation. Elwin’s",
+          "body"
+        ],
+        [
+          16,
+          83.19,
+          19,
+          0,
+          "#152c41",
+          "concern for autonomy developed into advice on",
+          "body"
+        ],
+        [
+          16,
+          106.37,
+          19,
+          0,
+          "#152c41",
+          "integration in NEFA. Fürer-Haimendorf’s work",
+          "body"
+        ],
+        [
+          16,
+          129.55,
+          19,
+          0,
+          "#152c41",
+          "among the Raj Gonds linked ethnography with",
+          "body"
+        ],
+        [
+          16,
+          152.73,
+          19,
+          0,
+          "#152c41",
+          "land protection and administration.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "269-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "A policy dispute",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#225698",
+          "A policy dispute",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Ghurye’s The Aborigines—So-Called and Their",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "Future appeared in 1943. Elwin’s A Philosophy for",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "NEFA followed in 1957. Compare their assumptions",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "about autonomy, nationhood and political",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "protection.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 171L1031 171\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "269-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "Iyer + Fürer-Haimendorf",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#68428f",
+          "Iyer + Fürer-Haimendorf",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "L.K. Ananthakrishna Iyer → Cochin Tribes and",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "Castes. Fürer-Haimendorf → Chenchu, Raj Gond",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "and Apatani. Longitudinal comparison tracks",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "change.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 171L1561 171\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "269-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Elwin",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#97530f",
+          "Elwin",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Development with cultural respect · The Baiga",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "(1939) · A Philosophy for NEFA (editions from the",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "late 1950s). Links tribal ethnography to protection,",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "autonomy and post-independence policy.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 381L1031 381\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "269-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Fürer-Haimendorf",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#006f64",
+          "Fürer-Haimendorf",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Comparative tribal ethnography · The Chenchus",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "(1943) · The Raj Gonds of Adilabad (1948).",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "Long-term fieldwork documented regional",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "difference, livelihood and social change.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 381L1561 381\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "269-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        504,
+        87
+      ],
+      "name": "Ghurye",
+      "lines": [
+        [
+          213.39,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Ghurye",
+          "heading"
+        ],
+        [
+          193.45,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Incorporation",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L531 646C534.87 646 538 642.87 538 639L538 569C538 565.13 534.87 562 531 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M36 637L37 637C38.11 637 39 636.11 39 635L39 573C39 571.89 38.11 571 37 571L36 571C34.89 571 34 571.89 34 573L34 635C34 636.11 34.89 637 36 637\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "269-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        548,
+        561,
+        504,
+        87
+      ],
+      "name": "Elwin",
+      "lines": [
+        [
+          224.16,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Elwin",
+          "heading"
+        ],
+        [
+          172.47,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Autonomy & NEFA",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M555 646L1045 646C1048.87 646 1052 642.87 1052 639L1052 569C1052 565.13 1048.87 562 1045 562L555 562C551.13 562 548 565.13 548 569L548 639C548 642.87 551.13 646 555 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M550 637L551 637C552.11 637 553 636.11 553 635L553 573C553 571.89 552.11 571 551 571L550 571C548.89 571 548 571.89 548 573L548 635C548 636.11 548.89 637 550 637\" fill=\"#225698\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "269-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        1062,
+        561,
+        504,
+        87
+      ],
+      "name": "Fürer-Haimendorf",
+      "lines": [
+        [
+          155.48,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Fürer-Haimendorf",
+          "heading"
+        ],
+        [
+          192.67,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Raj Gond land",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1069 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1069 562C1065.13 562 1062 565.13 1062 569L1062 639C1062 642.87 1065.13 646 1069 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M1064 637L1065 637C1066.11 637 1067 636.11 1067 635L1067 573C1067 571.89 1066.11 571 1065 571L1064 571C1062.89 571 1062 571.89 1062 573L1062 635C1062 636.11 1062.89 637 1064 637\" fill=\"#68428f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "269-step3"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Ghurye",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#225698",
+          "Ghurye",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Caste and Race in India (1932). His",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "assimilationist account stressed Hindu",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "linkages but risked erasing distinct political",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "claims.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "269-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "Haimendorf (1909–1995)",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#006f64",
+          "Haimendorf (1909–1995)",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Adviser for aboriginal welfare, Hyderabad",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "(1940s) · SOAS professor · ethnography plus",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "advocacy (Chenchu, Gond education) ·",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "critique: colonial-era patron figure.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "269-detail2"
+    },
+    {
+      "key": "detail3",
+      "type": "fact",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "Wider setting",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#68428f",
+          "Wider setting",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Elwin-Ghurye debate: significant intellectual",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "controversy in 1930s-40s Indian",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "anthropology/sociology · centered on",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "appropriate policy towards tribal (Adivasi)",
+          "body"
+        ],
+        [
+          15,
+          173.91,
+          21.5,
+          0,
+          "#152c41",
+          "communities in face of modernization and",
+          "body"
+        ],
+        [
+          15,
+          200.14,
+          21.5,
+          0,
+          "#152c41",
+          "integration with mainstream Indian society.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1078 892L1555 892C1560.53 892 1565 887.53 1565 882L1565 671C1565 665.47 1560.53 661 1555 661L1078 661C1072.47 661 1068 665.47 1068 671L1068 882C1068 887.53 1072.47 892 1078 892\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "269-detail3"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          86.14,
+          36.93,
+          25,
+          1,
+          "#ffffff",
+          "Compare incorporation, protective space and field-based administration. Elwin’s position changed across his career.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "269-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper II    /    4     •     Bank entries 135, 286, 90, 32     •     Indian society bank A1",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper II    /    4     •     Bank entries 135, 286, 90, 32     •     Indian society bank A1",
+          "source"
+        ],
+        [
+          1224.68,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper II answer bank   /   269",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "269-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

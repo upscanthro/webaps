@@ -1,0 +1,322 @@
+{
+  "n": 476,
+  "title": "Indian archaeology • field traditions",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Chalcolithic and megalithic cultures",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "476-point0",
+      "key": "point0",
+      "name": "Formative phase",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Formative phase",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Foote’s 1863 handaxe find and the Archaeological Survey helped establish prehistoric research.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "476-point1",
+      "key": "point1",
+      "name": "Constructive phase",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Constructive phase",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Researchers connected stone tools to geological contexts in eastern India and the Narmada corridor.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "476-point2",
+      "key": "point2",
+      "name": "Mayurbhanj",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mayurbhanj",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kuliana excavation and regional survey brought Palaeolithic deposits into systematic comparison.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "476-point3",
+      "key": "point3",
+      "name": "1861",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "1861",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Archaeological Survey established",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "476-point4",
+      "key": "point4",
+      "name": "1863",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "1863",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Foote’s Pallavaram find",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "476-point5",
+      "key": "point5",
+      "name": "Eastern India",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Eastern India",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kuliana and Singhbhum",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "476-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Formative surveys → constructive excavations → analytical regional studies",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "476-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "## Growth Of Prehistoric/ Archaeological Anthropology In India {#h.1jlao46}\n- Formative Phase:\n- The formative phase of Indian pre-historic/archeological anthropology began in the year** 1863** when Robert Bruce Foote discovered stone tools of Paleolithic period.\n- Robert Bruce belongs to the discipline of geology and discovered the stone tools from **Pallavaram near Chennai. **\n- He also reported many pre-historic sites in southern peninsula and Gujarat. In this period many scholars, mostly from other fields, emerged who probed into the human remains.\n- The Archeological Survey of India was established in 1861, during the period of formative phase of anthropology, when research was conducted on historical aspects.\n- The turning point in pre-historic/archeological anthropology study came when Yale-Cambridge expedition carried out their work in Kashmir valley, Potwar Plateau, Narmada Valley and Madras Coast.\n- In this discovery they brought out the evidence of new Palaeolithic culture from Soan in the Potwar Plateau of Himalayas.\n- Constructive phase:\n- In 1922 at the time period of constructive phase prehistory was made a component in the Department of Anthropology at Calcutta University.\n- D. Sen was a part of the above expedition from this university (V. N. Misra 1985).\n- The first excavation of Palaeolithic deposits was carried out by (1948) of Calcutta University at Kuliana in Mayurbhanj, Orissa. D. N. Majumdar wrote a report on the human remains excavated at Nal in 1929 and in Mohenjodaro in 1931 and 1937.\n- Dharani P. Sen was a specialist in prehistoric archeology Pleistocene stratigraphy and Stone Age culture and chronology.\n- He also researched on human environments of West Punjab (Pakistan), East Punjab, Jammu and Kashmir, Poonch and Chennai.\n- He also excavated Stone Age sites in Mayurbhanj (Orissa) and Singhbhum (Jharkhand) and explored sites in Narmada Valley and Mirzapur.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h4",
+      "## Growth Of Prehistoric/ Archaeological Anthropology In India {#h.1jlao46}",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Formative Phase:",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The formative phase of Indian pre-historic/archeological anthropology began in the year** 1863** when Robert Bruce Foote discovered stone tools of Paleolithic period.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Robert Bruce belongs to the discipline of geology and discovered the stone tools from **Pallavaram near Chennai. **",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- He also reported many pre-historic sites in southern peninsula and Gujarat. In this period many scholars, mostly from other fields, emerged who probed into the human remains.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The Archeological Survey of India was established in 1861, during the period of formative phase of anthropology, when research was conducted on historical aspects.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The turning point in pre-historic/archeological anthropology study came when Yale-Cambridge expedition carried out their work in Kashmir valley, Potwar Plateau, Narmada Valley and Madras Coast.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- In this discovery they brought out the evidence of new Palaeolithic culture from Soan in the Potwar Plateau of Himalayas.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Constructive phase:",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- In 1922 at the time period of constructive phase prehistory was made a component in the Department of Anthropology at Calcutta University.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- D. Sen was a part of the above expedition from this university (V. N. Misra 1985).",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The first excavation of Palaeolithic deposits was carried out by (1948) of Calcutta University at Kuliana in Mayurbhanj, Orissa. D. N. Majumdar wrote a report on the human remains excavated at Nal in 1929 and in Mohenjodaro in 1931 and 1937.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Dharani P. Sen was a specialist in prehistoric archeology Pleistocene stratigraphy and Stone Age culture and chronology.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- He also researched on human environments of West Punjab (Pakistan), East Punjab, Jammu and Kashmir, Poonch and Chennai.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- He also excavated Stone Age sites in Mayurbhanj (Orissa) and Singhbhum (Jharkhand) and explored sites in Narmada Valley and Mirzapur.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

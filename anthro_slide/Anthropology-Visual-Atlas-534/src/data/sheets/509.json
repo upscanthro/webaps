@@ -1,0 +1,332 @@
+{
+  "n": 509,
+  "title": "Ramapithecus • the jaw fragments",
+  "paper": 2,
+  "unit": "1.2",
+  "topic": "Siwaliks and Narmada",
+  "extension": true,
+  "fossil": true,
+  "parts": [
+    {
+      "id": "509-point0",
+      "key": "point0",
+      "name": "Discovery",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Discovery",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "G. E. Lewis collected the Siwalik jaw material in 1932. Ramapithecus became a central name in origin debates.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "509-point1",
+      "key": "point1",
+      "name": "Early reading",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Early reading",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Relatively small canines and thick enamel encouraged comparisons with hominins.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "509-point2",
+      "key": "point2",
+      "name": "Present placement",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Present placement",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The relevant material is generally included in Sivapithecus, a Miocene ape linked to the orangutan lineage.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "509-point3",
+      "key": "point3",
+      "name": "Lewis • 1932",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lewis • 1932",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Upper jaw and teeth",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "509-point4",
+      "key": "point4",
+      "name": "Historical name",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Historical name",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ramapithecus brevirostris",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "509-point5",
+      "key": "point5",
+      "name": "Reassessment",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Reassessment",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Material grouped with Sivapithecus",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "509-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Siwalik material → dental measurements → early human-ancestor proposal",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "509-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ramapithecus PYQ 2017 2019 2021\nIntroduction/Discovery and Distribution of Ramapithecus\nRamapithecus is the most important hominid from the **Miocene Epoch. **\nThere are at least two dozen fossil specimens that have been identified as belonging to Ramapithecus.\nMost of these specimens consist of teeth and jaws and they principally come from two areas – the Siwalik Hills in India and Fort Ternan in Kenya.\nThe first discovery of Ramapithecus fossils was made by **G.E. Lewis **in **1932 **in the **Siwalik hills regions of India. **\nHe assigned one of the fossils, an upper jaw, to a new genus and species he named **Ramapithecus brevirostris. **\n**The specimen was later analyzed by Simons in the year 1964. Simons gave the name Ramapithecus punjabicus to this find, which was a long time thought to be the highest evolved form in the Hominid evolution, belonging to the ape group of Dryopithecus. **\n**Anatomical Characteristics of Ramapithecus\n**\nIncisors and canine:\nIncisors and canine are inserted vertically and not in a slight procumbent position as in apes.\nLittle or no canine diastema(a space or gap between the canine and adjacent teeth.)\nThe dental arcade is rounded.\nThe palate of the Ramapithecus is arched as in man.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Ramapithecus PYQ 2017 2019 2021",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Introduction/Discovery and Distribution of Ramapithecus",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Ramapithecus is the most important hominid from the **Miocene Epoch. **",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "There are at least two dozen fossil specimens that have been identified as belonging to Ramapithecus.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Most of these specimens consist of teeth and jaws and they principally come from two areas – the Siwalik Hills in India and Fort Ternan in Kenya.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The first discovery of Ramapithecus fossils was made by **G.E. Lewis **in **1932 **in the **Siwalik hills regions of India. **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "He assigned one of the fossils, an upper jaw, to a new genus and species he named **Ramapithecus brevirostris. **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**The specimen was later analyzed by Simons in the year 1964. Simons gave the name Ramapithecus punjabicus to this find, which was a long time thought to be the highest evolved form in the Hominid evolution, belonging to the ape group of Dryopithecus. **",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "p0",
+      "**Anatomical Characteristics of Ramapithecus",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Incisors and canine:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Incisors and canine are inserted vertically and not in a slight procumbent position as in apes.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Little or no canine diastema(a space or gap between the canine and adjacent teeth.)",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The dental arcade is rounded.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The palate of the Ramapithecus is arched as in man.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

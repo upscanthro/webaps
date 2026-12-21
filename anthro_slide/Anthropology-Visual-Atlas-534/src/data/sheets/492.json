@@ -1,0 +1,450 @@
+{
+  "n": 492,
+  "title": "From Sutkagen Dor to Kalibangan",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indus civilisation",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "492-point0",
+      "key": "point0",
+      "name": "Sutkagen Dor",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sutkagen Dor",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Aurel Stein’s 1929 work anchors the western coastal comparison.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "492-point1",
+      "key": "point1",
+      "name": "Chanhudaro and Amri",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chanhudaro and Amri",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "N. G. Majumdar investigated these Sindh sites. Bead workshops at Chanhudaro contrast with Amri’s cultural sequence.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "492-point2",
+      "key": "point2",
+      "name": "Kalibangan",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kalibangan",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Furrows in a field, structures interpreted as fire altars and successive settlement phases distinguish the Rajasthan site.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "492-point3",
+      "key": "point3",
+      "name": "Coast",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Coast",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sutkagen Dor • Stein",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "492-point4",
+      "key": "point4",
+      "name": "Craft",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Craft",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chanhudaro • bead making",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "492-point5",
+      "key": "point5",
+      "name": "Fields",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Fields",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kalibangan • crossed furrows",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "492-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Coastal outpost → Chanhudaro beads → Amri layers → Kalibangan furrows",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "492-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sutkagendor\nStein in 1929\nIn southwestern Balochistan province, Pakistan on Dast river\n- A trade point between Harappa and Babylon\nChanhudaro\nN.G Majumdar in 1931\nSindh on the Indus river\n- Bead makers shop\n- Footprint of a dog chasing a cat\n- Only Indus city without a citadel.\n- Existence of Pre-Harappan as well as Harappan cultural phase\n- A small pot was discovered here, which was probably an ink pot.\n- Excavations reveal that the people of Chanhudaro were expert craftsmen.\n- Archaeologists have discovered metalworkers', shell-ornament makers’ and bead-makers’ shops.\n- The city was twice destroyed by inundations.Here more extensive but indirect evidence of super-imposition of a barbarian lifestyle is seen\nAmri\nN.G Majumdar in 1935\nOn the bank of Indus river\n- Antelope evidence\nKalibangan\nBB Lal & K Ghose in 1953\nRajasthan on the bank of Ghaggar river\n- Fire altar\n- Camel bones\n- Wooden plough\n- Has pre-Harappan as well as Harappan cultural phases.\n- Less developed compared to Mohenjodaro\n- There is evidence of mud-brick fortification\n- Pre-Harappan phase here shows that the fields were ploughed unlike the Harappan period.\n- Archaeologists have discovered two platforms (within the citadel) with fire altars suggesting the practice of cult sacrifice",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "td0",
+      "Sutkagendor",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "Stein in 1929",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "In southwestern Balochistan province, Pakistan on Dast river",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- A trade point between Harappa and Babylon",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "Chanhudaro",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "N.G Majumdar in 1931",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "Sindh on the Indus river",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Bead makers shop",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Footprint of a dog chasing a cat",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Only Indus city without a citadel.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Existence of Pre-Harappan as well as Harappan cultural phase",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- A small pot was discovered here, which was probably an ink pot.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Excavations reveal that the people of Chanhudaro were expert craftsmen.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Archaeologists have discovered metalworkers', shell-ornament makers’ and bead-makers’ shops.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- The city was twice destroyed by inundations.Here more extensive but indirect evidence of super-imposition of a barbarian lifestyle is seen",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "Amri",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "N.G Majumdar in 1935",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "On the bank of Indus river",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Antelope evidence",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "Kalibangan",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "BB Lal & K Ghose in 1953",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "Rajasthan on the bank of Ghaggar river",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Fire altar",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Camel bones",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Wooden plough",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Has pre-Harappan as well as Harappan cultural phases.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Less developed compared to Mohenjodaro",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- There is evidence of mud-brick fortification",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Pre-Harappan phase here shows that the fields were ploughed unlike the Harappan period.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Archaeologists have discovered two platforms (within the citadel) with fire altars suggesting the practice of cult sacrifice",
+      null,
+      476
+    ]
+  ],
+  "external": [],
+  "tables": {
+    "476": [
+      [
+        "Site",
+        "Excavated by",
+        "Location",
+        "Important Findings",
+        "Features"
+      ],
+      [
+        "Sutkagendor",
+        "Stein in 1929",
+        "In southwestern Balochistan province, Pakistan on Dast river",
+        "A trade point between Harappa and Babylon",
+        ""
+      ],
+      [
+        "Chanhudaro",
+        "N.G Majumdar in 1931",
+        "Sindh on the Indus river",
+        "Bead makers shop\nFootprint of a dog chasing a cat",
+        "Only Indus city without a citadel.\nExistence of Pre-Harappan as well as Harappan cultural phase\nA small pot was discovered here, which was probably an ink pot.\nExcavations reveal that the people of Chanhudaro were expert craftsmen.\nArchaeologists have discovered metalworkers', shell-ornament makers’ and bead-makers’ shops.\nThe city was twice destroyed by inundations.Here more extensive but indirect evidence of super-imposition of a barbarian lifestyle is seen"
+      ],
+      [
+        "Amri",
+        "N.G Majumdar in 1935",
+        "On the bank of Indus river",
+        "Antelope evidence",
+        ""
+      ],
+      [
+        "Kalibangan",
+        "BB Lal & K Ghose in 1953",
+        "Rajasthan on the bank of Ghaggar river",
+        "Fire altar\nCamel bones\nWooden plough",
+        "Has pre-Harappan as well as Harappan cultural phases.\nLess developed compared to Mohenjodaro\nThere is evidence of mud-brick fortification\nPre-Harappan phase here shows that the fields were ploughed unlike the Harappan period.\nArchaeologists have discovered two platforms (within the citadel) with fire altars suggesting the practice of cult sacrifice"
+      ]
+    ]
+  }
+}

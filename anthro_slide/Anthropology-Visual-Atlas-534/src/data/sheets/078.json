@@ -1,0 +1,913 @@
+{
+  "n": 78,
+  "title": "Magdalenian hunters and artists",
+  "paper": 1,
+  "unit": "1.8b",
+  "topic": "World prehistory",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER I     /     1.8b     /     WORLD PREHISTORY",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER I     /     1.8b     /     WORLD PREHISTORY",
+          "subtitle"
+        ],
+        [
+          1453.18,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "078    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          85.5,
+          50,
+          1,
+          "#ffffff",
+          "Magdalenian hunters and artists",
+          "title"
+        ],
+        [
+          1046.57,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Seasonal herds • Portable art",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "078-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Magdalenian hunters and artists",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 71,
+          "crop": [
+            50.54,
+            6,
+            364.92,
+            242
+          ],
+          "bounds": [
+            -320.14,
+            -733.44,
+            1154.91,
+            249.92
+          ]
+        }
+      ],
+      "id": "078-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "Mobile art records materials and social transmission",
+      "lines": [
+        [
+          16,
+          28.97,
+          22.75,
+          3,
+          "#006f64",
+          "Mobile art records materials and social transmission",
+          "heading"
+        ],
+        [
+          16,
+          61.83,
+          17.5,
+          0,
+          "#152c41",
+          "Engraving and carving on portable surfaces reveal",
+          "body"
+        ],
+        [
+          16,
+          83.17,
+          17.5,
+          0,
+          "#152c41",
+          "recurrent subjects and technical traditions, with find",
+          "body"
+        ],
+        [
+          16,
+          104.53,
+          17.5,
+          0,
+          "#152c41",
+          "location and provenance informing use or",
+          "body"
+        ],
+        [
+          16,
+          125.88,
+          17.5,
+          0,
+          "#152c41",
+          "circulation hypotheses.",
+          "body"
+        ],
+        [
+          16,
+          152.22,
+          18,
+          1,
+          "#006f64",
+          "Magdalenian decorated antler and bone",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "078-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "Organic technologies diversified during the Magdalenian",
+      "lines": [
+        [
+          8,
+          28.68,
+          24.91,
+          3,
+          "#225698",
+          "Organic technologies diversified during the Magdalenian",
+          "heading"
+        ],
+        [
+          8,
+          68.59,
+          21,
+          0,
+          "#152c41",
+          "Antler and bone artifacts such as projectile points",
+          "body"
+        ],
+        [
+          8,
+          94.21,
+          21,
+          0,
+          "#152c41",
+          "and barbed implements show technological",
+          "body"
+        ],
+        [
+          8,
+          119.83,
+          21,
+          0,
+          "#152c41",
+          "variety, manufacture skills, and adaptation to",
+          "body"
+        ],
+        [
+          8,
+          145.45,
+          21,
+          0,
+          "#152c41",
+          "locally exploited resources.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#225698",
+          "La Madeleine and comparative Magdalenian sites",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M524 174L1031 174\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "078-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "The barbed harpoon",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#68428f",
+          "The barbed harpoon",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "An antler shaft with one or two rows of barbs can",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "retain prey after impact. Compare point",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "morphology, hafting and the faunal assemblage",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "before assigning a specific prey species or",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "hunting technique.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 171L1561 171\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "078-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Azilian assemblages mark a late transition",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#97530f",
+          "Azilian assemblages mark a late transition",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Sites of the Franco-Cantabrian region preserve",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "distinctive flat antler harpoons, backed lithics, and",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "painted pebbles within the terminal Pleistocene",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "transition.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#97530f",
+          "Mas d'Azil",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M524 381L1031 381\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "078-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Site placement reflects seasonal resource opportunities",
+      "lines": [
+        [
+          8,
+          28.61,
+          24.82,
+          3,
+          "#006f64",
+          "Site placement reflects seasonal resource opportunities",
+          "heading"
+        ],
+        [
+          8,
+          68.2,
+          20.5,
+          0,
+          "#152c41",
+          "Study relationships to water, raw material and",
+          "body"
+        ],
+        [
+          8,
+          93.21,
+          20.5,
+          0,
+          "#152c41",
+          "vegetation while considering that mobility,",
+          "body"
+        ],
+        [
+          8,
+          118.22,
+          20.5,
+          0,
+          "#152c41",
+          "occupation duration, and preservation produce",
+          "body"
+        ],
+        [
+          8,
+          143.22,
+          20.5,
+          0,
+          "#152c41",
+          "different settlement patterns among comparably",
+          "body"
+        ],
+        [
+          8,
+          168.23,
+          20.5,
+          0,
+          "#152c41",
+          "equipped groups.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#006f64",
+          "Landscape archaeology",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 384L1561 384\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "078-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Seasonal herds",
+      "lines": [
+        [
+          105.91,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Seasonal herds",
+          "heading"
+        ],
+        [
+          149.38,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Reindeer",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L402.5 646C406.37 646 409.5 642.87 409.5 639L409.5 569C409.5 565.13 406.37 562 402.5 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M36 637L37 637C38.11 637 39 636.11 39 635L39 573C39 571.89 38.11 571 37 571L36 571C34.89 571 34 571.89 34 573L34 635C34 636.11 34.89 637 36 637\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "078-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        419.5,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Antler points",
+      "lines": [
+        [
+          119.34,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Antler points",
+          "heading"
+        ],
+        [
+          103.87,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Composite weapon",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M426.5 646L788 646C791.87 646 795 642.87 795 639L795 569C795 565.13 791.87 562 788 562L426.5 562C422.63 562 419.5 565.13 419.5 569L419.5 639C419.5 642.87 422.63 646 426.5 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M421.5 637L422.5 637C423.61 637 424.5 636.11 424.5 635L424.5 573C424.5 571.89 423.61 571 422.5 571L421.5 571C420.39 571 419.5 571.89 419.5 573L419.5 635C419.5 636.11 420.39 637 421.5 637\" fill=\"#225698\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "078-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        805,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Harpoons",
+      "lines": [
+        [
+          136.23,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Harpoons",
+          "heading"
+        ],
+        [
+          132.98,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Barbed edge",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M812 646L1173.5 646C1177.37 646 1180.5 642.87 1180.5 639L1180.5 569C1180.5 565.13 1177.37 562 1173.5 562L812 562C808.13 562 805 565.13 805 569L805 639C805 642.87 808.13 646 812 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M807 637L808 637C809.11 637 810 636.11 810 635L810 573C810 571.89 809.11 571 808 571L807 571C805.89 571 805 571.89 805 573L805 635C805 636.11 805.89 637 807 637\" fill=\"#68428f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "078-step3"
+    },
+    {
+      "key": "step4",
+      "type": "step",
+      "box": [
+        1190.5,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Portable art",
+      "lines": [
+        [
+          126.02,
+          32.38,
+          22,
+          1,
+          "#97530f",
+          "Portable art",
+          "heading"
+        ],
+        [
+          102.61,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Engraved plaquette",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1197.5 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1197.5 562C1193.63 562 1190.5 565.13 1190.5 569L1190.5 639C1190.5 642.87 1193.63 646 1197.5 646\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/><path d=\"M1192.5 637L1193.5 637C1194.61 637 1195.5 636.11 1195.5 635L1195.5 573C1195.5 571.89 1194.61 571 1193.5 571L1192.5 571C1191.39 571 1190.5 571.89 1190.5 573L1190.5 635C1190.5 636.11 1191.39 637 1192.5 637\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "078-step4"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Cave art has independently variable chronologies",
+      "lines": [
+        [
+          15,
+          38.57,
+          26.04,
+          3,
+          "#225698",
+          "Cave art has independently variable chronologies",
+          "heading"
+        ],
+        [
+          15,
+          71.98,
+          21.5,
+          0,
+          "#152c41",
+          "Famous cave imagery predates as well as",
+          "body"
+        ],
+        [
+          15,
+          98.21,
+          21.5,
+          0,
+          "#152c41",
+          "overlaps the Magdalenian, so distinguish",
+          "body"
+        ],
+        [
+          15,
+          124.45,
+          21.5,
+          0,
+          "#152c41",
+          "directly dated material or associations from",
+          "body"
+        ],
+        [
+          15,
+          150.67,
+          21.5,
+          0,
+          "#152c41",
+          "assignments based on broad stylistic",
+          "body"
+        ],
+        [
+          15,
+          176.91,
+          21.5,
+          0,
+          "#152c41",
+          "resemblance.",
+          "body"
+        ],
+        [
+          15,
+          223.22,
+          18,
+          1,
+          "#225698",
+          "Chauvet, Lascaux and Altamira chronology",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "078-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "La Madeleine · Dordogne",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#006f64",
+          "La Madeleine · Dordogne",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "The type site gave its name to the",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "Magdalenian. Édouard Lartet and Henry",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "Christy documented Palaeolithic objects in",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "the region. Portable engravings can be",
+          "body"
+        ],
+        [
+          15,
+          173.91,
+          21.5,
+          0,
+          "#152c41",
+          "compared with art on cave walls.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "078-detail2"
+    },
+    {
+      "key": "map",
+      "type": "map",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "Regional comparison",
+      "lines": [
+        [
+          153.69,
+          118.5,
+          13,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          235.98,
+          77.11,
+          14,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          258,
+          79.5,
+          17.5,
+          1,
+          "#152c41",
+          "La Madeleine · antler",
+          "label"
+        ],
+        [
+          58.41,
+          147.52,
+          13,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          234.59,
+          131.78,
+          14,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          258,
+          134.16,
+          17.5,
+          1,
+          "#152c41",
+          "Altamira · bison",
+          "label"
+        ],
+        [
+          183.3,
+          119.05,
+          13,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          234.48,
+          186.45,
+          14,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          258,
+          188.83,
+          17.5,
+          1,
+          "#152c41",
+          "Font-de-Gaume · art",
+          "label"
+        ],
+        [
+          1,
+          23.17,
+          23,
+          1,
+          "#0d2845",
+          "Regional comparison",
+          "label"
+        ],
+        [
+          368.2,
+          22.06,
+          14,
+          2,
+          "#364f63",
+          "Approximate sites",
+          "label"
+        ]
+      ],
+      "vectors": "<svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1068 873L1287 873L1287 694L1068 694L1068 873\" fill=\"#e1f2f4\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1163.04 736.84L1164.29 737.47L1162.42 737.34L1163.04 736.84\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1112.77 704.92L1112.84 705.53L1112.02 705.33L1112.77 704.92\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1146.51 724.73L1149.72 726.43L1146.16 724.95L1146.51 724.73\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1165.55 731.5L1166.59 733.59L1163.8 731.34L1165.55 731.5\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1182.93 750.16L1183.63 753.59L1180.06 749.22L1182.93 750.16\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1242.36 816.86L1173.76 799.56L1185.89 758.06L1195.94 770.36L1196.69 768.48L1190.33 759.05L1182.93 755.49L1187.68 755.35L1185.27 744.52L1166.9 734.94L1174.18 728.1L1125.91 717.21L1119.41 712.95L1129.28 708.08L1119.19 703.64L1180.94 701.95L1170.38 682.23L1185.28 689.13L1213.2 687.19L1236.22 673.68L1234.54 661.34L1251.72 657.35L1281.1 677.65L1355.34 696.21L1344.14 721.27L1314.44 746.33L1329.58 742.8L1336.38 760.94L1326.2 766.56L1342.61 790.49L1318.48 804.29L1277.84 795.09L1262.53 803L1263.75 815.32L1242.36 816.86\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1181.82 746.42L1178.24 746.4L1177.3 745.6L1181.82 746.42\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1232.47 811.49L1233.38 815.36L1231.39 814.31L1232.47 811.49\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1280.61 858.24L1283.22 863.04L1275.1 859.36L1280.61 858.24\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1250.48 868.14L1263.72 860.26L1269.1 864.26L1261.56 873.03L1250.48 868.14\" fill=\"#f4e9ce\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1250.48 868.14L1261.56 873.03L1269.1 864.26L1263.72 860.26Z\" fill=\"none\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1242.19 815.09L1241.24 814.96L1241.61 814.33L1242.19 815.09\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1108.26 930.12L1068.28 904.09L1078.85 892.57L1067.8 865.58L1077.56 865.28L1079.27 840.57L1092.44 831.04L1043.61 825.14L1048.26 816.84L1037.47 802.11L1065.44 790.46L1172.64 797.73L1195.31 809.09L1218.92 807.77L1232.12 815.26L1266.24 817.3L1218.38 845.35L1199.8 868.52L1209.98 882.65L1196.39 890.02L1190.07 900.89L1192.82 903.14L1166.88 919.25L1125.03 919.56L1108.26 930.12\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1078.85 892.57L1062.99 914.47L1049.11 912.18L1041.48 914.05L1048.62 888.55L1036.83 884.05L1039.48 884.17L1042.49 882.04L1045.73 876.16L1032.47 883.28L1049.24 845.9L1043.73 825.94L1055.64 820.39L1092.44 831.04L1079.27 840.57L1077.56 865.28L1067.8 865.58L1078.85 892.57\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><path d=\"M1235.49 768.99C1235.49 762.92 1230.57 757.99 1224.49 757.99C1218.42 757.99 1213.49 762.92 1213.49 768.99C1213.49 775.07 1218.42 779.99 1224.49 779.99C1230.57 779.99 1235.49 775.07 1235.49 768.99\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 727.33C1319 720.71 1313.63 715.33 1307 715.33C1300.37 715.33 1295 720.71 1295 727.33C1295 733.96 1300.37 739.33 1307 739.33C1313.63 739.33 1319 733.96 1319 727.33\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1141.51 798.01C1141.51 791.93 1136.58 787.01 1130.51 787.01C1124.43 787.01 1119.51 791.93 1119.51 798.01C1119.51 804.08 1124.43 809.01 1130.51 809.01C1136.58 809.01 1141.51 804.08 1141.51 798.01\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 782C1319 775.37 1313.63 770 1307 770C1300.37 770 1295 775.37 1295 782C1295 788.63 1300.37 794 1307 794C1313.63 794 1319 788.63 1319 782\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1224.49 769.54L1255.49 769.54\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"1.3\"/><path d=\"M1226.89 769.54C1226.89 768.21 1225.82 767.14 1224.49 767.14C1223.17 767.14 1222.09 768.21 1222.09 769.54C1222.09 770.86 1223.17 771.94 1224.49 771.94C1225.82 771.94 1226.89 770.86 1226.89 769.54\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M1266.49 769.54C1266.49 763.46 1261.57 758.54 1255.49 758.54C1249.42 758.54 1244.49 763.46 1244.49 769.54C1244.49 775.61 1249.42 780.54 1255.49 780.54C1261.57 780.54 1266.49 775.61 1266.49 769.54\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 836.67C1319 830.04 1313.63 824.67 1307 824.67C1300.37 824.67 1295 830.04 1295 836.67C1295 843.29 1300.37 848.67 1307 848.67C1313.63 848.67 1319 843.29 1319 836.67\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "078-map"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          87.88,
+          36.93,
+          25,
+          1,
+          "#ffffff",
+          "Bone and antler preserve manufacture and decoration. Site seasonality requires faunal evidence beyond the images.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "078-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper I    /    1.8b     •     Bank entries 207, 151, 204",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper I    /    1.8b     •     Bank entries 207, 151, 204",
+          "source"
+        ],
+        [
+          1209.91,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper I dimension bank   /   078",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "078-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

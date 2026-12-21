@@ -1,0 +1,328 @@
+{
+  "n": 430,
+  "title": "What distinguishes the Indian record?",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Palaeolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "430-point0",
+      "key": "point0",
+      "name": "Two traditions",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Two traditions",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Soanian pebble tools and Acheulean bifaces occur in contrasting regional settings.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "430-point1",
+      "key": "point1",
+      "name": "Preservation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Preservation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Acidic soils and redeposition can reduce skeletal survival. Hathnora is a key exception.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "430-point2",
+      "key": "point2",
+      "name": "Local evidence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Local evidence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kurnool bone artefacts and regional blade industries complicate universal stage schemes.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "430-point3",
+      "key": "point3",
+      "name": "Soanian",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Soanian",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pebble tools and river terraces",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "430-point4",
+      "key": "point4",
+      "name": "Acheulean",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Acheulean",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bifaces and cleavers",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "430-point5",
+      "key": "point5",
+      "name": "Kurnool",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kurnool",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Organic tools preserved in caves",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "430-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Regional overlap + raw material variation → multiple local sequences",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "430-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "## Uniqueness of Indian Paleolithic {#h.2et92p0}\n- Nowhere in the world chopper/chopping tools of pebbles and hand axe-cleavers have been found together, except India eg. Chauntra of Soan Valley.\n- Even in Indian subcontinent, chopper-chopping and Hand axe cleavers belonging to so early date are found only in Soan Valley**(Uniqueness of Soan Culture)**\n- This is indicative of coexistence of two different human populations living in close proximity with different tool technology and typology.\n- Spread (Geographical spread) of Paleolithic is widest in India expansing from:\n- North (Soan Culture) to south (Madrasian culture) and\n- East (Kuliana) to west (Didwana, Nevasa)\n- It is comparatively late is appearance as compared to world Paleolithic (Late by 0.5 million years)\n- Vast cultural diversity e.g. Soan(chopper chopping culture) and Madrasian (Hand axe cleaver culture). Also at the same time comparative details between two sites are present.\n- Cultural diversity and regional variations are more as compared to other Paleolithic places.\n- Continuity of cultures are found simultaneously e.g. Bhimbhetka\n- Both glacial and pluvial sites are found\n- eg. Soan(glacial) & Madrasian (Pluvial)\n- Paleolithic art of upper Paleolithic is unique feature of Indian Paleolithic.\n- Highly Acidic Soil- Most of the fossil evidences are not found, only Fossil- only Narmada Man\n- Upper Paleolithic- Bone tools are found only at one site i.e. Machltal Chintamani Gavi",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h4",
+      "## Uniqueness of Indian Paleolithic {#h.2et92p0}",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Nowhere in the world chopper/chopping tools of pebbles and hand axe-cleavers have been found together, except India eg. Chauntra of Soan Valley.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Even in Indian subcontinent, chopper-chopping and Hand axe cleavers belonging to so early date are found only in Soan Valley**(Uniqueness of Soan Culture)**",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- This is indicative of coexistence of two different human populations living in close proximity with different tool technology and typology.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Spread (Geographical spread) of Paleolithic is widest in India expansing from:",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- North (Soan Culture) to south (Madrasian culture) and",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- East (Kuliana) to west (Didwana, Nevasa)",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- It is comparatively late is appearance as compared to world Paleolithic (Late by 0.5 million years)",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Vast cultural diversity e.g. Soan(chopper chopping culture) and Madrasian (Hand axe cleaver culture). Also at the same time comparative details between two sites are present.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Cultural diversity and regional variations are more as compared to other Paleolithic places.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Continuity of cultures are found simultaneously e.g. Bhimbhetka",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Both glacial and pluvial sites are found",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- eg. Soan(glacial) & Madrasian (Pluvial)",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Paleolithic art of upper Paleolithic is unique feature of Indian Paleolithic.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Highly Acidic Soil- Most of the fossil evidences are not found, only Fossil- only Narmada Man",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Upper Paleolithic- Bone tools are found only at one site i.e. Machltal Chintamani Gavi",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

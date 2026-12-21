@@ -1,0 +1,825 @@
+{
+  "n": 259,
+  "title": "Vidyarthi’s sacred complex at Gaya",
+  "paper": 2,
+  "unit": "3.3",
+  "topic": "Sacred complexes",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER II     /     3.3     /     SACRED COMPLEXES",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER II     /     3.3     /     SACRED COMPLEXES",
+          "subtitle"
+        ],
+        [
+          1453.28,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "259    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          85.5,
+          50,
+          1,
+          "#ffffff",
+          "Vidyarthi’s sacred complex at Gaya",
+          "title"
+        ],
+        [
+          1038.13,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Sacred geography • Sacred specialists",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "259-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Vidyarthi’s sacred complex at Gaya",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 278,
+          "crop": [
+            50.54,
+            6,
+            364.92,
+            242
+          ],
+          "bounds": [
+            48.62,
+            4.08,
+            1523.67,
+            987.44
+          ]
+        }
+      ],
+      "id": "259-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "Vidyarthi · 1961",
+      "lines": [
+        [
+          16,
+          29.96,
+          24,
+          1,
+          "#97530f",
+          "Vidyarthi · 1961",
+          "heading"
+        ],
+        [
+          16,
+          60.01,
+          19,
+          0,
+          "#152c41",
+          "The Sacred Complex in Hindu Gaya follows",
+          "body"
+        ],
+        [
+          16,
+          83.19,
+          19,
+          0,
+          "#152c41",
+          "pilgrims who come to perform rites for",
+          "body"
+        ],
+        [
+          16,
+          106.37,
+          19,
+          0,
+          "#152c41",
+          "ancestors. Makhan Jha extended the approach",
+          "body"
+        ],
+        [
+          16,
+          129.55,
+          19,
+          0,
+          "#152c41",
+          "to other pilgrimage settings. Compare the roles",
+          "body"
+        ],
+        [
+          16,
+          152.73,
+          19,
+          0,
+          "#152c41",
+          "of ritual specialists and visiting households.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "259-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "Gaya · 1961",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#225698",
+          "Gaya · 1961",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Sacred geography → river, shrines and ritual sites.",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "Sacred performances → ancestral offerings.",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "Sacred specialists → Gayawal priests.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 171L1031 171\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "259-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "Vidyarthi’s frameworks address different problems",
+      "lines": [
+        [
+          8,
+          30.33,
+          27,
+          3,
+          "#68428f",
+          "Vidyarthi’s frameworks address different problems",
+          "heading"
+        ],
+        [
+          8,
+          68.59,
+          21,
+          0,
+          "#152c41",
+          "The sacred complex study of Gaya addresses",
+          "body"
+        ],
+        [
+          8,
+          94.21,
+          21,
+          0,
+          "#152c41",
+          "sacred geography, performances and specialists",
+          "body"
+        ],
+        [
+          8,
+          119.83,
+          21,
+          0,
+          "#152c41",
+          "within a pilgrimage centre. The Maler study",
+          "body"
+        ],
+        [
+          8,
+          145.45,
+          21,
+          0,
+          "#152c41",
+          "emphasizes linked ecology, society and spirit.",
+          "body"
+        ],
+        [
+          8,
+          171.07,
+          21,
+          0,
+          "#152c41",
+          "(The Sacred Complex in Hindu Gaya versus The",
+          "body"
+        ],
+        [
+          8,
+          196.69,
+          21,
+          0,
+          "#152c41",
+          "Maler)",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 174L1561 174\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "259-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Vidyarthi",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#97530f",
+          "Vidyarthi",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Nature–man–spirit complex and sacred complex ·",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "The Maler (1963) · The Sacred Complex in Hindu",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "Gaya (1961). Distinguish the Maler",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "ecological–religious model from Vidyarthi’s sacred",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "complex framework.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 381L1031 381\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "259-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Sacred specialists translate shared obligations",
+      "lines": [
+        [
+          8,
+          26.54,
+          22.2,
+          1,
+          "#006f64",
+          "Sacred specialists translate shared obligations",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Ritual roles organize performances and obligations",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "around specific events and locations. Identify who",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "performs a rite and who participates rather than",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "assuming uniform authority. (Ritual specialists in",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "the Maler ethnography)",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 381L1561 381\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "259-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        504,
+        87
+      ],
+      "name": "Sacred geography",
+      "lines": [
+        [
+          153.9,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Sacred geography",
+          "heading"
+        ],
+        [
+          164.66,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Phalgu + Vishnupad",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L531 646C534.87 646 538 642.87 538 639L538 569C538 565.13 534.87 562 531 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M36 637L37 637C38.11 637 39 636.11 39 635L39 573C39 571.89 38.11 571 37 571L36 571C34.89 571 34 571.89 34 573L34 635C34 636.11 34.89 637 36 637\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "259-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        548,
+        561,
+        504,
+        87
+      ],
+      "name": "Sacred performances",
+      "lines": [
+        [
+          136.34,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Sacred performances",
+          "heading"
+        ],
+        [
+          185.62,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Pinda offerings",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M555 646L1045 646C1048.87 646 1052 642.87 1052 639L1052 569C1052 565.13 1048.87 562 1045 562L555 562C551.13 562 548 565.13 548 569L548 639C548 642.87 551.13 646 555 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M550 637L551 637C552.11 637 553 636.11 553 635L553 573C553 571.89 552.11 571 551 571L550 571C548.89 571 548 571.89 548 573L548 635C548 636.11 548.89 637 550 637\" fill=\"#225698\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "259-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        1062,
+        561,
+        504,
+        87
+      ],
+      "name": "Sacred specialists",
+      "lines": [
+        [
+          154.57,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Sacred specialists",
+          "heading"
+        ],
+        [
+          182.42,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Gayawal priests",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1069 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1069 562C1065.13 562 1062 565.13 1062 569L1062 639C1062 642.87 1065.13 646 1069 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M1064 637L1065 637C1066.11 637 1067 636.11 1067 635L1067 573C1067 571.89 1066.11 571 1065 571L1064 571C1062.89 571 1062 571.89 1062 573L1062 635C1062 636.11 1062.89 637 1064 637\" fill=\"#68428f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "259-step3"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Extensive Application & Elaboration of Sacred Complex",
+      "lines": [
+        [
+          15,
+          36.47,
+          23.38,
+          3,
+          "#225698",
+          "Extensive Application & Elaboration of Sacred Complex",
+          "heading"
+        ],
+        [
+          15,
+          71.98,
+          21.5,
+          0,
+          "#152c41",
+          "Conducted numerous studies of Hindu",
+          "body"
+        ],
+        [
+          15,
+          98.21,
+          21.5,
+          0,
+          "#152c41",
+          "pilgrimage centers across India, applying",
+          "body"
+        ],
+        [
+          15,
+          124.45,
+          21.5,
+          0,
+          "#152c41",
+          "Vidyarthi's model.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "259-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "Sacred Specialists",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#006f64",
+          "Sacred Specialists",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Different types of priests, ritual functionaries",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "(pandas, pujaris, barbers, florists) involved in",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "sacred performances, serving pilgrims. Their",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "roles, organization.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "259-detail2"
+    },
+    {
+      "key": "map",
+      "type": "map",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "Regional comparison",
+      "lines": [
+        [
+          117.65,
+          92.13,
+          13,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          235.98,
+          77.11,
+          14,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          258,
+          79.5,
+          17.5,
+          1,
+          "#152c41",
+          "Gaya · rites",
+          "label"
+        ],
+        [
+          79.86,
+          82.82,
+          13,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          234.59,
+          131.78,
+          14,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          258,
+          134.16,
+          17.5,
+          1,
+          "#152c41",
+          "Varanasi · ghats",
+          "label"
+        ],
+        [
+          130.85,
+          183.2,
+          13,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          234.48,
+          186.45,
+          14,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          258,
+          188.83,
+          17.5,
+          1,
+          "#152c41",
+          "Puri · temple",
+          "label"
+        ],
+        [
+          1,
+          23.17,
+          23,
+          1,
+          "#0d2845",
+          "Regional comparison",
+          "label"
+        ],
+        [
+          368.2,
+          22.06,
+          14,
+          2,
+          "#364f63",
+          "Approximate sites",
+          "label"
+        ]
+      ],
+      "vectors": "<svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1068 873L1287 873L1287 694L1068 694L1068 873\" fill=\"#e1f2f4\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1719.2 783.88L1714.6 773.14L1707.07 773.52L1703.34 777.03L1708.28 790.71L1702.47 783.03L1706.79 790.26L1701 789.75L1697.84 796.16L1651.24 803.84L1647.56 814.55L1654.45 821.31L1649.81 825.42L1637.3 798.17L1596.3 800.85L1583.73 794.22L1586.11 778.99L1559.15 768.61L1534.46 784.28L1493.46 784.57L1494.25 809.17L1481.96 797.79L1465.17 803.82L1461.15 792.71L1446.59 790.74L1453.77 776.63L1441.38 772.01L1441.5 754.38L1416.88 758.08L1439.49 709.13L1438.1 691.75L1419.69 674.71L1398.24 676.35L1391.79 659.06L1364.2 659.96L1324 687.3L1280.99 677.74L1259.48 696.53L1254.04 682.09L1206.02 686.02L1135.04 641.38L1116.99 647.03L1074.3 623.66L1067.72 601.04L1088 598.66L1074.96 582.7L1078.16 568.33L1061.51 547.32L1027.23 541.57L1020.38 525.48L994.68 517.48L1008.95 512.48L1002.9 493.08L984.35 490.83L981 475.11L1002.89 455.76L1029.92 458.77L1039.91 446.55L1101.42 427.92L1099.82 416.77L1111.68 407.56L1106.18 378.75L1094.61 375.54L1143.55 371.53L1152.34 333.53L1197.55 336.34L1201.57 312.49L1222.39 298.87L1239.85 297.76L1242.32 308.54L1285.99 325.27L1298.78 345.48L1295.64 370.39L1378.21 386.92L1395.89 415.34L1490.03 418.73L1552.97 436.09L1652.12 414.51L1679.98 397.57L1670.2 384.97L1678.34 373.07L1711.04 378.42L1779.64 345.11L1824.54 343.5L1800.6 319.65L1752.64 324.81L1745.33 316.64L1766.69 285.76L1787.72 291.5L1814.45 281.08L1841.42 243.89L1827.8 232.16L1842.64 222.8L1893.16 217.51L1929.79 226.65L1964.78 286.37L2022.05 303.39L2028.76 324.93L2095.82 314.23L2066.25 371.82L2043.52 367.63L2026.73 376.68L2033.08 403.35L2019.39 418.86L2007.51 410.36L2004.29 420.46L1973.83 428.65L1975.87 439.92L1949.1 433.36L1902.36 468.08L1886.42 468.43L1848.73 488.38L1862.66 476L1849.53 473.64L1869.21 455.87L1861.29 446.86L1807.6 480.9L1785.51 481.25L1785.52 494.63L1808.04 499.76L1811.61 516.52L1840.67 504.57L1876.26 512.31L1872.96 521.65L1828.97 533.91L1812.47 556.28L1831.89 568.85L1842.35 598.31L1862.43 616.03L1820.14 604.57L1820.01 607.44L1827.32 611.94L1840.89 611.43L1863.29 630.84L1842.38 641.97L1839.94 640.35L1835.94 640.17L1835.05 640.42L1834.12 642.55L1831.91 642.1L1829.88 643.91L1850.09 641.18L1858.62 648.26L1862.52 649.59L1866.19 649.64L1853.54 656.22L1863.17 654.96L1852.91 662.85L1856.79 670.61L1848.05 668.6L1856.55 679.1L1837.41 681.98L1843.05 686.18L1829.65 708.75L1819.03 706.87L1826.29 713.88L1810.66 717.88L1813.45 721.14L1814.97 721.55L1821.64 720.49L1820.9 732.25L1814.52 727.75L1802.02 747.08L1793.63 744.38L1786.89 748.51L1793.01 752.26L1763.75 767.65L1763.23 776.39L1719.2 783.88\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M933.06 816.6L895.44 788.15L917.96 783.28L923.88 773.38L900.13 777.98L885.93 767.15L893.19 759.26L881.54 759.92L891.84 750.99L934.46 749.53L906.2 700L920.94 683.83L948.66 684.95L999.72 627.76L997.75 614.19L1012.5 606.26L987.49 588.98L992.67 575.23L983.68 567.31L992.92 560.51L1020.47 565.27L1061.51 547.32L1088.07 597.41L1067.72 601.04L1074.3 623.66L1115.51 643.66L1097.86 668.76L1203.57 710.21L1243.32 713.79L1244.98 685.79L1254.04 682.09L1263.21 705.55L1313.99 705.88L1309.5 688.43L1364.2 659.96L1391.79 659.06L1398.24 676.35L1413.35 680.07L1409.62 700.69L1391.8 697.59L1373.37 709.21L1355.05 759.7L1340.33 755.58L1332.21 794.32L1320.94 762.46L1308.65 776.3L1300.52 764.12L1325.03 740.1L1276.4 733.59L1273.37 716.47L1250 709.38L1244.8 723.62L1261.13 733.77L1243.6 745.26L1256.66 751.8L1262.96 800.52L1255.25 789.8L1247.84 801.66L1246.81 790.48L1241.49 785.79L1246.2 791.9L1223.45 805.81L1214.48 830.05L1193.34 834.05L1139.31 892.46L1102.3 908.5L1094.49 1007.39L1084.52 1007.64L1077.4 1022.52L1085.18 1025.02L1087.23 1027.89L1068.22 1028.97L1052.77 1047.53L1034.13 1032.38L977.67 901.96L963.05 832.74L961.5 804.75L971.86 797.96L960.36 793.98L961.7 789.99L964.85 790.54L967.92 789.47L967.73 788.4L958.45 786.84L953.92 788.47L953.11 808.05L933.06 816.6\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1258.51 802.08L1259.83 801.44L1259.77 802.1L1258.51 802.08\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1253.88 796.7L1255.44 795.23L1255 797.41L1253.88 796.7\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1245.74 800.28L1245.38 796.1L1245.88 795.91L1245.74 800.28\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1245.48 795.57L1244.55 795.51L1245.13 794.49L1245.48 795.57\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1262.28 795.05L1263.87 798.62L1262.39 797.31L1262.28 795.05\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1285.76 794.65L1286.9 793.53L1285.59 796.39L1285.76 794.65\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1286.77 792.66L1285.9 794.04L1286.24 793.12L1286.77 792.66\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1286.9 794.65L1288.57 793.96L1287.28 795.35L1286.9 794.65\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1284.27 766.77L1284.86 795.9L1279.88 784.59L1265.29 799.85L1256.66 751.8L1243.6 745.26L1261.13 733.77L1244.8 723.62L1250 709.38L1273.37 716.47L1276.4 733.59L1325.03 740.1L1300.36 762.14L1308.65 776.3L1320.94 762.46L1322.14 816.56L1314.52 785.79L1306.9 777.03L1296.89 782.85L1291.15 764.27L1284.27 766.77\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1313.99 705.88L1256.58 699.57L1277.2 678.64L1309.59 685.14L1317.82 696.95L1313.99 705.88\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1189.94 677.98L1246.2 686.86L1244.55 712.25L1157.1 696.25L1097.82 667.32L1103.93 651.96L1126.66 639.93L1189.94 677.98\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><path d=\"M1199.45 742.62C1199.45 736.54 1194.53 731.62 1188.45 731.62C1182.38 731.62 1177.45 736.54 1177.45 742.62C1177.45 748.7 1182.38 753.62 1188.45 753.62C1194.53 753.62 1199.45 748.7 1199.45 742.62\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 727.33C1319 720.71 1313.63 715.33 1307 715.33C1300.37 715.33 1295 720.71 1295 727.33C1295 733.96 1300.37 739.33 1307 739.33C1313.63 739.33 1319 733.96 1319 727.33\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1162.95 733.31C1162.95 727.24 1158.03 722.31 1151.95 722.31C1145.88 722.31 1140.95 727.24 1140.95 733.31C1140.95 739.39 1145.88 744.31 1151.95 744.31C1158.03 744.31 1162.95 739.39 1162.95 733.31\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 782C1319 775.37 1313.63 770 1307 770C1300.37 770 1295 775.37 1295 782C1295 788.63 1300.37 794 1307 794C1313.63 794 1319 788.63 1319 782\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1214.05 833.69C1214.05 827.61 1209.12 822.69 1203.05 822.69C1196.97 822.69 1192.05 827.61 1192.05 833.69C1192.05 839.76 1196.97 844.69 1203.05 844.69C1209.12 844.69 1214.05 839.76 1214.05 833.69\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 836.67C1319 830.04 1313.63 824.67 1307 824.67C1300.37 824.67 1295 830.04 1295 836.67C1295 843.29 1300.37 848.67 1307 848.67C1313.63 848.67 1319 843.29 1319 836.67\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "259-map"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          56.13,
+          36.93,
+          25,
+          1,
+          "#ffffff",
+          "At Gaya, locate the Phalgu and Vishnupad, follow pinda offerings and identify the Gayawal specialists who organise them.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "259-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper II    /    3.3     •     Bank entries 18, 247",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper II    /    3.3     •     Bank entries 18, 247",
+          "source"
+        ],
+        [
+          1225.05,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper II answer bank   /   259",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "259-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

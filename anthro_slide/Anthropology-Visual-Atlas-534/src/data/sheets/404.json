@@ -1,0 +1,250 @@
+{
+  "n": 404,
+  "title": "Lemurs diversify on Madagascar",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "404-point0",
+      "key": "point0",
+      "name": "Isolation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Isolation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Madagascar provided opportunities for a single ancestral radiation to exploit many habitats.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "404-point1",
+      "key": "point1",
+      "name": "Locomotion",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Locomotion",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare vertical clinging and leaping with branch walking and slower climbing.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "404-point2",
+      "key": "point2",
+      "name": "Extinct diversity",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Extinct diversity",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Large-bodied Megaladapis shows how much variation is absent from today’s living lemurs.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "404-point3",
+      "key": "point3",
+      "name": "Small nocturnal forms",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Small nocturnal forms",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mouse lemurs",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "404-point4",
+      "key": "point4",
+      "name": "Vertical leapers",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Vertical leapers",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sifakas and indri",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "404-point5",
+      "key": "point5",
+      "name": "Extinct giant",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Extinct giant",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Megaladapis",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "404-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Isolation → new niches → body size and locomotor diversity",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "404-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Value Addition: ### Q Adaptive radiation in Primates(PYQ: 2015) (PYQ 2019) {#h.2nusc19} - Adaptive radiation refers to the adaptation of an organism that enables them to spread successfully or radiate into another environment. - Adaptive radiation is the evolutionary process by which many species originate from one species in an area and radiate to different species. - An example of adaptive radiation is the development of mammals after the extinction of dinosaurs. - The evolutionary diversification of brain morphology is one of the most prominent features of the primate adaptive radiation and a likely determinant of primate evolutionary success. - The Rapid increase and spread of the evolving group of organisms which diversify and adapt to new niches as adaptive radiation. - The formation of many species following the availability of new environments for the development of new adaptation is called adaptive radiation. - The primates comprise more than 150 living species that fall within two sub orders: Prosimian and Anthropoidae. - Though in many ways the primate species showed remarkable similarities that they have adapted in distinct ways both anatomically and otherwise. - There were about 64 genera of prosimians in the Eocene but today there are only 16 generals in the world. - ** The most diverse and the best known eocene prosimian were the lemurs. - Today, Lemur exists only in Madagascar and its adjacent Island off the east coast of Africa. - one unusual Lemur called aye-aye who still lives in Madagascar suggests a rodent-like adaptation. - Another called Indri** is the largest of all lemurs in Madagascar. The hindlimbs are larger than the forelimbs.\n- Finally the Megala Dapis weighing more than 300pounds are extremely short Limbs.\n- It is now extinct; this kind of evolution of limos characterized by Rapid diversification and expansion into varied ecological niches is an example of adaptive radiation in primates.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "th0",
+      "Value Addition: ### Q Adaptive radiation in Primates(PYQ: 2015) (PYQ 2019) {#h.2nusc19} - Adaptive radiation refers to the adaptation of an organism that enables them to spread successfully or radiate into another environment. - Adaptive radiation is the evolutionary process by which many species originate from one species in an area and radiate to different species. - An example of adaptive radiation is the development of mammals after the extinction of dinosaurs. - The evolutionary diversification of brain morphology is one of the most prominent features of the primate adaptive radiation and a likely determinant of primate evolutionary success. - The Rapid increase and spread of the evolving group of organisms which diversify and adapt to new niches as adaptive radiation. - The formation of many species following the availability of new environments for the development of new adaptation is called adaptive radiation. - The primates comprise more than 150 living species that fall within two sub orders: Prosimian and Anthropoidae. - Though in many ways the primate species showed remarkable similarities that they have adapted in distinct ways both anatomically and otherwise. - There were about 64 genera of prosimians in the Eocene but today there are only 16 generals in the world. - ** The most diverse and the best known eocene prosimian were the lemurs. - Today, Lemur exists only in Madagascar and its adjacent Island off the east coast of Africa. - one unusual Lemur called aye-aye who still lives in Madagascar suggests a rodent-like adaptation. - Another called Indri** is the largest of all lemurs in Madagascar. The hindlimbs are larger than the forelimbs.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Finally the Megala Dapis weighing more than 300pounds are extremely short Limbs.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- It is now extinct; this kind of evolution of limos characterized by Rapid diversification and expansion into varied ecological niches is an example of adaptive radiation in primates.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

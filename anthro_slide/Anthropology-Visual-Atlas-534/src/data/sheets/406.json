@@ -1,0 +1,350 @@
+{
+  "n": 406,
+  "title": "Leaping and quadrupedal travel",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "406-point0",
+      "key": "point0",
+      "name": "Vertical clinging",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Vertical clinging",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tarsiers hold upright supports and use elongated hindlimb elements for rapid leaps.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "406-point1",
+      "key": "point1",
+      "name": "Quadrupedalism",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Quadrupedalism",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Branch walkers and terrestrial monkeys use all four limbs with different balance demands.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "406-point2",
+      "key": "point2",
+      "name": "Knuckle-walking",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Knuckle-walking",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chimpanzees and gorillas bear forelimb weight on the backs of flexed fingers.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "406-point3",
+      "key": "point3",
+      "name": "Tarsier",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tarsier",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Elongated ankle bones",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "406-point4",
+      "key": "point4",
+      "name": "Monkey",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Monkey",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Palm and sole support",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "406-point5",
+      "key": "point5",
+      "name": "African great apes",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "African great apes",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Knuckles support terrestrial travel",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "406-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tarsier · hindlimb launch → landing • apes · knuckle support",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "406-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Movement Adaptation: PYQ 2020\nDue to to various body sizes specialized skeleton and habits Primates showed various adaptation in movements:\nClinging( Vertical) and Leaping\nIt is found in tarsiers, galago etc. When an animal is on rest, clinging to a branch, keeping its body in a vertical position.\nWhile moving it will lead landing on a second branch vertically and on the ground they move by hopping or bipedal.\nBone is very small in men and is extremely long in tarsiers. Tarsal bones act as an added spring.\nQuadrupedalism\nMeans an animal with more than one or four Limbs and the body is held to the ground as shown by monkeys and Apes.\nIn monkeys they move quadrupedalism on both ground and pre branches it is best possible due to following factors.\nSmall to moderate size of body.\nThe big toe is prehensile and set at a Greater angle than that of the prosimians.\nBoth the thumb and big toe are diverse from the rest of the finger.\nThus, both the hands and legs of Monkey are prehensile. This makes the monkey very much Agile On tree.\nIn Apes, they perform quadrupedalism on land, it is of two types:\nPalm and fist walking- it is performed by Orangutans on land, with the use of the whole Palm and fist of hand and legs. They predominantly live on land because of their body.\nKnuckle walking- it is commonly found in Chimpanzee and Gorilla. In this case fingers bend and touch the ground.\nIt can be attributed to the following:\n- Fingers are thickly padded. - Pelvis is elongated - The knee is habitually bent. - The whole foot makes contact with the surface.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Movement Adaptation: PYQ 2020",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Due to to various body sizes specialized skeleton and habits Primates showed various adaptation in movements:",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Clinging( Vertical) and Leaping",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "It is found in tarsiers, galago etc. When an animal is on rest, clinging to a branch, keeping its body in a vertical position.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "While moving it will lead landing on a second branch vertically and on the ground they move by hopping or bipedal.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "li0",
+      "Bone is very small in men and is extremely long in tarsiers. Tarsal bones act as an added spring.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Quadrupedalism",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Means an animal with more than one or four Limbs and the body is held to the ground as shown by monkeys and Apes.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "In monkeys they move quadrupedalism on both ground and pre branches it is best possible due to following factors.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Small to moderate size of body.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The big toe is prehensile and set at a Greater angle than that of the prosimians.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Both the thumb and big toe are diverse from the rest of the finger.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Thus, both the hands and legs of Monkey are prehensile. This makes the monkey very much Agile On tree.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "In Apes, they perform quadrupedalism on land, it is of two types:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Palm and fist walking- it is performed by Orangutans on land, with the use of the whole Palm and fist of hand and legs. They predominantly live on land because of their body.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Knuckle walking- it is commonly found in Chimpanzee and Gorilla. In this case fingers bend and touch the ground.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "p0",
+      "It can be attributed to the following:",
+      null,
+      0
+    ],
+    [
+      "pre0",
+      "- Fingers are thickly padded. - Pelvis is elongated - The knee is habitually bent. - The whole foot makes contact with the surface.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

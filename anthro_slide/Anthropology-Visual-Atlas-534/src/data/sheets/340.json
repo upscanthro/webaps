@@ -1,0 +1,268 @@
+{
+  "n": 340,
+  "title": "Vicos • a plantation changes hands",
+  "paper": 1,
+  "unit": "1.1",
+  "topic": "Scope and development",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "340-point0",
+      "key": "point0",
+      "name": "The lease",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The lease",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "In 1952 Cornell leased Hacienda Vicos in the central Peruvian highlands through Allan Holmberg.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "340-point1",
+      "key": "point1",
+      "name": "Twin objectives",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Twin objectives",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Support community possession of land and study how the change unfolded among Quechua-speaking residents.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "340-point2",
+      "key": "point2",
+      "name": "Participant intervention",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Participant intervention",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Researchers helped reorganise agrarian management while documenting its social and economic consequences.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "340-point3",
+      "key": "point3",
+      "name": "Where?",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Where?",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hacienda Vicos, central Peruvian highlands",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "340-point4",
+      "key": "point4",
+      "name": "Who?",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Who?",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "About 1,800 Quechua-speaking residents",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "340-point5",
+      "key": "point5",
+      "name": "What changed?",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "What changed?",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Estate labour → community management",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "340-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Peru · 1952 → Holmberg + Cornell → Quechua participation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "340-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Vicos Project(Peru)\nContemporary Anthropology application in Peru- Helped Quechua-speaking highland peasants run a plantation.\nIn 1952, Professor Allan Holmberg arranged for Cornell University to lease the Hacienda Vicos, an agricultural estate in the central Peruvian highlands on which some 1800 Quechua-speaking highland peasants resided.\nThey initiated a set of social, economic, and agrarian changes, and nurtured mechanisms for community-based management of the estate by the resident peasants.\nHolmberg's twin goals for the Vicos Project were to bring about community possession of their land base and to study the process as it unfolded, advancing anthropological understanding of cultural change.\nTo describe the process of doing both, he invented the term \"participant intervention.\"",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "Vicos Project(Peru)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Contemporary Anthropology application in Peru- Helped Quechua-speaking highland peasants run a plantation.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "In 1952, Professor Allan Holmberg arranged for Cornell University to lease the Hacienda Vicos, an agricultural estate in the central Peruvian highlands on which some 1800 Quechua-speaking highland peasants resided.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "They initiated a set of social, economic, and agrarian changes, and nurtured mechanisms for community-based management of the estate by the resident peasants.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Holmberg's twin goals for the Vicos Project were to bring about community possession of their land base and to study the process as it unfolded, advancing anthropological understanding of cultural change.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "To describe the process of doing both, he invented the term \"participant intervention.\"",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

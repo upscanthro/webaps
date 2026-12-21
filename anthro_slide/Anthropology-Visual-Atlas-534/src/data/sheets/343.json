@@ -1,0 +1,387 @@
+{
+  "n": 343,
+  "title": "Anthropology and sociology",
+  "paper": 1,
+  "unit": "1.2",
+  "topic": "Related disciplines",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "343-point0",
+      "key": "point0",
+      "name": "Overlap",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Overlap",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Both analyse social behaviour, groups and institutions. Durkheim’s influence runs through Radcliffe-Brown.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "343-point1",
+      "key": "point1",
+      "name": "Scale",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Scale",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Intensive fieldwork illuminates local relationships. Surveys compare the distribution of social patterns.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "343-point2",
+      "key": "point2",
+      "name": "Method",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Method",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Use these as tendencies. Both disciplines combine qualitative observation with quantitative evidence.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "343-point3",
+      "key": "point3",
+      "name": "Durkheim",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Durkheim",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Social facts and collective life",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "343-point4",
+      "key": "point4",
+      "name": "Radcliffe-Brown",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Radcliffe-Brown",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Relations within a social structure",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "343-point5",
+      "key": "point5",
+      "name": "Compare evidence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare evidence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Observation + survey + historical source",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "343-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Household observation ↔ survey → compare social institutions",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "343-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Anthropology and Sociology PYQ 2016\nSimilarities\nSociology is a science of human society. studies human behaviour in social surroundings.\nIt is clear that the subject matter of Sociology and anthropology is common to a great extent; they are highly influenced by each other.\nA.L. Kroeber, an American anthropologist considered them as twin sisters.\nThe views of** Emile Durkhiem**, a Sociologist, had greatly influenced the doctrine of anthropologists like Malinowski and Radcliffe Brown\n**Hoebel **stated that Sociology and social anthropology in their broad sense, are one and the same\nIn Great Britain, social Anthropology was regarded as a branch of sociology.\nUnlike in the west, in India, from the very beginning, sociology had a close relationship with social anthropology. The evaluative phase of anthropology brought both the discipline very close because both of the disciplines were doing research on socio-cultural aspects of tribal, rural, peasants, and industrial societies.\nThe great size and density of the Indian population have facilitated such closeness between the two disciplines.\nThe present phase of anthropology in India has brought sociology much closer; both the disciplines go on investigating the tribal, agrarian and industrial socio-cultural systems.\nMany renowned anthropologists namely M.N. Srinivas, S.C. Dube,GS Ghurye and others were found to penetrate into the field of sociologists to combine the two disciplines successfully, for yielding better results. Differences\nSociology\n** Anthropology**\nStudies mostly through secondary data\nStudies culture directly with intensive fieldwork over a period\nStudies are quantitative\nStudies are largely qualitative\nIt only examine the social aspect\nIt is more elastic, as it studies both social and biological aspects\nSociology= Social problems+Social Institutions\nAnthropology= Culture+Community",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Anthropology and Sociology PYQ 2016",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Similarities",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Sociology is a science of human society. studies human behaviour in social surroundings.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It is clear that the subject matter of Sociology and anthropology is common to a great extent; they are highly influenced by each other.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "A.L. Kroeber, an American anthropologist considered them as twin sisters.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The views of** Emile Durkhiem**, a Sociologist, had greatly influenced the doctrine of anthropologists like Malinowski and Radcliffe Brown",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**Hoebel **stated that Sociology and social anthropology in their broad sense, are one and the same",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "In Great Britain, social Anthropology was regarded as a branch of sociology.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Unlike in the west, in India, from the very beginning, sociology had a close relationship with social anthropology. The evaluative phase of anthropology brought both the discipline very close because both of the disciplines were doing research on socio-cultural aspects of tribal, rural, peasants, and industrial societies.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The great size and density of the Indian population have facilitated such closeness between the two disciplines.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The present phase of anthropology in India has brought sociology much closer; both the disciplines go on investigating the tribal, agrarian and industrial socio-cultural systems.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Many renowned anthropologists namely M.N. Srinivas, S.C. Dube,GS Ghurye and others were found to penetrate into the field of sociologists to combine the two disciplines successfully, for yielding better results. Differences",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Sociology",
+      null,
+      492
+    ],
+    [
+      "h4",
+      "** Anthropology**",
+      null,
+      492
+    ],
+    [
+      "td0",
+      "Studies mostly through secondary data",
+      null,
+      492
+    ],
+    [
+      "td0",
+      "Studies culture directly with intensive fieldwork over a period",
+      null,
+      492
+    ],
+    [
+      "td0",
+      "Studies are quantitative",
+      null,
+      492
+    ],
+    [
+      "td0",
+      "Studies are largely qualitative",
+      null,
+      492
+    ],
+    [
+      "td0",
+      "It only examine the social aspect",
+      null,
+      492
+    ],
+    [
+      "td0",
+      "It is more elastic, as it studies both social and biological aspects",
+      null,
+      492
+    ],
+    [
+      "td0",
+      "Sociology= Social problems+Social Institutions",
+      null,
+      492
+    ],
+    [
+      "td0",
+      "Anthropology= Culture+Community",
+      null,
+      492
+    ]
+  ],
+  "external": [],
+  "tables": {
+    "492": [
+      [
+        "Sociology",
+        "Anthropology"
+      ],
+      [
+        "Studies mostly through secondary data",
+        "Studies culture directly with intensive fieldwork over a period"
+      ],
+      [
+        "Studies are quantitative",
+        "Studies are largely qualitative"
+      ],
+      [
+        "It  only examine the social aspect",
+        "It is more elastic, as it studies both social and biological aspects"
+      ],
+      [
+        "Sociology= Social problems+Social Institutions",
+        "Anthropology= Culture+Community"
+      ]
+    ]
+  }
+}

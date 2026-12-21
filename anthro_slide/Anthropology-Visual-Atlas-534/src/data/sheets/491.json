@@ -1,0 +1,442 @@
+{
+  "n": 491,
+  "title": "Harappa and Mohenjo-daro",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indus civilisation",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "491-point0",
+      "key": "point0",
+      "name": "Harappa • Ravi",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Harappa • Ravi",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sahni’s site yielded structures interpreted as granaries, stone sculpture and models of carts.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "491-point1",
+      "key": "point1",
+      "name": "Mohenjo-daro • Indus",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mohenjo-daro • Indus",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Banerji’s site is associated with the Great Bath, wells, bronze dancing figure and seals.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "491-point2",
+      "key": "point2",
+      "name": "Public architecture",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Public architecture",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare access, drainage and construction before accepting labels such as granary or assembly hall.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "491-point3",
+      "key": "point3",
+      "name": "Ravi",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ravi",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Harappa, Sahiwal",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "491-point4",
+      "key": "point4",
+      "name": "Sindh",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sindh",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mohenjo-daro",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "491-point5",
+      "key": "point5",
+      "name": "Objects",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Objects",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bronze figure and steatite seals",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "491-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ravi · Sahni · 1921 ↔ Indus · Banerji · 1922 • compare public structures",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "491-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Major IVC Sites\nSite\nExcavated by\nLocation\nImportant Findings\nFeatures\nHarappa\nDaya Ram Sahini in 1921\nBank of river Ravi in Sahiwal district of Punjab (Pakistan).\n- Sandstone statues of Human anatomy\n- Granaries\n- Bullock carts\n- The Great Granary is the largest and the most remarkable structure found at Harappa.\n- So far 891 seals have been recovered from Harappa, and that is 40% of the total number of seals belonging to the Indus Valley Civilization that have been found.\n- A red sandstone naked male torso has been found, which shows traces of Jainism\nMohenjodaro\nR.D Banerjee in 1922\nBank of river Indus in Larkana district of Punjab (Pakistan).\n- Great bath\n- Granary\n- Bronze dancing girl\n- Seal of Pasupathi Mahadeva\n- Steatite statue of beard man\n- A piece of woven cotton\n- Sir Mortimer Wheeler identified one large building in Mohenjo-daro as a \"Great Granary\".\n- Close to the \"Great Granary\" is a large and elaborate public bath, sometimes called the Great Bath.\n- Excavation of the city revealed very tall wells, which it seems were continually built up as flooding and rebuilding raised the elevation of street level.\n- Not as heavily fortified like other Indus Valley sites\n- Mother goddess idol discovered by John Marshall in 1931\n- A bronze statuette dubbed the \"Dancing Girl\" about 4, 500 years old, was found in Mohenjo-daro in 1926; it is now in the National Museum, New Delhi\n- In 1927, a seated male soapstone figure was found in a building with unusually ornamental brickwork and a wall-niche. Though there is no evidence that priests or monarchs ruled Mohenjo daro, archaeologists dubbed this dignified figure a \"Priest-King. \"",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Major IVC Sites",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Site",
+      null,
+      476
+    ],
+    [
+      "th0",
+      "Excavated by",
+      null,
+      476
+    ],
+    [
+      "th0",
+      "Location",
+      null,
+      476
+    ],
+    [
+      "th0",
+      "Important Findings",
+      null,
+      476
+    ],
+    [
+      "th0",
+      "Features",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "Harappa",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "Daya Ram Sahini in 1921",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "Bank of river Ravi in Sahiwal district of Punjab (Pakistan).",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Sandstone statues of Human anatomy",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Granaries",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Bullock carts",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- The Great Granary is the largest and the most remarkable structure found at Harappa.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- So far 891 seals have been recovered from Harappa, and that is 40% of the total number of seals belonging to the Indus Valley Civilization that have been found.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- A red sandstone naked male torso has been found, which shows traces of Jainism",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "Mohenjodaro",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "R.D Banerjee in 1922",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "Bank of river Indus in Larkana district of Punjab (Pakistan).",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Great bath",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Granary",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Bronze dancing girl",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Seal of Pasupathi Mahadeva",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Steatite statue of beard man",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- A piece of woven cotton",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Sir Mortimer Wheeler identified one large building in Mohenjo-daro as a \"Great Granary\".",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Close to the \"Great Granary\" is a large and elaborate public bath, sometimes called the Great Bath.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Excavation of the city revealed very tall wells, which it seems were continually built up as flooding and rebuilding raised the elevation of street level.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Not as heavily fortified like other Indus Valley sites",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Mother goddess idol discovered by John Marshall in 1931",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- A bronze statuette dubbed the \"Dancing Girl\" about 4, 500 years old, was found in Mohenjo-daro in 1926; it is now in the National Museum, New Delhi",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- In 1927, a seated male soapstone figure was found in a building with unusually ornamental brickwork and a wall-niche. Though there is no evidence that priests or monarchs ruled Mohenjo daro, archaeologists dubbed this dignified figure a \"Priest-King. \"",
+      null,
+      476
+    ]
+  ],
+  "external": [],
+  "tables": {
+    "476": [
+      [
+        "Site",
+        "Excavated by",
+        "Location",
+        "Important Findings",
+        "Features"
+      ],
+      [
+        "Harappa",
+        "Daya Ram Sahini in 1921",
+        "Bank of river Ravi in Sahiwal district of Punjab (Pakistan).",
+        "Sandstone statues of Human anatomy\nGranaries\nBullock carts",
+        "The Great Granary is the largest and the most remarkable structure found at Harappa.\nSo far 891 seals have been recovered from Harappa, and that is 40% of the total number of seals belonging to the Indus Valley Civilization that have been found.\nA red sandstone naked male torso has been found, which shows traces of Jainism"
+      ],
+      [
+        "Mohenjodaro",
+        "R.D Banerjee in 1922",
+        "Bank of river Indus in Larkana district of Punjab (Pakistan).",
+        "Great bath\nGranary\nBronze dancing girl\nSeal of Pasupathi Mahadeva\nSteatite statue of beard man\nA piece of woven cotton",
+        "Sir Mortimer Wheeler identified one large building in Mohenjo-daro as a \"Great Granary\".\nClose to the \"Great Granary\" is a large and elaborate public bath, sometimes called the Great Bath.\nExcavation of the city revealed very tall wells, which it seems were continually built up as  flooding and rebuilding raised the elevation of street level.\nNot as heavily fortified like other Indus Valley sites\nMother goddess idol discovered by John Marshall in 1931\nA bronze statuette dubbed the \"Dancing Girl\" about 4, 500 years old, was found in Mohenjo-daro  in 1926; it is now in the National Museum, New Delhi\nIn 1927, a seated male soapstone figure was found in a building with unusually ornamental  brickwork and a wall-niche. Though there is no evidence that priests or monarchs ruled Mohenjo daro, archaeologists dubbed this dignified figure a \"Priest-King. \""
+      ]
+    ]
+  }
+}

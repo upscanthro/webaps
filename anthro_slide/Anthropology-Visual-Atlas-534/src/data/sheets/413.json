@@ -1,0 +1,333 @@
+{
+  "n": 413,
+  "title": "From early primates to hominins",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "413-point0",
+      "key": "point0",
+      "name": "Paleocene and Eocene",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Paleocene and Eocene",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Plesiadapiforms precede the widespread Eocene record of adapiforms and omomyiforms.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "413-point1",
+      "key": "point1",
+      "name": "Oligocene and Miocene",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Oligocene and Miocene",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Fayum anthropoids help trace early catarrhines. Miocene hominoids diversified across Africa and Eurasia.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "413-point2",
+      "key": "point2",
+      "name": "Pliocene",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pliocene",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Small-brained bipeds demonstrate that upright locomotion preceded major encephalisation.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "413-point3",
+      "key": "point3",
+      "name": "Eocene",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Eocene",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Adapiforms and omomyiforms",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "413-point4",
+      "key": "point4",
+      "name": "Oligocene",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Oligocene",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Fayum, Egypt • Aegyptopithecus",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "413-point5",
+      "key": "point5",
+      "name": "Pliocene",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pliocene",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Australopithecus and bipedalism",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "413-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Eocene radiation → Oligocene anthropoids → Miocene apes → Pliocene bipeds",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "413-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Significance of various tertiary epoch:\nPaleocene epoch: Sediments from the Paleocene epoch** (65 to 54 m.y.a.)** have yielded fossil remains of diverse small mammals, some possibly ancestral to the primates. However, the first fully recognizable primate forms did not emerge until the Eocene**. **\nEocene epoch: Prosimian-like fossils abound in strata dating from the Eocene** (54 to 36 m.y.a.). **\nMembers of the Tarsiidae (which include modern tarsiers and their ancestors) appeared in western Europe and North Africa,\nthe **Adapidae **(which include lemurs, lorises, and their ancestors) arose in North America and Europe, and\nthe Omomyidae (which include the possible ancestors of monkeys and apes) emerged in North America, Europe, Egypt, and Asia during the Eocene Epoch.\nOligocene epoch: The first anthropoid fossils date to the mid- to late Eocene and early Oligocene **(36 to 23 m.y.a.). **\nthe emergence of the catarrhines (Old World monkeys, apes, and humans) in Africa and\nthe platyrrhines (New World monkeys) in South America.\nMiocene: Hominoids became widespread during the Miocene (23 to 5 m.y.a.),\nBy the Miocene, Sivapithecus—a form considered to be the direct ancestor of orangutans—appeared in Eurasia, and Dryopithecus—the direct ancestor of gorillas, chimpanzees, and humans—appeared in parts of Africa and Eurasia.\nPliocene: Hominids first appeared in the Pliocene (5 to 2 m.y.a.)\nThe rise of the human lineage in central and eastern Africa, as evidenced by Ardipithecus ramidus (4.4 million years ago).\n**Ardipithecus **has an expanded tarsal region on each foot, and its foramen (the hole in the skull through which the spinal cord enters) is located centrally under the skull instead of at the rear of it.\nIn addition, the design of the pelvis of Ardipithecus is similar to that of more advanced hominins. These features are indicative of bipedalism, one of the characteristics that separate the human lineage from those of apes and chimpanzees.\nOther bipedal primates from the Pliocene include Kenyanthropus platyops and various species of Australopithecus.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Significance of various tertiary epoch:",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "li0",
+      "Paleocene epoch: Sediments from the Paleocene epoch** (65 to 54 m.y.a.)** have yielded fossil remains of diverse small mammals, some possibly ancestral to the primates. However, the first fully recognizable primate forms did not emerge until the Eocene**. **",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Eocene epoch: Prosimian-like fossils abound in strata dating from the Eocene** (54 to 36 m.y.a.). **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Members of the Tarsiidae (which include modern tarsiers and their ancestors) appeared in western Europe and North Africa,",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "the **Adapidae **(which include lemurs, lorises, and their ancestors) arose in North America and Europe, and",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "the Omomyidae (which include the possible ancestors of monkeys and apes) emerged in North America, Europe, Egypt, and Asia during the Eocene Epoch.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Oligocene epoch: The first anthropoid fossils date to the mid- to late Eocene and early Oligocene **(36 to 23 m.y.a.). **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "the emergence of the catarrhines (Old World monkeys, apes, and humans) in Africa and",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "the platyrrhines (New World monkeys) in South America.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Miocene: Hominoids became widespread during the Miocene (23 to 5 m.y.a.),",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "By the Miocene, Sivapithecus—a form considered to be the direct ancestor of orangutans—appeared in Eurasia, and Dryopithecus—the direct ancestor of gorillas, chimpanzees, and humans—appeared in parts of Africa and Eurasia.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Pliocene: Hominids first appeared in the Pliocene (5 to 2 m.y.a.)",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The rise of the human lineage in central and eastern Africa, as evidenced by Ardipithecus ramidus (4.4 million years ago).",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "**Ardipithecus **has an expanded tarsal region on each foot, and its foramen (the hole in the skull through which the spinal cord enters) is located centrally under the skull instead of at the rear of it.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "In addition, the design of the pelvis of Ardipithecus is similar to that of more advanced hominins. These features are indicative of bipedalism, one of the characteristics that separate the human lineage from those of apes and chimpanzees.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Other bipedal primates from the Pliocene include Kenyanthropus platyops and various species of Australopithecus.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

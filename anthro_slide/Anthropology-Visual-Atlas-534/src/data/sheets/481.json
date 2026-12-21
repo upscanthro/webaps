@@ -1,0 +1,374 @@
+{
+  "n": 481,
+  "title": "Bronze Age centres",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Metal ages",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "481-point0",
+      "key": "point0",
+      "name": "Alloying",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Alloying",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bronze combines copper with another element, commonly tin. Ore supply encourages long-distance procurement.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "481-point1",
+      "key": "point1",
+      "name": "Near East",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Near East",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cities, specialist workshops and exchange networks accompanied metal production.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "481-point2",
+      "key": "point2",
+      "name": "Indus region",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Indus region",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Standardised weights, craft traditions and maritime links connect South Asia to wider Bronze Age economies.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "481-point3",
+      "key": "point3",
+      "name": "Ore sources",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ore sources",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Copper and tin networks",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "481-point4",
+      "key": "point4",
+      "name": "Specialists",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Specialists",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Casting, hammering and finishing",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "481-point5",
+      "key": "point5",
+      "name": "Exchange",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Exchange",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Indus ↔ Persian Gulf ↔ Mesopotamia",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "481-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Copper alloys + specialised production → urban networks and trade",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "481-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Features of the Bronze Age (Copper-Bronze Age) of the world.\nBronze age refers to the period preceding the Iron Age, characterised by bronze metallurgy as the dominant metalworking technology. It spans from around 3300-1000 BCE. Climate\nThe period is marked by a warm and dry climate, favourable for settlements. Material Culture\nBronze was produced by smelting copper and alloying it with tin, arsenic or other metals. Compared to individual metals, bronze was more durable and harder, thus giving a technological advantage.\nStone and clay moulds were used for shaping objects such as arrowheads and axes. Molten bronze was then poured into the mould.\nRegional variation\n1. Near East\nThe first region to enter Bronze Age, the Near East saw the emergence of the Sumerian, Babylonian and Assyrian civilisations in Mesopotamia. These cultures practiced intensive year-round agriculture, developed a writing system, and created complex political organisations. 2. Europe\nThe European Bronze Age started with the Aegean culture in Greece/Cyprus.\nIt subsequently spread from the Mediterranean to Central and Northern Europe. 3. Africa\nMost African civilisations outside Egypt did not experience a distinct Bronze Age.\nThe Ancient Egypt civilisation thrived in the plains of the lower Nile valley, achieving advanced levels of agricultural and architectural techniques 4. India\nThe Indian Bronze Age is linked with the emergence of the Indus Valley civilisation.\nThe civilisation had a remarkable uniform town planning. Bronze casting was done by the lost wax technique, and moulded to create tools, weapons and sculptures.\nThe civilisation had international and maritime trade links, extending to Mesopotamia, Persia and the Arabian Gulf. Social Life\nThe Bronze Age marks the onset of urbanisation, supported by large agricultural surplus. Planned towns were established to support the increasing populations.\nAs surplus and population increased so did the specialisation of skills and need for long-distance trade. Writing was developed in Mesopotamia, Egypt and Indus Valley.\nThe Bronze Age ended abruptly around 1200 B.C. Major civilisations including Mycenaean Greece.\nAncient Egypt and Indus Valley fell. This is known as the Bronze Age collapse. The Bronze Age gave way to the Iron Age, which thus began with a rural outlook again. **Note: **\nIf a question is specifically on Indian Bronze Age, then the period of the Indus Valley Civilisation has to be described in the above format. The Indus Valley civilisation has been covered in depth ahead.\nRather than going into the details of Near East, European and African cultures, it is smarter to write general features of the cultural period (be it Palacolithic, Mesolithic, and so on), and include just specific keywords (e.g. Sumerian, Aegean etc.).\nThis will significantly reduce your load of remembering things. However, its up to the student to go into the details, if h/she does not agree with the author's point of view.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Features of the Bronze Age (Copper-Bronze Age) of the world.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Bronze age refers to the period preceding the Iron Age, characterised by bronze metallurgy as the dominant metalworking technology. It spans from around 3300-1000 BCE. Climate",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The period is marked by a warm and dry climate, favourable for settlements. Material Culture",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Bronze was produced by smelting copper and alloying it with tin, arsenic or other metals. Compared to individual metals, bronze was more durable and harder, thus giving a technological advantage.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Stone and clay moulds were used for shaping objects such as arrowheads and axes. Molten bronze was then poured into the mould.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "p0",
+      "Regional variation",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "p0",
+      "1. Near East",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The first region to enter Bronze Age, the Near East saw the emergence of the Sumerian, Babylonian and Assyrian civilisations in Mesopotamia. These cultures practiced intensive year-round agriculture, developed a writing system, and created complex political organisations. 2. Europe",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The European Bronze Age started with the Aegean culture in Greece/Cyprus.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It subsequently spread from the Mediterranean to Central and Northern Europe. 3. Africa",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Most African civilisations outside Egypt did not experience a distinct Bronze Age.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The Ancient Egypt civilisation thrived in the plains of the lower Nile valley, achieving advanced levels of agricultural and architectural techniques 4. India",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The Indian Bronze Age is linked with the emergence of the Indus Valley civilisation.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The civilisation had a remarkable uniform town planning. Bronze casting was done by the lost wax technique, and moulded to create tools, weapons and sculptures.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The civilisation had international and maritime trade links, extending to Mesopotamia, Persia and the Arabian Gulf. Social Life",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The Bronze Age marks the onset of urbanisation, supported by large agricultural surplus. Planned towns were established to support the increasing populations.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "As surplus and population increased so did the specialisation of skills and need for long-distance trade. Writing was developed in Mesopotamia, Egypt and Indus Valley.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The Bronze Age ended abruptly around 1200 B.C. Major civilisations including Mycenaean Greece.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Ancient Egypt and Indus Valley fell. This is known as the Bronze Age collapse. The Bronze Age gave way to the Iron Age, which thus began with a rural outlook again. **Note: **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "If a question is specifically on Indian Bronze Age, then the period of the Indus Valley Civilisation has to be described in the above format. The Indus Valley civilisation has been covered in depth ahead.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Rather than going into the details of Near East, European and African cultures, it is smarter to write general features of the cultural period (be it Palacolithic, Mesolithic, and so on), and include just specific keywords (e.g. Sumerian, Aegean etc.).",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "This will significantly reduce your load of remembering things. However, its up to the student to go into the details, if h/she does not agree with the author's point of view.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

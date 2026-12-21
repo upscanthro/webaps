@@ -1,0 +1,375 @@
+{
+  "n": 456,
+  "title": "Belan villages and early Mehrgarh",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Neolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "456-point0",
+      "key": "point0",
+      "name": "Belan Valley",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Belan Valley",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Koldihwa and Mahagara feature circular structures and evidence relevant to rice cultivation. Early domestication dates remain debated.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "456-point1",
+      "key": "point1",
+      "name": "Mehrgarh",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mehrgarh",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Jarrige’s excavations document settlement from about 7000 BCE, including an aceramic phase.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "456-point2",
+      "key": "point2",
+      "name": "Food economy",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Food economy",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Wheat, barley and cattle offer a regional contrast to the rice evidence of the Ganga–Vindhya zone.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "456-point3",
+      "key": "point3",
+      "name": "Koldihwa",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Koldihwa",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Rice evidence and dating debate",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "456-point4",
+      "key": "point4",
+      "name": "Mahagara",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mahagara",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cattle enclosure",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "456-point5",
+      "key": "point5",
+      "name": "Mehrgarh",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mehrgarh",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Aceramic farming, c. 7000 BCE",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "456-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Koldihwa + Mahagara → compare rice evidence with Mehrgarh wheat and barley",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "456-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Regional Distribution & Characteristics: Northern Neolithic\nKoldihwa and Mahagara (lying south of Allahabad)\nThis site provides evidence of circular huts along with crude hand made pottery. There is also evidence of rice, which is the oldest evidence of rice, not only in India but anywhere in the world.\nBelan Valley\nLocated on the northern spurs of the Vindhyas and middle part of Narmada valley)\nAll the three phases i.e. Palaeolithic, mesolithic and neolithic ages are found in sequence.\nMehrgarh (Balochistan, Pakistan)\n**Mehrgarh is located on the Bolan River, a tributary of the Indus, at the eastern edge of the Balochistan plateau overlooking the Indus plain. **\nEvidence of wheat, barley and cattle mark Mehrgarh as one of the earliest evidences of farming and herding in South AsiaFeatures like properly-built settlements, wheel-made pottery and trade-based items make Mehrgarh a precursor to the Indus Valley Civilisation.\n**Despite being the agriculture settlement, it used only stone tools, which is why it was placed in the Neolithic Era. **\nDiscovery\nIt was excavated by **Jarrige (1974-86).\n**\nTime Period:\nDated around 7000 BCE-2000 BCE\nCimate:\nThe region experienced semi arid warm climate\nMaterial Culture:\nMehrgarh is characterized by polished stone tools, microliths and bone tools.\nThe tools show a progression from microlithic blades in Period I to more advanced stone and bone tools in Period II.\nFrom Period III onwards, copper tools become common.\nEvidence of pottery starts from Period II.\nFine painted wheel-made pottery is abundant from Period III.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Regional Distribution & Characteristics: Northern Neolithic",
+      null,
+      0
+    ],
+    [
+      "h40",
+      "Koldihwa and Mahagara (lying south of Allahabad)",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "This site provides evidence of circular huts along with crude hand made pottery. There is also evidence of rice, which is the oldest evidence of rice, not only in India but anywhere in the world.",
+      null,
+      0
+    ],
+    [
+      "h40",
+      "Belan Valley",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Located on the northern spurs of the Vindhyas and middle part of Narmada valley)",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "All the three phases i.e. Palaeolithic, mesolithic and neolithic ages are found in sequence.",
+      null,
+      0
+    ],
+    [
+      "h40",
+      "Mehrgarh (Balochistan, Pakistan)",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**Mehrgarh is located on the Bolan River, a tributary of the Indus, at the eastern edge of the Balochistan plateau overlooking the Indus plain. **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Evidence of wheat, barley and cattle mark Mehrgarh as one of the earliest evidences of farming and herding in South AsiaFeatures like properly-built settlements, wheel-made pottery and trade-based items make Mehrgarh a precursor to the Indus Valley Civilisation.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**Despite being the agriculture settlement, it used only stone tools, which is why it was placed in the Neolithic Era. **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Discovery",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It was excavated by **Jarrige (1974-86).",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "li1",
+      "Time Period:",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Dated around 7000 BCE-2000 BCE",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Cimate:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The region experienced semi arid warm climate",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Material Culture:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Mehrgarh is characterized by polished stone tools, microliths and bone tools.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The tools show a progression from microlithic blades in Period I to more advanced stone and bone tools in Period II.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "From Period III onwards, copper tools become common.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Evidence of pottery starts from Period II.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Fine painted wheel-made pottery is abundant from Period III.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

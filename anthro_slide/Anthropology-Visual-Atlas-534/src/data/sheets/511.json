@@ -1,0 +1,291 @@
+{
+  "n": 511,
+  "title": "Ramapithecus • taxonomic reversal",
+  "paper": 2,
+  "unit": "1.2",
+  "topic": "Siwaliks and Narmada",
+  "extension": true,
+  "fossil": true,
+  "parts": [
+    {
+      "id": "511-point0",
+      "key": "point0",
+      "name": "Simons • 1960",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Simons • 1960",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Jaw shape and dental morphology once supported a transitional human-ancestor interpretation.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "511-point1",
+      "key": "point1",
+      "name": "Pilbeam and colleagues",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pilbeam and colleagues",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "More complete fossils changed the reconstructed arcade and strengthened comparisons with Sivapithecus.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "511-point2",
+      "key": "point2",
+      "name": "Sarich and Wilson",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sarich and Wilson",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Protein comparisons suggested a younger human–African ape split than the age of the Miocene jaw material.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "511-point3",
+      "key": "point3",
+      "name": "Elwyn Simons",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Elwyn Simons",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hominin interpretation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "511-point4",
+      "key": "point4",
+      "name": "David Pilbeam",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "David Pilbeam",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Jaw and facial reassessment",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "511-point5",
+      "key": "point5",
+      "name": "Sarich and Wilson",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sarich and Wilson",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Protein comparisons in the 1960s",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "511-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "More complete faces → comparison with Pongo → material reassigned to Sivapithecus",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "511-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Controversy Regarding The Taxonomy of Ramapithecus (A controversy: human origins) PYQ 2013\nRamapithecus fossils including upper jaw and some teeth were first discovered in Siwalik hills (1932) by **G. Edward Lewis **and created a wave as it was distinct from Sivapithecus and jaw was more like human.\n**The debate on Ramapithecus revolves around its classification in the primates. ** **Based on present fossils the debate has been settled now, The major views are: **\n**The scientists like Simon, Pilbeam and Tattersall are the proponents of Ramapithecus as a human ancestor. **\nIn 1960 **Elwyn Simons of Yale University, **on the basis of shape of jaw and teeth morphology defined it as the transitional stock between ape and human.\nDavid Pilbeam based on jaw study concluded that while the** human jaw is Parabolic, the Ramapithecus jaw is V-shaped.**\nBy the late 1960’s Alan Wilson and Vincent Sarich of the USA compared the blood protein of Apes and humans.\n**Based on it they concluded that the ape- human diverged only by 6-8 mya, While Ramapithecus fossil are 12-14 my old **\nFurther fossil evidence suggests that Ramapithecus was more like Sivapithecus and less like human, probably the ancestors of orangutans.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Controversy Regarding The Taxonomy of Ramapithecus (A controversy: human origins) PYQ 2013",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Ramapithecus fossils including upper jaw and some teeth were first discovered in Siwalik hills (1932) by **G. Edward Lewis **and created a wave as it was distinct from Sivapithecus and jaw was more like human.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**The debate on Ramapithecus revolves around its classification in the primates. ** **Based on present fossils the debate has been settled now, The major views are: **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**The scientists like Simon, Pilbeam and Tattersall are the proponents of Ramapithecus as a human ancestor. **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "In 1960 **Elwyn Simons of Yale University, **on the basis of shape of jaw and teeth morphology defined it as the transitional stock between ape and human.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "David Pilbeam based on jaw study concluded that while the** human jaw is Parabolic, the Ramapithecus jaw is V-shaped.**",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "p0",
+      "By the late 1960’s Alan Wilson and Vincent Sarich of the USA compared the blood protein of Apes and humans.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**Based on it they concluded that the ape- human diverged only by 6-8 mya, While Ramapithecus fossil are 12-14 my old **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Further fossil evidence suggests that Ramapithecus was more like Sivapithecus and less like human, probably the ancestors of orangutans.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

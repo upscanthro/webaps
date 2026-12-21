@@ -1,0 +1,321 @@
+{
+  "n": 489,
+  "title": "Mature Harappan households",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indus civilisation",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "489-point0",
+      "key": "point0",
+      "name": "Mehrgarh",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mehrgarh",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Its long occupation allows comparison of early agrarian beginnings with later Harappan connections.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "489-point1",
+      "key": "point1",
+      "name": "Buildings",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Buildings",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Room layouts, storage structures and access routes offer separate clues to domestic organisation.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "489-point2",
+      "key": "point2",
+      "name": "Artefacts",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Artefacts",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare tools, ceramics and mortuary goods across contexts before inferring household specialisation.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "489-point3",
+      "key": "point3",
+      "name": "Houses",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Houses",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Room use and access",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "489-point4",
+      "key": "point4",
+      "name": "Storage",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Storage",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Check grain residues",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "489-point5",
+      "key": "point5",
+      "name": "Burials",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Burials",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Body position and offerings",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "489-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mehrgarh sequence → houses, grain storage, tools and burial goods",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "489-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "### Q The Mature Harappan Cultures {#h.48pi1tg}\nMehrgarh (Discussed earlier)- Merhgarh with a sequence from early agriculture to the end of the Mature Harappan is an important site.\n- It revealed settlements dated to as early as 7000 BCE and is the only farming settlement of this antiquity known from the Indo-Iranian borderland region.\n- It is unclear whether domestication of wheat, barley and goat was brought by outsiders, or local Baluchi people acquired it through long distance exchange networks or indigenously domesticated them from local wild stock.\n- Houses:\n- The site reveals rectangular mud brick houses with two to four rooms.\n- Granary:\n- A multicellular compartmented building has been identified as a granary.\n- Tools:\n- Besides, stone blades, grindstones and bone tools were recovered.\n- Burial practice:\n- The dead were interred between houses with grave goods, including ornaments made of shell, steatite, lapis lazuli, and turquoise.\n- Pottery:\n- Pottery is a wheel made with monochrome, bichrome or polychrome decoration.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h4",
+      "### Q The Mature Harappan Cultures {#h.48pi1tg}",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "th0",
+      "Mehrgarh (Discussed earlier)- Merhgarh with a sequence from early agriculture to the end of the Mature Harappan is an important site.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- It revealed settlements dated to as early as 7000 BCE and is the only farming settlement of this antiquity known from the Indo-Iranian borderland region.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- It is unclear whether domestication of wheat, barley and goat was brought by outsiders, or local Baluchi people acquired it through long distance exchange networks or indigenously domesticated them from local wild stock.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Houses:",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The site reveals rectangular mud brick houses with two to four rooms.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Granary:",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- A multicellular compartmented building has been identified as a granary.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Tools:",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Besides, stone blades, grindstones and bone tools were recovered.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Burial practice:",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The dead were interred between houses with grave goods, including ornaments made of shell, steatite, lapis lazuli, and turquoise.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Pottery:",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Pottery is a wheel made with monochrome, bichrome or polychrome decoration.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

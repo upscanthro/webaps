@@ -1,0 +1,352 @@
+{
+  "n": 337,
+  "title": "How the field widened",
+  "paper": 1,
+  "unit": "1.1",
+  "topic": "Scope and development",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "337-point0",
+      "key": "point0",
+      "name": "19th century",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "19th century",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Britannica framed inquiry around human nature. Tylor’s narrower focus reflected the limits of his period.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "337-point1",
+      "key": "point1",
+      "name": "Fieldwork",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Fieldwork",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Malinowski, Radcliffe-Brown and Boas broadened comparative work across societies.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "337-point2",
+      "key": "point2",
+      "name": "Range today",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Range today",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Archaeology reconstructs material life. Linguistics studies signs. Nutrition, disease and identification connect research with practice.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "337-point3",
+      "key": "point3",
+      "name": "Ethnology",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ethnology",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare cultures and migration",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "337-point4",
+      "key": "point4",
+      "name": "Ecological anthropology",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ecological anthropology",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Environment and adaptation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "337-point5",
+      "key": "point5",
+      "name": "Forensics",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Forensics",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Identification and reconstruction",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "337-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tylor → Boas, Malinowski & Radcliffe-Brown → Bohannan",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "337-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Development of Anthropology\nThere was divided opinion on the scope of anthropology till the 19th century.\nDuring the beginning of 19th century Encyclopedia Britannica defined Anthropology as a separate discipline, devoted to a discourse of human nature\nAnthropologist Edward Tylor**,** had restricted the scope of anthropology to the study of primitive people only later, Paul Bohannan had emphasized that the scope of anthropology extends to the study of modern culture.\nScholars like **Malinowski, Radcliffe Brown and Franz Boas **defined Anthropology during the beginning of the 20th century as the study of man at all levels of development.\nToday, Anthropology is equally inquisitive about the man in his past, present and future and exists as a comprehensive, comparative, Holistic field of study among all the social, biological and humanistic sciences.\nScope and Nature:\nThe scope and nature of anthropology is based on its methods/ perspective\nHolistic and historical perspective in anthropology.\nThe study of biological and cultural evolution of man (Physical and Cultural Anthropology)\nThe study of the works of man through material culture of prehistoric time (Prehistoric Archaeological Anthropology)\nThe study of races ,culture and migration (Ethnology)\nThe study of material culture, social control, faith and rituals (Economic,Political and Religious Anthropology)\nInvestigative, applied and comparative perspective and Anthropology\nThe study of communication symbols like language and arts (Linguistic Anthropology)\nThe study of ways of life, society, different culture ( Sociocultural Anthropology)\nThe study of health and disease and its social and cultural aspects (Epidemiological Anthropology)\nThe study of environment and adaptations (Ecological Anthropology)\nThe study of healthy diet, social variation (Nutritional Anthropology)\nThe study of personal identification and reconstruction (Forensic Anthropology)",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Development of Anthropology",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "There was divided opinion on the scope of anthropology till the 19th century.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "During the beginning of 19th century Encyclopedia Britannica defined Anthropology as a separate discipline, devoted to a discourse of human nature",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Anthropologist Edward Tylor**,** had restricted the scope of anthropology to the study of primitive people only later, Paul Bohannan had emphasized that the scope of anthropology extends to the study of modern culture.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Scholars like **Malinowski, Radcliffe Brown and Franz Boas **defined Anthropology during the beginning of the 20th century as the study of man at all levels of development.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Today, Anthropology is equally inquisitive about the man in his past, present and future and exists as a comprehensive, comparative, Holistic field of study among all the social, biological and humanistic sciences.",
+      null,
+      0
+    ],
+    [
+      "h30",
+      "Scope and Nature:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The scope and nature of anthropology is based on its methods/ perspective",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Holistic and historical perspective in anthropology.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The study of biological and cultural evolution of man (Physical and Cultural Anthropology)",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The study of the works of man through material culture of prehistoric time (Prehistoric Archaeological Anthropology)",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The study of races ,culture and migration (Ethnology)",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The study of material culture, social control, faith and rituals (Economic,Political and Religious Anthropology)",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Investigative, applied and comparative perspective and Anthropology",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The study of communication symbols like language and arts (Linguistic Anthropology)",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The study of ways of life, society, different culture ( Sociocultural Anthropology)",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The study of health and disease and its social and cultural aspects (Epidemiological Anthropology)",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The study of environment and adaptations (Ecological Anthropology)",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The study of healthy diet, social variation (Nutritional Anthropology)",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The study of personal identification and reconstruction (Forensic Anthropology)",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

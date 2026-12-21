@@ -1,0 +1,380 @@
+{
+  "n": 486,
+  "title": "Three Harappan phases",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indus civilisation",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "486-point0",
+      "key": "point0",
+      "name": "Early • 3300–2600 BCE",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Early • 3300–2600 BCE",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Regional ceramics, village growth, fortification and craft exchange preceded maximum urban integration.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "486-point1",
+      "key": "point1",
+      "name": "Mature • 2600–1900 BCE",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mature • 2600–1900 BCE",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Planned towns, weights, seals, inscriptions and extensive exchange became widely shared.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "486-point2",
+      "key": "point2",
+      "name": "Late • after 1900 BCE",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Late • after 1900 BCE",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Many large centres contracted. Settlement and craft traditions persisted in more regional forms.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "486-point3",
+      "key": "point3",
+      "name": "Early",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Early",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Local production centres",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "486-point4",
+      "key": "point4",
+      "name": "Mature",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mature",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Urban integration",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "486-point5",
+      "key": "point5",
+      "name": "Late",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Late",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Regionalisation and changing exchange",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "486-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Early · 3300–2600 BCE → Mature · 2600–1900 → Late · after 1900",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "486-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Phases of IVC\nThree phases of IVC are:\n**Early Harappan Phase **from 3300 to 2600 BCE,\n**Mature Harappan Phase **from 2600 to 1900 BCE, and\n**Late Harappan Phase **from 1900 to 1300 BCE. The Chronology of Pre-Harappan and Harappan Cultures :-\n3300-2600 BC -Early Harappan Period\nMany more settlements established in the hills and the plains.\nHarappan Largest numbers of villages occur in this period.\nUse of copper, wheel and plough.\nEmergence of uniformity in the pottery tradition throughout the Indus Valley.\nAlso, the origins of such motifs as Pipal, humped bulls, Cobras, horned deity etc .\nEvidence of granary, defensive walls, and long distance trade.\n**2600 – 1900 BC – Mature Harappan Period **\nEmergence of large cities, uniform types of bricks, weights,Harappan seals, beads and pottery.\nPlanned township and long distance trade.\nThese cities were carefully planned.\nLong distance trade was also evident in these cities. The transition from early to mature Harappa is best evidenced at Amri.\n**1900 BC- 1300 BC – Late Harappan Period **\nMany Harappan sites were abandoned.\nInterregional exchange Harappan declines.\nWriting and city life abandoned.\nContinuation of Harappan Crafts and pottery tradition.\nThe village cultures of Punjab, Sutlej-Yamuna divide and Gujarat imbibe the Harappan crafts and pottery traditions.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Phases of IVC",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Three phases of IVC are:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**Early Harappan Phase **from 3300 to 2600 BCE,",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**Mature Harappan Phase **from 2600 to 1900 BCE, and",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**Late Harappan Phase **from 1900 to 1300 BCE. The Chronology of Pre-Harappan and Harappan Cultures :-",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "3300-2600 BC -Early Harappan Period",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Many more settlements established in the hills and the plains.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Harappan Largest numbers of villages occur in this period.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Use of copper, wheel and plough.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Emergence of uniformity in the pottery tradition throughout the Indus Valley.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Also, the origins of such motifs as Pipal, humped bulls, Cobras, horned deity etc .",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Evidence of granary, defensive walls, and long distance trade.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**2600 – 1900 BC – Mature Harappan Period **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Emergence of large cities, uniform types of bricks, weights,Harappan seals, beads and pottery.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Planned township and long distance trade.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "These cities were carefully planned.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Long distance trade was also evident in these cities. The transition from early to mature Harappa is best evidenced at Amri.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**1900 BC- 1300 BC – Late Harappan Period **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Many Harappan sites were abandoned.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Interregional exchange Harappan declines.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Writing and city life abandoned.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Continuation of Harappan Crafts and pottery tradition.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The village cultures of Punjab, Sutlej-Yamuna divide and Gujarat imbibe the Harappan crafts and pottery traditions.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

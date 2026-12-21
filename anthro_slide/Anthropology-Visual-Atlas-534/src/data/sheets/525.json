@@ -1,0 +1,304 @@
+{
+  "n": 525,
+  "title": "Colonial ethnography and field methods",
+  "paper": 2,
+  "unit": "1.3",
+  "topic": "Ethnoarchaeology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "525-point0",
+      "key": "point0",
+      "name": "Administrative knowledge",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Administrative knowledge",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Colonial surveys classified communities for governance. Ask which practices officials chose to record.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "525-point1",
+      "key": "point1",
+      "name": "Stigma",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Stigma",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Historical classifications such as “criminal tribes” reflect coercive administration and institutional bias.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "525-point2",
+      "key": "point2",
+      "name": "Source criticism",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Source criticism",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare official reports with community accounts and material evidence. Identify author, audience and purpose.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "525-point3",
+      "key": "point3",
+      "name": "Administrative category",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Administrative category",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Check the purpose of classification",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "525-point4",
+      "key": "point4",
+      "name": "Andaman Islands",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Andaman Islands",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Radcliffe-Brown’s field research",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "525-point5",
+      "key": "point5",
+      "name": "Ethical issue",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ethical issue",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Stereotypes can outlive official categories",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "525-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Administrative classification ↔ participant observation • inspect purpose and bias",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "525-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "## Colonial Ethnography {#h.2pta16n}\n**Colonialism: **- Colonialism can be understood as the establishment of foreign rule over a distant territory and the control of its people.\n- Generally associated with European imperial powers, colonialism and the colonial project include political and legal domination over a subordinate people, the exploitation of human and natural resources and the redistribution of those resources to benefit imperial interests, and the construction of racial and cultural differences that privileged the colonial ruler over the populations they ruled.\n**Colonial Ethnography **can be defined as the study by colonial rulers of his subjects. This has various parameters:- Anthropologists focus on the impacts of colonialism on the communities that were colonized.\n- Articulating the relationship between the colonizer and the colonized.\n- Studying resistance to colonialism, highlighting the everyday acts of the colonized in the struggle to overcome colonial rule and many more.\n**Examples: **- Colonial ethnographies of the so-called “Criminal Tribes” (as DNTs were then known).\n- Many were written by policemen, and the information in them was written for the express purpose of identifying such criminals.\n- Gunthorpe 1882. Notes on Criminal Tribes Residing in, or Frequenting the Bombay Presidency, Berar and the Central Provinces,\n- Lemarchand’s 1915, A Guide to Criminal Tribes, and, also from 1915,\n- **Naidu’s **The History of Railway Thieves : With Illustrations & Hints on Detection\n- Studies by Radcliffe brown in Andaman and his work as “The Andaman islanders”",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h4",
+      "## Colonial Ethnography {#h.2pta16n}",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "**Colonialism: **- Colonialism can be understood as the establishment of foreign rule over a distant territory and the control of its people.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Generally associated with European imperial powers, colonialism and the colonial project include political and legal domination over a subordinate people, the exploitation of human and natural resources and the redistribution of those resources to benefit imperial interests, and the construction of racial and cultural differences that privileged the colonial ruler over the populations they ruled.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "**Colonial Ethnography **can be defined as the study by colonial rulers of his subjects. This has various parameters:- Anthropologists focus on the impacts of colonialism on the communities that were colonized.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Articulating the relationship between the colonizer and the colonized.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Studying resistance to colonialism, highlighting the everyday acts of the colonized in the struggle to overcome colonial rule and many more.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "**Examples: **- Colonial ethnographies of the so-called “Criminal Tribes” (as DNTs were then known).",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Many were written by policemen, and the information in them was written for the express purpose of identifying such criminals.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Gunthorpe 1882. Notes on Criminal Tribes Residing in, or Frequenting the Bombay Presidency, Berar and the Central Provinces,",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Lemarchand’s 1915, A Guide to Criminal Tribes, and, also from 1915,",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- **Naidu’s **The History of Railway Thieves : With Illustrations & Hints on Detection",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Studies by Radcliffe brown in Andaman and his work as “The Andaman islanders”",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

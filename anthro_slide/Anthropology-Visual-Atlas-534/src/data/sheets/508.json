@@ -1,0 +1,328 @@
+{
+  "n": 508,
+  "title": "The Narmada basin as a fossil landscape",
+  "paper": 2,
+  "unit": "1.2",
+  "topic": "Siwaliks and Narmada",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "508-point0",
+      "key": "point0",
+      "name": "Geography",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Geography",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The central Narmada corridor traverses Madhya Pradesh and continues west to the Arabian Sea.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "508-point1",
+      "key": "point1",
+      "name": "Context",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Context",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Gravels preserve vertebrate remains alongside stone artefacts. Flow can move objects from different deposits together.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "508-point2",
+      "key": "point2",
+      "name": "Hathnora",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hathnora",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Record the layer, condition and associations of the skullcap before discussing age and cultural context.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "508-point3",
+      "key": "point3",
+      "name": "Madhya Pradesh",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Madhya Pradesh",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Central Narmada corridor",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "508-point4",
+      "key": "point4",
+      "name": "Hathnora",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hathnora",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Partial calvarium",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "508-point5",
+      "key": "point5",
+      "name": "Dating risk",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dating risk",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "River transport mixes materials",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "508-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "River terraces → fossils + tools → test association and age independently",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "508-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Narmada basin PYQ 2014\nNarmada basin extends over states of Madhya Pradesh, Gujarat, Maharashtra and Chhattisgarh.\nIt is bounded by the Vindhyas on the north, by the Maikala range on the east, by the Satpuras on the south and by the Arabian Sea on the west. Narmada is the largest west flowing river of peninsular India.\nIt rises from Maikala range near Amarkantak in Anuppur district of Madhya Pradesh, at an elevation of about 1057 m.\nStudy of Narmada Basin is important because of its geographical location which is very strategic for migration of animal population from North to South and East to West.\nIt is not only rich in fossils and archaeological sites, but it has a long history of human occupation.\nExcavations at Narmada basin have yielded evidence of human settlements from the Lower Palaeolithic period and continued till the present times.\nSignificance:\nNarmada Man (from hathnora)-Details discussed later\n**Bhimbetka: **\nBhimbetka is the most important site of India from the lower Paleolithic to the Mesolithic Age.\nThe upper Paleolithic and Mesolithic rock and cave architecture found from the site is very rare in India (also at Mirzapur) and provides important insights on the culture and lifestyle of that time.\nAnother standout feature of this site is the presence of cleavers and axes in 3:1.\nAlso the presence of the Abbevillian Hand axe.During Mesolithic rich geometric industry is found in terms of triangles and trapezes.\n**Adamgarh: **\n93 artifacts are found of lower Paleolithic age. matured in Mesolithic and rich animal remains are found suggesting the large-scale domestication of animals. But it matured in mesolithic and large scale domestication of animals.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Narmada basin PYQ 2014",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Narmada basin extends over states of Madhya Pradesh, Gujarat, Maharashtra and Chhattisgarh.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It is bounded by the Vindhyas on the north, by the Maikala range on the east, by the Satpuras on the south and by the Arabian Sea on the west. Narmada is the largest west flowing river of peninsular India.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It rises from Maikala range near Amarkantak in Anuppur district of Madhya Pradesh, at an elevation of about 1057 m.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Study of Narmada Basin is important because of its geographical location which is very strategic for migration of animal population from North to South and East to West.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It is not only rich in fossils and archaeological sites, but it has a long history of human occupation.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Excavations at Narmada basin have yielded evidence of human settlements from the Lower Palaeolithic period and continued till the present times.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Significance:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Narmada Man (from hathnora)-Details discussed later",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Bhimbetka: **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Bhimbetka is the most important site of India from the lower Paleolithic to the Mesolithic Age.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The upper Paleolithic and Mesolithic rock and cave architecture found from the site is very rare in India (also at Mirzapur) and provides important insights on the culture and lifestyle of that time.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Another standout feature of this site is the presence of cleavers and axes in 3:1.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Also the presence of the Abbevillian Hand axe.During Mesolithic rich geometric industry is found in terms of triangles and trapezes.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Adamgarh: **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "93 artifacts are found of lower Paleolithic age. matured in Mesolithic and rich animal remains are found suggesting the large-scale domestication of animals. But it matured in mesolithic and large scale domestication of animals.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

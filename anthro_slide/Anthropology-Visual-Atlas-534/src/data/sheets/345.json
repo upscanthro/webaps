@@ -1,0 +1,343 @@
+{
+  "n": 345,
+  "title": "Power beyond the state",
+  "paper": 1,
+  "unit": "1.2",
+  "topic": "Related disciplines",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "345-point0",
+      "key": "point0",
+      "name": "Formal authority",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Formal authority",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "State offices and constitutions reveal only part of how communities organise power.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "345-point1",
+      "key": "point1",
+      "name": "Fortes and Evans-Pritchard",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Fortes and Evans-Pritchard",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "African Political Systems compares centralised authority with arrangements based on segmentary relations.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "345-point2",
+      "key": "point2",
+      "name": "Edmund Leach",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Edmund Leach",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Political Systems of Highland Burma connects changing political forms to wider social relations.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "345-point3",
+      "key": "point3",
+      "name": "Fortes and Evans-Pritchard",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Fortes and Evans-Pritchard",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "African Political Systems • 1940",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "345-point4",
+      "key": "point4",
+      "name": "Stateless politics",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Stateless politics",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lineages, alliances, mediation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "345-point5",
+      "key": "point5",
+      "name": "Leach",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Leach",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Upland Burma and shifting authority",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "345-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kin groups → leadership → sanctions → political order",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "345-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Anthropology and Political Science\nSimilarities\nSocial anthropology and political science examine the social life of human beings.\nPolitical science contributes to anthropology the facts regarding the organisation and activities of state, while social anthropology contributes to political science the knowledge of origin of state from the stateless society.\nExample:\n**Myers Fortes' and E.E. Evans Pritchard's African Political **differentiate between the “stateless,” so-called segmentary societies and primitive societies with centralized governmental and political organizations.\nThis revolutionized the comparative study of governments.\n**Edmund Leach **(1910 – 1989) study on Political Systems of Highland Burma\nEdmund Leach published his account of the Kachin society in Highland Burma in 1954, fourteen years after Evans-Pritchard’s and Fortes’ classical structural-functionalist collection on ‘African Political Systems’. **Differences\n**\nPolitical science\n** Anthropology**\nIt study the institutional form of government in state system alone\nIt study the form of government in state and stateless society as well\nIt deals with political life of society\nIt deals with the total social life",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Anthropology and Political Science",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Similarities",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Social anthropology and political science examine the social life of human beings.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Political science contributes to anthropology the facts regarding the organisation and activities of state, while social anthropology contributes to political science the knowledge of origin of state from the stateless society.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Example:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**Myers Fortes' and E.E. Evans Pritchard's African Political **differentiate between the “stateless,” so-called segmentary societies and primitive societies with centralized governmental and political organizations.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "This revolutionized the comparative study of governments.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**Edmund Leach **(1910 – 1989) study on Political Systems of Highland Burma",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Edmund Leach published his account of the Kachin society in Highland Burma in 1954, fourteen years after Evans-Pritchard’s and Fortes’ classical structural-functionalist collection on ‘African Political Systems’. **Differences",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Political science",
+      null,
+      498
+    ],
+    [
+      "h4",
+      "** Anthropology**",
+      null,
+      498
+    ],
+    [
+      "td0",
+      "It study the institutional form of government in state system alone",
+      null,
+      498
+    ],
+    [
+      "td0",
+      "It study the form of government in state and stateless society as well",
+      null,
+      498
+    ],
+    [
+      "td0",
+      "It deals with political life of society",
+      null,
+      498
+    ],
+    [
+      "td0",
+      "It deals with the total social life",
+      null,
+      498
+    ]
+  ],
+  "external": [],
+  "tables": {
+    "498": [
+      [
+        "Political science",
+        "Anthropology"
+      ],
+      [
+        "It  study the institutional form of government in state system alone",
+        "It study the form of government in state and stateless society as well"
+      ],
+      [
+        "It  deals with political life of society",
+        "It deals with the total social life"
+      ]
+    ]
+  }
+}

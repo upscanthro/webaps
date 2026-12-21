@@ -1,0 +1,415 @@
+{
+  "n": 415,
+  "title": "Lemurs, lorises and tarsiers",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "415-point0",
+      "key": "point0",
+      "name": "Lemurs",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lemurs",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Madagascar’s radiation includes nocturnal and diurnal species with varied diets.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "415-point1",
+      "key": "point1",
+      "name": "Lorises",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lorises",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Slow arboreal movement and a sustained grip help these nocturnal primates negotiate branches.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "415-point2",
+      "key": "point2",
+      "name": "Tarsiers",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tarsiers",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Large eyes, elongated ankle bones and vertical clinging distinguish these Southeast Asian haplorhines.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "415-point3",
+      "key": "point3",
+      "name": "Lemur",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lemur",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Madagascar",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "415-point4",
+      "key": "point4",
+      "name": "Loris",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Loris",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Africa and Asia",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "415-point5",
+      "key": "point5",
+      "name": "Tarsier",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tarsier",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Southeast Asia",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "415-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Madagascar · lemurs ↔ Africa and Asia · lorises ↔ SE Asia · tarsiers",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "415-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "1.5 Living Major Primates; Part IV\nOverview of Living Primates\nPROSIMIANS\nLemurs\n**Geographical Location: **\nLemurs are found on the island of Madagascar and other islands off the coast of Africa,they became extinct elsewhere in the world.\n**Characteristics: **\nLarger lemurs are diurnal and eat vegetable foods: fruit, leaves, buds, and bark.\nSmaller lemurs are nocturnal and insectivorous (insect -feeding).\nLorises\n**Geographical Location: **\nLorises are found in tropical forests and woodlands of India, Sri Lanka, southeast Asia, and Africa.\nCharacteristics:\nLorises use a** climbing form of quadrupedalism**.\nSome lorises are insectivorous; others supplement their diet with fruit, leaves, gums, and slugs.\nFemales frequently form associations for foraging or in sharing the same sleeping nest.\nTarsiers\n**Geographical Location: **\nTarsiers are primates found on the islands of southeast Asia.\nCharacteristics:\nTarsiers are small nocturnal.\nTarsiers eat insects and small vertebrates which they catch by leaping from branches.\nThe basic social pattern appears to be a family unit consisting of a mated pair and their offspring.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h10",
+      "1.5 Living Major Primates; Part IV",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      7
+    ],
+    [
+      "img",
+      "",
+      8
+    ],
+    [
+      "h20",
+      "Overview of Living Primates",
+      null,
+      0
+    ],
+    [
+      "h30",
+      "PROSIMIANS",
+      null,
+      0
+    ],
+    [
+      "h40",
+      "Lemurs",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Geographical Location: **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Lemurs are found on the island of Madagascar and other islands off the coast of Africa,they became extinct elsewhere in the world.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "h4",
+      "**Characteristics: **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Larger lemurs are diurnal and eat vegetable foods: fruit, leaves, buds, and bark.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Smaller lemurs are nocturnal and insectivorous (insect -feeding).",
+      null,
+      0
+    ],
+    [
+      "h40",
+      "Lorises",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Geographical Location: **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Lorises are found in tropical forests and woodlands of India, Sri Lanka, southeast Asia, and Africa.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      2
+    ],
+    [
+      "img",
+      "",
+      3
+    ],
+    [
+      "li0",
+      "Characteristics:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Lorises use a** climbing form of quadrupedalism**.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Some lorises are insectivorous; others supplement their diet with fruit, leaves, gums, and slugs.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Females frequently form associations for foraging or in sharing the same sleeping nest.",
+      null,
+      0
+    ],
+    [
+      "h40",
+      "Tarsiers",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Geographical Location: **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Tarsiers are primates found on the islands of southeast Asia.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Characteristics:",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Tarsiers are small nocturnal.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Tarsiers eat insects and small vertebrates which they catch by leaping from branches.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The basic social pattern appears to be a family unit consisting of a mated pair and their offspring.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      4
+    ],
+    [
+      "img",
+      "",
+      5
+    ],
+    [
+      "img",
+      "",
+      6
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

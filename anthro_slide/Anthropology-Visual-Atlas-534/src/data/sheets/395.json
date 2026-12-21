@@ -1,0 +1,309 @@
+{
+  "n": 395,
+  "title": "Cope’s rule • body size",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "395-point0",
+      "key": "point0",
+      "name": "E. D. Cope",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "E. D. Cope",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The rule describes a tendency towards larger body size within certain lineages.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "395-point1",
+      "key": "point1",
+      "name": "Possible advantages",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Possible advantages",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Larger size can affect heat retention, resource use and defence against predators.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "395-point2",
+      "key": "point2",
+      "name": "Horse example",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Horse example",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare fossil forms through time. Dwarfing and branching lineages show why the tendency has exceptions.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "395-point3",
+      "key": "point3",
+      "name": "Horse record",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Horse record",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Larger and smaller lineages coexist",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "395-point4",
+      "key": "point4",
+      "name": "Thermal inertia",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Thermal inertia",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Larger bodies change temperature slowly",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "395-point5",
+      "key": "point5",
+      "name": "Constraint",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Constraint",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Larger resource needs can limit numbers",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "395-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Size increase in some lineages ↔ energetic and ecological limits",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "395-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cope’s rule\n**Edwin Drinker Cope (1870) **proposed this rule to describe the changes in size of organisms as they evolved.\nAs time progresses, organisms of the same clade increase in size Horses over the Cenozoic are a good example\nOrganisms generally increase in size from their ancestors.\nThis is possibly due to:\nLarger organisms have fewer predators and a larger size protects against many smaller predators\nFood utilization is more efficient\nThermal inertia increases, constant body temperature\nIncrease in size >> decrease in population >> decrease in biomass >> Leads to extinction >> increases opportunity for others.\n**For example: **Horses' average body mass increased 5-10 fold in the last 60 million year.\nCriticism:\nIt is only descriptive generalization and does not apply to all living organisms hence anthropologists reject Cope rule as not being a law of nature.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Cope’s rule",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "**Edwin Drinker Cope (1870) **proposed this rule to describe the changes in size of organisms as they evolved.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "As time progresses, organisms of the same clade increase in size Horses over the Cenozoic are a good example",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Organisms generally increase in size from their ancestors.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "This is possibly due to:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Larger organisms have fewer predators and a larger size protects against many smaller predators",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Food utilization is more efficient",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Thermal inertia increases, constant body temperature",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Increase in size >> decrease in population >> decrease in biomass >> Leads to extinction >> increases opportunity for others.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "**For example: **Horses' average body mass increased 5-10 fold in the last 60 million year.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "li0",
+      "Criticism:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It is only descriptive generalization and does not apply to all living organisms hence anthropologists reject Cope rule as not being a law of nature.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

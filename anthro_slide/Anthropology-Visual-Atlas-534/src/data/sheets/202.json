@@ -1,0 +1,1179 @@
+{
+  "n": 202,
+  "title": "Personal identification",
+  "paper": 1,
+  "unit": "12",
+  "topic": "Applications",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY      /      PAPER I     /     12     /     FORENSIC ANTHROPOLOGY",
+      "lines": [
+        [
+          36,
+          29.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY      /      PAPER I     /     12     /     FORENSIC ANTHROPOLOGY",
+          "subtitle"
+        ],
+        [
+          36,
+          89.82,
+          58,
+          1,
+          "#ffffff",
+          "Personal identification",
+          "title"
+        ],
+        [
+          1123.52,
+          84.33,
+          27,
+          4,
+          "#ffffff",
+          "What turns a lead into an identity?",
+          "subtitle"
+        ],
+        [
+          1456,
+          30,
+          18,
+          1,
+          "#ffc96b",
+          "202  /    534",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 118L1600 118L1600 0L0 0L0 118\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 123L1600 123L1600 118L0 118L0 123\" fill=\"#68428f\" fill-rule=\"evenodd\"/><path d=\"M1430 5L1587 5L1587 38L1430 38Z\" fill=\"#0d2845\"/>",
+      "images": [],
+      "id": "202-heading"
+    },
+    {
+      "key": "phase1",
+      "type": "step",
+      "box": [
+        25,
+        134,
+        389,
+        103
+      ],
+      "name": "Scene",
+      "lines": [
+        [
+          36.34,
+          40.59,
+          17,
+          1,
+          "#ffffff",
+          "1",
+          "heading"
+        ],
+        [
+          69,
+          40.17,
+          23,
+          1,
+          "#0d2845",
+          "Scene",
+          "heading"
+        ],
+        [
+          28,
+          71.22,
+          18,
+          0,
+          "#152c41",
+          "Inventory, label and preserve",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M45 227L385 227C389.98 227 394 222.98 394 218L394 152C394 147.02 389.98 143 385 143L45 143C40.02 143 36 147.02 36 152L36 218C36 222.98 40.02 227 45 227\" fill=\"#f7eeda\" fill-rule=\"evenodd\"/><path d=\"M82 170C82 160.61 74.39 153 65 153C55.61 153 48 160.61 48 170C48 179.39 55.61 187 65 187C74.39 187 82 179.39 82 170\" fill=\"#97530f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M399 186L414 186\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "202-phase1"
+    },
+    {
+      "key": "phase2",
+      "type": "step",
+      "box": [
+        414,
+        134,
+        389,
+        103
+      ],
+      "name": "Post-mortem  /  PM",
+      "lines": [
+        [
+          34.65,
+          40.59,
+          17,
+          1,
+          "#ffffff",
+          "2",
+          "heading"
+        ],
+        [
+          69,
+          40.17,
+          23,
+          1,
+          "#0d2845",
+          "Post-mortem  /  PM",
+          "heading"
+        ],
+        [
+          28,
+          71.22,
+          18,
+          0,
+          "#152c41",
+          "Examine unknown remains",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M420 186L411.18 190.71L411.18 181.29L420 186\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M434 227L774 227C778.98 227 783 222.98 783 218L783 152C783 147.02 778.98 143 774 143L434 143C429.02 143 425 147.02 425 152L425 218C425 222.98 429.02 227 434 227\" fill=\"#e2f3ee\" fill-rule=\"evenodd\"/><path d=\"M471 170C471 160.61 463.39 153 454 153C444.61 153 437 160.61 437 170C437 179.39 444.61 187 454 187C463.39 187 471 179.39 471 170\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M788 186L803 186\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "202-phase2"
+    },
+    {
+      "key": "phase3",
+      "type": "step",
+      "box": [
+        803,
+        134,
+        389,
+        103
+      ],
+      "name": "Ante-mortem  /  AM",
+      "lines": [
+        [
+          34.51,
+          40.59,
+          17,
+          1,
+          "#ffffff",
+          "3",
+          "heading"
+        ],
+        [
+          69,
+          40.17,
+          23,
+          1,
+          "#0d2845",
+          "Ante-mortem  /  AM",
+          "heading"
+        ],
+        [
+          28,
+          71.22,
+          18,
+          0,
+          "#152c41",
+          "Retrieve missing-person records",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M809 186L800.18 190.71L800.18 181.29L809 186\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M823 227L1163 227C1167.97 227 1172 222.98 1172 218L1172 152C1172 147.02 1167.97 143 1163 143L823 143C818.02 143 814 147.02 814 152L814 218C814 222.98 818.02 227 823 227\" fill=\"#e7f1fb\" fill-rule=\"evenodd\"/><path d=\"M860 170C860 160.61 852.39 153 843 153C833.61 153 826 160.61 826 170C826 179.39 833.61 187 843 187C852.39 187 860 179.39 860 170\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1177 186L1192 186\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "202-phase3"
+    },
+    {
+      "key": "phase4",
+      "type": "step",
+      "box": [
+        1192,
+        134,
+        385,
+        103
+      ],
+      "name": "Reconciliation",
+      "lines": [
+        [
+          34.25,
+          40.59,
+          17,
+          1,
+          "#ffffff",
+          "4",
+          "heading"
+        ],
+        [
+          69,
+          40.17,
+          23,
+          1,
+          "#0d2845",
+          "Reconciliation",
+          "heading"
+        ],
+        [
+          28,
+          71.22,
+          18,
+          0,
+          "#152c41",
+          "Compare and account for conflicts",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1198 186L1189.18 190.71L1189.18 181.29L1198 186\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M1212 227L1552 227C1556.97 227 1561 222.98 1561 218L1561 152C1561 147.02 1556.97 143 1552 143L1212 143C1207.03 143 1203 147.02 1203 152L1203 218C1203 222.98 1207.03 227 1212 227\" fill=\"#f2eaf6\" fill-rule=\"evenodd\"/><path d=\"M1249 170C1249 160.61 1241.39 153 1232 153C1222.61 153 1215 160.61 1215 170C1215 179.39 1222.61 187 1232 187C1241.39 187 1249 179.39 1249 170\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "202-phase4"
+    },
+    {
+      "key": "profile",
+      "type": "label",
+      "box": [
+        28,
+        241,
+        680,
+        53
+      ],
+      "name": "A    /    BUILD A PROFILE AND FIND CANDIDATES",
+      "lines": [
+        [
+          8,
+          30.96,
+          24,
+          3,
+          "#006f64",
+          "A    /    BUILD A PROFILE AND FIND CANDIDATES",
+          "label"
+        ]
+      ],
+      "vectors": "<path d=\"M36 288L699 288\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"2.4\"/>",
+      "images": [],
+      "id": "202-profile"
+    },
+    {
+      "key": "bone1",
+      "type": "object",
+      "box": [
+        28,
+        294,
+        221,
+        369
+      ],
+      "name": "Adult pelvis",
+      "lines": [
+        [
+          52.34,
+          177.59,
+          17,
+          1,
+          "#ffffff",
+          "1",
+          "heading"
+        ],
+        [
+          9,
+          219.8,
+          20,
+          1,
+          "#006f64",
+          "Adult pelvis",
+          "heading"
+        ],
+        [
+          9,
+          252.22,
+          18,
+          0,
+          "#152c41",
+          "Sciatic notch and pubic",
+          "answer"
+        ],
+        [
+          9,
+          275.22,
+          18,
+          0,
+          "#152c41",
+          "traits inform sex",
+          "answer"
+        ],
+        [
+          9,
+          298.22,
+          18,
+          0,
+          "#152c41",
+          "estimation.",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M84 467L84 431L110 371\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"2\"/><path d=\"M115 371C115 368.24 112.76 366 110 366C107.24 366 105 368.24 105 371C105 373.76 107.24 376 110 376C112.76 376 115 373.76 115 371\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"1.7\"/><path d=\"M99 467C99 458.72 92.28 452 84 452C75.72 452 69 458.72 69 467C69 475.28 75.72 482 84 482C92.28 482 99 475.28 99 467\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/>",
+      "images": [
+        {
+          "asset": 752,
+          "crop": [
+            12,
+            6.99,
+            200,
+            153.02
+          ],
+          "bounds": [
+            -6.6,
+            -312.55,
+            707.81,
+            163.73
+          ]
+        }
+      ],
+      "id": "202-bone1"
+    },
+    {
+      "key": "bone2",
+      "type": "object",
+      "box": [
+        249,
+        294,
+        225,
+        369
+      ],
+      "name": "Dental age",
+      "lines": [
+        [
+          148.65,
+          177.59,
+          17,
+          1,
+          "#ffffff",
+          "2",
+          "heading"
+        ],
+        [
+          13,
+          219.8,
+          20,
+          1,
+          "#225698",
+          "Dental age",
+          "heading"
+        ],
+        [
+          13,
+          252.22,
+          18,
+          0,
+          "#152c41",
+          "Use crown and root",
+          "answer"
+        ],
+        [
+          13,
+          275.22,
+          18,
+          0,
+          "#152c41",
+          "development in",
+          "answer"
+        ],
+        [
+          13,
+          298.22,
+          18,
+          0,
+          "#152c41",
+          "juveniles. Also check",
+          "answer"
+        ],
+        [
+          13,
+          321.22,
+          18,
+          0,
+          "#152c41",
+          "growth plate fusion.",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M403 467L403 431L429 382\" fill=\"none\" stroke=\"#225698\" stroke-width=\"2\"/><path d=\"M434 382C434 379.24 431.76 377 429 377C426.24 377 424 379.24 424 382C424 384.76 426.24 387 429 387C431.76 387 434 384.76 434 382\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"1.7\"/><path d=\"M418 467C418 458.72 411.28 452 403 452C394.72 452 388 458.72 388 467C388 475.28 394.72 482 403 482C411.28 482 418 475.28 418 467\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/>",
+      "images": [
+        {
+          "asset": 752,
+          "crop": [
+            5,
+            11.17,
+            237,
+            143.65
+          ],
+          "bounds": [
+            -246.99,
+            -328.85,
+            495.93,
+            166.43
+          ]
+        }
+      ],
+      "id": "202-bone2"
+    },
+    {
+      "key": "bone3",
+      "type": "object",
+      "box": [
+        474,
+        294,
+        229,
+        369
+      ],
+      "name": "Long bones",
+      "lines": [
+        [
+          77.51,
+          177.59,
+          17,
+          1,
+          "#ffffff",
+          "3",
+          "heading"
+        ],
+        [
+          13,
+          219.8,
+          20,
+          1,
+          "#68428f",
+          "Long bones",
+          "heading"
+        ],
+        [
+          13,
+          252.22,
+          18,
+          0,
+          "#152c41",
+          "Length estimates",
+          "answer"
+        ],
+        [
+          13,
+          275.22,
+          18,
+          0,
+          "#152c41",
+          "stature. A plate may",
+          "answer"
+        ],
+        [
+          13,
+          298.22,
+          18,
+          0,
+          "#152c41",
+          "lead to surgical records.",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M557 467L557 431L583 356\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"2\"/><path d=\"M588 356C588 353.24 585.76 351 583 351C580.24 351 578 353.24 578 356C578 358.76 580.24 361 583 361C585.76 361 588 358.76 588 356\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"1.7\"/><path d=\"M572 467C572 458.72 565.28 452 557 452C548.72 452 542 458.72 542 467C542 475.28 548.72 482 557 482C565.28 482 572 475.28 572 467\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/>",
+      "images": [
+        {
+          "asset": 752,
+          "crop": [
+            59.42,
+            3,
+            121.15,
+            169
+          ],
+          "bounds": [
+            -532.58,
+            -347.22,
+            249.3,
+            174.04
+          ]
+        }
+      ],
+      "id": "202-bone3"
+    },
+    {
+      "key": "range",
+      "type": "fact",
+      "box": [
+        28,
+        665,
+        677,
+        114
+      ],
+      "name": "Profile estimates",
+      "lines": [
+        [
+          25,
+          39.59,
+          21,
+          1,
+          "#006f64",
+          "Age range + estimated sex + stature interval",
+          "heading"
+        ],
+        [
+          25,
+          71.22,
+          18,
+          0,
+          "#152c41",
+          "Use a suitable reference population and state uncertainty.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M46 769L686 769C691.53 769 696 764.53 696 759L696 683C696 677.47 691.53 673 686 673L46 673C40.47 673 36 677.47 36 683L36 759C36 764.53 40.47 769 46 769\" fill=\"#e8f4ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "202-range"
+    },
+    {
+      "key": "face",
+      "type": "object",
+      "box": [
+        28,
+        780,
+        677,
+        121
+      ],
+      "name": "Facial approximation",
+      "lines": [
+        [
+          13,
+          38.01,
+          19,
+          1,
+          "#68428f",
+          "Facial approximation",
+          "heading"
+        ],
+        [
+          367,
+          38.01,
+          19,
+          1,
+          "#68428f",
+          "Possible candidates",
+          "heading"
+        ],
+        [
+          12,
+          78.01,
+          19,
+          0,
+          "#364f63",
+          "Clothes and personal effects can also suggest names.",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M255 814L367.6 814\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"3\" stroke-dasharray=\"5 6\"/><path d=\"M376 814L363.65 820.59L363.65 807.41L376 814\" fill=\"#68428f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "202-face"
+    },
+    {
+      "key": "records",
+      "type": "figure",
+      "box": [
+        722,
+        241,
+        856,
+        542
+      ],
+      "name": "Comparing records",
+      "lines": [
+        [
+          12,
+          30.96,
+          24,
+          3,
+          "#225698",
+          "B    /    COMPARE INDEPENDENT RECORDS",
+          "label"
+        ],
+        [
+          20,
+          83.22,
+          18,
+          1,
+          "#364f63",
+          "CASE 27",
+          "label"
+        ],
+        [
+          259.13,
+          83.01,
+          19,
+          1,
+          "#225698",
+          "AM  /  known",
+          "label"
+        ],
+        [
+          468.24,
+          83.01,
+          19,
+          1,
+          "#006f64",
+          "PM  /  unknown",
+          "label"
+        ],
+        [
+          699.11,
+          83.01,
+          19,
+          1,
+          "#0d2845",
+          "Reading",
+          "label"
+        ],
+        [
+          18,
+          139.01,
+          19,
+          1,
+          "#0d2845",
+          "Dental chart",
+          "label"
+        ],
+        [
+          18,
+          168.64,
+          16,
+          0,
+          "#364f63",
+          "FDI tooth numbers",
+          "label"
+        ],
+        [
+          659,
+          139.22,
+          18,
+          1,
+          "#006f64",
+          "Filling at 46",
+          "label"
+        ],
+        [
+          659,
+          168.64,
+          16,
+          0,
+          "#364f63",
+          "Check X-rays",
+          "label"
+        ],
+        [
+          18,
+          235.01,
+          19,
+          1,
+          "#0d2845",
+          "Friction ridges",
+          "label"
+        ],
+        [
+          18,
+          264.64,
+          16,
+          0,
+          "#364f63",
+          "Selected detail",
+          "label"
+        ],
+        [
+          659,
+          235.22,
+          18,
+          1,
+          "#006f64",
+          "Fork + ending",
+          "label"
+        ],
+        [
+          659,
+          264.64,
+          16,
+          0,
+          "#364f63",
+          "Review full print",
+          "label"
+        ],
+        [
+          18,
+          331.01,
+          19,
+          1,
+          "#0d2845",
+          "DNA profile",
+          "label"
+        ],
+        [
+          18,
+          360.64,
+          16,
+          0,
+          "#364f63",
+          "Two STR loci",
+          "label"
+        ],
+        [
+          659,
+          331.22,
+          18,
+          1,
+          "#006f64",
+          "Concordant",
+          "label"
+        ],
+        [
+          659,
+          360.64,
+          16,
+          0,
+          "#364f63",
+          "Assess full panel",
+          "label"
+        ],
+        [
+          18,
+          427.01,
+          19,
+          1,
+          "#0d2845",
+          "Surgical plate",
+          "label"
+        ],
+        [
+          18,
+          456.64,
+          16,
+          0,
+          "#364f63",
+          "Clinical record",
+          "label"
+        ],
+        [
+          659,
+          427.22,
+          18,
+          1,
+          "#97530f",
+          "Same code",
+          "label"
+        ],
+        [
+          659,
+          456.64,
+          16,
+          0,
+          "#364f63",
+          "Trace provenance",
+          "label"
+        ],
+        [
+          255.94,
+          176.64,
+          16,
+          1,
+          "#225698",
+          "47",
+          "label"
+        ],
+        [
+          308.4,
+          176.64,
+          16,
+          1,
+          "#225698",
+          "46",
+          "label"
+        ],
+        [
+          361.61,
+          176.64,
+          16,
+          1,
+          "#225698",
+          "45",
+          "label"
+        ],
+        [
+          252,
+          327.22,
+          18,
+          1,
+          "#364f63",
+          "A",
+          "label"
+        ],
+        [
+          300.1,
+          327.14,
+          16,
+          1,
+          "#ffffff",
+          "11",
+          "label"
+        ],
+        [
+          354.14,
+          327.14,
+          16,
+          1,
+          "#ffffff",
+          "14",
+          "label"
+        ],
+        [
+          252,
+          366.22,
+          18,
+          1,
+          "#364f63",
+          "B",
+          "label"
+        ],
+        [
+          301.79,
+          366.14,
+          16,
+          1,
+          "#ffffff",
+          "8",
+          "label"
+        ],
+        [
+          354.51,
+          366.14,
+          16,
+          1,
+          "#ffffff",
+          "12",
+          "label"
+        ],
+        [
+          280.35,
+          468.43,
+          17,
+          1,
+          "#225698",
+          "AX–0427",
+          "label"
+        ],
+        [
+          475.94,
+          176.64,
+          16,
+          1,
+          "#006f64",
+          "47",
+          "label"
+        ],
+        [
+          528.4,
+          176.64,
+          16,
+          1,
+          "#006f64",
+          "46",
+          "label"
+        ],
+        [
+          581.61,
+          176.64,
+          16,
+          1,
+          "#006f64",
+          "45",
+          "label"
+        ],
+        [
+          472,
+          327.22,
+          18,
+          1,
+          "#364f63",
+          "A",
+          "label"
+        ],
+        [
+          520.1,
+          327.14,
+          16,
+          1,
+          "#ffffff",
+          "11",
+          "label"
+        ],
+        [
+          574.14,
+          327.14,
+          16,
+          1,
+          "#ffffff",
+          "14",
+          "label"
+        ],
+        [
+          472,
+          366.22,
+          18,
+          1,
+          "#364f63",
+          "B",
+          "label"
+        ],
+        [
+          521.79,
+          366.14,
+          16,
+          1,
+          "#ffffff",
+          "8",
+          "label"
+        ],
+        [
+          574.51,
+          366.14,
+          16,
+          1,
+          "#ffffff",
+          "12",
+          "label"
+        ],
+        [
+          500.35,
+          468.43,
+          17,
+          1,
+          "#006f64",
+          "AX–0427",
+          "label"
+        ],
+        [
+          14,
+          519.01,
+          19,
+          1,
+          "#225698",
+          "Primary identifiers",
+          "label"
+        ],
+        [
+          224,
+          519.01,
+          19,
+          0,
+          "#152c41",
+          "Fingerprints, dental comparison and DNA.",
+          "label"
+        ]
+      ],
+      "vectors": "<path d=\"M734 288L1564 288\" fill=\"none\" stroke=\"#225698\" stroke-width=\"2.4\"/><path d=\"M933 342L933 732\" fill=\"none\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/><path d=\"M1155 342L1155 732\" fill=\"none\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/><path d=\"M1362 342L1362 732\" fill=\"none\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/><path d=\"M737 346L1562 346\" fill=\"none\" stroke=\"#ccdad9\" stroke-width=\"1.5\"/><path d=\"M737 442L1562 442\" fill=\"none\" stroke=\"#ccdad9\" stroke-width=\"1.5\"/><path d=\"M737 538L1562 538\" fill=\"none\" stroke=\"#ccdad9\" stroke-width=\"1.5\"/><path d=\"M737 634L1562 634\" fill=\"none\" stroke=\"#ccdad9\" stroke-width=\"1.5\"/><path d=\"M980 397L996 397C1002.08 397 1007 392.08 1007 386L1007 370C1007 363.92 1002.08 359 996 359L980 359C973.92 359 969 363.92 969 370L969 386C969 392.08 973.92 397 980 397\" fill=\"#fff7e4\" fill-rule=\"evenodd\" stroke=\"#a28b6a\" stroke-width=\"1.8\"/><path d=\"M978 378L998 378\" fill=\"none\" stroke=\"#a28b6a\" stroke-width=\"1.4\"/><path d=\"M988 369L988 387\" fill=\"none\" stroke=\"#a28b6a\" stroke-width=\"1.4\"/><path d=\"M1033 397L1049 397C1055.08 397 1060 392.08 1060 386L1060 370C1060 363.92 1055.08 359 1049 359L1033 359C1026.92 359 1022 363.92 1022 370L1022 386C1022 392.08 1026.92 397 1033 397\" fill=\"#fff7e4\" fill-rule=\"evenodd\" stroke=\"#a28b6a\" stroke-width=\"1.8\"/><path d=\"M1031 378L1051 378\" fill=\"none\" stroke=\"#a28b6a\" stroke-width=\"1.4\"/><path d=\"M1041 369L1041 387\" fill=\"none\" stroke=\"#a28b6a\" stroke-width=\"1.4\"/><path d=\"M1036 387L1046 387C1048.21 387 1050 385.21 1050 383L1050 374C1050 371.79 1048.21 370 1046 370L1036 370C1033.79 370 1032 371.79 1032 374L1032 383C1032 385.21 1033.79 387 1036 387\" fill=\"#225698\" fill-rule=\"evenodd\"/><path d=\"M1086 397L1102 397C1108.08 397 1113 392.08 1113 386L1113 370C1113 363.92 1108.08 359 1102 359L1086 359C1079.92 359 1075 363.92 1075 370L1075 386C1075 392.08 1079.92 397 1086 397\" fill=\"#fff7e4\" fill-rule=\"evenodd\" stroke=\"#a28b6a\" stroke-width=\"1.8\"/><path d=\"M1084 378L1104 378\" fill=\"none\" stroke=\"#a28b6a\" stroke-width=\"1.4\"/><path d=\"M1094 369L1094 387\" fill=\"none\" stroke=\"#a28b6a\" stroke-width=\"1.4\"/><path d=\"M1098 484.3C1081 483.3 1048 484 1035 484C1006 484 1006 498 1036 498C1051 498 1079 498.21 1098 497.79\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/><path d=\"M1098 478.25C1081 477.25 1048 478.5 1035 478.5C1000.5 478.5 1000.5 503.5 1036 503.5C1051 503.5 1079 503.88 1098 503.12\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/><path d=\"M1098 472.2C1081 471.2 1048 473 1035 473C995 473 995 509 1036 509C1051 509 1079 509.54 1098 508.46\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/><path d=\"M1098 466.15C1081 465.15 1048 467.5 1035 467.5C989.5 467.5 989.5 514.5 1036 514.5C1051 514.5 1079 515.2 1098 513.8\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/><path d=\"M1098 460.1C1081 459.1 1048 462 1035 462C984 462 984 520 1036 520C1051 520 1079 520.87 1098 519.13\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/><path d=\"M1098 454.05C1081 453.05 1048 456.5 1035 456.5C978.5 456.5 978.5 525.5 1036 525.5C1051 525.5 1079 526.54 1098 524.46\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/><path d=\"M1098 487C1078 485 1063 490 1054 491\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2.2\"/><path d=\"M1049 472.8C1063 474 1080 475 1098 475\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/><path d=\"M1055.7 473C1055.7 469.3 1052.7 466.3 1049 466.3C1045.3 466.3 1042.3 469.3 1042.3 473C1042.3 476.7 1045.3 479.7 1049 479.7C1052.7 479.7 1055.7 476.7 1055.7 473\" fill=\"none\" stroke=\"#225698\" stroke-width=\"2.7\"/><path d=\"M1060.7 491C1060.7 487.3 1057.7 484.3 1054 484.3C1050.3 484.3 1047.3 487.3 1047.3 491C1047.3 494.7 1050.3 497.7 1054 497.7C1057.7 497.7 1060.7 494.7 1060.7 491\" fill=\"none\" stroke=\"#225698\" stroke-width=\"2.7\"/><path d=\"M1013 579L1045 579C1048.32 579 1051 576.32 1051 573L1051 556C1051 552.68 1048.32 550 1045 550L1013 550C1009.68 550 1007 552.68 1007 556L1007 573C1007 576.32 1009.68 579 1013 579\" fill=\"#225698\" fill-rule=\"evenodd\"/><path d=\"M1069 579L1101 579C1104.32 579 1107 576.32 1107 573L1107 556C1107 552.68 1104.32 550 1101 550L1069 550C1065.68 550 1063 552.68 1063 556L1063 573C1063 576.32 1065.68 579 1069 579\" fill=\"#225698\" fill-rule=\"evenodd\"/><path d=\"M1013 618L1045 618C1048.32 618 1051 615.32 1051 612L1051 595C1051 591.68 1048.32 589 1045 589L1013 589C1009.68 589 1007 591.68 1007 595L1007 612C1007 615.32 1009.68 618 1013 618\" fill=\"#225698\" fill-rule=\"evenodd\"/><path d=\"M1069 618L1101 618C1104.32 618 1107 615.32 1107 612L1107 595C1107 591.68 1104.32 589 1101 589L1069 589C1065.68 589 1063 591.68 1063 595L1063 612C1063 615.32 1065.68 618 1069 618\" fill=\"#225698\" fill-rule=\"evenodd\"/><path d=\"M981 686L1101 686C1107.08 686 1112 681.08 1112 675L1112 673C1112 666.92 1107.08 662 1101 662L981 662C974.92 662 970 666.92 970 673L970 675C970 681.08 974.92 686 981 686\" fill=\"#e5e8eb\" fill-rule=\"evenodd\" stroke=\"#637784\" stroke-width=\"1.1\"/><path d=\"M995 674C995 670.69 992.31 668 989 668C985.69 668 983 670.69 983 674C983 677.31 985.69 680 989 680C992.31 680 995 677.31 995 674\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#637784\" stroke-width=\"1.3\"/><path d=\"M1021 674C1021 670.69 1018.31 668 1015 668C1011.69 668 1009 670.69 1009 674C1009 677.31 1011.69 680 1015 680C1018.31 680 1021 677.31 1021 674\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#637784\" stroke-width=\"1.3\"/><path d=\"M1047 674C1047 670.69 1044.31 668 1041 668C1037.69 668 1035 670.69 1035 674C1035 677.31 1037.69 680 1041 680C1044.31 680 1047 677.31 1047 674\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#637784\" stroke-width=\"1.3\"/><path d=\"M1073 674C1073 670.69 1070.31 668 1067 668C1063.69 668 1061 670.69 1061 674C1061 677.31 1063.69 680 1067 680C1070.31 680 1073 677.31 1073 674\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#637784\" stroke-width=\"1.3\"/><path d=\"M1099 674C1099 670.69 1096.31 668 1093 668C1089.69 668 1087 670.69 1087 674C1087 677.31 1089.69 680 1093 680C1096.31 680 1099 677.31 1099 674\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#637784\" stroke-width=\"1.3\"/><path d=\"M1200 397L1216 397C1222.08 397 1227 392.08 1227 386L1227 370C1227 363.92 1222.08 359 1216 359L1200 359C1193.92 359 1189 363.92 1189 370L1189 386C1189 392.08 1193.92 397 1200 397\" fill=\"#fff7e4\" fill-rule=\"evenodd\" stroke=\"#a28b6a\" stroke-width=\"1.8\"/><path d=\"M1198 378L1218 378\" fill=\"none\" stroke=\"#a28b6a\" stroke-width=\"1.4\"/><path d=\"M1208 369L1208 387\" fill=\"none\" stroke=\"#a28b6a\" stroke-width=\"1.4\"/><path d=\"M1253 397L1269 397C1275.08 397 1280 392.08 1280 386L1280 370C1280 363.92 1275.08 359 1269 359L1253 359C1246.92 359 1242 363.92 1242 370L1242 386C1242 392.08 1246.92 397 1253 397\" fill=\"#fff7e4\" fill-rule=\"evenodd\" stroke=\"#a28b6a\" stroke-width=\"1.8\"/><path d=\"M1251 378L1271 378\" fill=\"none\" stroke=\"#a28b6a\" stroke-width=\"1.4\"/><path d=\"M1261 369L1261 387\" fill=\"none\" stroke=\"#a28b6a\" stroke-width=\"1.4\"/><path d=\"M1256 387L1266 387C1268.21 387 1270 385.21 1270 383L1270 374C1270 371.79 1268.21 370 1266 370L1256 370C1253.79 370 1252 371.79 1252 374L1252 383C1252 385.21 1253.79 387 1256 387\" fill=\"#006f64\" fill-rule=\"evenodd\"/><path d=\"M1306 397L1322 397C1328.08 397 1333 392.08 1333 386L1333 370C1333 363.92 1328.08 359 1322 359L1306 359C1299.92 359 1295 363.92 1295 370L1295 386C1295 392.08 1299.92 397 1306 397\" fill=\"#fff7e4\" fill-rule=\"evenodd\" stroke=\"#a28b6a\" stroke-width=\"1.8\"/><path d=\"M1304 378L1324 378\" fill=\"none\" stroke=\"#a28b6a\" stroke-width=\"1.4\"/><path d=\"M1314 369L1314 387\" fill=\"none\" stroke=\"#a28b6a\" stroke-width=\"1.4\"/><path d=\"M1318 484.3C1301 483.3 1268 484 1255 484C1226 484 1226 498 1256 498C1271 498 1299 498.21 1318 497.79\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/><path d=\"M1318 478.25C1301 477.25 1268 478.5 1255 478.5C1220.5 478.5 1220.5 503.5 1256 503.5C1271 503.5 1299 503.88 1318 503.12\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/><path d=\"M1318 472.2C1301 471.2 1268 473 1255 473C1215 473 1215 509 1256 509C1271 509 1299 509.54 1318 508.46\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/><path d=\"M1318 466.15C1301 465.15 1268 467.5 1255 467.5C1209.5 467.5 1209.5 514.5 1256 514.5C1271 514.5 1299 515.2 1318 513.8\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/><path d=\"M1318 460.1C1301 459.1 1268 462 1255 462C1204 462 1204 520 1256 520C1271 520 1299 520.87 1318 519.13\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/><path d=\"M1318 454.05C1301 453.05 1268 456.5 1255 456.5C1198.5 456.5 1198.5 525.5 1256 525.5C1271 525.5 1299 526.54 1318 524.46\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/><path d=\"M1318 487C1298 485 1283 490 1274 491\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2.2\"/><path d=\"M1269 472.8C1283 474 1300 475 1318 475\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/><path d=\"M1275.7 473C1275.7 469.3 1272.7 466.3 1269 466.3C1265.3 466.3 1262.3 469.3 1262.3 473C1262.3 476.7 1265.3 479.7 1269 479.7C1272.7 479.7 1275.7 476.7 1275.7 473\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"2.7\"/><path d=\"M1280.7 491C1280.7 487.3 1277.7 484.3 1274 484.3C1270.3 484.3 1267.3 487.3 1267.3 491C1267.3 494.7 1270.3 497.7 1274 497.7C1277.7 497.7 1280.7 494.7 1280.7 491\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"2.7\"/><path d=\"M1233 579L1265 579C1268.32 579 1271 576.32 1271 573L1271 556C1271 552.68 1268.32 550 1265 550L1233 550C1229.68 550 1227 552.68 1227 556L1227 573C1227 576.32 1229.68 579 1233 579\" fill=\"#006f64\" fill-rule=\"evenodd\"/><path d=\"M1289 579L1321 579C1324.32 579 1327 576.32 1327 573L1327 556C1327 552.68 1324.32 550 1321 550L1289 550C1285.68 550 1283 552.68 1283 556L1283 573C1283 576.32 1285.68 579 1289 579\" fill=\"#006f64\" fill-rule=\"evenodd\"/><path d=\"M1233 618L1265 618C1268.32 618 1271 615.32 1271 612L1271 595C1271 591.68 1268.32 589 1265 589L1233 589C1229.68 589 1227 591.68 1227 595L1227 612C1227 615.32 1229.68 618 1233 618\" fill=\"#006f64\" fill-rule=\"evenodd\"/><path d=\"M1289 618L1321 618C1324.32 618 1327 615.32 1327 612L1327 595C1327 591.68 1324.32 589 1321 589L1289 589C1285.68 589 1283 591.68 1283 595L1283 612C1283 615.32 1285.68 618 1289 618\" fill=\"#006f64\" fill-rule=\"evenodd\"/><path d=\"M1201 686L1321 686C1327.08 686 1332 681.08 1332 675L1332 673C1332 666.92 1327.08 662 1321 662L1201 662C1194.92 662 1190 666.92 1190 673L1190 675C1190 681.08 1194.92 686 1201 686\" fill=\"#e5e8eb\" fill-rule=\"evenodd\" stroke=\"#637784\" stroke-width=\"1.1\"/><path d=\"M1215 674C1215 670.69 1212.31 668 1209 668C1205.69 668 1203 670.69 1203 674C1203 677.31 1205.69 680 1209 680C1212.31 680 1215 677.31 1215 674\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#637784\" stroke-width=\"1.3\"/><path d=\"M1241 674C1241 670.69 1238.31 668 1235 668C1231.69 668 1229 670.69 1229 674C1229 677.31 1231.69 680 1235 680C1238.31 680 1241 677.31 1241 674\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#637784\" stroke-width=\"1.3\"/><path d=\"M1267 674C1267 670.69 1264.31 668 1261 668C1257.69 668 1255 670.69 1255 674C1255 677.31 1257.69 680 1261 680C1264.31 680 1267 677.31 1267 674\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#637784\" stroke-width=\"1.3\"/><path d=\"M1293 674C1293 670.69 1290.31 668 1287 668C1283.69 668 1281 670.69 1281 674C1281 677.31 1283.69 680 1287 680C1290.31 680 1293 677.31 1293 674\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#637784\" stroke-width=\"1.3\"/><path d=\"M1319 674C1319 670.69 1316.31 668 1313 668C1309.69 668 1307 670.69 1307 674C1307 677.31 1309.69 680 1313 680C1316.31 680 1319 677.31 1319 674\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#637784\" stroke-width=\"1.3\"/><path d=\"M736 730L1563 730\" fill=\"none\" stroke=\"#ccdad9\" stroke-width=\"1.5\"/>",
+      "images": [],
+      "id": "202-records"
+    },
+    {
+      "key": "verdict1",
+      "type": "fact",
+      "box": [
+        726,
+        785,
+        282,
+        115
+      ],
+      "name": "Identified",
+      "lines": [
+        [
+          22,
+          31.8,
+          20,
+          1,
+          "#006f64",
+          "Identified",
+          "heading"
+        ],
+        [
+          22,
+          61.43,
+          17,
+          0,
+          "#152c41",
+          "Sufficient evidence, no",
+          "body"
+        ],
+        [
+          22,
+          81.43,
+          17,
+          0,
+          "#152c41",
+          "unexplained conflict.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M745 894L992 894C996.98 894 1001 889.98 1001 885L1001 798C1001 793.02 996.98 789 992 789L745 789C740.02 789 736 793.02 736 798L736 885C736 889.98 740.02 894 745 894\" fill=\"#f1f4f5\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "202-verdict1"
+    },
+    {
+      "key": "verdict2",
+      "type": "fact",
+      "box": [
+        1008,
+        785,
+        282,
+        115
+      ],
+      "name": "Excluded",
+      "lines": [
+        [
+          22,
+          31.8,
+          20,
+          1,
+          "#b83a25",
+          "Excluded",
+          "heading"
+        ],
+        [
+          22,
+          61.43,
+          17,
+          0,
+          "#152c41",
+          "A verified contradiction rules",
+          "body"
+        ],
+        [
+          22,
+          81.43,
+          17,
+          0,
+          "#152c41",
+          "the candidate out.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1027 894L1274 894C1278.97 894 1283 889.98 1283 885L1283 798C1283 793.02 1278.97 789 1274 789L1027 789C1022.03 789 1018 793.02 1018 798L1018 885C1018 889.98 1022.03 894 1027 894\" fill=\"#f1f4f5\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "202-verdict2"
+    },
+    {
+      "key": "verdict3",
+      "type": "fact",
+      "box": [
+        1290,
+        785,
+        286,
+        115
+      ],
+      "name": "Unresolved",
+      "lines": [
+        [
+          22,
+          31.8,
+          20,
+          1,
+          "#68428f",
+          "Unresolved",
+          "heading"
+        ],
+        [
+          22,
+          61.43,
+          17,
+          0,
+          "#152c41",
+          "Too little comparable",
+          "body"
+        ],
+        [
+          22,
+          81.43,
+          17,
+          0,
+          "#152c41",
+          "evidence. Keep open.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1309 894L1556 894C1560.97 894 1565 889.98 1565 885L1565 798C1565 793.02 1560.97 789 1556 789L1309 789C1304.03 789 1300 793.02 1300 798L1300 885C1300 889.98 1304.03 894 1309 894\" fill=\"#f1f4f5\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "202-verdict3"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          241.73,
+          36.12,
+          28,
+          1,
+          "#ffffff",
+          "A biological profile narrows the search. Comparing records can establish identity.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 966L1600 966L1600 911L0 911L0 966\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "202-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "I  ·  56, 77, 97, 214, 278, 299     /     Fictional case • selected features only • no identification from these fragments alone",
+      "lines": [
+        [
+          36,
+          18.06,
+          14,
+          1,
+          "#364f63",
+          "I  ·  56, 77, 97, 214, 278, 299     /     Fictional case • selected features only • no identification from these fragments alone",
+          "source"
+        ],
+        [
+          1283.93,
+          18.06,
+          14,
+          1,
+          "#225698",
+          "INTERPOL • Disaster Victim Identification",
+          "source"
+        ]
+      ],
+      "vectors": "<path d=\"M1283.93 993L1565 993\" fill=\"none\" stroke=\"#225698\" stroke-width=\"0.7\"/>",
+      "images": [],
+      "id": "202-sources"
+    }
+  ],
+  "decor": "",
+  "links": [
+    [
+      [
+        1283.93,
+        970,
+        1565,
+        996
+      ],
+      "https://www.interpol.int/en/How-we-work/Forensics/Disaster-Victim-Identification-DVI"
+    ]
+  ]
+}

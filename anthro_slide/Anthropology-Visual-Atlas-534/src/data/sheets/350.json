@@ -1,0 +1,309 @@
+{
+  "n": 350,
+  "title": "Earth sciences and social evidence",
+  "paper": 1,
+  "unit": "1.2",
+  "topic": "Related disciplines",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "350-point0",
+      "key": "point0",
+      "name": "Geography",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Geography",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Locate settlement, movement and adaptation in relation to terrain, water and climate.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "350-point1",
+      "key": "point1",
+      "name": "Pedology",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pedology",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Soil formation and deposition help reconstruct the context of archaeological finds.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "350-point2",
+      "key": "point2",
+      "name": "Interpretation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Interpretation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Use material evidence to ask social questions. The Natufian case connects settlement with changing subsistence.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "350-point3",
+      "key": "point3",
+      "name": "Earth sciences",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Earth sciences",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Geography, geology and soils",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "350-point4",
+      "key": "point4",
+      "name": "Context test",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Context test",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Original layer or redeposited material?",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "350-point5",
+      "key": "point5",
+      "name": "Comparisons",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Comparisons",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Indus settlements and Natufian sites",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "350-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sediment → date → settlement → social reconstruction",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "350-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "E. Anthropology and Earth Science\nAnthropology is related to earth science i.e. geography, pedology and geology.\nBoth Anthropology and geography study man and environment relationship\nGeography studies environment and its impact of man social cultural economic political and biological aspect\nPedology the science of soil is another potential field with which Archaeological Anthropology is highly related\nAnthropologists analyse the soil and understand the manner of formation of deposits as well as the environment at that time.\nArchaeological anthropologists revisit the man's past from material remains. These interpretations are done by using tools , method theory and principle of Earth sciences.\nFor example, Grecco Roman lifestyles revealed in the recent discovery of ancient STREET FOOD SHOP in Pompeii(Napoli)-Italy by Archaeological anthropologists.\n**Examples- **IVC study, Nautifian culture example-The Natufian culture refers to most hunter-gatherers who lived in modern-day Israel, Jordan, Lebanon and Syria approximately 11,500 to 15,000 years ago. They were among the first people to build permanent houses and cultivate edible plants. Value Addition\nSituate Anthropology in Social Science\nIt is difficult to identify Anthropology with social science alone, it can be identified as Natural science either.\nThus, it fits somewhere between two and more of free science with interactions cutting across the old divisions and developing a Holistic science of humans.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "E. Anthropology and Earth Science",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Anthropology is related to earth science i.e. geography, pedology and geology.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Both Anthropology and geography study man and environment relationship",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Geography studies environment and its impact of man social cultural economic political and biological aspect",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Pedology the science of soil is another potential field with which Archaeological Anthropology is highly related",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Anthropologists analyse the soil and understand the manner of formation of deposits as well as the environment at that time.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Archaeological anthropologists revisit the man's past from material remains. These interpretations are done by using tools , method theory and principle of Earth sciences.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "For example, Grecco Roman lifestyles revealed in the recent discovery of ancient STREET FOOD SHOP in Pompeii(Napoli)-Italy by Archaeological anthropologists.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "**Examples- **IVC study, Nautifian culture example-The Natufian culture refers to most hunter-gatherers who lived in modern-day Israel, Jordan, Lebanon and Syria approximately 11,500 to 15,000 years ago. They were among the first people to build permanent houses and cultivate edible plants. Value Addition",
+      null,
+      0
+    ],
+    [
+      "h20",
+      "Situate Anthropology in Social Science",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "It is difficult to identify Anthropology with social science alone, it can be identified as Natural science either.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Thus, it fits somewhere between two and more of free science with interactions cutting across the old divisions and developing a Holistic science of humans.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

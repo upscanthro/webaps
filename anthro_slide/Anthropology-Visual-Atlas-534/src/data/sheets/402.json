@@ -1,0 +1,313 @@
+{
+  "n": 402,
+  "title": "Trunk and hip mechanics",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "402-point0",
+      "key": "point0",
+      "name": "Thorax",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Thorax",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare a conical and a barrel-shaped chest in relation to posture, shoulder position and load.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "402-point1",
+      "key": "point1",
+      "name": "Pelvis",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pelvis",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Broad iliac blades provide attachment surfaces and help support organs in an upright body.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "402-point2",
+      "key": "point2",
+      "name": "Muscle action",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Muscle action",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Gluteus maximus extends the hip. Medius and minimus help stabilise the trunk during walking.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "402-point3",
+      "key": "point3",
+      "name": "Standing",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Standing",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Weight passes from spine to pelvis",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "402-point4",
+      "key": "point4",
+      "name": "Stepping",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Stepping",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "One limb supports the body",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "402-point5",
+      "key": "point5",
+      "name": "Balance",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Balance",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hip abductors stabilise the pelvis",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "402-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Thorax + pelvis → muscle leverage → balance during movement",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "402-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "It is the manner of upright walking with independent motion of limbs\nSpinal cord\nIn man the vertebral column shows progressive increase in size.\nHence it is conical in outline which can bear the weight of the head as much efficiently.\nPelvic girdle\nBecause of the shape of the pelvis in men.\nIt can support the internal organ against gravitation.\nFemur head has a large angle with the axis of the shaft in the femur, which joins with the pelvis. It makes all round movement of legs.\nImage Link\nThe hip muscles, Gluteus maximus, Gluteus Medius and Gluteus Minimus Are well developed in men for stabilizing pelvis during walking. Conclusion:\nThus, anatomy is a response to adaptation in a particular environment; the change in Anatomy correlates with the changing environment; this Cardinal principle is evident in the case of Primate evolution.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "It is the manner of upright walking with independent motion of limbs",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Spinal cord",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "In man the vertebral column shows progressive increase in size.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Hence it is conical in outline which can bear the weight of the head as much efficiently.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Pelvic girdle",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "li1",
+      "Because of the shape of the pelvis in men.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It can support the internal organ against gravitation.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Femur head has a large angle with the axis of the shaft in the femur, which joins with the pelvis. It makes all round movement of legs.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "p0",
+      "Image Link",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The hip muscles, Gluteus maximus, Gluteus Medius and Gluteus Minimus Are well developed in men for stabilizing pelvis during walking. Conclusion:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Thus, anatomy is a response to adaptation in a particular environment; the change in Anatomy correlates with the changing environment; this Cardinal principle is evident in the case of Primate evolution.",
+      null,
+      0
+    ]
+  ],
+  "external": [
+    [
+      "Image Link",
+      "https://lh3.googleusercontent.com/proxy/b69x-2EIEskZ2v2V3QgheHzlCe4hForFHXWR_276iiqKYXdImLf-WtM3gzwRlQ0VfT8jWR95Ph9-1mY5aU6f9Gd8uZhIcIM"
+    ]
+  ],
+  "tables": {}
+}

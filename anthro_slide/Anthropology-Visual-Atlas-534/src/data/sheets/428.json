@@ -1,0 +1,315 @@
+{
+  "n": 428,
+  "title": "Reconstructing Palaeolithic life",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Palaeolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "428-point0",
+      "key": "point0",
+      "name": "Subsistence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Subsistence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Stone implements can support an inference of animal processing or plant gathering. Use-wear and associated remains strengthen it.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "428-point1",
+      "key": "point1",
+      "name": "Shelter",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shelter",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare open-air occupations near water with repeated use of rock shelters.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "428-point2",
+      "key": "point2",
+      "name": "Limits",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Limits",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Perishable containers, wooden equipment and social relationships rarely survive as directly as lithics.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "428-point3",
+      "key": "point3",
+      "name": "Stone edge",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Stone edge",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cutting or scraping potential",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "428-point4",
+      "key": "point4",
+      "name": "Faunal trace",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Faunal trace",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Check cut marks and burning",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "428-point5",
+      "key": "point5",
+      "name": "Site choice",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Site choice",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Water + stone + shelter",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "428-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tools + fauna + landscape → subsistence and movement • inference has limits",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "428-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Material Culture\nMain characteristics of the Palaeolithic age:\nAbout the people of the Palaeolithic Age of India, it is suggested that they belonged to negrito race and were of dark complexion, woolly hair, flat nose and of short stature.\nPalaeolithic man was a hunter and food gatherer and lived in very small communities with no fixed homes.\nThey were nomads, although a few might have made huts of shrubs and leaves,ate wild fruits and vegetables, and lived on hunting.\nIn the beginning of this age, men did not know the use of cloth and remained naked, though later on they started covering their bodies by tree-leaves or skins of animals.\nThere was no knowledge of pottery, It was only in later stages they discovered fire.\nIn the upper palaeolithic age, there is evidence of art in the form of paintings.\n**They neither buried nor burnt their dead ones but left them as they were. **\nThey lived in groups to protect themselves from wild animals.\nAbout the culture of the Palaeolithic men we must remember that a sparsely populated world without any systematic communica­tion, every region developed on its own and thousands of years must have passed before some very simple improvement in shaping a stone could be made. Conclusion\nThe Palaeolithic people of India, as all over the world, lived in this age for many thousands of years. But their knowledge and skill were imperceptibly improving through the ages.\nIt was in their culture and civilisation that further improvements were made down the ages and we have reached our civilisation today.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "Material Culture",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "p0",
+      "Main characteristics of the Palaeolithic age:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "About the people of the Palaeolithic Age of India, it is suggested that they belonged to negrito race and were of dark complexion, woolly hair, flat nose and of short stature.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Palaeolithic man was a hunter and food gatherer and lived in very small communities with no fixed homes.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They were nomads, although a few might have made huts of shrubs and leaves,ate wild fruits and vegetables, and lived on hunting.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "In the beginning of this age, men did not know the use of cloth and remained naked, though later on they started covering their bodies by tree-leaves or skins of animals.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "There was no knowledge of pottery, It was only in later stages they discovered fire.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "In the upper palaeolithic age, there is evidence of art in the form of paintings.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**They neither buried nor burnt their dead ones but left them as they were. **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "They lived in groups to protect themselves from wild animals.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "About the culture of the Palaeolithic men we must remember that a sparsely populated world without any systematic communica­tion, every region developed on its own and thousands of years must have passed before some very simple improvement in shaping a stone could be made. Conclusion",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The Palaeolithic people of India, as all over the world, lived in this age for many thousands of years. But their knowledge and skill were imperceptibly improving through the ages.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It was in their culture and civilisation that further improvements were made down the ages and we have reached our civilisation today.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

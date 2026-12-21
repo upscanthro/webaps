@@ -1,0 +1,897 @@
+{
+  "n": 308,
+  "title": "Fifth and Sixth Schedules",
+  "paper": 2,
+  "unit": "7.2",
+  "topic": "Democracy and welfare",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER II     /     7.2     /     DEMOCRACY AND WELFARE",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER II     /     7.2     /     DEMOCRACY AND WELFARE",
+          "subtitle"
+        ],
+        [
+          1452.03,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "308    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          87.08,
+          52,
+          1,
+          "#ffffff",
+          "Fifth and Sixth Schedules",
+          "title"
+        ],
+        [
+          953.76,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Fifth · Scheduled Areas • Sixth · councils",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "308-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Fifth and Sixth Schedules",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 329,
+          "crop": [
+            54.13,
+            6,
+            357.74,
+            242
+          ],
+          "bounds": [
+            -320.83,
+            4.09,
+            1148.39,
+            983.57
+          ]
+        }
+      ],
+      "id": "308-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "Article 244",
+      "lines": [
+        [
+          16,
+          29.96,
+          24,
+          1,
+          "#97530f",
+          "Article 244",
+          "heading"
+        ],
+        [
+          16,
+          58.03,
+          16.5,
+          0,
+          "#152c41",
+          "Clause 1 links the Fifth Schedule with Scheduled Areas",
+          "body"
+        ],
+        [
+          16,
+          78.16,
+          16.5,
+          0,
+          "#152c41",
+          "and tribal administration outside the four named",
+          "body"
+        ],
+        [
+          16,
+          98.29,
+          16.5,
+          0,
+          "#152c41",
+          "northeastern states. Clause 2 links the Sixth Schedule",
+          "body"
+        ],
+        [
+          16,
+          118.42,
+          16.5,
+          0,
+          "#152c41",
+          "with specified tribal areas there. Compare Governors,",
+          "body"
+        ],
+        [
+          16,
+          138.55,
+          16.5,
+          0,
+          "#152c41",
+          "advisory councils and autonomous district councils.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "308-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "ITDP",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#225698",
+          "ITDP",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "area approach, sub-plan · achievements –",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "infrastructure, schools, hostels, MFP societies ·",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "failures – leakage, non-tribal capture, understaffed",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "ITDAs, top-down planning, non-integration with",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "FRA/PESA, diversion of TSP funds (Planning",
+          "body"
+        ],
+        [
+          8,
+          193.69,
+          21,
+          0,
+          "#152c41",
+          "Commission reviews, Xaxa 2014).",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 171L1031 171\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "308-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "Sixth Schedule",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#68428f",
+          "Sixth Schedule",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Article 244(2) → specified tribal areas in Assam,",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "Meghalaya, Tripura and Mizoram. Autonomous",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "district and regional councils have specified",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "lawmaking and judicial powers.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 171L1561 171\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "308-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Fifth Schedule",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#97530f",
+          "Fifth Schedule",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Article 244(1) → Scheduled Areas, Governor and",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "Tribes Advisory Council. Governor’s regulations",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "can address land transfers and moneylending,",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "subject to constitutional procedure.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 381L1031 381\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "308-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Recommendations",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#006f64",
+          "Recommendations",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Move Fifth towards Sixth Schedule powers. Laws",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "need Governor's consent (post-TAC). Regular,",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "qualitative reports. Alter TAC (50% MLAs, 50%",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "local heads). More states under Fifth (West",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "Bengal, Tamil Nadu).",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 381L1561 381\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "308-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        504,
+        87
+      ],
+      "name": "Fifth · Scheduled Areas",
+      "lines": [
+        [
+          127.7,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Fifth · Scheduled Areas",
+          "heading"
+        ],
+        [
+          193.15,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Article 244(1)",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L531 646C534.87 646 538 642.87 538 639L538 569C538 565.13 534.87 562 531 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M36 637L37 637C38.11 637 39 636.11 39 635L39 573C39 571.89 38.11 571 37 571L36 571C34.89 571 34 571.89 34 573L34 635C34 636.11 34.89 637 36 637\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "308-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        548,
+        561,
+        504,
+        87
+      ],
+      "name": "Governor and TAC",
+      "lines": [
+        [
+          153.23,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Governor and TAC",
+          "heading"
+        ],
+        [
+          166.97,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Advice & regulation",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M555 646L1045 646C1048.87 646 1052 642.87 1052 639L1052 569C1052 565.13 1048.87 562 1045 562L555 562C551.13 562 548 565.13 548 569L548 639C548 642.87 551.13 646 555 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M550 637L551 637C552.11 637 553 636.11 553 635L553 573C553 571.89 552.11 571 551 571L550 571C548.89 571 548 571.89 548 573L548 635C548 636.11 548.89 637 550 637\" fill=\"#225698\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "308-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        1062,
+        561,
+        504,
+        87
+      ],
+      "name": "Sixth · councils",
+      "lines": [
+        [
+          171.17,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Sixth · councils",
+          "heading"
+        ],
+        [
+          191.36,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Article 244(2)",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1069 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1069 562C1065.13 562 1062 565.13 1062 569L1062 639C1062 642.87 1065.13 646 1069 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M1064 637L1065 637C1066.11 637 1067 636.11 1067 635L1067 573C1067 571.89 1066.11 571 1065 571L1064 571C1062.89 571 1062 571.89 1062 573L1062 635C1062 636.11 1062.89 637 1064 637\" fill=\"#68428f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "308-step3"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Article 244",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#225698",
+          "Article 244",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Clause 1. President declares/de-notifies.",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "Initially 9 states, now 10 (Andhra Pradesh,",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "Telangana, Jharkhand, Chhattisgarh, MP,",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "Rajasthan, Himachal, Maharashtra, Odisha)",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "308-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "Historical Context",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#006f64",
+          "Historical Context",
+          "heading"
+        ],
+        [
+          15,
+          68.59,
+          21,
+          0,
+          "#152c41",
+          "British isolation policy (Govt of India Act",
+          "body"
+        ],
+        [
+          15,
+          94.21,
+          21,
+          0,
+          "#152c41",
+          "1919/1935: excluded/partially excluded areas).",
+          "body"
+        ],
+        [
+          15,
+          119.83,
+          21,
+          0,
+          "#152c41",
+          "Post-independence: Fifth Schedule & Sixth",
+          "body"
+        ],
+        [
+          15,
+          145.45,
+          21,
+          0,
+          "#152c41",
+          "Schedule. Customary councils — Compare a",
+          "body"
+        ],
+        [
+          15,
+          171.07,
+          21,
+          0,
+          "#152c41",
+          "Santal Manjhi council or Munda–Manki system",
+          "body"
+        ],
+        [
+          15,
+          196.69,
+          21,
+          0,
+          "#152c41",
+          "with elected bodies. Ask how women and",
+          "body"
+        ],
+        [
+          15,
+          222.31,
+          21,
+          0,
+          "#152c41",
+          "younger residents participate.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "308-detail2"
+    },
+    {
+      "key": "map",
+      "type": "map",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "Regional comparison",
+      "lines": [
+        [
+          134.07,
+          101.07,
+          13,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          235.98,
+          70.28,
+          14,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          258,
+          72.66,
+          17.5,
+          1,
+          "#152c41",
+          "Assam · Karbi Anglong",
+          "label"
+        ],
+        [
+          78.03,
+          109.47,
+          13,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          234.59,
+          111.28,
+          14,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          258,
+          113.66,
+          17.5,
+          1,
+          "#152c41",
+          "Meghalaya · Garo Hills",
+          "label"
+        ],
+        [
+          101.65,
+          143.05,
+          13,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          234.48,
+          152.28,
+          14,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          258,
+          154.66,
+          17.5,
+          1,
+          "#152c41",
+          "Tripura · tribal areas",
+          "label"
+        ],
+        [
+          123.35,
+          164.95,
+          13,
+          1,
+          "#ffffff",
+          "4",
+          "label"
+        ],
+        [
+          234.27,
+          193.28,
+          14,
+          1,
+          "#ffffff",
+          "4",
+          "label"
+        ],
+        [
+          258,
+          195.66,
+          17.5,
+          1,
+          "#152c41",
+          "Mizoram · Lai",
+          "label"
+        ],
+        [
+          1,
+          23.17,
+          23,
+          1,
+          "#0d2845",
+          "Regional comparison",
+          "label"
+        ],
+        [
+          368.2,
+          22.06,
+          14,
+          2,
+          "#364f63",
+          "Approximate sites",
+          "label"
+        ]
+      ],
+      "vectors": "<svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1068 873L1287 873L1287 694L1068 694L1068 873\" fill=\"#e1f2f4\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1206.68 863.12L1206.92 865.7L1204.93 861.92L1206.68 863.12\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1196.06 859.44L1197.84 862.79L1198.03 864.2L1196.06 859.44\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1210.78 869.16L1212.22 874.26L1209.42 869.95L1210.78 869.16\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1292.31 952.44L1308.72 972.93L1318.57 1010.42L1298.74 1043.79L1305.1 1012.65L1284.08 923.86L1268.44 907.47L1264.72 923.57L1255.45 919.98L1241.31 939.24L1240.67 931.35L1231.28 937.88L1233.94 929.49L1226.17 935.24L1228.21 931.85L1229.19 924.49L1220.2 934.49L1227.05 905.86L1217.05 872.21L1214.56 881.89L1206.46 873.22L1212.8 874.97L1215.59 872.26L1211.08 862.43L1199.92 859.33L1200.66 864.58L1197.03 858.7L1198.91 850.94L1195.16 858.84L1182.52 839.61L1200.74 819.83L1203.45 786.6L1218.18 790.73L1236.49 740.23L1254.93 728.61L1272.75 731.72L1268.06 722.38L1280.54 705.24L1301.22 722.78L1302.61 740.16L1280 789.11L1304.62 785.4L1304.5 803.04L1316.89 807.66L1309.71 821.76L1324.27 823.73L1328.74 835L1346.66 831.17L1327.14 855.26L1289.27 864.66L1276.99 887.5L1305.3 927.1L1292.31 952.44\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1582.33 814.9L1577.72 804.17L1570.19 804.54L1566.46 808.05L1571.4 821.73L1565.59 814.06L1569.91 821.29L1564.13 820.77L1560.96 827.19L1514.37 834.86L1510.69 845.57L1517.57 852.33L1512.94 856.45L1500.42 829.19L1459.43 831.87L1446.85 825.24L1449.24 810.01L1422.27 799.64L1397.59 815.31L1356.59 815.59L1357.37 840.2L1345.09 828.82L1328.29 834.85L1324.27 823.73L1309.71 821.76L1316.89 807.66L1304.5 803.04L1304.62 785.4L1280 789.11L1302.61 740.16L1301.22 722.78L1282.81 705.73L1261.36 707.37L1254.92 690.09L1227.33 690.98L1187.13 718.33L1144.12 708.76L1122.61 727.55L1117.17 713.12L1069.14 717.04L998.16 672.41L980.12 678.05L937.42 654.69L930.85 632.07L951.12 629.69L938.09 613.72L941.29 599.36L924.63 578.34L890.35 572.6L883.5 556.51L857.81 548.5L872.07 543.5L866.03 524.1L847.47 521.86L844.12 506.13L866.01 486.79L893.05 489.8L903.04 477.57L964.54 458.95L962.95 447.8L974.81 438.58L969.31 409.78L957.74 406.57L1006.67 402.56L1015.47 364.55L1060.68 367.37L1064.69 343.51L1085.51 329.89L1102.97 328.79L1105.45 339.57L1149.12 356.29L1161.9 376.51L1158.76 401.41L1241.33 417.94L1259.01 446.37L1353.16 449.75L1416.1 467.12L1515.25 445.54L1543.11 428.6L1533.32 415.99L1541.47 404.09L1574.17 409.44L1642.76 376.14L1687.67 374.52L1663.72 350.68L1615.77 355.83L1608.46 347.66L1629.81 316.79L1650.85 322.52L1677.57 312.11L1704.55 274.92L1690.93 263.18L1705.76 253.82L1756.29 248.53L1792.92 257.68L1827.91 317.4L1885.17 334.41L1891.88 355.95L1958.94 345.26L1929.38 402.85L1906.64 398.65L1889.86 407.7L1896.2 434.37L1882.51 449.88L1870.63 441.38L1867.41 451.49L1836.96 459.68L1838.99 470.94L1812.23 464.38L1765.48 499.11L1749.54 499.46L1711.85 519.41L1725.78 507.02L1712.65 504.67L1732.33 486.89L1724.42 477.89L1670.72 511.93L1648.63 512.28L1648.64 525.65L1671.16 530.79L1674.73 547.55L1703.79 535.59L1739.39 543.33L1736.08 552.67L1692.1 564.93L1675.59 587.3L1695.02 599.87L1705.48 629.33L1725.55 647.05L1683.26 635.59L1683.14 638.47L1690.44 642.97L1704.02 642.46L1726.41 661.87L1705.51 672.99L1703.07 671.37L1699.07 671.2L1698.18 671.45L1697.24 673.57L1695.03 673.12L1693.01 674.93L1713.21 672.2L1721.75 679.28L1725.65 680.62L1729.31 680.67L1716.67 687.25L1726.3 685.98L1716.03 693.87L1719.92 701.63L1711.17 699.63L1719.67 710.13L1700.54 713L1706.17 717.21L1692.78 739.77L1682.15 737.89L1689.41 744.9L1673.78 748.9L1676.58 752.16L1678.09 752.58L1684.77 751.51L1684.02 763.28L1677.65 758.78L1665.15 778.11L1656.75 775.41L1650.02 779.53L1656.13 783.28L1626.87 798.67L1626.35 807.42L1582.33 814.9\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M796.18 847.62L758.56 819.18L781.08 814.31L787 804.41L763.26 809.01L749.06 798.18L756.32 790.28L744.66 790.94L754.96 782.02L797.59 780.55L769.33 731.02L784.07 714.85L811.79 715.97L862.85 658.78L860.87 645.22L875.63 637.29L850.61 620.01L855.79 606.25L846.81 598.33L856.04 591.53L883.6 596.29L924.63 578.34L951.2 628.43L930.85 632.07L937.42 654.69L978.64 674.68L960.99 699.79L1066.7 741.23L1106.45 744.81L1108.1 716.81L1117.17 713.12L1126.34 736.57L1177.11 736.91L1172.62 719.45L1227.33 690.98L1254.92 690.09L1261.36 707.37L1276.48 711.09L1272.75 731.72L1254.93 728.61L1236.49 740.23L1218.18 790.73L1203.45 786.6L1195.34 825.35L1184.06 793.49L1171.77 807.33L1163.65 795.14L1188.15 771.12L1139.52 764.61L1136.49 747.5L1113.12 740.4L1107.92 754.65L1124.25 764.8L1106.72 776.28L1119.79 782.82L1126.08 831.55L1118.37 820.82L1110.97 832.69L1109.94 821.5L1104.62 816.81L1109.32 822.92L1086.57 836.84L1077.6 861.08L1056.47 865.08L1002.43 923.48L965.43 939.53L957.61 1038.41L947.64 1038.67L940.53 1053.54L948.3 1056.05L950.35 1058.91L931.35 1059.99L915.89 1078.56L897.25 1063.41L840.79 932.99L826.17 863.76L824.63 835.77L834.98 828.98L823.48 825L824.83 821.01L827.98 821.57L831.04 820.49L830.86 819.43L821.57 817.87L817.04 819.49L816.24 839.07L796.18 847.62\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1121.63 833.1L1122.96 832.47L1122.9 833.13L1121.63 833.1\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1117 827.73L1118.56 826.25L1118.12 828.43L1117 827.73\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1108.87 831.31L1108.5 827.13L1109 826.94L1108.87 831.31\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1108.61 826.59L1107.67 826.53L1108.25 825.52L1108.61 826.59\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1356.78 1106.08L1360.24 1119.13L1345.81 1123.32L1345.19 1112.3L1327.65 1108.49L1318.09 1091.45L1300.79 1073.13L1293.96 1075.94L1292.44 1069.91L1318.57 1010.42L1291.75 950.37L1305.3 927.1L1276.99 887.5L1289.27 864.66L1305.24 865.65L1315.1 854.09L1331.61 853.95L1333.76 869.51L1348.16 869.09L1341.49 905.34L1397.88 891.53L1428.46 940.73L1418.43 966.36L1389.81 962.91L1367.55 978.94L1370.52 994.32L1375.76 999.3L1374.46 1003.81L1378.5 1011.34L1378.5 1013.52L1363 996.65L1340.98 995.15L1343.5 979.76L1324.65 983.16L1311.35 1056.73L1322.65 1056.43L1333.29 1095.39L1356.78 1106.08\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1153.52 805.68L1155 807.81L1152.1 806.75L1153.52 805.68\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1151.14 805.17L1152.23 805.36L1151.39 806.17L1151.14 805.17\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1153.52 800.81L1151.71 800.49L1150.67 799.28L1152.67 799.92L1153.52 800.81\" fill=\"#f4e9ce\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1153.52 800.81L1152.67 799.92L1150.67 799.28L1151.71 800.49Z\" fill=\"none\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1125.41 826.08L1126.99 829.64L1125.52 828.34L1125.41 826.08\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1176.65 829.57L1178.99 832.08L1177.28 834.05L1176.65 829.57\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1177.28 827.01L1176.27 829.57L1176.9 825.8L1177.28 827.01\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1148.89 825.68L1150.02 824.56L1148.72 827.41L1148.89 825.68\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1149.9 823.69L1149.02 825.07L1149.37 824.15L1149.9 823.69\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1152.02 827.07L1153.9 825.68L1152.69 826.83L1152.02 827.07\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1150.02 825.68L1151.7 824.99L1150.41 826.38L1150.02 825.68\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1154.13 816.81L1154.85 817.64L1154.51 818.93L1154.13 816.81\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1160.64 821.17L1160.76 819.83L1161.04 820.27L1160.64 821.17\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1160.97 819.05L1159.93 820.32L1160.64 817.93L1160.97 819.05\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1152.31 824.66L1151.65 823.92L1154.02 821.57L1152.31 824.66\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1162.44 817.47L1164.48 820.41L1161.78 822.9L1162.44 817.47\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1155.27 816.44L1158.43 816.63L1154.83 824.69L1155.27 816.44\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1159.62 821.64L1160.29 821.92L1159.79 822.43L1159.62 821.64\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1147.39 797.79L1147.99 826.92L1143.01 815.62L1128.42 830.87L1119.79 782.82L1106.72 776.28L1124.25 764.8L1107.92 754.65L1113.12 740.4L1136.49 747.5L1139.52 764.61L1188.15 771.12L1163.49 793.16L1171.77 807.33L1184.06 793.49L1185.27 847.58L1177.65 816.81L1170.03 808.05L1160.01 813.87L1154.27 795.3L1147.39 797.79\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1154.64 816.81L1154.75 815.74L1155 816.55L1154.64 816.81\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1163.33 815.64L1164.74 815.94L1163.15 816.14L1163.33 815.64\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1169.22 816.29L1171.23 815.84L1171.21 817.23L1169.22 816.29\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1151.46 808.77L1152.33 811.57L1151.14 810.56L1151.46 808.77\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1177.11 736.91L1119.7 730.59L1140.32 709.66L1172.72 716.16L1180.94 727.98L1177.11 736.91\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1053.07 709.01L1109.33 717.88L1107.68 743.28L1020.23 727.27L960.94 698.35L967.06 682.98L989.78 670.95L1053.07 709.01\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><path d=\"M1215.88 751.56C1215.88 745.49 1210.95 740.56 1204.88 740.56C1198.8 740.56 1193.88 745.49 1193.88 751.56C1193.88 757.64 1198.8 762.56 1204.88 762.56C1210.95 762.56 1215.88 757.64 1215.88 751.56\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 720.5C1319 713.87 1313.63 708.5 1307 708.5C1300.37 708.5 1295 713.87 1295 720.5C1295 727.13 1300.37 732.5 1307 732.5C1313.63 732.5 1319 727.13 1319 720.5\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1161.12 759.96C1161.12 753.88 1156.2 748.96 1150.12 748.96C1144.05 748.96 1139.12 753.88 1139.12 759.96C1139.12 766.03 1144.05 770.96 1150.12 770.96C1156.2 770.96 1161.12 766.03 1161.12 759.96\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 761.5C1319 754.87 1313.63 749.5 1307 749.5C1300.37 749.5 1295 754.87 1295 761.5C1295 768.13 1300.37 773.5 1307 773.5C1313.63 773.5 1319 768.13 1319 761.5\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1184.85 793.54C1184.85 787.46 1179.93 782.54 1173.85 782.54C1167.78 782.54 1162.85 787.46 1162.85 793.54C1162.85 799.61 1167.78 804.54 1173.85 804.54C1179.93 804.54 1184.85 799.61 1184.85 793.54\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 802.5C1319 795.87 1313.63 790.5 1307 790.5C1300.37 790.5 1295 795.87 1295 802.5C1295 809.13 1300.37 814.5 1307 814.5C1313.63 814.5 1319 809.13 1319 802.5\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1206.75 815.44C1206.75 809.36 1201.82 804.44 1195.75 804.44C1189.68 804.44 1184.75 809.36 1184.75 815.44C1184.75 821.51 1189.68 826.44 1195.75 826.44C1201.82 826.44 1206.75 821.51 1206.75 815.44\" fill=\"#97530f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 843.5C1319 836.87 1313.63 831.5 1307 831.5C1300.37 831.5 1295 836.87 1295 843.5C1295 850.13 1300.37 855.5 1307 855.5C1313.63 855.5 1319 850.13 1319 843.5\" fill=\"#97530f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "308-map"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          103.58,
+          22.93,
+          25,
+          1,
+          "#ffffff",
+          "The Sixth Schedule covers specified tribal areas in Assam, Meghalaya, Tripura and Mizoram. Powers differ across",
+          "summary"
+        ],
+        [
+          726.92,
+          50.93,
+          25,
+          1,
+          "#ffffff",
+          "institutions.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "308-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper II    /    7.2     •     Bank entries 130, 99     •     Tribal studies bank A5",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper II    /    7.2     •     Bank entries 130, 99     •     Tribal studies bank A5",
+          "source"
+        ],
+        [
+          1224.44,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper II answer bank   /   308",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "308-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

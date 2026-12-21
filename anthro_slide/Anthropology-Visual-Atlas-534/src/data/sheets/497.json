@@ -1,0 +1,298 @@
+{
+  "n": 497,
+  "title": "Harappan food production",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indus civilisation",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "497-point0",
+      "key": "point0",
+      "name": "Crops",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Crops",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Wheat, barley, sesame, pulses and cotton indicate varied cultivation across regions.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "497-point1",
+      "key": "point1",
+      "name": "Water",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Water",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Flood recession and local irrigation complemented rainfall. The notes cite canal traces at Shortugai in Afghanistan.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "497-point2",
+      "key": "point2",
+      "name": "Animals",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Animals",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cattle, sheep and goats feature prominently. Horse identifications require secure anatomical and stratigraphic evidence.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "497-point3",
+      "key": "point3",
+      "name": "Winter crops",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Winter crops",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Wheat and barley",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "497-point4",
+      "key": "point4",
+      "name": "Fibre",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Fibre",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cotton",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "497-point5",
+      "key": "point5",
+      "name": "Shortugai",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shortugai",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Afghanistan • canal traces",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "497-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Floodplain crops + livestock → rural surplus • Shortugai canals suggest local irrigation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "497-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Economy\nAgriculture\nThe Harappan villages, mostly situated near the flood plains, produced sufficient foodgrains.\nWheat, barley, rai, peas, sesame, lentil, chickpea and mustard were produced. Millets are also found from sites in Gujarat. While rice uses were relatively rare.\nThe Indus people were the earliest people to produce cotton.\nWhile the prevalence of agriculture is indicated by finds of grain, it is more difficult to reconstruct actual agricultural practices.\nRepresentations on seals and terracotta sculpture indicate that the bull was known, and archaeologists extrapolate shows oxen were also used for ploughing.\nMost Harappan sites are located in semi-arid lands, where irrigation was probably required for agriculture.\nTraces of canals have been found at the Harappan site of Shortughai in Afghanistan, but not in Punjab or Sindh.\nAlthough the Harappans practised agriculture, animals were also reared on a large scale.\nEvidence of the horse comes from a superficial level of Mohenjodaro and from a doubtful terracotta figurine from Lothal. In any case the Harappan culture was not horse centred. Trade",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Economy",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Agriculture",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The Harappan villages, mostly situated near the flood plains, produced sufficient foodgrains.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Wheat, barley, rai, peas, sesame, lentil, chickpea and mustard were produced. Millets are also found from sites in Gujarat. While rice uses were relatively rare.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The Indus people were the earliest people to produce cotton.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "While the prevalence of agriculture is indicated by finds of grain, it is more difficult to reconstruct actual agricultural practices.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Representations on seals and terracotta sculpture indicate that the bull was known, and archaeologists extrapolate shows oxen were also used for ploughing.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Most Harappan sites are located in semi-arid lands, where irrigation was probably required for agriculture.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Traces of canals have been found at the Harappan site of Shortughai in Afghanistan, but not in Punjab or Sindh.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Although the Harappans practised agriculture, animals were also reared on a large scale.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Evidence of the horse comes from a superficial level of Mohenjodaro and from a doubtful terracotta figurine from Lothal. In any case the Harappan culture was not horse centred. Trade",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

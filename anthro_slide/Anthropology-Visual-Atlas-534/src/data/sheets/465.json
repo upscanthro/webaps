@@ -1,0 +1,369 @@
+{
+  "n": 465,
+  "title": "Chalcolithic village life",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Chalcolithic and megalithic cultures",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "465-point0",
+      "key": "point0",
+      "name": "Household evidence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Household evidence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Floor plans, storage and painted pottery provide evidence of food preparation and domestic organisation.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "465-point1",
+      "key": "point1",
+      "name": "Exchange",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Exchange",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Copper and nonlocal materials indicate contacts beyond individual settlements.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "465-point2",
+      "key": "point2",
+      "name": "Health",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Health",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Infant burials raise demographic questions. Mortuary selection and preservation complicate estimates of mortality.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "465-point3",
+      "key": "point3",
+      "name": "Food",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Food",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Grains, pulses and livestock",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "465-point4",
+      "key": "point4",
+      "name": "Craft",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Craft",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pottery, metalwork, weaving",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "465-point5",
+      "key": "point5",
+      "name": "Social variation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Social variation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Storage and burial differences",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "465-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Painted pottery + houses + burials → food, labour and inequality",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "465-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Another identifying characteristic of the period is polychrome painted pottery. Socio-Economic\nThe period saw the emergence of full-fledged villages. The economy centred around cultivation of cereals and domesticated animals.\nThey domesticated cows, sheep, goats, pig and buffaloes and hunted deer.\nMud-brick and thatched houses were common.\nThis age also marked the beginning of social inequalities, as chiefs lived in rectangular houses while the commoners lived in round huts.\nTheir villages consisted of more than 35 houses of different sizes, circular or rectangular in shape. The chalcolithic economy is considered as a village economy.\nReligious life centred around the cults of Mother Goddess, sacred bull and a belief in afterlife..\nSmall clay images of earth goddesses have been found from the chalcolithic sites.\nIt is thus possible to say that they venerated the Mother Goddess.\nIn Malwa and Rajasthan, stylised bull terracottas show that the bull served as a religious cult.\nTowards the end, copper got gradually replaced by the alloy bronze, giving rise to the Bronze Age.\nWith respect to the Ahar-Banas zone, except Ganeshwar, all other sites do not reveal any microlith tools.\nPottery:\nThe people of the stone-copper phase used different types of pottery, one of which is called black and red pottery and seems to have been widely prevalent in that era.\nThe ochre-coloured pottery was also popular. The potter’s wheel was used and painting with white linear designs was also done.\nThe chalcolithic people were expert coppersmiths.\nThey knew the art of copper smelting and were good stone workers as well.\nThey manufactured beads of semi-precious stones such as carnelian, steatite, and quartz crystal.\nInfant mortality:\nInfant mortality was high among the Chalcolithic people, as is evident from the burial of a large number of children in West Maharashtra.\nIn spite of being a food-producing economy, the rate of infant mortality was very high.\nWe can say that the Chalcolithic social and economic pattern did not promote longevity. Geographical Distribution",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "Another identifying characteristic of the period is polychrome painted pottery. Socio-Economic",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The period saw the emergence of full-fledged villages. The economy centred around cultivation of cereals and domesticated animals.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They domesticated cows, sheep, goats, pig and buffaloes and hunted deer.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Mud-brick and thatched houses were common.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "This age also marked the beginning of social inequalities, as chiefs lived in rectangular houses while the commoners lived in round huts.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Their villages consisted of more than 35 houses of different sizes, circular or rectangular in shape. The chalcolithic economy is considered as a village economy.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Religious life centred around the cults of Mother Goddess, sacred bull and a belief in afterlife..",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Small clay images of earth goddesses have been found from the chalcolithic sites.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It is thus possible to say that they venerated the Mother Goddess.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "In Malwa and Rajasthan, stylised bull terracottas show that the bull served as a religious cult.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Towards the end, copper got gradually replaced by the alloy bronze, giving rise to the Bronze Age.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "With respect to the Ahar-Banas zone, except Ganeshwar, all other sites do not reveal any microlith tools.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Pottery:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The people of the stone-copper phase used different types of pottery, one of which is called black and red pottery and seems to have been widely prevalent in that era.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The ochre-coloured pottery was also popular. The potter’s wheel was used and painting with white linear designs was also done.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The chalcolithic people were expert coppersmiths.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "They knew the art of copper smelting and were good stone workers as well.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "They manufactured beads of semi-precious stones such as carnelian, steatite, and quartz crystal.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Infant mortality:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Infant mortality was high among the Chalcolithic people, as is evident from the burial of a large number of children in West Maharashtra.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "In spite of being a food-producing economy, the rate of infant mortality was very high.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "We can say that the Chalcolithic social and economic pattern did not promote longevity. Geographical Distribution",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

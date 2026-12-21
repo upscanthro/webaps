@@ -1,0 +1,387 @@
+{
+  "n": 449,
+  "title": "Sarai Nahar Rai and nearby shelters",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Mesolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "449-point0",
+      "key": "point0",
+      "name": "Locality",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Locality",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pratapgarh district, Uttar Pradesh. The notes credit Allahabad University researchers in 1969–70.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "449-point1",
+      "key": "point1",
+      "name": "Technology",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Technology",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Geometric microliths and food remains help reconstruct tool use and subsistence.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "449-point2",
+      "key": "point2",
+      "name": "Trauma",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Trauma",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "A microlith associated with a skeleton raises questions about injury. Compare with Morhana Pahar and Baghai Khor.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "449-point3",
+      "key": "point3",
+      "name": "Pratapgarh",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pratapgarh",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ganga plain burials",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "449-point4",
+      "key": "point4",
+      "name": "Allahabad University",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Allahabad University",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "1969–70 investigations",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "449-point5",
+      "key": "point5",
+      "name": "Nearby comparison",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Nearby comparison",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Morhana Pahar and Baghai Khor",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "449-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Geometric tools + graves + projectile injury → activity and risk",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "449-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "### Northern Mesolithic (Sarai Nahar Rai, Morhana Pahar, Baghai Khor, Chopani Mando and Dam Dama ) {#h.49x2ik5}\n- #### Sarai Nahar Rai {#h.2p2csry}\n- The largest site in the Northern zone is Sarai Nahar Rai in Pratapgarh District in Uttar Pradesh.\n- It was discovered by the archaeologists of Allahabad University (1969-70).\n- **It the oldest Indian Mesolithic site.\n**\n- Climate\n- The region experienced warm and dry climatic conditions.\n- Material Culture\n- It is essentially a geometric tool industry along with several flake tool types.\n- Geometric microliths found include trapezes, lunates and triangles, among others.\n- Social:\n- A living floor with four pot-holes on the corners has been found.\n- The floor is made of burnt clay lumps, and has several fire hearths, some with charred bones near them. This is perhaps an evidence of communal cooking.\n- Animal remains like those of sheep, goat, buffalo, cattle, elephant and tortoise, many of which are of domesticated ones.\n- Rectangular house raised on four posts with fire hearths and with a living floor made of humps of burnt clay.\n- Fire hearths with charred bones near them.\n- Human burials in extended forums.\n- One human skeleton with a microlith embedded in one of its ribs.\n- The site was located by the side of a horse-shoe shaped lake. The cultures existed around 9000 BC.\n- #### Marhana Pahar and Baghai Khor {#h.147n2zr}\n- The other important sites in the Northern zone are the rock shelters in Mirzapur and Siddhi Districts in Uttar Pradesh.\n- Marhana Pahar and Baghai Khor are the different rock shelters, which yielded microliths like lunates, points, trapeziums and burins, and pot-sherds.\n- In addition, rock shelter at Lekhania yielded microliths of both geometric and non-geometric varieties, pot-sherds, bone tools, beads, and a broken ring stone. Ghagharia Rock-shelterI is in the Siddhi District.\n- The ceilings of walls of the rock-shelters contain Mesolithic paintings.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h4",
+      "### Northern Mesolithic (Sarai Nahar Rai, Morhana Pahar, Baghai Khor, Chopani Mando and Dam Dama ) {#h.49x2ik5}",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "- #### Sarai Nahar Rai {#h.2p2csry}",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The largest site in the Northern zone is Sarai Nahar Rai in Pratapgarh District in Uttar Pradesh.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- It was discovered by the archaeologists of Allahabad University (1969-70).",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- **It the oldest Indian Mesolithic site.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "**",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Climate",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The region experienced warm and dry climatic conditions.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Material Culture",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- It is essentially a geometric tool industry along with several flake tool types.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Geometric microliths found include trapezes, lunates and triangles, among others.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "th0",
+      "- Social:",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- A living floor with four pot-holes on the corners has been found.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The floor is made of burnt clay lumps, and has several fire hearths, some with charred bones near them. This is perhaps an evidence of communal cooking.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Animal remains like those of sheep, goat, buffalo, cattle, elephant and tortoise, many of which are of domesticated ones.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Rectangular house raised on four posts with fire hearths and with a living floor made of humps of burnt clay.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Fire hearths with charred bones near them.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Human burials in extended forums.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- One human skeleton with a microlith embedded in one of its ribs.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The site was located by the side of a horse-shoe shaped lake. The cultures existed around 9000 BC.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "- #### Marhana Pahar and Baghai Khor {#h.147n2zr}",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The other important sites in the Northern zone are the rock shelters in Mirzapur and Siddhi Districts in Uttar Pradesh.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Marhana Pahar and Baghai Khor are the different rock shelters, which yielded microliths like lunates, points, trapeziums and burins, and pot-sherds.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- In addition, rock shelter at Lekhania yielded microliths of both geometric and non-geometric varieties, pot-sherds, bone tools, beads, and a broken ring stone. Ghagharia Rock-shelterI is in the Siddhi District.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The ceilings of walls of the rock-shelters contain Mesolithic paintings.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

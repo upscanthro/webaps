@@ -1,0 +1,388 @@
+{
+  "n": 500,
+  "title": "Who governed the Indus cities?",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indus civilisation",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "500-point0",
+      "key": "point0",
+      "name": "Coordination",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Coordination",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Recurring weights, brick ratios and urban infrastructure imply shared standards across distant sites.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "500-point1",
+      "key": "point1",
+      "name": "Power",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Power",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Proposals include corporate leadership and elite control of trade. The “priest-king” label does not prove a specific office.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "500-point2",
+      "key": "point2",
+      "name": "Inequality",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Inequality",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare housing, crafts and access to goods. The precise composition of Harappan society remains uncertain.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "500-point3",
+      "key": "point3",
+      "name": "Urban scale",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Urban scale",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Streets and drainage",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "500-point4",
+      "key": "point4",
+      "name": "Regional scale",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Regional scale",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Weights and brick proportions",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "500-point5",
+      "key": "point5",
+      "name": "Household scale",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Household scale",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Space and access to resources",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "500-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Standardisation + urban works → coordination • ruler and priest identities remain uncertain",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "500-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Political\nThe government divided the region into city states\nGoverned by powerful Priests-kings\nThe religion was the basis for their government, with all of their laws coming from their religious beliefs.\nJust like the Sumer civilization of Mesopotamia and the Egyptian civilization, the government of the Indus Valley was ruled by religion\nThe Indus government was well organized. The government in the Indus Valley was a monarchy\n**A monarchy is a: **Form of government in which supreme authority is vested in a single and usually hereditary figure, such as a king\nThe Indus Valley people called their kings, rajas.\nThe rulers governed through trade and religion, instead of military strength.\nThe king did not have the highest class or power as the kings did in other civilizations, the priests did.\nA citadel is a barrier of a civilization to protect it from invasions and natural disasters. In Mohenjo-Daro their was a fortress within the citadel.\nThis deals with government because the kings and rulers of the Indus valley used these citadels to their advantage to gain authority.\nThis is where the rulers held their authority from\nWhen the Aryans invaded this civilization, elders became the head of the society.\nKings and rulers in this civilization were upper class and the people of the Indus Valley liked and followed them.\nSocial Life\nThere is no clear idea about the composition of Harappan population in spite of the fact that a number of their grave-yards have been excavated.\nThe sites like Harappan, Kalibangan, Rakhigarhi, Lothal, Farmana (Shinde et al. 2009) have produced separate cemeteries, but due to lack of sufficient scientific analyses such as DNA, Isotope and Trace Element, etc features like genetic aspects, health and dietary habits of the people are not sufficiently known yet.\nHowever, social stratification is evident in their burials.\nVery few written materials have been discovered in the Indus valley and the scholars have not been able to decipher the Indus script so far.\nAs a result, there is difficulty in understanding the nature of the state and institutions of the Indus Valley Civilization.\n**No temples have been found at any Harappan sites. **Therefore the possibility of priests ruling Harappa can be eliminated.\nHarappa was possibly ruled by a class of merchants.\nIf we look for a centre of power or for depictions of people in power, archaeological records provide no immediate answers.\nSome archaeologists are of the opinion that Harappan society had no rulers, and that everybody enjoyed equal status.\nAnother theory argues that there was no single ruler, but a number of rulers representing each of the urban centers.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Political",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The government divided the region into city states",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Governed by powerful Priests-kings",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The religion was the basis for their government, with all of their laws coming from their religious beliefs.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Just like the Sumer civilization of Mesopotamia and the Egyptian civilization, the government of the Indus Valley was ruled by religion",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The Indus government was well organized. The government in the Indus Valley was a monarchy",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**A monarchy is a: **Form of government in which supreme authority is vested in a single and usually hereditary figure, such as a king",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The Indus Valley people called their kings, rajas.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The rulers governed through trade and religion, instead of military strength.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The king did not have the highest class or power as the kings did in other civilizations, the priests did.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "A citadel is a barrier of a civilization to protect it from invasions and natural disasters. In Mohenjo-Daro their was a fortress within the citadel.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "This deals with government because the kings and rulers of the Indus valley used these citadels to their advantage to gain authority.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "This is where the rulers held their authority from",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "When the Aryans invaded this civilization, elders became the head of the society.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Kings and rulers in this civilization were upper class and the people of the Indus Valley liked and followed them.",
+      null,
+      0
+    ],
+    [
+      "h30",
+      "Social Life",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "There is no clear idea about the composition of Harappan population in spite of the fact that a number of their grave-yards have been excavated.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The sites like Harappan, Kalibangan, Rakhigarhi, Lothal, Farmana (Shinde et al. 2009) have produced separate cemeteries, but due to lack of sufficient scientific analyses such as DNA, Isotope and Trace Element, etc features like genetic aspects, health and dietary habits of the people are not sufficiently known yet.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "However, social stratification is evident in their burials.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Very few written materials have been discovered in the Indus valley and the scholars have not been able to decipher the Indus script so far.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "As a result, there is difficulty in understanding the nature of the state and institutions of the Indus Valley Civilization.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "**No temples have been found at any Harappan sites. **Therefore the possibility of priests ruling Harappa can be eliminated.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Harappa was possibly ruled by a class of merchants.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "If we look for a centre of power or for depictions of people in power, archaeological records provide no immediate answers.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Some archaeologists are of the opinion that Harappan society had no rulers, and that everybody enjoyed equal status.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Another theory argues that there was no single ruler, but a number of rulers representing each of the urban centers.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

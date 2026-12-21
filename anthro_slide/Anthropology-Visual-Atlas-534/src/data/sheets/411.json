@@ -1,0 +1,340 @@
+{
+  "n": 411,
+  "title": "Signals, rank and learning",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "411-point0",
+      "key": "point0",
+      "name": "Communication",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Communication",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Calls, posture, touch and facial expressions can coordinate movement or signal threat.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "411-point1",
+      "key": "point1",
+      "name": "Hierarchy",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hierarchy",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Rank affects access to resources. Alliances and grooming may alter the course of a dispute.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "411-point2",
+      "key": "point2",
+      "name": "Cognition",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cognition",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Juveniles learn by watching others, practising skills and responding to social feedback.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "411-point3",
+      "key": "point3",
+      "name": "Grooming",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Grooming",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Affiliation and alliance",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "411-point4",
+      "key": "point4",
+      "name": "Displays",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Displays",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Threat and status signals",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "411-point5",
+      "key": "point5",
+      "name": "Learning",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Learning",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Practice during long dependence",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "411-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Signals → social rank → access to resources • long dependency → learning",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "411-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Communication\nBody movement, vocalization, olfactory signal and facial gasses. physical aggression ranges from simple gestures to violence.\nDominance and Hierarchy\nRanking of remade in social status determined by physical strength, aggression, age and ability to attract each other.\nDominance submission is the result of dominance hierarchy.\n**Example: **Chimpanzee if two males go after the same fruit the subordinate holds back.\nDependency and development\nThe prolonged dependency of Infant monkeys, apes an evolutionary advantage by allowing infants more time to observe and learn the complex behaviour essential to Survival.\nTraining and learning\nPrimates often learn many things and social groups.\nExample: Method of feeding among chimpanzees, termite fishing using a graph stalk to withdraw termites from termite mound.\nSexual behaviour\nIt varies among Primates. ** gibbons are monogamous, chimpanzees are Promiscuous. **\nThus, most of the primate behaviour patterns are learned and show a great diversity within the group and between groups of primates.\nPrimate cognitive abilities\nThis is the amount of thought that went into a behaviour.\nAltruism (disinterested, selfless concern for the well being of the others or the group) of various sorts is also found in certain primates. The animals team up to gain various goals, whether it's hunting in chimps, or mate access in baboons. This would also seem to require a degree of cognition.\nThe signing chimp, Washoe, and the computer aided communication of Kanzi also indicate a high level of intelligence. An interesting fact is that these language trained chimps do much better in the standardised intelligence tests too, indicating that we probably underestimate primate intelligence.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "li0",
+      "Communication",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Body movement, vocalization, olfactory signal and facial gasses. physical aggression ranges from simple gestures to violence.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Dominance and Hierarchy",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Ranking of remade in social status determined by physical strength, aggression, age and ability to attract each other.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Dominance submission is the result of dominance hierarchy.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**Example: **Chimpanzee if two males go after the same fruit the subordinate holds back.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Dependency and development",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The prolonged dependency of Infant monkeys, apes an evolutionary advantage by allowing infants more time to observe and learn the complex behaviour essential to Survival.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Training and learning",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Primates often learn many things and social groups.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Example: Method of feeding among chimpanzees, termite fishing using a graph stalk to withdraw termites from termite mound.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Sexual behaviour",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It varies among Primates. ** gibbons are monogamous, chimpanzees are Promiscuous. **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Thus, most of the primate behaviour patterns are learned and show a great diversity within the group and between groups of primates.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Primate cognitive abilities",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "This is the amount of thought that went into a behaviour.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Altruism (disinterested, selfless concern for the well being of the others or the group) of various sorts is also found in certain primates. The animals team up to gain various goals, whether it's hunting in chimps, or mate access in baboons. This would also seem to require a degree of cognition.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The signing chimp, Washoe, and the computer aided communication of Kanzi also indicate a high level of intelligence. An interesting fact is that these language trained chimps do much better in the standardised intelligence tests too, indicating that we probably underestimate primate intelligence.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

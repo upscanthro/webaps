@@ -1,0 +1,301 @@
+{
+  "n": 387,
+  "title": "Selection changes with context",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "387-point0",
+      "key": "point0",
+      "name": "Relaxation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Relaxation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "When a former disadvantage weakens, selection removes the associated variants less efficiently.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "387-point1",
+      "key": "point1",
+      "name": "Heterozygote advantage",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Heterozygote advantage",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "In malarial environments, HbAS can confer a survival advantage. This is balancing selection.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "387-point2",
+      "key": "point2",
+      "name": "Disruption",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Disruption",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "If two extremes outperform intermediates, variation may increase within a population.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "387-point3",
+      "key": "point3",
+      "name": "Relaxed selection",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Relaxed selection",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Weaker removal of a variant",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "387-point4",
+      "key": "point4",
+      "name": "Balancing selection",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Balancing selection",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Multiple alleles maintained",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "387-point5",
+      "key": "point5",
+      "name": "Disruptive selection",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Disruptive selection",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Extremes favoured over the mean",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "387-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Relaxed pressure ↔ heterozygote advantage ↔ divergent extremes",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "387-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Darwinism vs Lamarckism\nImage Link\nRelaxed selection:\nIn such selection some times unfavourable genotype are selected due to certain factors like environment, culture etc.\n**Heterozygote advantage : **Sickle cell anemia, Thallasemia etc\n**Cultural adaptation and relaxed selection: **Eg: Frequency of gene for red green colourblindness is more(5-10%) in agricultural and pastoral communities but it is less(2%) in hunters and gatheres is it hampers their work.\nDisruptive selection:\nIt is also called diversifying selection, describes changes in population genetics in which extreme values for a trait are favored over intermediate values.\nIn this case, the variance of the trait increases and the population is divided into two distinct groups.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Darwinism vs Lamarckism",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "p0",
+      "Image Link",
+      null,
+      0
+    ],
+    [
+      "h40",
+      "Relaxed selection:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "In such selection some times unfavourable genotype are selected due to certain factors like environment, culture etc.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "**Heterozygote advantage : **Sickle cell anemia, Thallasemia etc",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "**Cultural adaptation and relaxed selection: **Eg: Frequency of gene for red green colourblindness is more(5-10%) in agricultural and pastoral communities but it is less(2%) in hunters and gatheres is it hampers their work.",
+      null,
+      0
+    ],
+    [
+      "h40",
+      "Disruptive selection:",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "It is also called diversifying selection, describes changes in population genetics in which extreme values for a trait are favored over intermediate values.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "In this case, the variance of the trait increases and the population is divided into two distinct groups.",
+      null,
+      0
+    ]
+  ],
+  "external": [
+    [
+      "Image Link",
+      "https://i.pinimg.com/originals/db/3e/6a/db3e6a4b7edb11a727c5522f137206b0.jpg"
+    ]
+  ],
+  "tables": {}
+}

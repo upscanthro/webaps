@@ -1,0 +1,344 @@
+{
+  "n": 496,
+  "title": "Urban planning and water",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indus civilisation",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "496-point0",
+      "key": "point0",
+      "name": "Streets and houses",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Streets and houses",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Planned lanes, fired bricks, household drains and wells reveal coordination at several scales.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "496-point1",
+      "key": "point1",
+      "name": "Great Bath",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Great Bath",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Steps, a tank and surrounding passages at Mohenjo-daro indicate organised water use. Ritual function remains inferred.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "496-point2",
+      "key": "point2",
+      "name": "Beyond one plan",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Beyond one plan",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Harappa’s platforms, Lothal’s basin and Dholavira’s reservoirs show local solutions to different needs.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "496-point3",
+      "key": "point3",
+      "name": "Mohenjo-daro",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mohenjo-daro",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Great Bath and numerous wells",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "496-point4",
+      "key": "point4",
+      "name": "Harappa",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Harappa",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Platforms and drains",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "496-point5",
+      "key": "point5",
+      "name": "Dholavira",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dholavira",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Water storage and channels",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "496-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Street grid → drains and wells → Great Bath • compare public and domestic spaces",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "496-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Town Planning\nThe settlements reveal a uniform town planning **Mohenjodaro and Harappa were the metropolitan centres **and the others were of secondary importance.\nThe towns include: **Chanhudaro, Kalibangan, Kot-Diji, Lothal, Rangpur, Sutkagendor and Surkotada. **\nThe town planning is marked by uniformity, which is noticed in the layout of the towns, streets, structures, brick-sizes and materials used, and lastly drainage system\nMohenjodaro\nThere was a great “bath” at Mohenjodaro. It consisted of a swimming pool surrounded by verandas on four sides.\nHouses were built with burnt bricks. There were also some multi-storied houses.\nThere were big, pillared halls which were probably used as public meeting places.\nHarappa\nAt Harappa, there was a public granary divided into four blocks. The streets had an underground drainage system. The drainage canal passed through the middle of the street.\nGranaries constituted an important part of the Harappan cities.\nThe use of burnt bricks in the Harappan cities is remarkable, because in the contemporary buildings of Egypt mainly dried bricks were used.\nThe drainage system of Mohenjodaro was very impressive.\nIn almost all cities every big or small house had its own courtyard and bathroom.\nAt sites such as** Dholavira and Lothal (Gujarat)**, the entire settlement was fortified, and sections within the town were also separated by walls.\nLothal had a dockyard. Citadels were common to cities and town. Temples existed in civic places. Special buildings accommodated the priests and administrators.\nIn Kalibangan many houses had their wells.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Town Planning",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The settlements reveal a uniform town planning **Mohenjodaro and Harappa were the metropolitan centres **and the others were of secondary importance.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The towns include: **Chanhudaro, Kalibangan, Kot-Diji, Lothal, Rangpur, Sutkagendor and Surkotada. **",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The town planning is marked by uniformity, which is noticed in the layout of the towns, streets, structures, brick-sizes and materials used, and lastly drainage system",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Mohenjodaro",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "There was a great “bath” at Mohenjodaro. It consisted of a swimming pool surrounded by verandas on four sides.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Houses were built with burnt bricks. There were also some multi-storied houses.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "There were big, pillared halls which were probably used as public meeting places.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Harappa",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "At Harappa, there was a public granary divided into four blocks. The streets had an underground drainage system. The drainage canal passed through the middle of the street.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Granaries constituted an important part of the Harappan cities.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The use of burnt bricks in the Harappan cities is remarkable, because in the contemporary buildings of Egypt mainly dried bricks were used.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The drainage system of Mohenjodaro was very impressive.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "In almost all cities every big or small house had its own courtyard and bathroom.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "At sites such as** Dholavira and Lothal (Gujarat)**, the entire settlement was fortified, and sections within the town were also separated by walls.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Lothal had a dockyard. Citadels were common to cities and town. Temples existed in civic places. Special buildings accommodated the priests and administrators.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "In Kalibangan many houses had their wells.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

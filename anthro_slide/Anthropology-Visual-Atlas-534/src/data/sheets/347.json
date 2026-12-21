@@ -1,0 +1,365 @@
+{
+  "n": 347,
+  "title": "Human biology and the life sciences",
+  "paper": 1,
+  "unit": "1.2",
+  "topic": "Related disciplines",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "347-point0",
+      "key": "point0",
+      "name": "Common ground",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Common ground",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Anatomy, physiology, genetics and evolution connect human studies to the wider life sciences.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "347-point1",
+      "key": "point1",
+      "name": "Paul Broca",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Paul Broca",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Comparative measurement made the skull and skeleton important early sources of evidence.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "347-point2",
+      "key": "point2",
+      "name": "Population context",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Population context",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Interpret biological variation alongside age, nutrition, environment and the histories of human groups.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "347-point3",
+      "key": "point3",
+      "name": "Biology",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Biology",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Living organisms across species",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "347-point4",
+      "key": "point4",
+      "name": "Anthropometry",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Anthropometry",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Measure body dimensions consistently",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "347-point5",
+      "key": "point5",
+      "name": "Comparative method",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Comparative method",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Relate differences to development",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "347-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Organism → variation → population → evolutionary history",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "347-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "B. Anthropology relation with Life Science\nThis life sciences comprises the branches of science that involve the scientific study of life – such as microorganisms, plants, and animals including human beings. Similarities\nAnthropology is closely related to several life sciences.\nFor example\nZoology- in terms of the relationship with other animals and the overall places of human species in the process of evolution\nBiology- in terms of evolution of human from pre human forms\nAnatomy and Physiology- it is concerned with the structure of the human body, the relationship of various parts and the operation and function of these different parts.\nGenetics- it concerns variations in today's world.\nAnthropology studies the physical characteristics of man principle of biology and utilizes the findings of anatomy, physiology, Zoology planetology and so on.\nPaul Broca (1871), the famous biologist ***defined Physical anthropology as the science whose objective is the study of humanity considered as a four in its part and relationship to the rest of nature.\nDifferences\nLife science\n** Anthropology**\nBiology is not that elaborated an understanding length and breadth of human Skull\nIt is more elaborative. physical Anthropology exam in skull in detail\nBiology is entire living beings\nIt is concerned with certain aspect of general biology\nIt moves beyond human being\nIt is restricted to Human being",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "B. Anthropology relation with Life Science",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "This life sciences comprises the branches of science that involve the scientific study of life – such as microorganisms, plants, and animals including human beings. Similarities",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Anthropology is closely related to several life sciences.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "For example",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Zoology- in terms of the relationship with other animals and the overall places of human species in the process of evolution",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Biology- in terms of evolution of human from pre human forms",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Anatomy and Physiology- it is concerned with the structure of the human body, the relationship of various parts and the operation and function of these different parts.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Genetics- it concerns variations in today's world.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Anthropology studies the physical characteristics of man principle of biology and utilizes the findings of anatomy, physiology, Zoology planetology and so on.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Paul Broca (1871), the famous biologist ***defined Physical anthropology as the science whose objective is the study of humanity considered as a four in its part and relationship to the rest of nature.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Differences",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Life science",
+      null,
+      506
+    ],
+    [
+      "h4",
+      "** Anthropology**",
+      null,
+      506
+    ],
+    [
+      "td0",
+      "Biology is not that elaborated an understanding length and breadth of human Skull",
+      null,
+      506
+    ],
+    [
+      "td0",
+      "It is more elaborative. physical Anthropology exam in skull in detail",
+      null,
+      506
+    ],
+    [
+      "td0",
+      "Biology is entire living beings",
+      null,
+      506
+    ],
+    [
+      "td0",
+      "It is concerned with certain aspect of general biology",
+      null,
+      506
+    ],
+    [
+      "td0",
+      "It moves beyond human being",
+      null,
+      506
+    ],
+    [
+      "td0",
+      "It is restricted to Human being",
+      null,
+      506
+    ]
+  ],
+  "external": [],
+  "tables": {
+    "506": [
+      [
+        "Life science",
+        "Anthropology"
+      ],
+      [
+        "Biology is not that elaborated an understanding length and breadth of human Skull",
+        "It is more   elaborative.  physical Anthropology exam in skull in detail"
+      ],
+      [
+        "Biology is  entire living beings",
+        "It is concerned with certain aspect of general biology"
+      ],
+      [
+        "It moves beyond human being",
+        "It is restricted to Human being"
+      ]
+    ]
+  }
+}

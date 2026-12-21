@@ -1,0 +1,875 @@
+{
+  "n": 98,
+  "title": "Six systems of kin terms",
+  "paper": 1,
+  "unit": "2.5",
+  "topic": "Kinship",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER I     /     2.5     /     KINSHIP",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER I     /     2.5     /     KINSHIP",
+          "subtitle"
+        ],
+        [
+          1451.96,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "098    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          87.08,
+          52,
+          1,
+          "#ffffff",
+          "Six systems of kin terms",
+          "title"
+        ],
+        [
+          1056.46,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Hawaiian • Sudanese",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "098-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Six systems of kin terms",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 107,
+          "crop": [
+            50.54,
+            6,
+            364.92,
+            242
+          ],
+          "bounds": [
+            48.62,
+            4.08,
+            1523.67,
+            987.44
+          ]
+        }
+      ],
+      "id": "098-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "Iroquois-type systems contrast cross and parallel kin",
+      "lines": [
+        [
+          16,
+          28.63,
+          22.32,
+          3,
+          "#006f64",
+          "Iroquois-type systems contrast cross and parallel kin",
+          "heading"
+        ],
+        [
+          16,
+          62.61,
+          18.5,
+          0,
+          "#152c41",
+          "Terminology can merge parents with same-sex",
+          "body"
+        ],
+        [
+          16,
+          85.18,
+          18.5,
+          0,
+          "#152c41",
+          "siblings while otherwise differentiating cross",
+          "body"
+        ],
+        [
+          16,
+          107.76,
+          18.5,
+          0,
+          "#152c41",
+          "cousins, matching some structures of descent",
+          "body"
+        ],
+        [
+          16,
+          130.33,
+          18.5,
+          0,
+          "#152c41",
+          "and marriage without predicting every choice. ·",
+          "body"
+        ],
+        [
+          16,
+          152.9,
+          18.5,
+          0,
+          "#152c41",
+          "Bifurcate merging",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "098-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "Crow and Omaha patterns skew generational distinctions",
+      "lines": [
+        [
+          8,
+          28.32,
+          24.45,
+          3,
+          "#225698",
+          "Crow and Omaha patterns skew generational distinctions",
+          "heading"
+        ],
+        [
+          8,
+          68.59,
+          21,
+          0,
+          "#152c41",
+          "Classic ideal types merge certain positions across",
+          "body"
+        ],
+        [
+          8,
+          94.21,
+          21,
+          0,
+          "#152c41",
+          "generations in opposite descent contexts, often",
+          "body"
+        ],
+        [
+          8,
+          119.83,
+          21,
+          0,
+          "#152c41",
+          "associated with emphasis on maternal and",
+          "body"
+        ],
+        [
+          8,
+          145.45,
+          21,
+          0,
+          "#152c41",
+          "paternal lineage respectively.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#225698",
+          "Crow–Omaha comparison",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M524 174L1031 174\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "098-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "Eskimo-type terms distinguish nuclear from collateral family",
+      "lines": [
+        [
+          8,
+          27.12,
+          22.94,
+          3,
+          "#68428f",
+          "Eskimo-type terms distinguish nuclear from collateral family",
+          "heading"
+        ],
+        [
+          8,
+          68.59,
+          21,
+          0,
+          "#152c41",
+          "The conventional label describes systems",
+          "body"
+        ],
+        [
+          8,
+          94.21,
+          21,
+          0,
+          "#152c41",
+          "distinguishing close nuclear relations while",
+          "body"
+        ],
+        [
+          8,
+          119.83,
+          21,
+          0,
+          "#152c41",
+          "grouping multiple categories of cousins and",
+          "body"
+        ],
+        [
+          8,
+          145.45,
+          21,
+          0,
+          "#152c41",
+          "differentiating parents from their siblings.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#68428f",
+          "Historical typology and English example",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 174L1561 174\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "098-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Generation locates relationships relative to ego",
+      "lines": [
+        [
+          8,
+          26.37,
+          21.98,
+          1,
+          "#97530f",
+          "Generation locates relationships relative to ego",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Terms may distinguish parents, siblings,",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "grandparents and descendants or merge certain",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "levels of kin, depending on how the system",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "organizes these positions.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#97530f",
+          "Kroeber's terminological criteria",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M524 381L1031 381\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "098-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Terms alone cannot establish prehistoric marriage forms",
+      "lines": [
+        [
+          8,
+          28.28,
+          24.4,
+          3,
+          "#006f64",
+          "Terms alone cannot establish prehistoric marriage forms",
+          "heading"
+        ],
+        [
+          8,
+          68.59,
+          21,
+          0,
+          "#152c41",
+          "Similar language categories can arise in different",
+          "body"
+        ],
+        [
+          8,
+          94.21,
+          21,
+          0,
+          "#152c41",
+          "institutional histories, so kin terms do not",
+          "body"
+        ],
+        [
+          8,
+          119.83,
+          21,
+          0,
+          "#152c41",
+          "independently prove forms such as earlier group",
+          "body"
+        ],
+        [
+          8,
+          145.45,
+          21,
+          0,
+          "#152c41",
+          "marriage or marriage succession.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#006f64",
+          "critique of speculative genealogy",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 384L1561 384\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "098-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        298.4,
+        87
+      ],
+      "name": "Hawaiian",
+      "lines": [
+        [
+          100.66,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Hawaiian",
+          "heading"
+        ],
+        [
+          101.37,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Generation",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L325.4 646C329.27 646 332.4 642.87 332.4 639L332.4 569C332.4 565.13 329.27 562 325.4 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M36 637L37 637C38.11 637 39 636.11 39 635L39 573C39 571.89 38.11 571 37 571L36 571C34.89 571 34 571.89 34 573L34 635C34 636.11 34.89 637 36 637\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "098-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        342.4,
+        561,
+        298.4,
+        87
+      ],
+      "name": "Eskimo",
+      "lines": [
+        [
+          111.21,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Eskimo",
+          "heading"
+        ],
+        [
+          86.3,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Nuclear family",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M349.4 646L633.8 646C637.67 646 640.8 642.87 640.8 639L640.8 569C640.8 565.13 637.67 562 633.8 562L349.4 562C345.53 562 342.4 565.13 342.4 569L342.4 639C342.4 642.87 345.53 646 349.4 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M344.4 637L345.4 637C346.51 637 347.4 636.11 347.4 635L347.4 573C347.4 571.89 346.51 571 345.4 571L344.4 571C343.29 571 342.4 571.89 342.4 573L342.4 635C342.4 636.11 343.29 637 344.4 637\" fill=\"#225698\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "098-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        650.8,
+        561,
+        298.4,
+        87
+      ],
+      "name": "Iroquois",
+      "lines": [
+        [
+          106.22,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Iroquois",
+          "heading"
+        ],
+        [
+          82.64,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Parallel ≠ cross",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M657.8 646L942.2 646C946.07 646 949.2 642.87 949.2 639L949.2 569C949.2 565.13 946.07 562 942.2 562L657.8 562C653.93 562 650.8 565.13 650.8 569L650.8 639C650.8 642.87 653.93 646 657.8 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M652.8 637L653.8 637C654.91 637 655.8 636.11 655.8 635L655.8 573C655.8 571.89 654.91 571 653.8 571L652.8 571C651.69 571 650.8 571.89 650.8 573L650.8 635C650.8 636.11 651.69 637 652.8 637\" fill=\"#68428f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "098-step3"
+    },
+    {
+      "key": "step4",
+      "type": "step",
+      "box": [
+        959.2,
+        561,
+        298.4,
+        87
+      ],
+      "name": "Omaha–Crow",
+      "lines": [
+        [
+          77.85,
+          32.38,
+          22,
+          1,
+          "#97530f",
+          "Omaha–Crow",
+          "heading"
+        ],
+        [
+          68.3,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Generational skew",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M966.2 646L1250.6 646C1254.47 646 1257.6 642.87 1257.6 639L1257.6 569C1257.6 565.13 1254.47 562 1250.6 562L966.2 562C962.33 562 959.2 565.13 959.2 569L959.2 639C959.2 642.87 962.33 646 966.2 646\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/><path d=\"M961.2 637L962.2 637C963.31 637 964.2 636.11 964.2 635L964.2 573C964.2 571.89 963.31 571 962.2 571L961.2 571C960.09 571 959.2 571.89 959.2 573L959.2 635C959.2 636.11 960.09 637 961.2 637\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "098-step4"
+    },
+    {
+      "key": "step5",
+      "type": "step",
+      "box": [
+        1267.6,
+        561,
+        298.4,
+        87
+      ],
+      "name": "Sudanese",
+      "lines": [
+        [
+          96.71,
+          32.38,
+          22,
+          1,
+          "#b83a25",
+          "Sudanese",
+          "heading"
+        ],
+        [
+          99.73,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Descriptive",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1274.6 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1274.6 562C1270.73 562 1267.6 565.13 1267.6 569L1267.6 639C1267.6 642.87 1270.73 646 1274.6 646\" fill=\"#fbede8\" fill-rule=\"evenodd\"/><path d=\"M1269.6 637L1270.6 637C1271.71 637 1272.6 636.11 1272.6 635L1272.6 573C1272.6 571.89 1271.71 571 1270.6 571L1269.6 571C1268.49 571 1267.6 571.89 1267.6 573L1267.6 635C1267.6 636.11 1268.49 637 1269.6 637\" fill=\"#b83a25\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "098-step5"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Sudanese-type terms distinguish multiple",
+      "lines": [
+        [
+          15,
+          34.59,
+          21,
+          1,
+          "#225698",
+          "Sudanese-type terms distinguish multiple",
+          "heading"
+        ],
+        [
+          15,
+          58.53,
+          21,
+          1,
+          "#225698",
+          "collateral relations",
+          "heading"
+        ],
+        [
+          15,
+          86.86,
+          21.5,
+          0,
+          "#152c41",
+          "The classical descriptive pattern labels",
+          "body"
+        ],
+        [
+          15,
+          113.09,
+          21.5,
+          0,
+          "#152c41",
+          "several relatives separately by side,",
+          "body"
+        ],
+        [
+          15,
+          139.33,
+          21.5,
+          0,
+          "#152c41",
+          "generation and relation, emphasizing that",
+          "body"
+        ],
+        [
+          15,
+          165.55,
+          21.5,
+          0,
+          "#152c41",
+          "broad typological labels are comparative",
+          "body"
+        ],
+        [
+          15,
+          191.79,
+          21.5,
+          0,
+          "#152c41",
+          "abstractions.",
+          "body"
+        ],
+        [
+          15,
+          223.22,
+          18,
+          1,
+          "#225698",
+          "Bifurcate collateral pattern",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "098-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "Lewis Henry Morgan",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#006f64",
+          "Lewis Henry Morgan",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Five family forms and kin terms · Ancient",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "Society (1877), Systems of Consanguinity and",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "Affinity (1871) · Reconstruction and",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "comparative evidence",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "098-detail2"
+    },
+    {
+      "key": "detail3",
+      "type": "fact",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "Kin terms in Indian regional research",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#68428f",
+          "Kin terms in Indian regional research",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Karve and later scholarship · Shows how",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "systematic linguistic comparison can be",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "checked against residence and marriage.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1078 892L1555 892C1560.53 892 1565 887.53 1565 882L1565 671C1565 665.47 1560.53 661 1555 661L1078 661C1072.47 661 1068 665.47 1068 671L1068 882C1068 887.53 1072.47 892 1078 892\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "098-detail3"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          82.1,
+          36.93,
+          25,
+          1,
+          "#ffffff",
+          "Iroquois terminology merges parallel cousins with siblings. Crow and Omaha skew generations in different directions.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "098-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper I    /    2.5     •     Bank entries 228, 259, 112, 162",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper I    /    2.5     •     Bank entries 228, 259, 112, 162",
+          "source"
+        ],
+        [
+          1209.18,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper I dimension bank   /   098",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "098-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

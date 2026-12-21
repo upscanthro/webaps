@@ -1,0 +1,929 @@
+{
+  "n": 211,
+  "title": "Stone Age India at a glance",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER II     /     1.1     /     INDIAN ARCHAEOLOGY",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER II     /     1.1     /     INDIAN ARCHAEOLOGY",
+          "subtitle"
+        ],
+        [
+          1460.64,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "211    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          87.08,
+          52,
+          1,
+          "#ffffff",
+          "Stone Age India at a glance",
+          "title"
+        ],
+        [
+          1091.31,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Handaxe • Celt",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "211-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Stone Age India at a glance",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 227,
+          "crop": [
+            50.54,
+            6,
+            364.92,
+            242
+          ],
+          "bounds": [
+            48.62,
+            4.08,
+            1523.67,
+            987.44
+          ]
+        }
+      ],
+      "id": "211-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "Read the working edge",
+      "lines": [
+        [
+          16,
+          29.96,
+          24,
+          1,
+          "#97530f",
+          "Read the working edge",
+          "heading"
+        ],
+        [
+          16,
+          60.41,
+          19.5,
+          0,
+          "#152c41",
+          "A handaxe is worked on both faces. A",
+          "body"
+        ],
+        [
+          16,
+          84.2,
+          19.5,
+          0,
+          "#152c41",
+          "prepared core yields a planned flake. A",
+          "body"
+        ],
+        [
+          16,
+          107.98,
+          19.5,
+          0,
+          "#152c41",
+          "backed microlith fits a haft. A polished celt",
+          "body"
+        ],
+        [
+          16,
+          131.78,
+          19.5,
+          0,
+          "#152c41",
+          "carries a ground cutting edge.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "211-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "Pioneers and landscapes",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#225698",
+          "Pioneers and landscapes",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Foote identified a handaxe at Pallavaram in 1863.",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "De Terra and Paterson studied the Soan terraces.",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "H. D. Sankalia investigated Nevasa in the Pravara",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "valley. V. N. Misra worked at Bagor.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 171L1031 171\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "211-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "Ground & Polished Stone Tools (Celts)",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#68428f",
+          "Ground & Polished Stone Tools (Celts)",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Axes, adzes, chisels (for forest clearance,",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "woodworking). Made by pecking, grinding,",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "polishing hard rocks.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 171L1561 171\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "211-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Tool Technology",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#97530f",
+          "Tool Technology",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Shift to flake-based tools from prepared cores",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "(Levallois technique influence in some areas).",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "Points, scrapers, borers. Smaller, lighter tools. Raw",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "material diversification.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 381L1031 381\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "211-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Narmada Man",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#006f64",
+          "Narmada Man",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Central Narmada Valley, Madhya Pradesh. Sonakia",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "found a partial calvarium in 1982 · its taxonomy",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "and age require separate arguments.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 381L1561 381\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "211-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        287.2,
+        87
+      ],
+      "name": "Handaxe",
+      "lines": [
+        [
+          19.55,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "1",
+          "heading"
+        ],
+        [
+          112.89,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Handaxe",
+          "heading"
+        ],
+        [
+          113.39,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Acheulean",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L314.2 646C318.07 646 321.2 642.87 321.2 639L321.2 569C321.2 565.13 318.07 562 314.2 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M72 603C72 594.72 65.28 588 57 588C48.72 588 42 594.72 42 603C42 611.28 48.72 618 57 618C65.28 618 72 611.28 72 603\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M323.2 603L337.8 603\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "211-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        345.2,
+        561,
+        287.2,
+        87
+      ],
+      "name": "Prepared flake",
+      "lines": [
+        [
+          17.96,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "2",
+          "heading"
+        ],
+        [
+          81.87,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Prepared flake",
+          "heading"
+        ],
+        [
+          77.39,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Middle Palaeolithic",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M352.2 646L625.4 646C629.27 646 632.4 642.87 632.4 639L632.4 569C632.4 565.13 629.27 562 625.4 562L352.2 562C348.33 562 345.2 565.13 345.2 569L345.2 639C345.2 642.87 348.33 646 352.2 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M383.2 603C383.2 594.72 376.48 588 368.2 588C359.92 588 353.2 594.72 353.2 603C353.2 611.28 359.92 618 368.2 618C376.48 618 383.2 611.28 383.2 603\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M343.2 603L335.26 607.24L335.26 598.76L343.2 603\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M634.4 603L649 603\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "211-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        656.4,
+        561,
+        287.2,
+        87
+      ],
+      "name": "Blade",
+      "lines": [
+        [
+          17.84,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "3",
+          "heading"
+        ],
+        [
+          130.47,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Blade",
+          "heading"
+        ],
+        [
+          80.4,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Upper Palaeolithic",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M663.4 646L936.6 646C940.47 646 943.6 642.87 943.6 639L943.6 569C943.6 565.13 940.47 562 936.6 562L663.4 562C659.53 562 656.4 565.13 656.4 569L656.4 639C656.4 642.87 659.53 646 663.4 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M694.4 603C694.4 594.72 687.68 588 679.4 588C671.12 588 664.4 594.72 664.4 603C664.4 611.28 671.12 618 679.4 618C687.68 618 694.4 611.28 694.4 603\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M654.4 603L646.46 607.24L646.46 598.76L654.4 603\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M945.6 603L960.2 603\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "211-step3"
+    },
+    {
+      "key": "step4",
+      "type": "step",
+      "box": [
+        967.6,
+        561,
+        287.2,
+        87
+      ],
+      "name": "Microlith",
+      "lines": [
+        [
+          17.59,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "4",
+          "heading"
+        ],
+        [
+          112.84,
+          32.38,
+          22,
+          1,
+          "#97530f",
+          "Microlith",
+          "heading"
+        ],
+        [
+          114.78,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Mesolithic",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M974.6 646L1247.8 646C1251.67 646 1254.8 642.87 1254.8 639L1254.8 569C1254.8 565.13 1251.67 562 1247.8 562L974.6 562C970.73 562 967.6 565.13 967.6 569L967.6 639C967.6 642.87 970.73 646 974.6 646\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/><path d=\"M1005.6 603C1005.6 594.72 998.88 588 990.6 588C982.32 588 975.6 594.72 975.6 603C975.6 611.28 982.32 618 990.6 618C998.88 618 1005.6 611.28 1005.6 603\" fill=\"#97530f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M965.6 603L957.66 607.24L957.66 598.76L965.6 603\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M1256.8 603L1271.4 603\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "211-step4"
+    },
+    {
+      "key": "step5",
+      "type": "step",
+      "box": [
+        1278.8,
+        561,
+        287.2,
+        87
+      ],
+      "name": "Celt",
+      "lines": [
+        [
+          18.02,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "5",
+          "heading"
+        ],
+        [
+          138.9,
+          32.38,
+          22,
+          1,
+          "#b83a25",
+          "Celt",
+          "heading"
+        ],
+        [
+          121.35,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Neolithic",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1285.8 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1285.8 562C1281.93 562 1278.8 565.13 1278.8 569L1278.8 639C1278.8 642.87 1281.93 646 1285.8 646\" fill=\"#fbede8\" fill-rule=\"evenodd\"/><path d=\"M1316.8 603C1316.8 594.72 1310.08 588 1301.8 588C1293.52 588 1286.8 594.72 1286.8 603C1286.8 611.28 1293.52 618 1301.8 618C1310.08 618 1316.8 611.28 1316.8 603\" fill=\"#b83a25\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1276.8 603L1268.86 607.24L1268.86 598.76L1276.8 603\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "211-step5"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Chopani-Mando",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#225698",
+          "Chopani-Mando",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Transition from Epi-Paleolithic to Mesolithic.",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "Microliths, crude handmade pottery in later",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "phase (claims of early rice debated).",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "Evidence of huts.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "211-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "Mahadaha & Sarai Nahar Rai",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#006f64",
+          "Mahadaha & Sarai Nahar Rai",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Open-air settlements, numerous burials",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "(extended, some with microliths in body,",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "ornaments), hearths, evidence of",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "conflict/violence in some skeletal remains.",
+          "body"
+        ],
+        [
+          15,
+          173.91,
+          21.5,
+          0,
+          "#152c41",
+          "Microliths, bone tools.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "211-detail2"
+    },
+    {
+      "key": "map",
+      "type": "map",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "Regional comparison",
+      "lines": [
+        [
+          126.46,
+          206.01,
+          13,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          235.98,
+          70.28,
+          14,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          258,
+          72.66,
+          17.5,
+          1,
+          "#152c41",
+          "Pallavaram · handaxe",
+          "label"
+        ],
+        [
+          107.75,
+          137.35,
+          13,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          234.59,
+          111.28,
+          14,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          258,
+          113.66,
+          17.5,
+          1,
+          "#152c41",
+          "Bhimbetka · shelters",
+          "label"
+        ],
+        [
+          85.54,
+          120.41,
+          13,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          234.48,
+          152.28,
+          14,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          258,
+          154.66,
+          17.5,
+          1,
+          "#152c41",
+          "Bagor · microliths",
+          "label"
+        ],
+        [
+          88.58,
+          60.01,
+          13,
+          1,
+          "#ffffff",
+          "4",
+          "label"
+        ],
+        [
+          234.27,
+          193.28,
+          14,
+          1,
+          "#ffffff",
+          "4",
+          "label"
+        ],
+        [
+          258,
+          195.66,
+          17.5,
+          1,
+          "#152c41",
+          "Burzahom · pits",
+          "label"
+        ],
+        [
+          1,
+          23.17,
+          23,
+          1,
+          "#0d2845",
+          "Regional comparison",
+          "label"
+        ],
+        [
+          368.2,
+          22.06,
+          14,
+          2,
+          "#364f63",
+          "Approximate sites",
+          "label"
+        ]
+      ],
+      "vectors": "<svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1068 873L1287 873L1287 694L1068 694L1068 873\" fill=\"#e1f2f4\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1285.26 807.47L1285.93 808.74L1286 809.27L1285.26 807.47\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1321.58 842.57L1327.77 850.3L1331.49 864.45L1324 877.04L1326.4 865.29L1318.47 831.78L1312.57 825.6L1311.17 831.67L1307.67 830.32L1302.33 837.59L1302.09 834.61L1298.55 837.08L1299.55 833.91L1296.62 836.08L1297.39 834.8L1297.76 832.02L1294.37 835.8L1296.95 824.99L1293.18 812.29L1292.24 815.95L1289.18 812.67L1291.57 813.33L1292.63 812.31L1290.93 808.6L1286.71 807.43L1286.99 809.41L1285.62 807.19L1286.33 804.27L1284.92 807.25L1280.15 799.99L1287.03 792.53L1288.05 779.99L1293.6 781.54L1300.52 762.49L1307.47 758.1L1314.2 759.28L1312.43 755.75L1317.14 749.28L1324.94 755.9L1325.47 762.46L1316.93 780.93L1326.22 779.54L1326.18 786.19L1330.85 787.93L1328.15 793.25L1333.64 794L1335.33 798.25L1342.09 796.81L1334.72 805.9L1320.43 809.44L1315.8 818.06L1326.48 833L1321.58 842.57\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1431.02 790.67L1429.28 786.62L1426.44 786.76L1425.03 788.08L1426.9 793.24L1424.7 790.35L1426.33 793.08L1424.15 792.88L1422.96 795.3L1405.37 798.2L1403.98 802.24L1406.58 804.79L1404.83 806.34L1400.11 796.06L1384.64 797.07L1379.9 794.57L1380.8 788.82L1370.62 784.91L1361.31 790.82L1345.83 790.93L1346.13 800.21L1341.49 795.92L1335.16 798.19L1333.64 794L1328.15 793.25L1330.85 787.93L1326.18 786.19L1326.22 779.54L1316.93 780.93L1325.47 762.46L1324.94 755.9L1317.99 749.47L1309.9 750.09L1307.47 743.57L1297.06 743.9L1281.89 754.22L1265.66 750.61L1257.54 757.71L1255.49 752.26L1237.36 753.74L1210.58 736.9L1203.77 739.03L1187.66 730.21L1185.18 721.67L1192.83 720.77L1187.91 714.75L1189.12 709.33L1182.83 701.4L1169.9 699.23L1167.31 693.16L1157.61 690.14L1163 688.25L1160.72 680.93L1153.72 680.08L1152.45 674.15L1160.71 666.85L1170.91 667.99L1174.68 663.37L1197.89 656.34L1197.29 652.14L1201.77 648.66L1199.69 637.79L1195.32 636.58L1213.79 635.06L1217.11 620.72L1234.17 621.79L1235.68 612.78L1243.54 607.64L1250.13 607.23L1251.06 611.29L1267.54 617.61L1272.37 625.23L1271.18 634.63L1302.34 640.87L1309.01 651.6L1344.54 652.88L1368.29 659.43L1405.71 651.28L1416.22 644.89L1412.53 640.14L1415.6 635.64L1427.94 637.66L1453.82 625.09L1470.77 624.49L1461.73 615.49L1443.64 617.43L1440.88 614.35L1448.94 602.7L1456.88 604.86L1466.96 600.93L1477.14 586.9L1472 582.47L1477.6 578.94L1496.66 576.94L1510.49 580.39L1523.69 602.93L1545.3 609.35L1547.83 617.48L1573.14 613.44L1561.98 635.17L1553.4 633.59L1547.07 637.01L1549.46 647.07L1544.3 652.92L1539.81 649.72L1538.6 653.53L1527.1 656.62L1527.87 660.87L1517.77 658.39L1500.13 671.5L1494.12 671.63L1479.9 679.16L1485.15 674.49L1480.2 673.6L1487.62 666.89L1484.64 663.49L1464.38 676.34L1456.04 676.47L1456.04 681.52L1464.54 683.45L1465.89 689.78L1476.85 685.27L1490.29 688.19L1489.04 691.71L1472.44 696.34L1466.21 704.78L1473.54 709.52L1477.49 720.64L1485.07 727.33L1469.11 723L1469.06 724.09L1471.82 725.79L1476.94 725.59L1485.39 732.92L1477.5 737.12L1476.58 736.5L1475.07 736.44L1474.74 736.53L1474.38 737.33L1473.55 737.17L1472.79 737.85L1480.41 736.82L1483.63 739.49L1485.1 739.99L1486.49 740.01L1481.71 742.49L1485.35 742.02L1481.47 745L1482.94 747.92L1479.64 747.17L1482.85 751.13L1475.63 752.21L1477.75 753.8L1472.7 762.32L1468.69 761.61L1471.43 764.25L1465.53 765.76L1466.59 766.99L1467.16 767.15L1469.68 766.75L1469.39 771.19L1466.99 769.49L1462.27 776.78L1459.1 775.76L1456.56 777.32L1458.87 778.73L1447.83 784.54L1447.63 787.84L1431.02 790.67\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1142.58 871L1142.44 871.11L1142.58 870.91L1142.58 871\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1286.06 851.61L1286.19 851.88L1285.76 851.7L1286.06 851.61\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1202.42 836.69L1202.79 837.42L1202.28 836.93L1202.42 836.69\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1281.9 871.09L1282.63 873.34L1281.59 873.31L1281.9 871.09\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1146.51 868.66L1146.69 868.3L1146.55 868.78L1146.51 868.66\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1280.44 865.95L1280.91 866.32L1280.68 866.42L1280.44 865.95\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1283.74 866.94L1283.03 867.46L1283.32 866.57L1283.74 866.94\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1148.12 866.65L1148.17 866.69L1148.13 866.76L1148.12 866.65\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1286.54 861.87L1286.48 862.55L1286.24 862.12L1286.54 861.87\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1286 862.96L1286.29 863.88L1285.46 863.25L1286 862.96\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1285.91 852.31L1283.88 866.66L1282.56 864.16L1285.91 852.31\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1283.65 856.56L1283.93 857.17L1283.65 857.69L1283.65 856.56\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1134.36 803.01L1120.17 792.28L1128.66 790.44L1130.9 786.71L1121.94 788.44L1116.58 784.36L1119.32 781.38L1114.92 781.63L1118.81 778.26L1134.89 777.7L1124.23 759.01L1129.79 752.91L1140.25 753.33L1159.52 731.75L1158.77 726.64L1164.34 723.64L1154.9 717.12L1156.85 711.93L1153.46 708.94L1156.95 706.38L1167.35 708.17L1182.83 701.4L1192.86 720.3L1185.18 721.67L1187.66 730.21L1203.21 737.75L1196.55 747.23L1236.44 762.87L1251.44 764.22L1252.07 753.65L1255.49 752.26L1258.95 761.11L1278.11 761.23L1276.41 754.65L1297.06 743.9L1307.47 743.57L1309.9 750.09L1315.6 751.49L1314.2 759.28L1307.47 758.1L1300.52 762.49L1293.6 781.54L1288.05 779.99L1284.98 794.61L1280.73 782.59L1276.09 787.81L1273.03 783.21L1282.27 774.15L1263.92 771.69L1262.78 765.23L1253.96 762.55L1252 767.93L1258.16 771.76L1251.55 776.09L1256.47 778.56L1258.85 796.95L1255.94 792.9L1253.15 797.38L1252.76 793.16L1250.75 791.39L1252.53 793.69L1243.94 798.94L1240.56 808.09L1232.58 809.6L1212.19 831.64L1198.23 837.69L1195.28 875.01L1191.51 875.11L1188.83 880.72L1191.76 881.67L1192.54 882.75L1185.37 883.15L1179.53 890.16L1172.5 884.44L1151.19 835.23L1145.68 809.11L1145.09 798.54L1149 795.98L1144.66 794.48L1145.17 792.97L1146.36 793.18L1147.52 792.78L1147.44 792.37L1143.94 791.79L1142.23 792.4L1141.93 799.79L1134.36 803.01\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1257.17 797.54L1257.67 797.3L1257.65 797.54L1257.17 797.54\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1255.42 795.51L1256.01 794.95L1255.85 795.77L1255.42 795.51\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1252.35 796.86L1252.22 795.28L1252.41 795.21L1252.35 796.86\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1252.26 795.08L1251.9 795.05L1252.12 794.67L1252.26 795.08\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1181.15 701.37L1175.98 704.02L1174.11 700.33L1178.28 701.53L1181.15 701.37\" fill=\"#f4e9ce\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1181.15 701.37L1178.28 701.53L1174.11 700.33L1175.98 704.02Z\" fill=\"none\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1066.31 729.24L1070.98 733.38L1064.38 740.19L1081.43 759.07L1071.19 765.21L1068.29 773.24L1040.05 768.25L1036.59 758.92L1031.87 758.77L1022.69 763.35L1015.29 761.89L999.34 753.46L990.05 737.79L982.68 735.67L979.04 739.21L971.9 722.77L962.82 718.87L957.88 711.85L964.35 699.16L957.47 697.94L949.79 684.78L948.48 674.66L952.44 671.92L965.69 678.05L975.63 672.37L976.01 678.47L981.94 681.13L983.26 686.34L1002.84 693.88L1017.34 692.24L1016.65 688.65L1034.02 682.37L1053.83 687.36L1066.74 694.01L1067.45 701.01L1061.93 711.11L1066.31 729.24\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1064.38 740.19L1071.14 732.09L1064.22 728.92L1062.44 718.16L1064.9 715.03L1061.96 710.71L1067.31 700.52L1077.11 703.07L1098.24 687.03L1113.83 691.52L1122.67 690.21L1133.98 680.87L1138.44 684.82L1138.53 693.04L1150.13 687.81L1152.98 689.52L1157.15 688.07L1159.53 688.3L1161.12 689.42L1138.52 694.74L1134.75 711.3L1126.56 711.55L1129.46 716.36L1123.84 718.48L1122.62 725.85L1104.69 730.98L1101.23 740.35L1086.7 743.44L1064.38 740.19\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1109.71 780.49L1109.46 780.2L1110.11 780.2L1109.71 780.49\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1118.81 778.26L1110.07 781.29L1110.44 780.05L1107.82 776.3L1108.46 775.29L1104.39 774.76L1104.83 772.06L1102.47 769.34L1070.41 773.39L1071.19 765.21L1081.43 759.07L1064.38 740.19L1086.7 743.44L1101.23 740.35L1104.69 730.98L1122.62 725.85L1123.84 718.48L1129.46 716.36L1126.56 711.55L1134.75 711.3L1138.52 694.74L1159.54 690.64L1167.31 693.16L1175.88 704.55L1167.35 708.17L1154.43 707.25L1155 717.33L1164.34 723.64L1158.77 726.64L1159.52 731.75L1140.25 753.33L1129.79 752.91L1124.23 759.01L1134.89 777.7L1118.81 778.26\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1269.21 787.19L1269.77 787.99L1268.67 787.59L1269.21 787.19\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1268.31 786.99L1268.72 787.07L1268.4 787.37L1268.31 786.99\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1269.21 785.35L1268.52 785.23L1268.13 784.77L1268.88 785.02L1269.21 785.35\" fill=\"#f4e9ce\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1269.21 785.35L1268.88 785.02L1268.13 784.77L1268.52 785.23Z\" fill=\"none\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1258.6 794.88L1259.19 796.23L1258.64 795.74L1258.6 794.88\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1277.93 796.2L1278.82 797.15L1278.17 797.89L1277.93 796.2\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1278.17 795.23L1277.79 796.2L1278.03 794.78L1278.17 795.23\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1267.46 794.73L1267.88 794.31L1267.39 795.39L1267.46 794.73\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1267.84 793.98L1267.51 794.5L1267.64 794.16L1267.84 793.98\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1268.64 795.26L1269.35 794.73L1268.89 795.17L1268.64 795.26\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1267.88 794.73L1268.52 794.47L1268.03 795L1267.88 794.73\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1269.44 791.39L1269.7 791.7L1269.58 792.19L1269.44 791.39\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1271.89 793.03L1271.94 792.53L1272.04 792.69L1271.89 793.03\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1272.02 792.23L1271.62 792.71L1271.89 791.81L1272.02 792.23\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1268.75 794.35L1268.5 794.07L1269.39 793.18L1268.75 794.35\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1272.57 791.64L1273.34 792.74L1272.32 793.68L1272.57 791.64\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1269.86 791.25L1271.06 791.32L1269.7 794.36L1269.86 791.25\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1271.51 793.21L1271.76 793.31L1271.57 793.51L1271.51 793.21\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1266.89 784.21L1267.12 795.2L1265.24 790.94L1259.73 796.69L1256.47 778.56L1251.55 776.09L1258.16 771.76L1252 767.93L1253.96 762.55L1262.78 765.23L1263.92 771.69L1282.27 774.15L1272.97 782.46L1276.09 787.81L1280.73 782.59L1281.18 803L1278.31 791.39L1275.43 788.08L1271.65 790.28L1269.49 783.27L1266.89 784.21\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1269.63 791.39L1269.67 790.98L1269.77 791.29L1269.63 791.39\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1272.91 790.94L1273.44 791.06L1272.84 791.13L1272.91 790.94\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1275.13 791.19L1275.89 791.02L1275.88 791.54L1275.13 791.19\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1268.43 788.35L1268.76 789.41L1268.31 789.03L1268.43 788.35\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1098.24 687.03L1074.31 703.82L1067.31 700.52L1066.59 693.52L1039.11 682.21L1016.65 688.65L1017.13 677.82L1011.47 676L1010.94 674.48L1012.26 672.66L1011.85 673.62L1014.27 674.02L1015.41 673.6L1008.54 667.01L1009.78 662.88L1015.32 666.04L1022.53 663.21L1016 655.72L1010.08 656.68L1009.55 663.12L1006.48 658.31L1010.21 655.7L1018.09 654.25L1027.23 661.54L1037.97 661.71L1037.56 657.5L1048.17 654.53L1046.57 651.83L1057.65 654.48L1059.21 660.78L1069.96 661.75L1076.42 671.11L1104.27 684.35L1102.99 688.79L1098.24 687.03\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1278.11 761.23L1256.44 758.85L1264.22 750.95L1276.45 753.41L1279.55 757.86L1278.11 761.23\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1231.3 750.71L1252.53 754.06L1251.91 763.64L1218.91 757.6L1196.53 746.68L1198.84 740.89L1207.42 736.35L1231.3 750.71\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><path d=\"M1208.27 856.5C1208.27 850.42 1203.34 845.5 1197.27 845.5C1191.19 845.5 1186.27 850.42 1186.27 856.5C1186.27 862.58 1191.19 867.5 1197.27 867.5C1203.34 867.5 1208.27 862.58 1208.27 856.5\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 720.5C1319 713.87 1313.63 708.5 1307 708.5C1300.37 708.5 1295 713.87 1295 720.5C1295 727.13 1300.37 732.5 1307 732.5C1313.63 732.5 1319 727.13 1319 720.5\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1190.84 787.84C1190.84 781.76 1185.92 776.84 1179.84 776.84C1173.77 776.84 1168.84 781.76 1168.84 787.84C1168.84 793.91 1173.77 798.84 1179.84 798.84C1185.92 798.84 1190.84 793.91 1190.84 787.84\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 761.5C1319 754.87 1313.63 749.5 1307 749.5C1300.37 749.5 1295 754.87 1295 761.5C1295 768.13 1300.37 773.5 1307 773.5C1313.63 773.5 1319 768.13 1319 761.5\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1168.73 770.9C1168.73 764.82 1163.81 759.9 1157.73 759.9C1151.66 759.9 1146.73 764.82 1146.73 770.9C1146.73 776.97 1151.66 781.9 1157.73 781.9C1163.81 781.9 1168.73 776.97 1168.73 770.9\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 802.5C1319 795.87 1313.63 790.5 1307 790.5C1300.37 790.5 1295 795.87 1295 802.5C1295 809.13 1300.37 814.5 1307 814.5C1313.63 814.5 1319 809.13 1319 802.5\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1171.97 710.5C1171.97 704.42 1167.05 699.5 1160.97 699.5C1154.9 699.5 1149.97 704.42 1149.97 710.5C1149.97 716.58 1154.9 721.5 1160.97 721.5C1167.05 721.5 1171.97 716.58 1171.97 710.5\" fill=\"#97530f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 843.5C1319 836.87 1313.63 831.5 1307 831.5C1300.37 831.5 1295 836.87 1295 843.5C1295 850.13 1300.37 855.5 1307 855.5C1313.63 855.5 1319 850.13 1319 843.5\" fill=\"#97530f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "211-map"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          38.89,
+          36.93,
+          25,
+          1,
+          "#ffffff",
+          "These are technological tendencies with regional overlap. Date an assemblage through its context before assigning a period.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "211-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper II    /    1.1     •     Bank entries 215, 82, 20, 202     •     Archaeology bank A3",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper II    /    1.1     •     Bank entries 215, 82, 20, 202     •     Archaeology bank A3",
+          "source"
+        ],
+        [
+          1230.6,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper II answer bank   /   211",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "211-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

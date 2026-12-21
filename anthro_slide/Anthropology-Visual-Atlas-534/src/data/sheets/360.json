@@ -1,0 +1,304 @@
+{
+  "n": 360,
+  "title": "Forensics and demography",
+  "paper": 1,
+  "unit": "1.3",
+  "topic": "Branches of anthropology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "360-point0",
+      "key": "point0",
+      "name": "Forensic question",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Forensic question",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Estimate a biological profile from remains, then compare individualising evidence with records.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "360-point1",
+      "key": "point1",
+      "name": "Professionalisation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Professionalisation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The notes trace specialist work from 1939 to the American Board of Forensic Anthropology in 1978.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "360-point2",
+      "key": "point2",
+      "name": "Demography",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Demography",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Age–sex composition, fertility, mortality and migration explain population structure and growth.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "360-point3",
+      "key": "point3",
+      "name": "Sex and age",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sex and age",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Estimates with uncertainty",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "360-point4",
+      "key": "point4",
+      "name": "Identification",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Identification",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ante-mortem ↔ post-mortem records",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "360-point5",
+      "key": "point5",
+      "name": "Population change",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Population change",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Births − deaths + net migration",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "360-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Skeleton → biological profile • population → age–sex structure",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "360-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "**Forensic Anthropology: **\nIn 1939, forensic anthropology developed as a specific branch of physical anthropology due to the pioneering contribution made by W.M. Krogman.\nIn 1965, Kerley published a work on the estimation of age at death in skeleton. This method was then revised and improved by Atilqvist and Damstern (1975), and **Thompson **(1979).\nIn 1978, American Board of Forensic Anthropology was established.\nThe efforts of **Sherwood Washburn **towards the reintroduction of field work tradition during the 1950s and 1960s paved the way for the development of contemporary\nForensic anthropology deals with the identification of human skeletal remains for legal purposes. Forensic anthropologists are able to identify murder victims, missing persons or people who have died in accidents and disasters through a detailed study and analysis of the human remnants. In many instances forensic anthropologists have identified victims who died as a result of human abuses in different parts of the world.\nDemography\nThe study of demography is directly related to fertility and mortality and these two factors are specifically influenced by heredity and environment.\nDemographic study involves the use of various statistical data and their subsequent analysis.\nDemographic study is centred round the nature, growth, age-sex structure, spatial distribution, migration in addition to fertility and mortality of populations. The studies of physical anthropology can be broadly divided into two:\nClassical anthropology: It relies on anthropometric measurement computing indices and other statistics. Also,it focuses heavily on data collection and tabulation.\nNew physical Anthropology: It focuses on comprehending and interpreting data. The term coined by** Sherwood Washburn** in (1951).It refer to the study of the mechanism of human evolution",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h4",
+      "**Forensic Anthropology: **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "In 1939, forensic anthropology developed as a specific branch of physical anthropology due to the pioneering contribution made by W.M. Krogman.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "In 1965, Kerley published a work on the estimation of age at death in skeleton. This method was then revised and improved by Atilqvist and Damstern (1975), and **Thompson **(1979).",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "In 1978, American Board of Forensic Anthropology was established.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The efforts of **Sherwood Washburn **towards the reintroduction of field work tradition during the 1950s and 1960s paved the way for the development of contemporary",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Forensic anthropology deals with the identification of human skeletal remains for legal purposes. Forensic anthropologists are able to identify murder victims, missing persons or people who have died in accidents and disasters through a detailed study and analysis of the human remnants. In many instances forensic anthropologists have identified victims who died as a result of human abuses in different parts of the world.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Demography",
+      null,
+      0
+    ],
+    [
+      "p1",
+      "The study of demography is directly related to fertility and mortality and these two factors are specifically influenced by heredity and environment.",
+      null,
+      0
+    ],
+    [
+      "p1",
+      "Demographic study involves the use of various statistical data and their subsequent analysis.",
+      null,
+      0
+    ],
+    [
+      "p1",
+      "Demographic study is centred round the nature, growth, age-sex structure, spatial distribution, migration in addition to fertility and mortality of populations. The studies of physical anthropology can be broadly divided into two:",
+      null,
+      0
+    ],
+    [
+      "p1",
+      "Classical anthropology: It relies on anthropometric measurement computing indices and other statistics. Also,it focuses heavily on data collection and tabulation.",
+      null,
+      0
+    ],
+    [
+      "p1",
+      "New physical Anthropology: It focuses on comprehending and interpreting data. The term coined by** Sherwood Washburn** in (1951).It refer to the study of the mechanism of human evolution",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

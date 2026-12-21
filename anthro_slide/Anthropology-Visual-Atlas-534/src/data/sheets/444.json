@@ -1,0 +1,370 @@
+{
+  "n": 444,
+  "title": "Mesolithic households and burials",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Mesolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "444-point0",
+      "key": "point0",
+      "name": "Food",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Food",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hunting, fishing and gathering continued. Claims for domestic animals depend on phase and species identification.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "444-point1",
+      "key": "point1",
+      "name": "Shelter",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shelter",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Langhnaj screens, Tilwara circular huts and Sarai Nahar Rai rectangular structures suggest varied occupations.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "444-point2",
+      "key": "point2",
+      "name": "Mortuary evidence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mortuary evidence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare posture, associated objects and grave location before inferring belief or rank.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "444-point3",
+      "key": "point3",
+      "name": "Langhnaj",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Langhnaj",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Wind screens",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "444-point4",
+      "key": "point4",
+      "name": "Birbhanpur",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Birbhanpur",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Circular structures",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "444-point5",
+      "key": "point5",
+      "name": "Sarai Nahar Rai",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sarai Nahar Rai",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Rectangular structures",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "444-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Langhnaj · screens → Tilwara · huts → Sarai Nahar Rai · graves",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "444-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Socio-Economic:\nMeans of Sustenance\nThis period is also a part of the stone age.\nThe people of this age lived on hunting, fishing and food gathering initially but later on they also domesticated animals and cultivated plants, thereby paving the way for agriculture.\nThe first animal to be domesticated was the wild ancestor of the dog.\nSheep and goats were the most common domesticated animals.\nHabitation\nThe first human colonization of the Ganga plains is from the Mesolithic period too.\nThe Mesolithic people lived in semi-permanent settlements along with occupying caves and open grounds.\nThe shelters include:\n**Caves and rock shelters (Bhimbetka), **\n**Wind screen (Langhnaj) **\n**Wattle huts and wind breaks (Bagor), **\n**Circular huts (Tilwara), and **\n**Circular houses (Birbhanpur) and **\n**Rectangular huts (Sarai Nahar Rai)\n**\nBurial practice\nLanghnaj in Gujarat and Moharana Pahara in Uttar Pradesh have the earliest evidence of burial of the dead.\nThe people of this era believed in life after death and hence they buried the dead with food items and other goods.\nPottery\nProbably, during its later stage, man started to make clay-pottery.\nThough pottery is absent at most Mesolithic sites, they have been found in Langhnaj (Gujarat) and in the Kaimur region of Mirzapur (U.P).",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "Socio-Economic:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Means of Sustenance",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "This period is also a part of the stone age.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The people of this age lived on hunting, fishing and food gathering initially but later on they also domesticated animals and cultivated plants, thereby paving the way for agriculture.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The first animal to be domesticated was the wild ancestor of the dog.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Sheep and goats were the most common domesticated animals.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Habitation",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The first human colonization of the Ganga plains is from the Mesolithic period too.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The Mesolithic people lived in semi-permanent settlements along with occupying caves and open grounds.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The shelters include:",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Caves and rock shelters (Bhimbetka), **",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Wind screen (Langhnaj) **",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Wattle huts and wind breaks (Bagor), **",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Circular huts (Tilwara), and **",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Circular houses (Birbhanpur) and **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "**Rectangular huts (Sarai Nahar Rai)",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "**",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Burial practice",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Langhnaj in Gujarat and Moharana Pahara in Uttar Pradesh have the earliest evidence of burial of the dead.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The people of this era believed in life after death and hence they buried the dead with food items and other goods.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Pottery",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Probably, during its later stage, man started to make clay-pottery.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Though pottery is absent at most Mesolithic sites, they have been found in Langhnaj (Gujarat) and in the Kaimur region of Mirzapur (U.P).",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

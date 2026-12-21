@@ -1,0 +1,290 @@
+{
+  "n": 388,
+  "title": "Modern evolutionary synthesis",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "388-point0",
+      "key": "point0",
+      "name": "Synthesis",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Synthesis",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Population genetics connected Mendelian inheritance with Darwinian selection in the 20th century.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "388-point1",
+      "key": "point1",
+      "name": "Supply",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Supply",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mutation introduces alleles. Recombination changes combinations of existing variants.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "388-point2",
+      "key": "point2",
+      "name": "Frequency change",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Frequency change",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Selection, drift and migration alter allele frequencies. Reproductive isolation can promote divergence.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "388-point3",
+      "key": "point3",
+      "name": "Fisher, Haldane, Wright",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Fisher, Haldane, Wright",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mathematical population genetics",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "388-point4",
+      "key": "point4",
+      "name": "Dobzhansky",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dobzhansky",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Genetics and the Origin of Species",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "388-point5",
+      "key": "point5",
+      "name": "Mayr",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mayr",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Geography and speciation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "388-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mendelian inheritance + Darwinian selection → population genetics",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "388-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "1.4 Human Evolution and Emergence of Man: (c) Synthetic theory of evolution; Brief outline of terms and concepts of evolutionary biology (Dollo’s rule, Cope’s rule, Gause’s rule, parallelism, convergence, adaptive radiation, and mosaic evolution). Part III\nSynthetic Theory of Evolution PYQ 2013 2020\nThe Modern Synthetic Theory of Evolution describes the evolution of life in terms of genetic changes occurring in the population that leads to the formation of new species.The need of this theory arose as Darwinism does not satisfactorily explain the origin and inheritance of variation.\n**The synthetic theory of evolution describes the****merging of Darwinian evolution **with Mendelian geneticsresulting in a unified theory of evolution.\nThis theory is also referred to as the Neo-Darwinian theory, and was introduced to us by a few legendary evolutionary biologists namedT. Dobzhansky, J.B.S. Haldane, R.A. Fisher, Sewall Wright, G.L. Stebbins, Ernst Mayr in the years 1930 and 1940.\nFactors of Modern Synthetic Theory of Evolution\nThere are some factors describing the modern theory of synthetic evolution which are as explained below:\n(In addition to these, the other factors include, migration, genetic variability etc.)",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h10",
+      "1.4 Human Evolution and Emergence of Man: (c) Synthetic theory of evolution; Brief outline of terms and concepts of evolutionary biology (Dollo’s rule, Cope’s rule, Gause’s rule, parallelism, convergence, adaptive radiation, and mosaic evolution). Part III",
+      null,
+      0
+    ],
+    [
+      "h20",
+      "Synthetic Theory of Evolution PYQ 2013 2020",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The Modern Synthetic Theory of Evolution describes the evolution of life in terms of genetic changes occurring in the population that leads to the formation of new species.The need of this theory arose as Darwinism does not satisfactorily explain the origin and inheritance of variation.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "**The synthetic theory of evolution describes the****merging of Darwinian evolution **with Mendelian geneticsresulting in a unified theory of evolution.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "This theory is also referred to as the Neo-Darwinian theory, and was introduced to us by a few legendary evolutionary biologists namedT. Dobzhansky, J.B.S. Haldane, R.A. Fisher, Sewall Wright, G.L. Stebbins, Ernst Mayr in the years 1930 and 1940.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "p0",
+      "Factors of Modern Synthetic Theory of Evolution",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "There are some factors describing the modern theory of synthetic evolution which are as explained below:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "(In addition to these, the other factors include, migration, genetic variability etc.)",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

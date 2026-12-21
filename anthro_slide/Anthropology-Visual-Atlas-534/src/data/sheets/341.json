@@ -1,0 +1,286 @@
+{
+  "n": 341,
+  "title": "Holism in practice",
+  "paper": 1,
+  "unit": "1.1",
+  "topic": "Scope and development",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "341-point0",
+      "key": "point0",
+      "name": "Clarke",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Clarke",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Study the connections among institutions even when the immediate research question concerns only one.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "341-point1",
+      "key": "point1",
+      "name": "Malinowski • 1922",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Malinowski • 1922",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Argonauts of the Western Pacific links the movement of valuables to voyages, obligation and prestige.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "341-point2",
+      "key": "point2",
+      "name": "Planning",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Planning",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Biological vulnerability and access to care interact with households, belief and political authority.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "341-point3",
+      "key": "point3",
+      "name": "Published in 1922",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Published in 1922",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Argonauts of the Western Pacific",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "341-point4",
+      "key": "point4",
+      "name": "Exchange example",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Exchange example",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Valuables sustain ties between partners",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "341-point5",
+      "key": "point5",
+      "name": "Medical example",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Medical example",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Illness affects a whole household",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "341-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kula exchange ↔ kinship ↔ authority ↔ belief",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "341-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Holism in Anthropology\nAnthropology is the holistic study of the biological and socio-cultural evolution of, and variation in humans across space and time. To say that anthropology is holistic means that it combines the study of human biology and culture throughout human existence, cutting across diverse societies.\nAs per Clarke, because anthropologists take a holistic approach, they tend to look for links between different facets of society that others may miss. He adds that holism calls for listening and understanding local people's perceptions of the world from every angle.\nThe holistic perspective of anthropology was developed through the rich fieldwork tradition of anthropology.\nEver since Bronislaw Malinowski in his book, 'Argonauts of the Western Pacific (1922),' laid down the technique of participatory observation, holism has been the sine qua non of anthropological fieldwork.\nThus, even within a specialised area, an anthropologist will try to establish cross-connections with diverse areas.\nFor instance, medical anthropologists have shown that individuals' personalities, life experiences, culturally patterned fears and health beliefs are critical in studying disease and recovery patterns.\nThis approach of anthropology has been widely recognised and has made huge contributions to human society.\nFor instance, planning and implementation of developmental programmes; understanding international developments; studying ethnic movements; are certain areas where anthropologists' holistic approach has delivered great success.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Holism in Anthropology",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Anthropology is the holistic study of the biological and socio-cultural evolution of, and variation in humans across space and time. To say that anthropology is holistic means that it combines the study of human biology and culture throughout human existence, cutting across diverse societies.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "As per Clarke, because anthropologists take a holistic approach, they tend to look for links between different facets of society that others may miss. He adds that holism calls for listening and understanding local people's perceptions of the world from every angle.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The holistic perspective of anthropology was developed through the rich fieldwork tradition of anthropology.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Ever since Bronislaw Malinowski in his book, 'Argonauts of the Western Pacific (1922),' laid down the technique of participatory observation, holism has been the sine qua non of anthropological fieldwork.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Thus, even within a specialised area, an anthropologist will try to establish cross-connections with diverse areas.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "For instance, medical anthropologists have shown that individuals' personalities, life experiences, culturally patterned fears and health beliefs are critical in studying disease and recovery patterns.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "This approach of anthropology has been widely recognised and has made huge contributions to human society.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "For instance, planning and implementation of developmental programmes; understanding international developments; studying ethnic movements; are certain areas where anthropologists' holistic approach has delivered great success.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

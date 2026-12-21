@@ -1,0 +1,325 @@
+{
+  "n": 391,
+  "title": "Barriers and gene flow",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "391-point0",
+      "key": "point0",
+      "name": "Geography",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Geography",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Rivers, mountain ranges and oceans can interrupt mating between groups.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "391-point1",
+      "key": "point1",
+      "name": "Red pandas",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Red pandas",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The notes cite the Siang in Arunachal Pradesh as a boundary between Himalayan and Chinese lineages.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "391-point2",
+      "key": "point2",
+      "name": "Gene flow",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Gene flow",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Migrants must reproduce for genes to enter the receiving population. Exchange tends to reduce differentiation.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "391-point3",
+      "key": "point3",
+      "name": "Physical barriers",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Physical barriers",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mountains, rivers and oceans",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "391-point4",
+      "key": "point4",
+      "name": "Reproductive barriers",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Reproductive barriers",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mating or fertilisation impeded",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "391-point5",
+      "key": "point5",
+      "name": "Siang River",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Siang River",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Arunachal Pradesh red pandas",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "391-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Siang River → separated red panda populations • migration reconnects gene pools",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "391-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Isolation\nIsolation of organisms of a species into several populations or groups under psychic, physiological or geographical factors is supposed to be one of the most significant factors responsible for evolution.\nGeographical barriers include physical barriers such as rivers, oceans, high mountains which prevent interbreeding between related organisms.\nPhysiologi­cal barriers help in maintaining the individuality of the species, since the isolations known as reproductive isolation do not allow the inbreeding amongst the organisms of different spe­cies.\nExample:\nScientists from the Zoological Survey of India have concluded that India is home to both the (sub) species — Himalayan red panda (Ailurus fulgens) and the Chinese red panda (Ailurus styani).\nThe Siang river in Arunachal Pradesh splits the red panda into these two phylogenetic species.\nThe red panda was considered a monotypic species till 2020 until the scientists studied its genetic make-up with respect to the geographical distribution and described the occurrence of the two species.\nThe Chinese(left) & Himalayan(right) red pandas should now be regarded as separate species. 18th January’21 CA Related Terminology\nGene-flow and Migration:\nAnimals have the tendency to migrate and then they come into contact with another population.\nThey mate with the inmates of other populations. Thus, genes of one population are transferred into another population which is called gene flow.\nIt brings about an addition or loss of genes in the gene pool and change in the allele frequency of the population.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "li0",
+      "Isolation",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Isolation of organisms of a species into several populations or groups under psychic, physiological or geographical factors is supposed to be one of the most significant factors responsible for evolution.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Geographical barriers include physical barriers such as rivers, oceans, high mountains which prevent interbreeding between related organisms.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Physiologi­cal barriers help in maintaining the individuality of the species, since the isolations known as reproductive isolation do not allow the inbreeding amongst the organisms of different spe­cies.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "li0",
+      "Example:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Scientists from the Zoological Survey of India have concluded that India is home to both the (sub) species — Himalayan red panda (Ailurus fulgens) and the Chinese red panda (Ailurus styani).",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The Siang river in Arunachal Pradesh splits the red panda into these two phylogenetic species.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The red panda was considered a monotypic species till 2020 until the scientists studied its genetic make-up with respect to the geographical distribution and described the occurrence of the two species.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "p0",
+      "The Chinese(left) & Himalayan(right) red pandas should now be regarded as separate species. 18th January’21 CA Related Terminology",
+      null,
+      0
+    ],
+    [
+      "h40",
+      "Gene-flow and Migration:",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Animals have the tendency to migrate and then they come into contact with another population.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "They mate with the inmates of other populations. Thus, genes of one population are transferred into another population which is called gene flow.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "It brings about an addition or loss of genes in the gene pool and change in the allele frequency of the population.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      2
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

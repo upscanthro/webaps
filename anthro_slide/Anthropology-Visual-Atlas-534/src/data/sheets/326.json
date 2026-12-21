@@ -1,0 +1,913 @@
+{
+  "n": 326,
+  "title": "PVTGs and vulnerability",
+  "paper": 2,
+  "unit": "9.1",
+  "topic": "Administration and planning",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER II     /     9.1     /     ADMINISTRATION AND PLANNING",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER II     /     9.1     /     ADMINISTRATION AND PLANNING",
+          "subtitle"
+        ],
+        [
+          1452.85,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "326    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          87.08,
+          52,
+          1,
+          "#ffffff",
+          "PVTGs and vulnerability",
+          "title"
+        ],
+        [
+          1026.38,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "75 groups • Local variation",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "326-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "PVTGs and vulnerability",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 88,
+          "crop": [
+            50.54,
+            6,
+            364.92,
+            242
+          ],
+          "bounds": [
+            -1057.67,
+            4.08,
+            417.38,
+            987.44
+          ]
+        }
+      ],
+      "id": "326-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "75 groups",
+      "lines": [
+        [
+          16,
+          29.96,
+          24,
+          1,
+          "#97530f",
+          "75 groups",
+          "heading"
+        ],
+        [
+          16,
+          57.64,
+          16,
+          0,
+          "#152c41",
+          "The administrative category spans 18 states and the",
+          "body"
+        ],
+        [
+          16,
+          77.16,
+          16,
+          0,
+          "#152c41",
+          "Andaman and Nicobar Islands. Historical criteria include",
+          "body"
+        ],
+        [
+          16,
+          96.68,
+          16,
+          0,
+          "#152c41",
+          "low literacy, economic disadvantage, stagnant or",
+          "body"
+        ],
+        [
+          16,
+          116.2,
+          16,
+          0,
+          "#152c41",
+          "declining numbers and the official category of",
+          "body"
+        ],
+        [
+          16,
+          135.72,
+          16,
+          0,
+          "#152c41",
+          "pre-agricultural technology. Conditions vary within",
+          "body"
+        ],
+        [
+          16,
+          155.24,
+          16,
+          0,
+          "#152c41",
+          "groups.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "326-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "A category within Scheduled Tribes",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#225698",
+          "A category within Scheduled Tribes",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "PVTG identification directs attention to groups",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "facing particular vulnerabilities. The national count",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "is 75 groups across 18 states and one Union",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "territory. State-wise entries can overlap and",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "should not simply be added.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 171L1031 171\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "326-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "Historical criteria",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#68428f",
+          "Historical criteria",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Earlier PTG criteria included pre-agricultural",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "technology, low literacy, subsistence conditions",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "and stagnant or declining numbers. Avoid",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "assuming these remain uniform.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 171L1561 171\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "326-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Birhor · Jharkhand",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#97530f",
+          "Birhor · Jharkhand",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Rope making and gathering forest products have",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "supported Birhor households. Compare access to",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "fibre, seasonal mobility and markets. Permanent",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "housing alone does not ensure the continuity of a",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "livelihood.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 381L1031 381\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "326-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Baiga · central India",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#006f64",
+          "Baiga · central India",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Historical accounts describe bewar shifting",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "cultivation. Forest access, settlement policy and",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "changing labour options alter the practice. Look",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "for household-level differences in land security,",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "food access and dependence on wage work.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 381L1561 381\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "326-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        375.5,
+        87
+      ],
+      "name": "75 groups",
+      "lines": [
+        [
+          134.79,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "75 groups",
+          "heading"
+        ],
+        [
+          158.4,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "PVTGs",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L402.5 646C406.37 646 409.5 642.87 409.5 639L409.5 569C409.5 565.13 406.37 562 402.5 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M36 637L37 637C38.11 637 39 636.11 39 635L39 573C39 571.89 38.11 571 37 571L36 571C34.89 571 34 571.89 34 573L34 635C34 636.11 34.89 637 36 637\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "326-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        419.5,
+        561,
+        375.5,
+        87
+      ],
+      "name": "18 states",
+      "lines": [
+        [
+          140.93,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "18 states",
+          "heading"
+        ],
+        [
+          148.16,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Mainland",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M426.5 646L788 646C791.87 646 795 642.87 795 639L795 569C795 565.13 791.87 562 788 562L426.5 562C422.63 562 419.5 565.13 419.5 569L419.5 639C419.5 642.87 422.63 646 426.5 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M421.5 637L422.5 637C423.61 637 424.5 636.11 424.5 635L424.5 573C424.5 571.89 423.61 571 422.5 571L421.5 571C420.39 571 419.5 571.89 419.5 573L419.5 635C419.5 636.11 420.39 637 421.5 637\" fill=\"#225698\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "326-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        805,
+        561,
+        375.5,
+        87
+      ],
+      "name": "One UT",
+      "lines": [
+        [
+          148.88,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "One UT",
+          "heading"
+        ],
+        [
+          131.18,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "A & N Islands",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M812 646L1173.5 646C1177.37 646 1180.5 642.87 1180.5 639L1180.5 569C1180.5 565.13 1177.37 562 1173.5 562L812 562C808.13 562 805 565.13 805 569L805 639C805 642.87 808.13 646 812 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M807 637L808 637C809.11 637 810 636.11 810 635L810 573C810 571.89 809.11 571 808 571L807 571C805.89 571 805 571.89 805 573L805 635C805 636.11 805.89 637 807 637\" fill=\"#68428f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "326-step3"
+    },
+    {
+      "key": "step4",
+      "type": "step",
+      "box": [
+        1190.5,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Local variation",
+      "lines": [
+        [
+          109.91,
+          32.38,
+          22,
+          1,
+          "#97530f",
+          "Local variation",
+          "heading"
+        ],
+        [
+          99.36,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Different livelihoods",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1197.5 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1197.5 562C1193.63 562 1190.5 565.13 1190.5 569L1190.5 639C1190.5 642.87 1193.63 646 1197.5 646\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/><path d=\"M1192.5 637L1193.5 637C1194.61 637 1195.5 636.11 1195.5 635L1195.5 573C1195.5 571.89 1194.61 571 1193.5 571L1192.5 571C1191.39 571 1190.5 571.89 1190.5 573L1190.5 635C1190.5 636.11 1191.39 637 1192.5 637\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "326-step4"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Chenchu · Nallamala Hills",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#225698",
+          "Chenchu · Nallamala Hills",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Foraging, honey collection and forest-based",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "work are important in Chenchu ethnography.",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "Conservation restrictions and changing",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "access to markets affect the time, income",
+          "body"
+        ],
+        [
+          15,
+          173.91,
+          21.5,
+          0,
+          "#152c41",
+          "and risks associated with collecting forest",
+          "body"
+        ],
+        [
+          15,
+          200.14,
+          21.5,
+          0,
+          "#152c41",
+          "products.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "326-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "Onge inhabit Little Andaman settlements",
+      "lines": [
+        [
+          15,
+          36.56,
+          23.5,
+          1,
+          "#006f64",
+          "Onge inhabit Little Andaman settlements",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Onge livelihoods have drawn on forest and",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "coastal resources in Little Andaman, where",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "settlement planning and external",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "development have altered conditions for",
+          "body"
+        ],
+        [
+          15,
+          173.91,
+          21.5,
+          0,
+          "#152c41",
+          "subsistence. (Dugong Creek and South Bay)",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "326-detail2"
+    },
+    {
+      "key": "map",
+      "type": "map",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "Regional comparison",
+      "lines": [
+        [
+          84.8,
+          82.82,
+          13,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          235.98,
+          77.11,
+          14,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          258,
+          79.5,
+          17.5,
+          1,
+          "#152c41",
+          "Baiga · central India",
+          "label"
+        ],
+        [
+          165.63,
+          60.92,
+          13,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          234.59,
+          131.78,
+          14,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          258,
+          134.16,
+          17.5,
+          1,
+          "#152c41",
+          "Birhor · Jharkhand",
+          "label"
+        ],
+        [
+          45.08,
+          205.1,
+          13,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          234.48,
+          186.45,
+          14,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          258,
+          188.83,
+          17.5,
+          1,
+          "#152c41",
+          "Chenchu · Nallamala",
+          "label"
+        ],
+        [
+          1,
+          23.17,
+          23,
+          1,
+          "#0d2845",
+          "Regional comparison",
+          "label"
+        ],
+        [
+          368.2,
+          22.06,
+          14,
+          2,
+          "#364f63",
+          "Approximate sites",
+          "label"
+        ]
+      ],
+      "vectors": "<svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1068 873L1287 873L1287 694L1068 694L1068 873\" fill=\"#e1f2f4\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1759.35 732.78L1754.75 722.04L1747.22 722.42L1743.49 725.93L1748.43 739.61L1742.62 731.93L1746.94 739.16L1741.15 738.65L1737.99 745.06L1691.39 752.74L1687.71 763.45L1694.6 770.21L1689.96 774.32L1677.45 747.07L1636.45 749.75L1623.88 743.12L1626.27 727.89L1599.3 717.51L1574.61 733.18L1533.61 733.47L1534.4 758.07L1522.11 746.69L1505.32 752.72L1501.3 741.61L1486.74 739.64L1493.92 725.53L1481.53 720.91L1481.65 703.28L1457.03 706.98L1479.64 658.03L1478.25 640.65L1459.84 623.61L1438.39 625.25L1431.94 607.96L1404.35 608.86L1364.15 636.2L1321.14 626.64L1299.64 645.43L1294.19 630.99L1246.17 634.92L1175.19 590.28L1157.14 595.93L1114.45 572.56L1107.87 549.94L1128.15 547.56L1115.11 531.6L1118.31 517.23L1101.66 496.22L1067.38 490.47L1060.53 474.38L1034.83 466.38L1049.09 461.38L1043.05 441.98L1024.5 439.73L1021.15 424.01L1043.04 404.66L1070.07 407.67L1080.06 395.45L1141.57 376.82L1139.97 365.67L1151.83 356.46L1146.33 327.65L1134.76 324.44L1183.7 320.43L1192.49 282.43L1237.7 285.24L1241.72 261.39L1262.54 247.77L1280 246.66L1282.47 257.44L1326.14 274.17L1338.93 294.38L1335.79 319.29L1418.36 335.82L1436.04 364.24L1530.18 367.63L1593.12 384.99L1692.27 363.41L1720.13 346.47L1710.35 333.87L1718.49 321.97L1751.19 327.32L1819.79 294.01L1864.69 292.4L1840.75 268.55L1792.79 273.71L1785.48 265.54L1806.84 234.66L1827.87 240.4L1854.6 229.98L1881.57 192.79L1867.95 181.06L1882.79 171.7L1933.31 166.41L1969.94 175.55L2004.93 235.27L2062.2 252.29L2068.91 273.83L2135.97 263.13L2106.4 320.72L2083.67 316.53L2066.89 325.58L2073.23 352.25L2059.54 367.76L2047.66 359.26L2044.44 369.36L2013.98 377.55L2016.02 388.82L1989.25 382.26L1942.51 416.98L1926.57 417.33L1888.88 437.28L1902.81 424.9L1889.68 422.54L1909.36 404.77L1901.44 395.76L1847.75 429.8L1825.66 430.15L1825.67 443.53L1848.19 448.66L1851.76 465.42L1880.82 453.47L1916.41 461.21L1913.11 470.55L1869.12 482.81L1852.62 505.18L1872.04 517.75L1882.5 547.21L1902.58 564.92L1860.29 553.47L1860.16 556.34L1867.47 560.84L1881.04 560.33L1903.44 579.74L1882.53 590.87L1880.09 589.25L1876.09 589.07L1875.2 589.32L1874.27 591.45L1872.06 591L1870.03 592.81L1890.24 590.08L1898.78 597.16L1902.67 598.49L1906.34 598.54L1893.69 605.12L1903.32 603.86L1893.06 611.75L1896.94 619.51L1888.2 617.5L1896.69 628L1877.56 630.88L1883.2 635.08L1869.8 657.65L1859.18 655.77L1866.44 662.78L1850.81 666.78L1853.6 670.04L1855.12 670.45L1861.79 669.39L1861.05 681.15L1854.67 676.65L1842.17 695.98L1833.78 693.28L1827.04 697.41L1833.16 701.16L1803.9 716.55L1803.38 725.29L1759.35 732.78\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1153.56 854.73L1154.55 856.66L1153.2 855.37L1153.56 854.73\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M973.21 765.5L935.59 737.05L958.11 732.18L964.03 722.28L940.28 726.88L926.08 716.05L933.34 708.16L921.69 708.82L931.99 699.89L974.61 698.43L946.35 648.9L961.09 632.73L988.81 633.85L1039.87 576.66L1037.9 563.09L1052.65 555.16L1027.64 537.88L1032.82 524.13L1023.83 516.21L1033.07 509.41L1060.62 514.17L1101.66 496.22L1128.22 546.31L1107.87 549.94L1114.45 572.56L1155.66 592.56L1138.01 617.66L1243.72 659.11L1283.47 662.69L1285.13 634.69L1294.19 630.99L1303.36 654.45L1354.14 654.78L1349.65 637.33L1404.35 608.86L1431.94 607.96L1438.39 625.25L1453.5 628.97L1449.78 649.59L1431.95 646.49L1413.52 658.11L1395.2 708.6L1380.48 704.48L1372.36 743.22L1361.09 711.36L1348.8 725.2L1340.67 713.02L1365.18 689L1316.55 682.49L1313.52 665.37L1290.15 658.28L1284.95 672.52L1301.28 682.67L1283.75 694.16L1296.81 700.7L1303.11 749.42L1295.4 738.7L1287.99 750.56L1286.96 739.38L1281.65 734.69L1286.35 740.8L1263.6 754.71L1254.63 778.95L1233.49 782.95L1179.46 841.36L1142.45 857.4L1134.64 956.29L1124.67 956.54L1117.55 971.42L1125.32 973.92L1127.38 976.79L1108.37 977.87L1092.92 996.43L1074.28 981.28L1017.82 850.86L1003.2 781.64L1001.65 753.65L1012.01 746.86L1000.51 742.88L1001.85 738.89L1005.01 739.44L1008.07 738.37L1007.88 737.3L998.6 735.74L994.07 737.37L993.26 756.95L973.21 765.5\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1285.89 749.18L1285.53 745L1286.03 744.81L1285.89 749.18\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1285.63 744.47L1284.7 744.41L1285.28 743.39L1285.63 744.47\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M931.99 699.89L908.83 707.92L909.83 704.66L902.88 694.7L904.57 692.04L893.79 690.62L894.95 683.47L888.7 676.27L803.74 687L805.8 665.32L832.93 649.05L787.76 599.03L846.92 607.63L885.42 599.44L894.57 574.61L942.1 561.01L945.33 541.48L960.22 535.87L952.53 523.12L974.24 522.45L984.24 478.58L1039.94 467.69L1060.53 474.38L1083.24 504.56L1060.62 514.17L1026.38 511.71L1027.89 538.44L1052.65 555.16L1037.9 563.09L1039.87 576.66L988.81 633.85L961.09 632.73L946.35 648.9L974.61 698.43L931.99 699.89\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1324.42 715.67L1325.01 744.8L1320.03 733.49L1305.44 748.75L1296.81 700.7L1283.75 694.16L1301.28 682.67L1284.95 672.52L1290.15 658.28L1313.52 665.37L1316.55 682.49L1365.18 689L1340.52 711.04L1348.8 725.2L1361.09 711.36L1362.29 765.46L1354.67 734.69L1347.05 725.93L1337.04 731.75L1331.3 713.17L1324.42 715.67\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><path d=\"M1166.6 733.31C1166.6 727.24 1161.68 722.31 1155.6 722.31C1149.53 722.31 1144.6 727.24 1144.6 733.31C1144.6 739.39 1149.53 744.31 1155.6 744.31C1161.68 744.31 1166.6 739.39 1166.6 733.31\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 727.33C1319 720.71 1313.63 715.33 1307 715.33C1300.37 715.33 1295 720.71 1295 727.33C1295 733.96 1300.37 739.33 1307 739.33C1313.63 739.33 1319 733.96 1319 727.33\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1248.72 711.41C1248.72 705.34 1243.8 700.41 1237.72 700.41C1231.65 700.41 1226.72 705.34 1226.72 711.41C1226.72 717.49 1231.65 722.41 1237.72 722.41C1243.8 722.41 1248.72 717.49 1248.72 711.41\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 782C1319 775.37 1313.63 770 1307 770C1300.37 770 1295 775.37 1295 782C1295 788.63 1300.37 794 1307 794C1313.63 794 1319 788.63 1319 782\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1128.28 855.59C1128.28 849.51 1123.35 844.59 1117.28 844.59C1111.2 844.59 1106.28 849.51 1106.28 855.59C1106.28 861.66 1111.2 866.59 1117.28 866.59C1123.35 866.59 1128.28 861.66 1128.28 855.59\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 836.67C1319 830.04 1313.63 824.67 1307 824.67C1300.37 824.67 1295 830.04 1295 836.67C1295 843.29 1300.37 848.67 1307 848.67C1313.63 848.67 1319 843.29 1319 836.67\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "326-map"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          76.64,
+          22.93,
+          25,
+          1,
+          "#ffffff",
+          "Compare Baiga, Birhor and Chenchu livelihoods. Administrative criteria describe vulnerability without predicting every",
+          "summary"
+        ],
+        [
+          664.17,
+          50.93,
+          25,
+          1,
+          "#ffffff",
+          "household’s situation.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "326-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper II    /    9.1     •     Bank entries 4, 56",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper II    /    9.1     •     Bank entries 4, 56",
+          "source"
+        ],
+        [
+          1224.7,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper II answer bank   /   326",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "326-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

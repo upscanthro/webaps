@@ -1,0 +1,286 @@
+{
+  "n": 349,
+  "title": "Julian Steward and cultural ecology",
+  "paper": 1,
+  "unit": "1.2",
+  "topic": "Related disciplines",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "349-point0",
+      "key": "point0",
+      "name": "Constraints",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Constraints",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "River systems shaped the options available to Mesopotamian and Harappan settlements.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "349-point1",
+      "key": "point1",
+      "name": "Technology",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Technology",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Digging a well or keeping livestock changes dependence on local resources.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "349-point2",
+      "key": "point2",
+      "name": "Steward",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Steward",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Relate subsistence techniques to ecological conditions and social organisation. Avoid ranking cultures by technology.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "349-point3",
+      "key": "point3",
+      "name": "River examples",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "River examples",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mesopotamia and the Indus",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "349-point4",
+      "key": "point4",
+      "name": "Cultural core",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cultural core",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Technology and subsistence practices",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "349-point5",
+      "key": "point5",
+      "name": "Comparative risk",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Comparative risk",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Similar climates can yield different responses",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "349-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Environment ↔ technology ↔ subsistence ↔ social organisation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "349-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "D. Anthropology and Environmental Science\nBeing equipped with cultural means in coping with nature human beings have been able to adjust to a variety of environments including polar region man could alter the environment condition by mid of his culture and making it favourable to serve his needs.\nE.g. In the earth of water he can dig a well and you can domesticate animals and plants as food.\nHowever, men have to depend partly on the physical environment and natural resources as we cannot make it absolutely free from the influence of the environment. That is why** culture has taken shape in accordance with the environment.**\nFor example, The Mesopotamian and Harappan civilisation were located near the the river sources and not in desert and polar region Examples- Adaptation in heat and cold , height etc.\nCultural Ecology by Julian Steward\nJulian Steward’s Cultural ecology is the analysis between culture and environment. In other words, how does physical environment - things like weather, vegetation, and animal life - affect culture\nFor example, when looking at why many African tribesmen wear very little clothing, some early theories would purport it was because the primitive people of Africa actually lacked the mental capacity to come up with something better.\nThey were less evolved in their thinking, and one day would evolve to understand the importance of crisp white shirts and plaid pants. Fortunately, cultural ecology stepped in and started saying things like, 'Uh, hello, maybe they hardly wear anything because they live where it's really, really hot!'",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "D. Anthropology and Environmental Science",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Being equipped with cultural means in coping with nature human beings have been able to adjust to a variety of environments including polar region man could alter the environment condition by mid of his culture and making it favourable to serve his needs.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "E.g. In the earth of water he can dig a well and you can domesticate animals and plants as food.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "However, men have to depend partly on the physical environment and natural resources as we cannot make it absolutely free from the influence of the environment. That is why** culture has taken shape in accordance with the environment.**",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "For example, The Mesopotamian and Harappan civilisation were located near the the river sources and not in desert and polar region Examples- Adaptation in heat and cold , height etc.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Cultural Ecology by Julian Steward",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Julian Steward’s Cultural ecology is the analysis between culture and environment. In other words, how does physical environment - things like weather, vegetation, and animal life - affect culture",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "For example, when looking at why many African tribesmen wear very little clothing, some early theories would purport it was because the primitive people of Africa actually lacked the mental capacity to come up with something better.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They were less evolved in their thinking, and one day would evolve to understand the importance of crisp white shirts and plaid pants. Fortunately, cultural ecology stepped in and started saying things like, 'Uh, hello, maybe they hardly wear anything because they live where it's really, really hot!'",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

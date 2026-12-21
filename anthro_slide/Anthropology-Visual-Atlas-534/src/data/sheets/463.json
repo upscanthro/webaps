@@ -1,0 +1,380 @@
+{
+  "n": 463,
+  "title": "Neolithic settlements beyond India",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Neolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "463-point0",
+      "key": "point0",
+      "name": "Southwest Asia",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Southwest Asia",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Settlements near Jericho and northern Syria illustrate permanent construction and early food production.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "463-point1",
+      "key": "point1",
+      "name": "Sequence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sequence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pre-pottery phases demonstrate that settled cultivation could precede ceramic manufacture.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "463-point2",
+      "key": "point2",
+      "name": "Variation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Variation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Local plants, livestock and building materials produced distinct pathways towards village life.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "463-point3",
+      "key": "point3",
+      "name": "Southwest Asia",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Southwest Asia",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pre-pottery phases",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "463-point4",
+      "key": "point4",
+      "name": "Storage",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Storage",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Longer planning horizon",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "463-point5",
+      "key": "point5",
+      "name": "Household labour",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Household labour",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Construction, maintenance, processing",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "463-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Local domestication histories → settled communities → construction and storage",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "463-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "## Neolithic Culture around World {#h.3l18frh}\n- Neolithic culture refers to the Holocene culture marking the advent of widescale food production, and preceding the discovery of metal. It spans from around 9000-3500 BCE.\nClimate- The period is marked by a warm and dry climate, favourable for settlements.\nMaterial Culture- Neolithic tool culture is characterised by the use of celts.\n- Their preparation involved large compact stones being flaked into axes or adzes, followed by grinding and polishing.\n- These celts were attached to a wooden handle and used to clear forests and bring land under cultivation.\n- Other tool types include ring stones and mace-heads.\nRegional Variations\n1. Near East- The oldest records of Neolithic culture in the world appear in the Fertile Crescent, dated around 10,000 BCE.\n- The origin of agriculture is traced to the Natufian culture located in the Levant.\n- Sites such as Aleppo (Syria) and Jericho (Israel) are home of the earliest known Neolithic settlements in the world.\n2. Europe- The oldest records come from the river valleys in Greece and Balkans. A number of cultures have since been reported, including Starcevo culture, Linear Pottery Culture and **Horgen culture. **\n- Agriculture was introduced in Europe from their contact with West Asia.\n3. Africa- Neolithic culture reached Africa from West Asia.\n- Domestication of sheep and goats is first seen in Egypt, along the Nile valley, around 5000 BCE.\n- African Neolithic cultures include the Merimde and Badarian cultures.\n4. India- The oldest Neolithic site is Mehrgarh, dating to 7000 BCE.\n- Mehrgarh represents one of the earliest evidences of farming and herding in Southeast Asia.\n- The South Indian culture shows a mix of Neolithic and Chalcolithic traits, with a unique form of ritual seen here, that of Neolithic Ash Mounds.\nSocial Life- Economy shifted from a hunting-gathering to subsistence economy based on domesticated plants and animals.\n- A sedentary lifestyle required cooperative existence, and thus complex social organisations arose.\n- Political organisation was needed to protect fields and crops, and resolve conflicts over them. Also, a clear-cut presence of magico religious practices is seen.\nConclusion- Thus, the large-scale changes in such a short span of time made V.G. Childe term Neolithic period as the first revolution in mankind.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h4",
+      "## Neolithic Culture around World {#h.3l18frh}",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Neolithic culture refers to the Holocene culture marking the advent of widescale food production, and preceding the discovery of metal. It spans from around 9000-3500 BCE.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Climate- The period is marked by a warm and dry climate, favourable for settlements.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Material Culture- Neolithic tool culture is characterised by the use of celts.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Their preparation involved large compact stones being flaked into axes or adzes, followed by grinding and polishing.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- These celts were attached to a wooden handle and used to clear forests and bring land under cultivation.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Other tool types include ring stones and mace-heads.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "th0",
+      "Regional Variations",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "th0",
+      "1. Near East- The oldest records of Neolithic culture in the world appear in the Fertile Crescent, dated around 10,000 BCE.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The origin of agriculture is traced to the Natufian culture located in the Levant.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Sites such as Aleppo (Syria) and Jericho (Israel) are home of the earliest known Neolithic settlements in the world.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "2. Europe- The oldest records come from the river valleys in Greece and Balkans. A number of cultures have since been reported, including Starcevo culture, Linear Pottery Culture and **Horgen culture. **",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Agriculture was introduced in Europe from their contact with West Asia.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "3. Africa- Neolithic culture reached Africa from West Asia.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Domestication of sheep and goats is first seen in Egypt, along the Nile valley, around 5000 BCE.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- African Neolithic cultures include the Merimde and Badarian cultures.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "4. India- The oldest Neolithic site is Mehrgarh, dating to 7000 BCE.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Mehrgarh represents one of the earliest evidences of farming and herding in Southeast Asia.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The South Indian culture shows a mix of Neolithic and Chalcolithic traits, with a unique form of ritual seen here, that of Neolithic Ash Mounds.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Social Life- Economy shifted from a hunting-gathering to subsistence economy based on domesticated plants and animals.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- A sedentary lifestyle required cooperative existence, and thus complex social organisations arose.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Political organisation was needed to protect fields and crops, and resolve conflicts over them. Also, a clear-cut presence of magico religious practices is seen.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Conclusion- Thus, the large-scale changes in such a short span of time made V.G. Childe term Neolithic period as the first revolution in mankind.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

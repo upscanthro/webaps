@@ -1,0 +1,328 @@
+{
+  "n": 353,
+  "title": "Culture shapes the experience of illness",
+  "paper": 1,
+  "unit": "1.3",
+  "topic": "Branches of anthropology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "353-point0",
+      "key": "point0",
+      "name": "Recognising illness",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Recognising illness",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Communities differ over which symptoms interrupt ordinary social participation.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "353-point1",
+      "key": "point1",
+      "name": "Ethnobotany",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ethnobotany",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Paliyar knowledge of Neelakurinji links plant cycles with local knowledge. Record who controls that knowledge.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "353-point2",
+      "key": "point2",
+      "name": "Interpreting practice",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Interpreting practice",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Reported folk diagnoses and treatments are ethnographic examples. Their medical effectiveness requires separate evidence.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "353-point3",
+      "key": "point3",
+      "name": "Bengal",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bengal",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Snakebite beliefs are unsafe as diagnosis",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "353-point4",
+      "key": "point4",
+      "name": "Paliyar",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Paliyar",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Southern Western Ghats",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "353-point5",
+      "key": "point5",
+      "name": "Jarawa",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Jarawa",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Infant feeding as cultural practice",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "353-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Symptoms → local diagnosis → choice of healer → care",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "353-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Relationship between sociocultural anthropology and medical sciences\nThe concept of disease and wellbeing are culturally determined.\nE.g. Some of the tribal people in India do not consider themselves as sick as long as they are not bed ridden.\nDiagnosis of diseases:\nThere are socio-cultural mechanisms to diagnose several types of diseases & their symptoms.\nIn rural Bengal, snake bite is diagnosed by the tasting of green chillies by the victim. If the victim tastes the chilly bitter, the bite is by poisonous snake.\n**Treatment of diseases: **\nCertain knowledge of leaves and bark is there in every society to cure diseases e.g. Tulsi (Basil) leaves along with honey is used to cure common cold.\n**Ethno botany and Primitive Pharmacopeia: **Ethno botany means using plant as medicine for diagnosing and curing many diseases by simple society.\nE.g. Kanu Tribe living in Nilgiri hills uses herbal medicine for increasing resistance to diseases.Recently their knowledge has reached to drug research institutes belonging to MNCs (Multi National Companies).\nReligion: Certain diseases are regarded as supernaturally inflicted. For management of these kinds of diseases, Priest or Magician prescribes the patient to dip in a particular pond or visit some places of pilgrimage.\n**NEELAKURINJI by Paliyar: **The Paliyar tribal community that lives in the montane rain forests of the South Western Ghats uses the flowering periodicity of this plant to calculate their age and treatment.\n**Prevention of diseases **\nCertain behavioural patterns regarding foods, feeding habits are followed as a hygienic notion in simple society. The medical evidence for this purpose is also available at the level of knowledge.\nPrevention by cultural practice:Sahalia Tribe in M.P., Chhattisghar, Rajasthan etc. use certain herbs as contraceptives.\nJarawa mothers feed their babies from their mouth directly into the baby’s mouth, in a similar manner as the birds feed their young",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Relationship between sociocultural anthropology and medical sciences",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The concept of disease and wellbeing are culturally determined.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "E.g. Some of the tribal people in India do not consider themselves as sick as long as they are not bed ridden.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Diagnosis of diseases:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "There are socio-cultural mechanisms to diagnose several types of diseases & their symptoms.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "In rural Bengal, snake bite is diagnosed by the tasting of green chillies by the victim. If the victim tastes the chilly bitter, the bite is by poisonous snake.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Treatment of diseases: **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Certain knowledge of leaves and bark is there in every society to cure diseases e.g. Tulsi (Basil) leaves along with honey is used to cure common cold.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**Ethno botany and Primitive Pharmacopeia: **Ethno botany means using plant as medicine for diagnosing and curing many diseases by simple society.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "E.g. Kanu Tribe living in Nilgiri hills uses herbal medicine for increasing resistance to diseases.Recently their knowledge has reached to drug research institutes belonging to MNCs (Multi National Companies).",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Religion: Certain diseases are regarded as supernaturally inflicted. For management of these kinds of diseases, Priest or Magician prescribes the patient to dip in a particular pond or visit some places of pilgrimage.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**NEELAKURINJI by Paliyar: **The Paliyar tribal community that lives in the montane rain forests of the South Western Ghats uses the flowering periodicity of this plant to calculate their age and treatment.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Prevention of diseases **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Certain behavioural patterns regarding foods, feeding habits are followed as a hygienic notion in simple society. The medical evidence for this purpose is also available at the level of knowledge.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Prevention by cultural practice:Sahalia Tribe in M.P., Chhattisghar, Rajasthan etc. use certain herbs as contraceptives.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Jarawa mothers feed their babies from their mouth directly into the baby’s mouth, in a similar manner as the birds feed their young",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

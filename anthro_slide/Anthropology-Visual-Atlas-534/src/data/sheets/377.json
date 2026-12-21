@@ -1,0 +1,338 @@
+{
+  "n": 377,
+  "title": "Pelvis and femur • the single-leg stance",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "377-point0",
+      "key": "point0",
+      "name": "Ilium",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ilium",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shorter, broader iliac blades alter the orientation of the gluteal muscles.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "377-point1",
+      "key": "point1",
+      "name": "Stability",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Stability",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Gluteus medius and minimus stabilise the pelvis when the opposite foot lifts.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "377-point2",
+      "key": "point2",
+      "name": "Valgus angle",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Valgus angle",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The femoral shaft slopes inward, bringing the knee closer to the line of body weight.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "377-point3",
+      "key": "point3",
+      "name": "Hip stability",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hip stability",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Prevents opposite side dropping",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "377-point4",
+      "key": "point4",
+      "name": "Femoral angle",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Femoral angle",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Knee lies closer to midline",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "377-point5",
+      "key": "point5",
+      "name": "Trade-off",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Trade-off",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Body support and childbirth",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "377-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Broad pelvis → stabilising gluteals → inward thigh → knee under body",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "377-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "- ### Changes in Pelvic Girdle due to assumption of Erect Posture:- {#h.4f1mdlm}\n- When an individual stands erect, his whole body weight is to be transmitted on the hind legs through the pelvic girdle.\n- Therefore the pelvis plays a great role in getting an erect posture and naturally has experienced a number of changes.\n- Some of the associated changes are:\n- The pelvis is now flattened downward and expanded laterally;\n- it becomes lower and broader.\n- It was observed that the human pelvis had experienced a mosaic evolution. The three bones that make up the pelvis- ischium, ilium and pubis did not develop and change at the same rate.\n- The ilium experienced change most and ischium the least. The ischium of man is almost the same as that of living pongidae. The ilium shortened and broadened and bent back on ischium, and resembled a fan shaped in appearance.\n- ### Changes in Femur due to assumption of Erect Posture:- {#h.2u6wntf}\n- In an erect standing animal the entire weight of the trunk and upper extremity is to be transmitted from the pelvis to the femur which in turn supports the same.\n- Therefore in order to bear the load of the weight, the femur has to experience a number of modifications from the femur of the quadrupedal or semi erect postured primates.\n- The following are the modifications observed on the femur of man due to assumption of erect posture.\n- In contrast to other primates, human legs (lower extremity) are longer than arms, as such the femur is long and stout. To meet the pressure of the body weight.\n- The condyles (lateral and medial) are comparatively larger than those of other nonhuman primates because of the fact that joints of the leg need to have large and stout structures for supporting the body weight.\n- The ridges for muscle attachments in the femur are much more sharply defined and differentiated than other non-human primates.\n- The femur is angled outward from the knee rather than standing upright as observed among the great apes. This carrying angle ensures that the knee is brought well under the body and closer to the line of action of body weight.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h4",
+      "- ### Changes in Pelvic Girdle due to assumption of Erect Posture:- {#h.4f1mdlm}",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- When an individual stands erect, his whole body weight is to be transmitted on the hind legs through the pelvic girdle.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Therefore the pelvis plays a great role in getting an erect posture and naturally has experienced a number of changes.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Some of the associated changes are:",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The pelvis is now flattened downward and expanded laterally;",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- it becomes lower and broader.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- It was observed that the human pelvis had experienced a mosaic evolution. The three bones that make up the pelvis- ischium, ilium and pubis did not develop and change at the same rate.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The ilium experienced change most and ischium the least. The ischium of man is almost the same as that of living pongidae. The ilium shortened and broadened and bent back on ischium, and resembled a fan shaped in appearance.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "h4",
+      "- ### Changes in Femur due to assumption of Erect Posture:- {#h.2u6wntf}",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- In an erect standing animal the entire weight of the trunk and upper extremity is to be transmitted from the pelvis to the femur which in turn supports the same.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Therefore in order to bear the load of the weight, the femur has to experience a number of modifications from the femur of the quadrupedal or semi erect postured primates.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The following are the modifications observed on the femur of man due to assumption of erect posture.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- In contrast to other primates, human legs (lower extremity) are longer than arms, as such the femur is long and stout. To meet the pressure of the body weight.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The condyles (lateral and medial) are comparatively larger than those of other nonhuman primates because of the fact that joints of the leg need to have large and stout structures for supporting the body weight.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The ridges for muscle attachments in the femur are much more sharply defined and differentiated than other non-human primates.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The femur is angled outward from the knee rather than standing upright as observed among the great apes. This carrying angle ensures that the knee is brought well under the body and closer to the line of action of body weight.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

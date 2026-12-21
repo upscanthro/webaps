@@ -1,0 +1,423 @@
+{
+  "n": 421,
+  "title": "Cranium and jaws",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "421-point0",
+      "key": "point0",
+      "name": "Vault",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Vault",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Humans generally have a higher, more rounded cranial vault and a more vertical forehead.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "421-point1",
+      "key": "point1",
+      "name": "Brow and face",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Brow and face",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Many non-human great apes show stronger brow ridges and greater forward projection of the jaws.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "421-point2",
+      "key": "point2",
+      "name": "Mandible",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mandible",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare robustness, muscle attachments and the projecting bony chin typical of modern humans.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "421-point3",
+      "key": "point3",
+      "name": "Frontal region",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Frontal region",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Forehead and brow ridges",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "421-point4",
+      "key": "point4",
+      "name": "Facial profile",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Facial profile",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Relative projection of jaws",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "421-point5",
+      "key": "point5",
+      "name": "Chin",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chin",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mental eminence of modern humans",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "421-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Vault + brow ridge + jaw projection → contrasting craniofacial profiles",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "421-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Reduction in length of face and mandible, orthognathous or slight prognathous face. Skull\nMan\nApes\n- The skull of the man is highly developed in the frontal region.\n- The forehead extends almost vertically in upward direction.\n- The supra-orbital ridge is not so developed.\n- No sagittal crest is present in the skull.\n- The maxilla and premaxilla have been fused.\n- Foramen Magnum is situated at the center of the skull.\n- The head is well balanced hence the face is perfectly vertical.\n- The forehead is less developed and head slopes backward\n- The supraorbital is highly developed\n- Sagittal crest is present in the skull\n- Foramen magnum is seen further backward at the base of the skull, it is for this reason that the face of apes hangs downwards.\nJaws\nMan\nApes\n- The lower jaw in man is small in size in comparison to those of apes\n- The muscle responsible for the movement of lower jaw is weak\n- In man there is always a well developed chin\n- Prognathism is absent.\n- Ape's lower jaw is massive\n- There is no trace of chin\n- Muscles for movement of lower jaw are strong\n- Facial prognathism is very common among apes.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "li2",
+      "Reduction in length of face and mandible, orthognathous or slight prognathous face. Skull",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Man",
+      null,
+      797
+    ],
+    [
+      "th0",
+      "Apes",
+      null,
+      797
+    ],
+    [
+      "td0",
+      "- The skull of the man is highly developed in the frontal region.",
+      null,
+      797
+    ],
+    [
+      "td0",
+      "- The forehead extends almost vertically in upward direction.",
+      null,
+      797
+    ],
+    [
+      "td0",
+      "- The supra-orbital ridge is not so developed.",
+      null,
+      797
+    ],
+    [
+      "td0",
+      "- No sagittal crest is present in the skull.",
+      null,
+      797
+    ],
+    [
+      "td0",
+      "- The maxilla and premaxilla have been fused.",
+      null,
+      797
+    ],
+    [
+      "td0",
+      "- Foramen Magnum is situated at the center of the skull.",
+      null,
+      797
+    ],
+    [
+      "td0",
+      "- The head is well balanced hence the face is perfectly vertical.",
+      null,
+      797
+    ],
+    [
+      "td0",
+      "- The forehead is less developed and head slopes backward",
+      null,
+      797
+    ],
+    [
+      "td0",
+      "- The supraorbital is highly developed",
+      null,
+      797
+    ],
+    [
+      "td0",
+      "- Sagittal crest is present in the skull",
+      null,
+      797
+    ],
+    [
+      "td0",
+      "- Foramen magnum is seen further backward at the base of the skull, it is for this reason that the face of apes hangs downwards.",
+      null,
+      797
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "img",
+      "",
+      2
+    ],
+    [
+      "p0",
+      "Jaws",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Man",
+      null,
+      802
+    ],
+    [
+      "th0",
+      "Apes",
+      null,
+      802
+    ],
+    [
+      "td0",
+      "- The lower jaw in man is small in size in comparison to those of apes",
+      null,
+      802
+    ],
+    [
+      "td0",
+      "- The muscle responsible for the movement of lower jaw is weak",
+      null,
+      802
+    ],
+    [
+      "td0",
+      "- In man there is always a well developed chin",
+      null,
+      802
+    ],
+    [
+      "td0",
+      "- Prognathism is absent.",
+      null,
+      802
+    ],
+    [
+      "td0",
+      "- Ape's lower jaw is massive",
+      null,
+      802
+    ],
+    [
+      "td0",
+      "- There is no trace of chin",
+      null,
+      802
+    ],
+    [
+      "td0",
+      "- Muscles for movement of lower jaw are strong",
+      null,
+      802
+    ],
+    [
+      "td0",
+      "- Facial prognathism is very common among apes.",
+      null,
+      802
+    ],
+    [
+      "img",
+      "",
+      3
+    ]
+  ],
+  "external": [],
+  "tables": {
+    "802": [
+      [
+        "Man",
+        "Apes"
+      ],
+      [
+        "The lower jaw in man is small in size in comparison to those of apes\nThe muscle responsible for the movement of lower jaw is weak\nIn man there is always a well developed chin\nPrognathism is absent.",
+        "Ape's lower jaw is massive\nThere is no trace of chin\nMuscles for movement of lower jaw are strong\nFacial prognathism is very common among apes."
+      ]
+    ],
+    "797": [
+      [
+        "Man",
+        "Apes"
+      ],
+      [
+        "The skull of the man is highly developed in the frontal region.\nThe forehead extends almost vertically in upward direction.\nThe supra-orbital ridge is not so developed.\nNo sagittal crest is present in the skull.\nThe maxilla and premaxilla have been fused.\nForamen Magnum is situated at the center of the skull.\nThe head is well balanced hence the face is perfectly vertical.",
+        "The forehead is less developed and head slopes backward\nThe supraorbital is highly developed\nSagittal crest is present in the skull\nForamen magnum is seen further backward at the base of the skull, it is for this reason that the face of apes hangs downwards."
+      ]
+    ]
+  }
+}

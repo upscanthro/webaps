@@ -1,0 +1,326 @@
+{
+  "n": 434,
+  "title": "Bhimbetka, Didwana and Kuliana",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Palaeolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "434-point0",
+      "key": "point0",
+      "name": "Bhimbetka",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bhimbetka",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Wakankar’s 1957 identification preceded V. N. Misra’s 1973–76 work in shelter III F-23.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "434-point1",
+      "key": "point1",
+      "name": "Didwana",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Didwana",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Misra’s Rajasthan assemblage is distinguished in the notes by the absence of cleavers.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "434-point2",
+      "key": "point2",
+      "name": "Kuliana and Kamarpara",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kuliana and Kamarpara",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "N. K. Bose and Dharani Sen investigated Mayurbhanj in Odisha during 1939–42.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "434-point3",
+      "key": "point3",
+      "name": "III F-23",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "III F-23",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Eight cultural formations reported",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "434-point4",
+      "key": "point4",
+      "name": "Didwana",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Didwana",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Rajasthan desert margin",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "434-point5",
+      "key": "point5",
+      "name": "Kuliana",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kuliana",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Quartzite industry, Mayurbhanj",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "434-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Wakankar · 1957 → Misra · shelter III F-23 • compare Rajasthan and Odisha",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "434-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "2. Bhimbetka (Narmada Culture)\nIt was discovered by VS. Wakankar (1957).\nBetween **1973-1976, VN. Misra **excavated one of its largest cave shelters, numbered III F-23. Material Culture\nThis shelter has yielded eight cultural formations, out of which the bottom three have yielded a highly specialised Acheulian industry of Lower Palaeolithic.\nTools were rough and heavy.\nQuarzaite and Limestone was also used to make tools. Social Life\nBased on the tools found, the economy was built on hunting-gathering.\nThe social organisation remains unknown. Conclusion:\nBhimbetka is recognized as UNESCO World Heritage Site due to its richness.\n3. Didwana (Rajasthan)\nIt was excavated by **V.N. Misra (1980s),**who found three depositional phases. Mostly, choppers with handaxes have been found.\nCleavers are notably absent.\n4. Kuliana and Kamarpara (Odisha)\nIt was excavated by **N.K. Bose and Dharani Sen **(1939-42). Apart from the generic tools, cleavers, often with pebble butts, have been found.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "2. Bhimbetka (Narmada Culture)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It was discovered by VS. Wakankar (1957).",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Between **1973-1976, VN. Misra **excavated one of its largest cave shelters, numbered III F-23. Material Culture",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "This shelter has yielded eight cultural formations, out of which the bottom three have yielded a highly specialised Acheulian industry of Lower Palaeolithic.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "p0",
+      "Tools were rough and heavy.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Quarzaite and Limestone was also used to make tools. Social Life",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Based on the tools found, the economy was built on hunting-gathering.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The social organisation remains unknown. Conclusion:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Bhimbetka is recognized as UNESCO World Heritage Site due to its richness.",
+      null,
+      0
+    ],
+    [
+      "h30",
+      "3. Didwana (Rajasthan)",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "It was excavated by **V.N. Misra (1980s),**who found three depositional phases. Mostly, choppers with handaxes have been found.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Cleavers are notably absent.",
+      null,
+      0
+    ],
+    [
+      "h30",
+      "4. Kuliana and Kamarpara (Odisha)",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "It was excavated by **N.K. Bose and Dharani Sen **(1939-42). Apart from the generic tools, cleavers, often with pebble butts, have been found.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

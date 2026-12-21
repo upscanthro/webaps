@@ -1,0 +1,346 @@
+{
+  "n": 432,
+  "title": "Lower Palaeolithic • findspots",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Palaeolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "432-point0",
+      "key": "point0",
+      "name": "West and centre",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "West and centre",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mewar, Saurashtra, Gujarat and the Narmada corridor preserve different stone industries.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "432-point1",
+      "key": "point1",
+      "name": "Peninsula",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Peninsula",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Look for Deccan and Chotanagpur plateau occurrences and riverine localities north of the Kaveri.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "432-point2",
+      "key": "point2",
+      "name": "Northwest",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Northwest",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Soan in present-day Pakistan, Didwana in Rajasthan and Kashmir broaden the geographical range.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "432-point3",
+      "key": "point3",
+      "name": "Mewar",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mewar",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Rajasthan",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "432-point4",
+      "key": "point4",
+      "name": "Belan",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Belan",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mirzapur area, Uttar Pradesh",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "432-point5",
+      "key": "point5",
+      "name": "Chotanagpur",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chotanagpur",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Eastern plateau",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "432-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Peninsular river basins ↔ Soan, Didwana and Kashmir",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "432-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The Lower Palaeolithic cultures occur in all parts of India****except Tinnelvelly District in Tamil Nadu and the Kerala State in South India and the Sindh province in North West India.\nIts earliest remnants have been found in the Sohan’s area in the north-west (Sohan was once a tributary river to river Indus).\nMajor sites of Lower Palaeolithic age\nPeninsular\nMewar plains\nSaurashtra\nGujarat\nNarmada Valley in Central India\nDeccan Plateau\nChotanagpur plateau\nNorth of the Cauvery River\nBelan Valley of Mirzapur\nNevasa\nExtra Peninsular\nSoan valley (in present Pakistan)\nDidwana in Rajasthan\nKashmir Conclusion:\nThe Lower Palaeolithic culture indicates the dawn of culture in India as whole during the Middle Pleistocene.\nTo sum up one can say that a Pre-Acheulian stage with chopper and chopping tools preceding Acheulian in stratigraphic context still alludes us in Lower Paleolithic development in India.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "The Lower Palaeolithic cultures occur in all parts of India****except Tinnelvelly District in Tamil Nadu and the Kerala State in South India and the Sindh province in North West India.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Its earliest remnants have been found in the Sohan’s area in the north-west (Sohan was once a tributary river to river Indus).",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Major sites of Lower Palaeolithic age",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Peninsular",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Mewar plains",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Saurashtra",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Gujarat",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Narmada Valley in Central India",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Deccan Plateau",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Chotanagpur plateau",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "North of the Cauvery River",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Belan Valley of Mirzapur",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Nevasa",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Extra Peninsular",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Soan valley (in present Pakistan)",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Didwana in Rajasthan",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Kashmir Conclusion:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The Lower Palaeolithic culture indicates the dawn of culture in India as whole during the Middle Pleistocene.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "To sum up one can say that a Pre-Acheulian stage with chopper and chopping tools preceding Acheulian in stratigraphic context still alludes us in Lower Paleolithic development in India.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

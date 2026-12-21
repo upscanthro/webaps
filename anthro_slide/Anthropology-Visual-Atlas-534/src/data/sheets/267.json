@@ -1,0 +1,868 @@
+{
+  "n": 267,
+  "title": "Roy and Ananthakrishna Iyer",
+  "paper": 2,
+  "unit": "4",
+  "topic": "Indian anthropology",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER II     /     4     /     INDIAN ANTHROPOLOGY",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER II     /     4     /     INDIAN ANTHROPOLOGY",
+          "subtitle"
+        ],
+        [
+          1454.01,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "267    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          86.66,
+          51.46,
+          1,
+          "#ffffff",
+          "Roy and Ananthakrishna Iyer",
+          "title"
+        ],
+        [
+          1013.68,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Chota Nagpur • Ethnography",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "267-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Roy and Ananthakrishna Iyer",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 278,
+          "crop": [
+            50.54,
+            6,
+            364.92,
+            242
+          ],
+          "bounds": [
+            48.62,
+            -487.6,
+            1523.67,
+            495.76
+          ]
+        }
+      ],
+      "id": "267-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "Two regional archives",
+      "lines": [
+        [
+          16,
+          29.96,
+          24,
+          1,
+          "#97530f",
+          "Two regional archives",
+          "heading"
+        ],
+        [
+          16,
+          60.01,
+          19,
+          0,
+          "#152c41",
+          "Sarat Chandra Roy combined legal work and",
+          "body"
+        ],
+        [
+          16,
+          83.19,
+          19,
+          0,
+          "#152c41",
+          "field inquiry in Chota Nagpur. The Mundas and",
+          "body"
+        ],
+        [
+          16,
+          106.37,
+          19,
+          0,
+          "#152c41",
+          "Their Country appeared in 1912. L. K.",
+          "body"
+        ],
+        [
+          16,
+          129.55,
+          19,
+          0,
+          "#152c41",
+          "Ananthakrishna Iyer documented communities",
+          "body"
+        ],
+        [
+          16,
+          152.73,
+          19,
+          0,
+          "#152c41",
+          "through the Cochin ethnographic survey.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "267-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "S.C. Roy (1871–1942)",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#225698",
+          "S.C. Roy (1871–1942)",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "lawyer-turned-ethnographer, Ranchi · The Mundas",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "and Their Country (1912), The Oraons of Chota",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "Nagpur (1915), The Birhors (1925), Oraon Religion",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "and Customs (1928), The Hill Bhuiyas of Orissa",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "(1935) · founded Man in India (1921).",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 171L1031 171\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "267-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "S.C. Roy",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#68428f",
+          "S.C. Roy",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "The Mundas and Their Country (1912), The Oraons",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "of Chota Nagpur (1915), The Birhors (1925).",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "Vernacular fieldwork connected customary law",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "with land rights.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 171L1561 171\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "267-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "S. C. Roy",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#97530f",
+          "S. C. Roy",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Custom and regional tribal ethnography · The",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "Mundas and Their Country (1912). Uses detailed",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "local evidence for customary institutions and",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "social organization.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 381L1031 381\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "267-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Cochin survey enabled systematic research",
+      "lines": [
+        [
+          8,
+          27.65,
+          23.6,
+          1,
+          "#006f64",
+          "Cochin survey enabled systematic research",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "The Cochin State entrusted Iyer with ethnographic",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "investigation in 1902. The appointment provided",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "an institutional basis for collecting comparable",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "material across communities and local settings.",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "(Superintendent of Ethnography, Cochin State)",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 381L1561 381\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "267-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Chota Nagpur",
+      "lines": [
+        [
+          114.02,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Chota Nagpur",
+          "heading"
+        ],
+        [
+          149.08,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "S. C. Roy",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L402.5 646C406.37 646 409.5 642.87 409.5 639L409.5 569C409.5 565.13 406.37 562 402.5 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M36 637L37 637C38.11 637 39 636.11 39 635L39 573C39 571.89 38.11 571 37 571L36 571C34.89 571 34 571.89 34 573L34 635C34 636.11 34.89 637 36 637\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "267-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        419.5,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Customary law",
+      "lines": [
+        [
+          107.98,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Customary law",
+          "heading"
+        ],
+        [
+          127.24,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Munda tenure",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M426.5 646L788 646C791.87 646 795 642.87 795 639L795 569C795 565.13 791.87 562 788 562L426.5 562C422.63 562 419.5 565.13 419.5 569L419.5 639C419.5 642.87 422.63 646 426.5 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M421.5 637L422.5 637C423.61 637 424.5 636.11 424.5 635L424.5 573C424.5 571.89 423.61 571 422.5 571L421.5 571C420.39 571 419.5 571.89 419.5 573L419.5 635C419.5 636.11 420.39 637 421.5 637\" fill=\"#225698\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "267-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        805,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Cochin",
+      "lines": [
+        [
+          150.72,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Cochin",
+          "heading"
+        ],
+        [
+          138.09,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "L. K. A. Iyer",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M812 646L1173.5 646C1177.37 646 1180.5 642.87 1180.5 639L1180.5 569C1180.5 565.13 1177.37 562 1173.5 562L812 562C808.13 562 805 565.13 805 569L805 639C805 642.87 808.13 646 812 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M807 637L808 637C809.11 637 810 636.11 810 635L810 573C810 571.89 809.11 571 808 571L807 571C805.89 571 805 571.89 805 573L805 635C805 636.11 805.89 637 807 637\" fill=\"#68428f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "267-step3"
+    },
+    {
+      "key": "step4",
+      "type": "step",
+      "box": [
+        1190.5,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Ethnography",
+      "lines": [
+        [
+          119.38,
+          32.38,
+          22,
+          1,
+          "#97530f",
+          "Ethnography",
+          "heading"
+        ],
+        [
+          117.95,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Regional survey",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1197.5 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1197.5 562C1193.63 562 1190.5 565.13 1190.5 569L1190.5 639C1190.5 642.87 1193.63 646 1197.5 646\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/><path d=\"M1192.5 637L1193.5 637C1194.61 637 1195.5 636.11 1195.5 635L1195.5 573C1195.5 571.89 1194.61 571 1193.5 571L1192.5 571C1191.39 571 1190.5 571.89 1190.5 573L1190.5 635C1190.5 636.11 1191.39 637 1192.5 637\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "267-step4"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Monograph / functional phase (1910s–1940s)",
+      "lines": [
+        [
+          15,
+          34.83,
+          21.3,
+          1,
+          "#225698",
+          "Monograph / functional phase (1910s–1940s)",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Ananthakrishna Iyer, Sarat Chandra Mitra,",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "T.C. Das, Panchanan Mitra, Ramaprasad",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "Chanda, B.S. Guha, D.N. Majumdar, N.K.",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "Bose, Ghurye, Karve.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "267-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "Iyer + Fürer-Haimendorf",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#006f64",
+          "Iyer + Fürer-Haimendorf",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "L.K. Ananthakrishna Iyer → Cochin Tribes and",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "Castes. Fürer-Haimendorf → Chenchu, Raj",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "Gond and Apatani. Longitudinal comparison",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "tracks change.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "267-detail2"
+    },
+    {
+      "key": "map",
+      "type": "map",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "Regional comparison",
+      "lines": [
+        [
+          139.24,
+          60.01,
+          13,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          235.98,
+          77.11,
+          14,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          258,
+          79.5,
+          17.5,
+          1,
+          "#152c41",
+          "Ranchi · Roy",
+          "label"
+        ],
+        [
+          39.45,
+          206.01,
+          13,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          234.59,
+          131.78,
+          14,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          258,
+          134.16,
+          17.5,
+          1,
+          "#152c41",
+          "Cochin · Iyer",
+          "label"
+        ],
+        [
+          171.26,
+          68.42,
+          13,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          234.48,
+          186.45,
+          14,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          258,
+          188.83,
+          17.5,
+          1,
+          "#152c41",
+          "Calcutta · university",
+          "label"
+        ],
+        [
+          1,
+          23.17,
+          23,
+          1,
+          "#0d2845",
+          "Regional comparison",
+          "label"
+        ],
+        [
+          368.2,
+          22.06,
+          14,
+          2,
+          "#364f63",
+          "Approximate sites",
+          "label"
+        ]
+      ],
+      "vectors": "<svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1068 873L1287 873L1287 694L1068 694L1068 873\" fill=\"#e1f2f4\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1350.81 801.65L1360.63 813.91L1366.53 836.34L1354.66 856.31L1358.46 837.68L1345.89 784.55L1336.53 774.74L1334.31 784.38L1328.75 782.23L1320.3 793.75L1319.91 789.03L1314.29 792.94L1315.88 787.91L1311.23 791.36L1312.46 789.33L1313.04 784.92L1307.66 790.91L1311.76 773.78L1305.78 753.65L1304.29 759.44L1299.44 754.25L1303.23 755.29L1304.91 753.67L1302.21 747.79L1295.53 745.94L1295.97 749.08L1293.8 745.56L1294.93 740.92L1292.68 745.64L1285.12 734.14L1296.02 722.3L1297.64 702.42L1306.45 704.89L1317.41 674.67L1328.44 667.72L1339.11 669.58L1336.3 663.99L1343.77 653.73L1356.14 664.23L1356.98 674.63L1343.44 703.92L1358.18 701.7L1358.1 712.25L1365.52 715.02L1361.22 723.46L1369.94 724.64L1372.61 731.38L1383.33 729.09L1371.65 743.5L1348.99 749.12L1341.64 762.79L1358.58 786.49L1350.81 801.65\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1524.34 719.35L1521.59 712.93L1517.08 713.15L1514.85 715.26L1517.81 723.44L1514.33 718.85L1516.91 723.17L1513.45 722.87L1511.56 726.7L1483.68 731.29L1481.48 737.7L1485.6 741.75L1482.82 744.21L1475.34 727.9L1450.81 729.51L1443.28 725.54L1444.71 716.43L1428.57 710.22L1413.8 719.6L1389.27 719.77L1389.74 734.49L1382.39 727.68L1372.34 731.29L1369.94 724.64L1361.22 723.46L1365.52 715.02L1358.1 712.25L1358.18 701.7L1343.44 703.92L1356.98 674.63L1356.14 664.23L1345.13 654.03L1332.29 655.01L1328.44 644.67L1311.93 645.2L1287.87 661.57L1262.14 655.84L1249.27 667.09L1246.01 658.45L1217.28 660.8L1174.81 634.09L1164.01 637.47L1138.46 623.49L1134.53 609.95L1146.66 608.53L1138.86 598.98L1140.78 590.38L1130.81 577.8L1110.3 574.37L1106.2 564.74L1090.82 559.95L1099.36 556.96L1095.74 545.35L1084.64 544.01L1082.63 534.6L1095.73 523.02L1111.91 524.82L1117.89 517.51L1154.69 506.37L1153.74 499.69L1160.83 494.18L1157.54 476.94L1150.62 475.02L1179.9 472.62L1185.16 449.89L1212.21 451.57L1214.61 437.3L1227.07 429.14L1237.52 428.48L1239 434.93L1265.13 444.94L1272.78 457.04L1270.9 471.94L1320.31 481.83L1330.89 498.84L1387.22 500.86L1424.88 511.25L1484.21 498.34L1500.88 488.21L1495.02 480.66L1499.89 473.54L1519.46 476.74L1560.51 456.81L1587.38 455.85L1573.05 441.58L1544.35 444.67L1539.98 439.78L1552.76 421.3L1565.34 424.74L1581.33 418.5L1597.47 396.25L1589.32 389.23L1598.2 383.63L1628.43 380.46L1650.35 385.94L1671.29 421.67L1705.55 431.85L1709.57 444.74L1749.69 438.34L1732 472.8L1718.4 470.29L1708.36 475.7L1712.15 491.66L1703.96 500.94L1696.85 495.86L1694.93 501.9L1676.7 506.8L1677.92 513.54L1661.9 509.62L1633.94 530.4L1624.4 530.6L1601.84 542.54L1610.18 535.13L1602.32 533.72L1614.1 523.09L1609.36 517.7L1577.24 538.07L1564.02 538.28L1564.02 546.28L1577.5 549.35L1579.63 559.38L1597.02 552.23L1618.32 556.86L1616.34 562.45L1590.03 569.78L1580.15 583.17L1591.77 590.69L1598.03 608.31L1610.04 618.92L1584.74 612.06L1584.66 613.78L1589.03 616.48L1597.16 616.17L1610.56 627.78L1598.05 634.44L1596.59 633.47L1594.2 633.37L1593.66 633.52L1593.1 634.79L1591.78 634.52L1590.57 635.6L1602.66 633.97L1607.77 638.2L1610.1 639L1612.29 639.03L1604.73 642.97L1610.49 642.21L1604.35 646.93L1606.67 651.58L1601.44 650.38L1606.52 656.66L1595.07 658.38L1598.45 660.9L1590.43 674.4L1584.07 673.27L1588.42 677.47L1579.07 679.86L1580.74 681.81L1581.65 682.06L1585.64 681.42L1585.19 688.46L1581.38 685.77L1573.9 697.34L1568.88 695.72L1564.84 698.19L1568.51 700.43L1551 709.64L1550.69 714.88L1524.34 719.35\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1071.89 849.9L1071.78 850.06L1071.66 850.11L1071.89 849.9\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1082.78 855.25L1082.63 855.55L1082.76 855.14L1082.78 855.25\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1161.87 792.33L1162.46 793.48L1161.65 792.71L1161.87 792.33\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1073.22 843.03L1073.49 842.44L1073.27 843.21L1073.22 843.03\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1285.58 838.72L1286.32 839.31L1285.96 839.47L1285.58 838.72\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1075.77 839.83L1075.84 839.9L1075.79 840.01L1075.77 839.83\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1053.95 738.93L1031.44 721.91L1044.92 719L1048.46 713.07L1034.25 715.83L1025.75 709.34L1030.1 704.62L1023.12 705.02L1029.29 699.68L1054.79 698.8L1037.88 669.16L1046.7 659.49L1063.29 660.16L1093.84 625.94L1092.66 617.82L1101.49 613.08L1086.52 602.73L1089.62 594.51L1084.24 589.77L1089.77 585.7L1106.26 588.55L1130.81 577.8L1146.71 607.78L1134.53 609.95L1138.46 623.49L1163.12 635.45L1152.56 650.47L1215.81 675.27L1239.6 677.41L1240.59 660.66L1246.01 658.45L1251.5 672.48L1281.88 672.68L1279.2 662.24L1311.93 645.2L1328.44 644.67L1332.29 655.01L1341.34 657.24L1339.11 669.58L1328.44 667.72L1317.41 674.67L1306.45 704.89L1297.64 702.42L1292.79 725.6L1286.04 706.54L1278.69 714.82L1273.82 707.53L1288.49 693.16L1259.39 689.26L1257.58 679.02L1243.59 674.77L1240.48 683.3L1250.25 689.37L1239.76 696.24L1247.58 700.16L1251.35 729.31L1246.73 722.89L1242.3 730L1241.69 723.3L1238.51 720.49L1241.32 724.15L1227.71 732.48L1222.34 746.98L1209.69 749.37L1177.36 784.32L1155.22 793.92L1150.54 853.09L1144.58 853.24L1140.32 862.15L1144.97 863.64L1146.2 865.36L1134.83 866L1125.58 877.11L1114.43 868.05L1080.64 790.01L1071.9 748.59L1070.97 731.84L1077.17 727.78L1070.29 725.39L1071.09 723.01L1072.98 723.34L1074.81 722.7L1074.7 722.06L1069.14 721.13L1066.43 722.1L1065.95 733.81L1053.95 738.93\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1248.68 730.24L1249.48 729.86L1249.44 730.26L1248.68 730.24\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1245.91 727.03L1246.85 726.14L1246.58 727.45L1245.91 727.03\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1241.05 729.17L1240.83 726.67L1241.13 726.55L1241.05 729.17\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1240.89 726.35L1240.33 726.31L1240.68 725.71L1240.89 726.35\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1029.29 699.68L1015.43 704.48L1016.03 702.53L1011.87 696.57L1012.88 694.98L1006.43 694.13L1007.12 689.85L1003.39 685.54L952.55 691.96L953.78 678.99L970.02 669.25L942.99 639.32L978.39 644.47L1001.42 639.57L1006.9 624.71L1035.33 616.57L1037.27 604.89L1046.18 601.53L1041.57 593.91L1054.57 593.5L1060.55 567.25L1093.88 560.74L1106.2 564.74L1119.79 582.8L1106.26 588.55L1085.77 587.08L1086.67 603.07L1101.49 613.08L1092.66 617.82L1093.84 625.94L1063.29 660.16L1046.7 659.49L1037.88 669.16L1054.79 698.8L1029.29 699.68\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1267.77 713.83L1268.65 715.11L1266.91 714.48L1267.77 713.83\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1266.34 713.53L1267 713.65L1266.49 714.13L1266.34 713.53\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1267.77 710.92L1266.68 710.73L1266.06 710.01L1267.26 710.39L1267.77 710.92\" fill=\"#f4e9ce\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1267.77 710.92L1267.26 710.39L1266.06 710.01L1266.68 710.73Z\" fill=\"none\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1250.94 726.04L1251.89 728.17L1251.01 727.39L1250.94 726.04\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1281.61 728.13L1283.01 729.63L1281.98 730.81L1281.61 728.13\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1281.98 726.59L1281.38 728.13L1281.76 725.88L1281.98 726.59\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1264.99 725.8L1265.67 725.13L1264.89 726.84L1264.99 725.8\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1265.6 724.61L1265.07 725.44L1265.28 724.89L1265.6 724.61\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1266.86 726.63L1267.99 725.8L1267.27 726.49L1266.86 726.63\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1265.67 725.8L1266.67 725.39L1265.9 726.22L1265.67 725.8\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1268.13 720.49L1268.56 720.99L1268.36 721.76L1268.13 720.49\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1272.03 723.1L1272.1 722.3L1272.26 722.57L1272.03 723.1\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1272.22 721.83L1271.6 722.59L1272.03 721.17L1272.22 721.83\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1267.04 725.19L1266.65 724.75L1268.06 723.34L1267.04 725.19\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1273.1 720.89L1274.32 722.65L1272.71 724.14L1273.1 720.89\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1268.81 720.27L1270.7 720.39L1268.55 725.21L1268.81 720.27\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1271.42 723.38L1271.81 723.55L1271.51 723.86L1271.42 723.38\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1264.1 709.11L1264.45 726.54L1261.48 719.78L1252.74 728.91L1247.58 700.16L1239.76 696.24L1250.25 689.37L1240.48 683.3L1243.59 674.77L1257.58 679.02L1259.39 689.26L1288.49 693.16L1273.73 706.34L1278.69 714.82L1286.04 706.54L1286.76 738.91L1282.2 720.49L1277.64 715.26L1271.65 718.73L1268.21 707.62L1264.1 709.11\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1268.44 720.49L1268.5 719.85L1268.65 720.34L1268.44 720.49\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1273.64 719.79L1274.48 719.98L1273.53 720.09L1273.64 719.79\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1277.16 720.18L1278.36 719.91L1278.35 720.74L1277.16 720.18\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1266.54 715.69L1267.06 717.36L1266.34 716.75L1266.54 715.69\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1149.98 866.56L1150.44 866.25L1151.18 867.38L1149.98 866.56\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1151.92 860.27L1150.43 859.45L1150.88 858.78L1151.92 860.27\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1149.1 861.37L1148.52 861.73L1148.44 861.03L1149.1 861.37\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1160.13 900.12L1150.67 891.04L1152.74 860.58L1158.88 862.22L1152.04 858.11L1155.01 858.18L1161.16 864.14L1172.7 885.36L1170.18 895.15L1160.13 900.12\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><path d=\"M1221.04 710.5C1221.04 704.42 1216.12 699.5 1210.04 699.5C1203.97 699.5 1199.04 704.42 1199.04 710.5C1199.04 716.58 1203.97 721.5 1210.04 721.5C1216.12 721.5 1221.04 716.58 1221.04 710.5\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 727.33C1319 720.71 1313.63 715.33 1307 715.33C1300.37 715.33 1295 720.71 1295 727.33C1295 733.96 1300.37 739.33 1307 739.33C1313.63 739.33 1319 733.96 1319 727.33\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1122.54 856.5C1122.54 850.42 1117.62 845.5 1111.54 845.5C1105.47 845.5 1100.54 850.42 1100.54 856.5C1100.54 862.58 1105.47 867.5 1111.54 867.5C1117.62 867.5 1122.54 862.58 1122.54 856.5\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 782C1319 775.37 1313.63 770 1307 770C1300.37 770 1295 775.37 1295 782C1295 788.63 1300.37 794 1307 794C1313.63 794 1319 788.63 1319 782\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1254.46 718.91C1254.46 712.83 1249.53 707.91 1243.46 707.91C1237.38 707.91 1232.46 712.83 1232.46 718.91C1232.46 724.98 1237.38 729.91 1243.46 729.91C1249.53 729.91 1254.46 724.98 1254.46 718.91\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 836.67C1319 830.04 1313.63 824.67 1307 824.67C1300.37 824.67 1295 830.04 1295 836.67C1295 843.29 1300.37 848.67 1307 848.67C1313.63 848.67 1319 843.29 1319 836.67\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "267-map"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          40.8,
+          22.93,
+          25,
+          1,
+          "#ffffff",
+          "Roy’s legal encounters led towards tribal monographs. Iyer’s regional surveys documented diverse communities in southern",
+          "summary"
+        ],
+        [
+          766.01,
+          50.93,
+          25,
+          1,
+          "#ffffff",
+          "India.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "267-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper II    /    4     •     Bank entries 150, 19     •     Indian society bank A1",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper II    /    4     •     Bank entries 150, 19     •     Indian society bank A1",
+          "source"
+        ],
+        [
+          1225.41,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper II answer bank   /   267",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "267-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

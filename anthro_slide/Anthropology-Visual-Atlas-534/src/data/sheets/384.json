@@ -1,0 +1,279 @@
+{
+  "n": 384,
+  "title": "Weismann’s challenge",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "384-point0",
+      "key": "point0",
+      "name": "Experiment",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Experiment",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Weismann removed mouse tails across generations. Offspring continued to develop tails.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "384-point1",
+      "key": "point1",
+      "name": "Interpretation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Interpretation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Injury to somatic tissue does not rewrite the inherited developmental programme for a tail.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "384-point2",
+      "key": "point2",
+      "name": "Agouti mice • 2003",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Agouti mice • 2003",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Maternal diet can affect offspring gene expression. This does not establish a general law of acquired inheritance.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "384-point3",
+      "key": "point3",
+      "name": "Weismann",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Weismann",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mouse tails and inherited growth",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "384-point4",
+      "key": "point4",
+      "name": "F. B. Sumner",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "F. B. Sumner",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Temperature and development",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "384-point5",
+      "key": "point5",
+      "name": "Duke • 2003",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Duke • 2003",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Agouti colour and gene regulation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "384-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tail removal affects the body • descendants retain tails",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "384-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Experements against Lamarckism\n**Mutilation experiment: **August Weismann a German biologist tested the Lamarck's theory by cutting off the tails of the mice generation after generation. If Lamarck's theory was correct, the subsequent generations should have developed shorter and shorter tails. No such shortening of tails was observed. However, even after a very large number of generations, mice continued to develop tails of the same length.\nBoring of ears and nose: It is a common practice in many primitive and contemporary societies. But no such alterations in body are transmitted to next generation.\nWearing of iron shoes by females in China: It is a practice to reduce the size of feet in women by wearing small sized iron shoes. But their children are not born with small feet. Experements in favour of Lamarckism:\n**F.B.Sumner's experiment: **He reared white rats at hightemperature and found that rats developed larger bodies and long tails and the acquired characters were transmitted to the next generation.\nMcDougall's experiment: He trained white rats to come out through a maze fitted with electric wiring so that when a rat committed mistake it got a shock. When such trained rats were mated, it was claimed that the later generations were committing lesser mistakes.\nLatest evidence from Epigenetics: Duke university reported in the year 2003 that agouti coloured mice when fed up on methyl rich diets developed brown fur, where as those not fed up on such diet developed yellow fur which was inherited by their offspring. This trait is under the control of a transposon which is highly methylated. Methyl rich diets methylate the region and inactivates it, which is inherited by the offspring.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "Experements against Lamarckism",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**Mutilation experiment: **August Weismann a German biologist tested the Lamarck's theory by cutting off the tails of the mice generation after generation. If Lamarck's theory was correct, the subsequent generations should have developed shorter and shorter tails. No such shortening of tails was observed. However, even after a very large number of generations, mice continued to develop tails of the same length.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Boring of ears and nose: It is a common practice in many primitive and contemporary societies. But no such alterations in body are transmitted to next generation.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Wearing of iron shoes by females in China: It is a practice to reduce the size of feet in women by wearing small sized iron shoes. But their children are not born with small feet. Experements in favour of Lamarckism:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**F.B.Sumner's experiment: **He reared white rats at hightemperature and found that rats developed larger bodies and long tails and the acquired characters were transmitted to the next generation.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "McDougall's experiment: He trained white rats to come out through a maze fitted with electric wiring so that when a rat committed mistake it got a shock. When such trained rats were mated, it was claimed that the later generations were committing lesser mistakes.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Latest evidence from Epigenetics: Duke university reported in the year 2003 that agouti coloured mice when fed up on methyl rich diets developed brown fur, where as those not fed up on such diet developed yellow fur which was inherited by their offspring. This trait is under the control of a transposon which is highly methylated. Methyl rich diets methylate the region and inactivates it, which is inherited by the offspring.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

@@ -1,0 +1,315 @@
+{
+  "n": 459,
+  "title": "Bhirrana and Chirand",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Neolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "459-point0",
+      "key": "point0",
+      "name": "Bhirrana",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bhirrana",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pits plastered with yellowish alluvium illustrate early construction in Haryana.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "459-point1",
+      "key": "point1",
+      "name": "Chirand",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chirand",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bone and antler tools are unusually prominent at this Bihar locality. The nearby river supported fishing.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "459-point2",
+      "key": "point2",
+      "name": "Terracotta",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Terracotta",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Snake figurines support questions about symbolism. A specific cult requires additional evidence.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "459-point3",
+      "key": "point3",
+      "name": "Bhirrana",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bhirrana",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Haryana, Ghaggar region",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "459-point4",
+      "key": "point4",
+      "name": "Chirand",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chirand",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bihar, Ganga plain",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "459-point5",
+      "key": "point5",
+      "name": "Craft",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Craft",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Antler implements + terracotta",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "459-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Haryana settlement sequence ↔ Bihar bone and antler industry",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "459-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bhirrana Culture\nBhirrana ware culture is one of the examples of these ancient human settlements.\nThis culture is characterised by structures in the form of subterranean(underground) dwelling pits, cut into the natural soil.\nThe walls and floor of these pits were plastered with the yellowish alluvium of the Saraswati valley.\nThe artefacts of this period comprised a copper bangle, a copper arrowhead, bangles of terracotta, beads of carnelian, lapis lazuli and steatite, bone point, stone saddle and quern. **Recent Happening: **Haryana's Bhirrana oldest Harappan site, Rakhigarhi Asia's largest: ASI | Chandigarh News\nCentral Eastern Neolithic\nChirand (Bihar)-in chalcolithic and iron age also\nThe neolithic men used tools and weapons made of bones. Only other place than Kashmir\nChirand is also noted for terracotta objects, especially snake figurines that indicates a serpent cult.\nAt Chirand people experienced mild cool weather.\nThe people of Chirand had plenty of forest wealth in their surroundings.\nThe fossil evidence shows a rich variety of small, medium and large animals living in this forest.\nThe river was a perpetual source for fishing.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h40",
+      "Bhirrana Culture",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Bhirrana ware culture is one of the examples of these ancient human settlements.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "This culture is characterised by structures in the form of subterranean(underground) dwelling pits, cut into the natural soil.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The walls and floor of these pits were plastered with the yellowish alluvium of the Saraswati valley.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The artefacts of this period comprised a copper bangle, a copper arrowhead, bangles of terracotta, beads of carnelian, lapis lazuli and steatite, bone point, stone saddle and quern. **Recent Happening: **Haryana's Bhirrana oldest Harappan site, Rakhigarhi Asia's largest: ASI | Chandigarh News",
+      null,
+      0
+    ],
+    [
+      "h30",
+      "Central Eastern Neolithic",
+      null,
+      0
+    ],
+    [
+      "h40",
+      "Chirand (Bihar)-in chalcolithic and iron age also",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The neolithic men used tools and weapons made of bones. Only other place than Kashmir",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Chirand is also noted for terracotta objects, especially snake figurines that indicates a serpent cult.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "At Chirand people experienced mild cool weather.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The people of Chirand had plenty of forest wealth in their surroundings.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The fossil evidence shows a rich variety of small, medium and large animals living in this forest.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The river was a perpetual source for fishing.",
+      null,
+      0
+    ]
+  ],
+  "external": [
+    [
+      "Haryana's Bhirrana oldest Harappan site, Rakhigarhi Asia's largest: ASI | Chandigarh News",
+      "https://timesofindia.indiatimes.com/city/chandigarh/haryanas-bhirrana-oldest-harappan-site-rakhigarhi-asias-largest-asi/articleshow/46926693.cms"
+    ]
+  ],
+  "tables": {}
+}

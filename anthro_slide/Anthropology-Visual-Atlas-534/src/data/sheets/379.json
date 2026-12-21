@@ -1,0 +1,348 @@
+{
+  "n": 379,
+  "title": "Face, teeth and braincase",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "379-point0",
+      "key": "point0",
+      "name": "Facial projection",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Facial projection",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Reduced prognathism accompanies a shorter palate and smaller jaws in the human lineage.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "379-point1",
+      "key": "point1",
+      "name": "Cranial vault",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cranial vault",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "An enlarged braincase and a more vertical forehead alter the relation between face and vault.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "379-point2",
+      "key": "point2",
+      "name": "Skull base",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Skull base",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The position of the foramen magnum provides a postural clue independent of brain volume.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "379-point3",
+      "key": "point3",
+      "name": "Prognathism",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Prognathism",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Forward projection of jaws",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "379-point4",
+      "key": "point4",
+      "name": "Encephalisation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Encephalisation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Relative expansion of the brain",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "379-point5",
+      "key": "point5",
+      "name": "Dental arcade",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dental arcade",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare shape and canine spacing",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "379-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shorter face + smaller chewing apparatus ↔ expanding vault",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "379-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "ii) Remodeling face and the teeth\nThe major trend of human evolutionary development was a dramatic increase in brain size since the Australopithecus.\nSince the size of the head as a whole should not keep getting larger beyond the limit allowed by the process of birth there was a strong adoptive pressure to shorten them.\nImage Link\nShort and reduce the size of the face to make room for cranial expansion in the course of human evolution.\nSpecific modification in the face in the evolution of modern man include:\nForehead approaches being vertical\nChin became prominent, nose became protruding\nFace is flat\nNasal cavity and palate shortened and arched.\nTongue Thickened and shortened. iii) Expansion and Development of Brain\nThe brain grew larger proportionally.\nThe most likely reason for an increase in both the size and kinds of connection between brain cells i.e responsible for the emergence of new kinds of mental operations such as thinking and using language Corporation that are fundamental to human existence.\nIncrease in size and complexity of cerebral cortex.\nThis expansion of cortex is the most recent evolution in the development of the brain and primarily associated with thinking and language.\nForamen magnum is now exactly at the center of the skull base.(Human/ape differences in the position and orientation of the foramen magnum reflect differences in habitual body posture and mode of locomotion.)",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "ii) Remodeling face and the teeth",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The major trend of human evolutionary development was a dramatic increase in brain size since the Australopithecus.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Since the size of the head as a whole should not keep getting larger beyond the limit allowed by the process of birth there was a strong adoptive pressure to shorten them.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "p0",
+      "Image Link",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Short and reduce the size of the face to make room for cranial expansion in the course of human evolution.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Specific modification in the face in the evolution of modern man include:",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Forehead approaches being vertical",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Chin became prominent, nose became protruding",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Face is flat",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Nasal cavity and palate shortened and arched.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Tongue Thickened and shortened. iii) Expansion and Development of Brain",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The brain grew larger proportionally.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The most likely reason for an increase in both the size and kinds of connection between brain cells i.e responsible for the emergence of new kinds of mental operations such as thinking and using language Corporation that are fundamental to human existence.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Increase in size and complexity of cerebral cortex.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "This expansion of cortex is the most recent evolution in the development of the brain and primarily associated with thinking and language.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Foramen magnum is now exactly at the center of the skull base.(Human/ape differences in the position and orientation of the foramen magnum reflect differences in habitual body posture and mode of locomotion.)",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      2
+    ]
+  ],
+  "external": [
+    [
+      "Image Link",
+      "https://cdn.britannica.com/59/94659-050-CD6ACD58/evolution-capacity-patterns-dentition-hominins.jpg"
+    ]
+  ],
+  "tables": {}
+}

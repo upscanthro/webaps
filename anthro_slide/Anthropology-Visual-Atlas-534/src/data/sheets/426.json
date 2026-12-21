@@ -1,0 +1,331 @@
+{
+  "n": 426,
+  "title": "Indian prehistory • discovery and dating",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Palaeolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "426-point0",
+      "key": "point0",
+      "name": "Pallavaram • 1863",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pallavaram • 1863",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Geologist Robert Bruce Foote identified a Palaeolithic tool near Madras. Surveys later extended the regional record.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "426-point1",
+      "key": "point1",
+      "name": "Isampur",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Isampur",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The notes report an ESR estimate of about 1.2 million years for the quarry locality.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "426-point2",
+      "key": "point2",
+      "name": "Periodisation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Periodisation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Thomsen organised Stone, Bronze and Iron Ages. Worsaae used excavation to test the sequence.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "426-point3",
+      "key": "point3",
+      "name": "Thomsen",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Thomsen",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Stone → Bronze → Iron",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "426-point4",
+      "key": "point4",
+      "name": "Worsaae",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Worsaae",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Excavation tested the sequence",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "426-point5",
+      "key": "point5",
+      "name": "Lubbock",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lubbock",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Palaeolithic and Neolithic division",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "426-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pallavaram · Foote · 1863 → Isampur quarry → regional sequences",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "426-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "1.1 Evolution of the Indian Culture and Civilization: Prehistoric (Palaeolithic)-Part I\nPrehistoric culture in India-Background\nRobert Bruce Foote, a British geologist discovered and identified the first Palaeolithic tool in the Indian Subcontinent in 1863, at the village of Pallavaram, near Madras (now Chennai) and laid the foundations of the Prehistory in India.\nSince then, prehistoric archaeologists have located hundreds of prehistoric sites in different parts of India and are attempting to understand the life ways of prehistoric people.\nThe Palaeolithic sites are found throughout the Indian subcontinent in a variety of ecological contexts, including montane regions, hill slopes, alluvial settings, coastal plains, and in rock shelters.\nThe archaeological record clearly indicates that Acheulian was the earliest stage of hominin occupation of the subcontinent.\nThe Acheulian site of Isampur has been dated to 1.2 million years by ESR (Electron Spin Resonance) dating method.\nVarious Contributors:\nAll the same, like the Prehistoric period of Europe, India had also passed through Palaeolithic, Mesolithic and Neolithic Ages.\n**P. F.Suhm and Christian Thomsen: **The idea of a three-age system was put forward in the late 18th and early 19th centuries.\n**Jacob Worsaae: **proven the three- age system by excavations.\n**John Lobbock: **in 1863 , divided the stone age into two parts, the palaeolithic and neolithic.\n**Edouard Lartet: **suggested the division of the palaeolithic into lower, middle and upper palaeolithic. (based on changes in fauna) Indian Stone Age Ancient history can be divided into different periods according to the tools used by people then.\n**Note: **Age is not uniform around the world due to several factors like time lag, climate variations, distance of origin, numerous geographic and physical barriers.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h10",
+      "1.1 Evolution of the Indian Culture and Civilization: Prehistoric (Palaeolithic)-Part I",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "h20",
+      "Prehistoric culture in India-Background",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Robert Bruce Foote, a British geologist discovered and identified the first Palaeolithic tool in the Indian Subcontinent in 1863, at the village of Pallavaram, near Madras (now Chennai) and laid the foundations of the Prehistory in India.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Since then, prehistoric archaeologists have located hundreds of prehistoric sites in different parts of India and are attempting to understand the life ways of prehistoric people.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The Palaeolithic sites are found throughout the Indian subcontinent in a variety of ecological contexts, including montane regions, hill slopes, alluvial settings, coastal plains, and in rock shelters.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The archaeological record clearly indicates that Acheulian was the earliest stage of hominin occupation of the subcontinent.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The Acheulian site of Isampur has been dated to 1.2 million years by ESR (Electron Spin Resonance) dating method.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Various Contributors:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "All the same, like the Prehistoric period of Europe, India had also passed through Palaeolithic, Mesolithic and Neolithic Ages.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**P. F.Suhm and Christian Thomsen: **The idea of a three-age system was put forward in the late 18th and early 19th centuries.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**Jacob Worsaae: **proven the three- age system by excavations.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**John Lobbock: **in 1863 , divided the stone age into two parts, the palaeolithic and neolithic.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**Edouard Lartet: **suggested the division of the palaeolithic into lower, middle and upper palaeolithic. (based on changes in fauna) Indian Stone Age Ancient history can be divided into different periods according to the tools used by people then.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "img",
+      "",
+      2
+    ],
+    [
+      "p0",
+      "**Note: **Age is not uniform around the world due to several factors like time lag, climate variations, distance of origin, numerous geographic and physical barriers.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

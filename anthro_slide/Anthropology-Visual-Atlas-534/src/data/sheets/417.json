@@ -1,0 +1,330 @@
+{
+  "n": 417,
+  "title": "Old World monkeys",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "417-point0",
+      "key": "point0",
+      "name": "Shared traits",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shared traits",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Narrow, downward-facing nostrils and a 2.1.2.3 dental formula link Old World monkeys with apes.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "417-point1",
+      "key": "point1",
+      "name": "Cercopithecines",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cercopithecines",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Macaques and baboons frequently store food in cheek pouches and eat varied diets.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "417-point2",
+      "key": "point2",
+      "name": "Colobines",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Colobines",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Colobus monkeys and langurs possess specialised stomachs supporting the digestion of fibrous leaves.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "417-point3",
+      "key": "point3",
+      "name": "Bilophodont molars",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bilophodont molars",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Two transverse ridges",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "417-point4",
+      "key": "point4",
+      "name": "Cheek pouches",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cheek pouches",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cercopithecines",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "417-point5",
+      "key": "point5",
+      "name": "Foregut fermentation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Foregut fermentation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Colobines",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "417-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cercopithecines · cheek pouches ↔ colobines · leaf digestion",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "417-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Old World Monkeys\nOld world Monkeys are placed under superfamily Cercopithecoidea. which is divided into subfamilies,\n**Cercopithecines ****(terrestrial and omnivorous) **\nColobines (arboreal and vegetarian).\nCercopithecines are different from colobines because the former lack a sacculated stomach and possess cheek pouches (for temporary food storage).\nLeaf eating monkeys such as Colobus monkey, Proboscis monkey, Snub-nosed monkey, Hanuman Langurs reside in Africa (only one genus Colobus), India, Indonesia, Malaysia, Java, Sumatra, Borneo and China.\n**Geographical Location: **\nHabitats range from tropical forests to semiarid desert to snow-covered areas in Japan and China.\n**Characteristics: **\nMost old world monkeys are quadrupedal and arboreal; others have adapted to life on the ground.\nSexual dimorphism is a typical trait among some terrestrial species and particularly pronounced in baboons.\nFemales of certain species, especially baboons and some macaques, exhibit marked cyclical changes of the external genitalia. **New World vs Old World Monkey\n**",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h40",
+      "Old World Monkeys",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Old world Monkeys are placed under superfamily Cercopithecoidea. which is divided into subfamilies,",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "**Cercopithecines ****(terrestrial and omnivorous) **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Colobines (arboreal and vegetarian).",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "Cercopithecines are different from colobines because the former lack a sacculated stomach and possess cheek pouches (for temporary food storage).",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "Leaf eating monkeys such as Colobus monkey, Proboscis monkey, Snub-nosed monkey, Hanuman Langurs reside in Africa (only one genus Colobus), India, Indonesia, Malaysia, Java, Sumatra, Borneo and China.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Geographical Location: **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Habitats range from tropical forests to semiarid desert to snow-covered areas in Japan and China.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Characteristics: **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Most old world monkeys are quadrupedal and arboreal; others have adapted to life on the ground.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Sexual dimorphism is a typical trait among some terrestrial species and particularly pronounced in baboons.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Females of certain species, especially baboons and some macaques, exhibit marked cyclical changes of the external genitalia. **New World vs Old World Monkey",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "**",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "img",
+      "",
+      2
+    ],
+    [
+      "img",
+      "",
+      3
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

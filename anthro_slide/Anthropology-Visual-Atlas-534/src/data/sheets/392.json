@@ -1,0 +1,331 @@
+{
+  "n": 392,
+  "title": "Genetic drift and bottlenecks",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "392-point0",
+      "key": "point0",
+      "name": "Sewall Wright",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sewall Wright",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chance sampling causes stronger allele-frequency fluctuations in smaller populations.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "392-point1",
+      "key": "point1",
+      "name": "Bottleneck",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bottleneck",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "A crash leaves a small sample of the original variation. Numerical recovery may outpace genetic recovery.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "392-point2",
+      "key": "point2",
+      "name": "Examples",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Examples",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare low cheetah diversity with the source’s island example of retinitis pigmentosa on Tristan da Cunha.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "392-point3",
+      "key": "point3",
+      "name": "Island case",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Island case",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tristan da Cunha • retinitis pigmentosa",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "392-point4",
+      "key": "point4",
+      "name": "Wildlife case",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Wildlife case",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cheetah genetic diversity",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "392-point5",
+      "key": "point5",
+      "name": "Long-term outcome",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Long-term outcome",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Loss or fixation by chance",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "392-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Small population → chance sampling → loss of alleles • island and cheetah examples",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "392-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Genetic Drift:\nAlso known as drift or ‘Sewall wright effect’ or chance.\nIn this phenomena certain genes without being advantageous Increase in frequency and may be fixed. This generally happens in small and isolated populations.As in a large population it will be logical to propose the disappearance of the majority of persons.\nIn non-isolated areas some advantageous alleles and genes may be introduced in the population which will hamper spread of disadvantageous alleles. Therefore, the population needs to be small and isolated.\n- Example : - Retinitis Pigmentosa in Tristan da Cusha island. ** - Small Island near Saint Helena. A small Garrison was placed at Tristan to watch over Napoleon who was exiled in Saint Helena after the death of Napoleon Garrison returned but two related families decided to stay and majority of individuals and their descendants caused founder effect +inbreeding. - Spread of ITD genes in US- Bottleneck effect - Drift in Dunker community Pennsylvania,self-isolated by their strict marriage rules for more than two centuries, it had been assumed that they were a more or less closed breeding population.---Bottleneck+Inbreeding. - ** Causes of Genetic Drift - Natural calamities - Migration - Inbreeding - Individuals may not be leaving a large number of offspring. **Note: **The below section also forms part of **Syllabus section 9.3\n**\nEffect of Drift- ### Bottleneck effect {#h.4bvk7pj}\n- The bottleneck effect refers to the way in which a reduction and subsequent increase in a population’s size affects the distribution of genetic variation among its individuals.\n- A population bottleneck or genetic bottleneck is a sharp reduction in the size of a population due to environmental events such as famines, earthquakes, floods, fires, disease, and droughts or human activities such as specicide and human population planning.\n- Example glycogen storage related disease in Southeast Asia.\n- Spread of ITD gene in the US\n- Bottleneck in Cheetah:\n- Genetic diversity plays a key role in the overall health of a species, its ability to fight disease and even whether it can easily reproduce. Cheetahs survived a population collapse more than 12,000 years ago that led to inbreeding and a loss of genetic diversity.\n- Experts believe cheetahs may also suffer from infectious diseases spread by domestic cats. Cheetahs struggle to cope with these pressures in part because they lack the genetic variability to respond to them effectively. Evidence suggests cheetahs have faced genetic bottlenecks in the past and survived.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h40",
+      "Genetic Drift:",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Also known as drift or ‘Sewall wright effect’ or chance.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "In this phenomena certain genes without being advantageous Increase in frequency and may be fixed. This generally happens in small and isolated populations.As in a large population it will be logical to propose the disappearance of the majority of persons.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "In non-isolated areas some advantageous alleles and genes may be introduced in the population which will hamper spread of disadvantageous alleles. Therefore, the population needs to be small and isolated.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "p0",
+      "- Example : - Retinitis Pigmentosa in Tristan da Cusha island. ** - Small Island near Saint Helena. A small Garrison was placed at Tristan to watch over Napoleon who was exiled in Saint Helena after the death of Napoleon Garrison returned but two related families decided to stay and majority of individuals and their descendants caused founder effect +inbreeding. - Spread of ITD genes in US- Bottleneck effect - Drift in Dunker community Pennsylvania,self-isolated by their strict marriage rules for more than two centuries, it had been assumed that they were a more or less closed breeding population.---Bottleneck+Inbreeding. - ** Causes of Genetic Drift - Natural calamities - Migration - Inbreeding - Individuals may not be leaving a large number of offspring. **Note: **The below section also forms part of **Syllabus section 9.3",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Effect of Drift- ### Bottleneck effect {#h.4bvk7pj}",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The bottleneck effect refers to the way in which a reduction and subsequent increase in a population’s size affects the distribution of genetic variation among its individuals.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- A population bottleneck or genetic bottleneck is a sharp reduction in the size of a population due to environmental events such as famines, earthquakes, floods, fires, disease, and droughts or human activities such as specicide and human population planning.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "th0",
+      "- Example glycogen storage related disease in Southeast Asia.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Spread of ITD gene in the US",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Bottleneck in Cheetah:",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Genetic diversity plays a key role in the overall health of a species, its ability to fight disease and even whether it can easily reproduce. Cheetahs survived a population collapse more than 12,000 years ago that led to inbreeding and a loss of genetic diversity.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Experts believe cheetahs may also suffer from infectious diseases spread by domestic cats. Cheetahs struggle to cope with these pressures in part because they lack the genetic variability to respond to them effectively. Evidence suggests cheetahs have faced genetic bottlenecks in the past and survived.",
+      null,
+      0
+    ]
+  ],
+  "external": [
+    [
+      "Image Link",
+      "https://d20khd7ddkh5ls.cloudfront.net/founder_effect_illustration.jpg"
+    ]
+  ],
+  "tables": {}
+}

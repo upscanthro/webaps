@@ -1,0 +1,304 @@
+{
+  "n": 518,
+  "title": "Narmada • later fossil finds",
+  "paper": 2,
+  "unit": "1.2",
+  "topic": "Siwaliks and Narmada",
+  "extension": true,
+  "fossil": true,
+  "parts": [
+    {
+      "id": "518-point0",
+      "key": "point0",
+      "name": "Research sequence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Research sequence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The 1982 calvarium stimulated renewed surveys and subsequent work by the Anthropological Survey of India.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "518-point1",
+      "key": "point1",
+      "name": "Clavicle",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Clavicle",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The source describes a robust right clavicle about 9 cm long, raising a small-body hypothesis.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "518-point2",
+      "key": "point2",
+      "name": "Association",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Association",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Co-occurrence in the valley cannot establish the same individual or species. Compare stratigraphy, dates and morphology.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "518-point3",
+      "key": "point3",
+      "name": "A. R. Sankhyan",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "A. R. Sankhyan",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Anthropological Survey of India",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "518-point4",
+      "key": "point4",
+      "name": "Postcranial clue",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Postcranial clue",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Short, robust clavicle",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "518-point5",
+      "key": "point5",
+      "name": "Caution",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Caution",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Several finds need not be one individual",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "518-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Clavicle and other fragments → body-size hypotheses • association needs testing",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "518-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "## Paleontology in India {#h.2y3w247}\n- India still follows the archaic 18th century mode of palaeontology.\n- The country does not even have a national palaeontology institute.\n- Guidance, experience and trained expertise are also lacking.\n- Palaeoanthropology is rarely practised in India in its pure form through multi-disciplinary approaches as in other regions such as Africa.\n- Barring some exceptions, most studies in India have been non-system atic and not comprehensive\nRecent advancement- The Narmada valley yielded India's first human fossil — a partial skull cap —in 1982.\n- No new human fossil from the valley was found until the mid-1990s when Sankhyan, then a senior scientist at the Anthropological Survey of India, discovered three human fossils — two collarbones and a rib.\n- The right clavicle was 9 cm, too robust for its small size (most human clavicles are not less than 14 cm) and bore size similarities to the clavicles of Andaman Pygmies.\n- This and other observations at the excavation site made Sankhyan theorize that the clavicles and the rib belonged to a human ancestor who was \"short and stocky\".\n- The hypothesis has now been confirmed by two more fossils he identified from a collection made during intensive explorations in the same area between 2005 and 2010.\n- \"The latest findings confirm the hypothesis of two lineages of culturally and physically distinct hominins (human ancestors) in the region during that period",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h4",
+      "## Paleontology in India {#h.2y3w247}",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- India still follows the archaic 18th century mode of palaeontology.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The country does not even have a national palaeontology institute.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Guidance, experience and trained expertise are also lacking.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Palaeoanthropology is rarely practised in India in its pure form through multi-disciplinary approaches as in other regions such as Africa.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Barring some exceptions, most studies in India have been non-system atic and not comprehensive",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Recent advancement- The Narmada valley yielded India's first human fossil — a partial skull cap —in 1982.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- No new human fossil from the valley was found until the mid-1990s when Sankhyan, then a senior scientist at the Anthropological Survey of India, discovered three human fossils — two collarbones and a rib.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The right clavicle was 9 cm, too robust for its small size (most human clavicles are not less than 14 cm) and bore size similarities to the clavicles of Andaman Pygmies.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- This and other observations at the excavation site made Sankhyan theorize that the clavicles and the rib belonged to a human ancestor who was \"short and stocky\".",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The hypothesis has now been confirmed by two more fossils he identified from a collection made during intensive explorations in the same area between 2005 and 2010.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- \"The latest findings confirm the hypothesis of two lineages of culturally and physically distinct hominins (human ancestors) in the region during that period",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

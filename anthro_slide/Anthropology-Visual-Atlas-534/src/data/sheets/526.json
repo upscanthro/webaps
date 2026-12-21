@@ -1,0 +1,333 @@
+{
+  "n": 526,
+  "title": "Ethnography and ethnology",
+  "paper": 2,
+  "unit": "1.3",
+  "topic": "Ethnoarchaeology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "526-point0",
+      "key": "point0",
+      "name": "Ethnography",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ethnography",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Long-term fieldwork combines observation, interviews, participation and contextual description.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "526-point1",
+      "key": "point1",
+      "name": "Field examples",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Field examples",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Malinowski’s 1922 account of Trobriand exchange and Mead’s Pacific studies show the value of situated evidence.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "526-point2",
+      "key": "point2",
+      "name": "Ethnology",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ethnology",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare documented cases across societies while preserving local differences and the limits of each source.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "526-point3",
+      "key": "point3",
+      "name": "Observation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Observation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "What people do",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "526-point4",
+      "key": "point4",
+      "name": "Interview",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Interview",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "How people explain it",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "526-point5",
+      "key": "point5",
+      "name": "Comparison",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Comparison",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Identify similarities and differences",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "526-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Participant observation → situated account → cross-cultural comparison",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "526-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "### Ethnography {#h.14ykbeg}\n- Ethnography is a qualitative research method which involves a detailed study of a particular cultural group.\n- The word ethnography comes from Greek words Ethnos meaning people and Graphein meaning writing. That is why Ethnography is also known as “culture writing”.\n- Ethnography is one of the most distinctive characteristics of Anthropology. Socio-cultural anthropologists who write ethnographies are termed as ethnographers.\n- The methodology of Ethnography relies typically on participant observation and qualitative data collection.\n- While conducting ethnography, the anthropologists generally live in a culture different from their own.\n- They get engaged in the daily lives of populations to be studied and deeply observe and record their findings.\n- While conducting any research in Anthropology, the researchers try not to be ethnocentric by using the tool of cultural relativism.\n- One of the most famous ethnographies is by Malinowski based on his six years’ fieldwork among the native people of Trobriand islands in Melanesia.\n- His main works were “Argonauts of the Western Pacific” published in 1922.\n- Other famous yet controversial research was by Margaret Mead among the Samoan children and titled “Coming of age in Samoa”.\n- Difference between Ethnography and Ethnology is that while ethnography is focused on one single culture or an aspect of a culture, Ethnology concerns itself with the comparative study of various ethnographies.\nA classic example of ethnographic research would be an anthropologist traveling to an island, living within the society on said island for years, and researching its people and culture through a process of sustained observation and participation. ****Archeology complementing ethnographyArchaeology is value to ethnographic studies for the following reasons:- Its documentation lends some depth to the study of ethic groups for which little or no documentation has been handed down to us.\n- It supplements the documentation and ethnographic description of ethnic groups which are already historically known through the existence of written documentation.\n- To a limited extent it provides us with a general anthropological or cross-cultural representation of cultures and civilizations for any period of human activity.\nDifference between ethnography and ethnoarchaeology is that ethnography is (anthropology) the branch of anthropology that scientifically describes specific human cultures and societies while ethnoarchaeology is the ethnographic study of peoples for archaeological reasons.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h4",
+      "### Ethnography {#h.14ykbeg}",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Ethnography is a qualitative research method which involves a detailed study of a particular cultural group.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The word ethnography comes from Greek words Ethnos meaning people and Graphein meaning writing. That is why Ethnography is also known as “culture writing”.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Ethnography is one of the most distinctive characteristics of Anthropology. Socio-cultural anthropologists who write ethnographies are termed as ethnographers.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The methodology of Ethnography relies typically on participant observation and qualitative data collection.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- While conducting ethnography, the anthropologists generally live in a culture different from their own.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- They get engaged in the daily lives of populations to be studied and deeply observe and record their findings.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- While conducting any research in Anthropology, the researchers try not to be ethnocentric by using the tool of cultural relativism.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- One of the most famous ethnographies is by Malinowski based on his six years’ fieldwork among the native people of Trobriand islands in Melanesia.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- His main works were “Argonauts of the Western Pacific” published in 1922.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Other famous yet controversial research was by Margaret Mead among the Samoan children and titled “Coming of age in Samoa”.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Difference between Ethnography and Ethnology is that while ethnography is focused on one single culture or an aspect of a culture, Ethnology concerns itself with the comparative study of various ethnographies.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "A classic example of ethnographic research would be an anthropologist traveling to an island, living within the society on said island for years, and researching its people and culture through a process of sustained observation and participation. ****Archeology complementing ethnographyArchaeology is value to ethnographic studies for the following reasons:- Its documentation lends some depth to the study of ethic groups for which little or no documentation has been handed down to us.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- It supplements the documentation and ethnographic description of ethnic groups which are already historically known through the existence of written documentation.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- To a limited extent it provides us with a general anthropological or cross-cultural representation of cultures and civilizations for any period of human activity.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Difference between ethnography and ethnoarchaeology is that ethnography is (anthropology) the branch of anthropology that scientifically describes specific human cultures and societies while ethnoarchaeology is the ethnographic study of peoples for archaeological reasons.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

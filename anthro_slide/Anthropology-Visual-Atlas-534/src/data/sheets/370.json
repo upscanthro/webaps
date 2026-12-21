@@ -1,0 +1,328 @@
+{
+  "n": 370,
+  "title": "Sounds, structure and social use",
+  "paper": 1,
+  "unit": "1.3",
+  "topic": "Branches of anthropology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "370-point0",
+      "key": "point0",
+      "name": "Descriptive analysis",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Descriptive analysis",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Identify sound patterns and the grammatical rules speakers use to construct meaning.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "370-point1",
+      "key": "point1",
+      "name": "Historical comparison",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Historical comparison",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare related forms across languages and trace systematic change. Tutuila and Kukuila illustrate variation.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "370-point2",
+      "key": "point2",
+      "name": "Sociolinguistics",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sociolinguistics",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare informal “Hi” with a formal greeting to a doctor. Status and setting guide speech choice.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "370-point3",
+      "key": "point3",
+      "name": "Sound pattern",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sound pattern",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tutuila and Kukuila, Samoa",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "370-point4",
+      "key": "point4",
+      "name": "Register",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Register",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Peer greeting ↔ professional greeting",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "370-point5",
+      "key": "point5",
+      "name": "Historical linguistics",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Historical linguistics",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Systematic correspondences over time",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "370-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sound contrasts → structure → social setting • Tutuila / Kukuila",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "370-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Structural or Descriptive Linguistic:\nIt helps in understanding the construction of language. Deals with the phonemic, syntactic and structure, grammatical pattern of languages.\nSocial linguistics or Sociolinguistics:\nIt studies the role of language in social behavior in culture.\nIt studies how contemporary languages differ from that of simple societies.\nIt studies how people speak differently in social contexts.\nIt covers regional dialect, secret language, magical language and folktales.\n**Metalinguistics: **\nIt studies the characteristics and functions of language and how it is related to cultural behavior. **The relevance of Linguistic Anthropology: **\nIt helps in understanding the continuity of culture and insights into the culture of simple societies.\nIt also helps to explain the structure of society, the social status of individuals in society.\nContemporary linguistic tries to understand the historical linkages and tries to divide script to language without having one it helps in establishing contract with alien and foreign culture and in devising content and curriculum and the tribal education policies\nFor example:\nLinguistic anthropology structural description of a particular language might tell us that the sound p and K are interchangeable in the word without causing a difference in the meaning.\nAmerican Samoa one could say tutuila or Kukuila the name of the largest island.\nSocial linguistic anthropology does not address everyone we meet in the same way we say ‘Hi’ to friends, ‘Good Morning’ to Doctor etc. Such variations are determined by social status.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "Structural or Descriptive Linguistic:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It helps in understanding the construction of language. Deals with the phonemic, syntactic and structure, grammatical pattern of languages.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Social linguistics or Sociolinguistics:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It studies the role of language in social behavior in culture.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It studies how contemporary languages differ from that of simple societies.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It studies how people speak differently in social contexts.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It covers regional dialect, secret language, magical language and folktales.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Metalinguistics: **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It studies the characteristics and functions of language and how it is related to cultural behavior. **The relevance of Linguistic Anthropology: **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It helps in understanding the continuity of culture and insights into the culture of simple societies.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It also helps to explain the structure of society, the social status of individuals in society.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Contemporary linguistic tries to understand the historical linkages and tries to divide script to language without having one it helps in establishing contract with alien and foreign culture and in devising content and curriculum and the tribal education policies",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "For example:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Linguistic anthropology structural description of a particular language might tell us that the sound p and K are interchangeable in the word without causing a difference in the meaning.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "American Samoa one could say tutuila or Kukuila the name of the largest island.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Social linguistic anthropology does not address everyone we meet in the same way we say ‘Hi’ to friends, ‘Good Morning’ to Doctor etc. Such variations are determined by social status.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

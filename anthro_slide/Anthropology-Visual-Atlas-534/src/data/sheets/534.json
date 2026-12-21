@@ -1,0 +1,310 @@
+{
+  "n": 534,
+  "title": "Where analogy reaches its limits",
+  "paper": 2,
+  "unit": "1.3",
+  "topic": "Ethnoarchaeology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "534-point0",
+      "key": "point0",
+      "name": "Ecological clues",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ecological clues",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Representations of flora and fauna suggest environmental associations, filtered through artistic choice.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "534-point1",
+      "key": "point1",
+      "name": "Exchange",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Exchange",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Materials, motifs and production traces can indicate connections. Exchange, imitation and independent invention may look alike.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "534-point2",
+      "key": "point2",
+      "name": "Interdisciplinary work",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Interdisciplinary work",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The notes describe K. K. Basu and K. K. Mishra’s programme comparing rock paintings with contemporary artists’ practices.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "534-point3",
+      "key": "point3",
+      "name": "K. K. Basu",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "K. K. Basu",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Project initiation in the chapter",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "534-point4",
+      "key": "point4",
+      "name": "K. K. Mishra",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "K. K. Mishra",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Interdisciplinary follow-up",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "534-point5",
+      "key": "point5",
+      "name": "Method",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Method",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare prehistoric and contemporary art",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "534-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Motifs + ecology + exchange → hypotheses • check excavation context independently",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "534-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Usefulness of Art and Craft in understanding the Indian Archaeology:- Pre-history suffers from lack of records and clear demarcations and time periods. Material culture ie. Art and craft traditions provide some vital inputs for understanding and chronologically ordering the events and civilizations of pre-history.\n- Example: The Flora and Fauna art gives vital clues on the ecology and environment conditions prevalent at that time. thus giving a relative dating and ordering it.\n- Many Neolithic and Mesolithic sites are identified through it which occurred after Indus-Valley Civilization. The textiles and containers provide the likely agricultural produce/practices leading to ideas on weather conditions.\n- Similarly, the trade relations of Indus valley civilization have not just helped in identifying the order of Indian archaeology but also of the sites having the Indus valley seals.\nLimitation- But, there are some limitations of ethnoarchaeology.\n- It is unable to provide all the essential data to archaeologists.\nContemporary relevance of Ethnoarchaeology in art & craft- In the **Indira Gandhi Rashtriya Manav Sangrahalaya **some of the archaeological projects in the last decade.\n- It was initiated by the then director K K Basu followed by the next director K K Mishra.\n- An interdisciplinary team was constituted to examine cultural practices with local artists, craftsman in the mountainous region of Bhimbetka cave.\n- This was done to establish connection between the Prehistoric Rock paintings and contemporary tribal artists.\n- The project is coming up with important findings which claim that the presence of Survival and parallelism in the contemporary tribal community can shed some light on understanding archeological remains.\nLink reference notes\nInternal anchors (same document) were rewritten as [text](#h.xxxx). External Google Docs / Sheets links were mapped to local relative file references (see conversion.log for the full mapping table). Update the EXTERNAL_DOC_MAP in convert_html_to_md.py if you have specific local file names for those documents.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "th0",
+      "Usefulness of Art and Craft in understanding the Indian Archaeology:- Pre-history suffers from lack of records and clear demarcations and time periods. Material culture ie. Art and craft traditions provide some vital inputs for understanding and chronologically ordering the events and civilizations of pre-history.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Example: The Flora and Fauna art gives vital clues on the ecology and environment conditions prevalent at that time. thus giving a relative dating and ordering it.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Many Neolithic and Mesolithic sites are identified through it which occurred after Indus-Valley Civilization. The textiles and containers provide the likely agricultural produce/practices leading to ideas on weather conditions.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Similarly, the trade relations of Indus valley civilization have not just helped in identifying the order of Indian archaeology but also of the sites having the Indus valley seals.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Limitation- But, there are some limitations of ethnoarchaeology.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- It is unable to provide all the essential data to archaeologists.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Contemporary relevance of Ethnoarchaeology in art & craft- In the **Indira Gandhi Rashtriya Manav Sangrahalaya **some of the archaeological projects in the last decade.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- It was initiated by the then director K K Basu followed by the next director K K Mishra.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- An interdisciplinary team was constituted to examine cultural practices with local artists, craftsman in the mountainous region of Bhimbetka cave.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- This was done to establish connection between the Prehistoric Rock paintings and contemporary tribal artists.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The project is coming up with important findings which claim that the presence of Survival and parallelism in the contemporary tribal community can shed some light on understanding archeological remains.",
+      null,
+      0
+    ],
+    [
+      "h20",
+      "Link reference notes",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Internal anchors (same document) were rewritten as [text](#h.xxxx). External Google Docs / Sheets links were mapped to local relative file references (see conversion.log for the full mapping table). Update the EXTERNAL_DOC_MAP in convert_html_to_md.py if you have specific local file names for those documents.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

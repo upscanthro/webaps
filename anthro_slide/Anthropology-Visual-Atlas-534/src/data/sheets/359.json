@@ -1,0 +1,310 @@
+{
+  "n": 359,
+  "title": "Genes, molecules and ecology",
+  "paper": 1,
+  "unit": "1.3",
+  "topic": "Branches of anthropology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "359-point0",
+      "key": "point0",
+      "name": "Human genetics",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Human genetics",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Trace transmission of traits between generations. Population genetics asks how allele frequencies vary.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "359-point1",
+      "key": "point1",
+      "name": "Molecular evidence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Molecular evidence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare DNA and other molecular markers to reconstruct relatedness and population histories.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "359-point2",
+      "key": "point2",
+      "name": "Human ecology",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Human ecology",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connect variation in survival and reproduction to local environments and cultural practices.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "359-point3",
+      "key": "point3",
+      "name": "E. C. Colin",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "E. C. Colin",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Heredity and variation in humans",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "359-point4",
+      "key": "point4",
+      "name": "Population",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Population",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Interbreeding group sharing a gene pool",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "359-point5",
+      "key": "point5",
+      "name": "Adaptation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Adaptation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare inheritance with acclimatisation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "359-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Gene pool → variation → adaptation • compare DNA across populations",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "359-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "**Human Genetics: **\nAccording to E.C. Colin**,****“Human genetics, is the study of human heredity, understand the human physical characteristics transmitted through the process of heredity from one generation to another generation.\"**\nHuman genetics provides a theoretical framework for understanding the biology of the human species. The introduction of the study of human genetics resulted in designating physical anthropology as biological anthropology.\nPopulation Genetics\nA population in a genetical perspective is defined as \"a reproductive community of sexual cross fertilizing individuals which share in a common gene pool.\"\nPopulation studies provides an understanding of the processes of evolution i.e., natural selection, genetic drift, gene flow and mutation.\nThe process of development of new species and their adaptation through the study of the frequency, distribution and change in allele in populations are also taken into consideration in such studies.\nMolecular Anthropology\nMolecular anthropology is concerned with the comparative study of all existing populations.\nThrough the use of molecular analysis and DNA sequence, attempts are made to understand the interrelationship between earlier and contemporary humans.\nHuman Ecology\nHuman ecology refers to the study of the relationship patterns between populations and their environment, and energy exchanges with other living organisms.\nThe pattern of human adaptation and adjustment to the natural environment is an important aspect in the study of human ecology and therefore its study is of prime importance for a physical anthropologist.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h4",
+      "**Human Genetics: **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "According to E.C. Colin**,****“Human genetics, is the study of human heredity, understand the human physical characteristics transmitted through the process of heredity from one generation to another generation.\"**",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Human genetics provides a theoretical framework for understanding the biology of the human species. The introduction of the study of human genetics resulted in designating physical anthropology as biological anthropology.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Population Genetics",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "A population in a genetical perspective is defined as \"a reproductive community of sexual cross fertilizing individuals which share in a common gene pool.\"",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Population studies provides an understanding of the processes of evolution i.e., natural selection, genetic drift, gene flow and mutation.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The process of development of new species and their adaptation through the study of the frequency, distribution and change in allele in populations are also taken into consideration in such studies.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Molecular Anthropology",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Molecular anthropology is concerned with the comparative study of all existing populations.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Through the use of molecular analysis and DNA sequence, attempts are made to understand the interrelationship between earlier and contemporary humans.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Human Ecology",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Human ecology refers to the study of the relationship patterns between populations and their environment, and energy exchanges with other living organisms.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The pattern of human adaptation and adjustment to the natural environment is an important aspect in the study of human ecology and therefore its study is of prime importance for a physical anthropologist.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

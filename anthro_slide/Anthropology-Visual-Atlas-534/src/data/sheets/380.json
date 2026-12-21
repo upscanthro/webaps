@@ -1,0 +1,280 @@
+{
+  "n": 380,
+  "title": "Why walk upright?",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "380-point0",
+      "key": "point0",
+      "name": "Savannah hypothesis",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Savannah hypothesis",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Open habitats feature in older explanations. Woodland evidence challenges a single environmental cause.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "380-point1",
+      "key": "point1",
+      "name": "Benefits",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Benefits",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Upright travel may reduce transport costs and free hands for food or infants.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "380-point2",
+      "key": "point2",
+      "name": "Costs",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Costs",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Reduced foot grasp complicates climbing. Habitual walking and an entirely modern stride emerged at different times.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "380-point3",
+      "key": "point3",
+      "name": "Hypothesis",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hypothesis",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Free hands for carrying",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "380-point4",
+      "key": "point4",
+      "name": "Counterexample",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Counterexample",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Climbing traits persist in early bipeds",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "380-point5",
+      "key": "point5",
+      "name": "Direct evidence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Direct evidence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Laetoli footprints record gait",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "380-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Carrying + ranging + heat balance ↔ reduced security in trees",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "380-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "**Fodder Points -PYQ 2019 (Discuss the evolutionary significance of bipedalism and erect posture )\n**Savannah hypothesis- The savannah hypothesis (or savanna hypothesis) is a hypothesis that human bipedalism evolved as a direct result of human ancestors' transition from an arboreal lifestyle to one on the savannas.\n- According to the hypothesis, millions of years ago hominins left the woodlands that had previously been their natural habitat, and adapted to their new habitat by walking upright.\n**Major transitions in hominin bipedalism **- Although the first hominins appear to have been bipeds, they probably stood, walked, and ran very differently from modern humans.\n- Instead, hominin bipedalism appears to have evolved via three major stages , each of which contributed in different ways to the suite of locomotor,anatomy and diet\nDisadvantages of bipedalism- Despite these advantages, bipedalism also has considerable disadvantages. The first is that it makes climbing considerably more difficult.\n- Without the ability to grasp with the feet, hominids are less secure in an arboreal setting.\nWhat caused australopithecines to become bipedal?- Numerous causes for the evolution of human bipedalism involve freeing the hands for carrying and using tools, sexual dimorphism in provisioning, changes in climate and environment (from jungle to savanna) that favored a more elevated eye-position, and to reduce the amount of skin exposed to the tropical sun.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "th0",
+      "**Fodder Points -PYQ 2019 (Discuss the evolutionary significance of bipedalism and erect posture )",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "**Savannah hypothesis- The savannah hypothesis (or savanna hypothesis) is a hypothesis that human bipedalism evolved as a direct result of human ancestors' transition from an arboreal lifestyle to one on the savannas.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- According to the hypothesis, millions of years ago hominins left the woodlands that had previously been their natural habitat, and adapted to their new habitat by walking upright.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "**Major transitions in hominin bipedalism **- Although the first hominins appear to have been bipeds, they probably stood, walked, and ran very differently from modern humans.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Instead, hominin bipedalism appears to have evolved via three major stages , each of which contributed in different ways to the suite of locomotor,anatomy and diet",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Disadvantages of bipedalism- Despite these advantages, bipedalism also has considerable disadvantages. The first is that it makes climbing considerably more difficult.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Without the ability to grasp with the feet, hominids are less secure in an arboreal setting.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "What caused australopithecines to become bipedal?- Numerous causes for the evolution of human bipedalism involve freeing the hands for carrying and using tools, sexual dimorphism in provisioning, changes in climate and environment (from jungle to savanna) that favored a more elevated eye-position, and to reduce the amount of skin exposed to the tropical sun.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

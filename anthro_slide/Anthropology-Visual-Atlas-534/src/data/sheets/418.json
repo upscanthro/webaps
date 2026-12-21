@@ -1,0 +1,352 @@
+{
+  "n": 418,
+  "title": "Gibbons and orangutans",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "418-point0",
+      "key": "point0",
+      "name": "Hylobatidae",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hylobatidae",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Gibbons and siamangs of Southeast Asia combine long arms with rapid movement beneath branches.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "418-point1",
+      "key": "point1",
+      "name": "Social organisation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Social organisation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pair-living groups and loud territorial calls are frequent among gibbons.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "418-point2",
+      "key": "point2",
+      "name": "Pongo",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pongo",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Orangutans are Asian great apes. Fruit, dispersed ranging and prolonged mother–infant association shape their lives.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "418-point3",
+      "key": "point3",
+      "name": "Siamang",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Siamang",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Inflatable throat sac",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "418-point4",
+      "key": "point4",
+      "name": "Gibbons",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Gibbons",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Brachiation and pair calls",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "418-point5",
+      "key": "point5",
+      "name": "Orangutans",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Orangutans",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Borneo and Sumatra",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "418-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Canopy specialists • fast arm swinging ↔ slow, supported climbing",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "418-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hominoidea\nHylobatidae\nGibbons and Siamangs\n**Geographical Location: **\nFound in tropical southeast Asia.\n**Characteristics: **\nLocomotor adaptations for brachiation may be related to feeding behavior while hanging from branches.\nDiet is largely fruit with supplements of leaves, flowers, and insects.\nBasic social unit is a monogamous pair and their dependent offspring.\nMales and females are territorial and delineate their territories with whoops and “songs”.\nHominidae\nPongidae\nOrangutans (Pongo pygmaeus)\n**Geographical Location: **\nFound in heavily forested areas of Borneo and Sumatra.\n**Characteristics: **\nSlow, cautious climbers and almost completely arboreal.\nLarge animals (males = 200 pounds, females = 100 pounds) with pronounced sexual dimorphism.\nSolitary\nPrincipally frugivorous (feed-eating).",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h40",
+      "Hominoidea",
+      null,
+      0
+    ],
+    [
+      "h50",
+      "Hylobatidae",
+      null,
+      0
+    ],
+    [
+      "h60",
+      "Gibbons and Siamangs",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Geographical Location: **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Found in tropical southeast Asia.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Characteristics: **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Locomotor adaptations for brachiation may be related to feeding behavior while hanging from branches.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Diet is largely fruit with supplements of leaves, flowers, and insects.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Basic social unit is a monogamous pair and their dependent offspring.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Males and females are territorial and delineate their territories with whoops and “songs”.",
+      null,
+      0
+    ],
+    [
+      "h50",
+      "Hominidae",
+      null,
+      0
+    ],
+    [
+      "h60",
+      "Pongidae",
+      null,
+      0
+    ],
+    [
+      "h61",
+      "Orangutans (Pongo pygmaeus)",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Geographical Location: **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Found in heavily forested areas of Borneo and Sumatra.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Characteristics: **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Slow, cautious climbers and almost completely arboreal.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Large animals (males = 200 pounds, females = 100 pounds) with pronounced sexual dimorphism.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Solitary",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Principally frugivorous (feed-eating).",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

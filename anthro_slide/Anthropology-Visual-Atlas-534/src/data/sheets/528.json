@@ -1,0 +1,268 @@
+{
+  "n": 528,
+  "title": "Smelting, pottery and Dhokra",
+  "paper": 2,
+  "unit": "1.3",
+  "topic": "Ethnoarchaeology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "528-point0",
+      "key": "point0",
+      "name": "Iron",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Iron",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Asur and Kolha smelting traditions offer comparisons for furnace construction, charcoal and slag.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "528-point1",
+      "key": "point1",
+      "name": "Ceramics",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ceramics",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Observe clay preparation, shaping and firing to link production choices with surviving debris.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "528-point2",
+      "key": "point2",
+      "name": "Dhokra",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dhokra",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mayurbhanj and Dhenkanal offer examples of casting traditions. Test continuity through tools, residues and dated deposits.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "528-point3",
+      "key": "point3",
+      "name": "Asur and Kolha",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Asur and Kolha",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Iron smelting",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "528-point4",
+      "key": "point4",
+      "name": "Mayurbhanj",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mayurbhanj",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dhokra casting",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "528-point5",
+      "key": "point5",
+      "name": "Dhenkanal",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dhenkanal",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Metal craft traditions",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "528-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Asur and Kolha → furnace remains • Mayurbhanj and Dhenkanal → lost-wax casting",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "528-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ethnography of craft, especially\n** the traditional method of iron-smelting craft of the Asuras and Kolhas,**\n** the pottery and terracotta manufacturing technique, **\n**dokra craft of Mayurbhanj and Dhenkanal districts of Orissa as well as the other brass ware, bamboo and other wooden craft **\nMay show technological continuity from the remote past. 3. Mortuary practices\nThe ethnographic study of mortuary practice is very much useful for interpretation of the burial sites of archaeological context.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "Ethnography of craft, especially",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "** the traditional method of iron-smelting craft of the Asuras and Kolhas,**",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "** the pottery and terracotta manufacturing technique, **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**dokra craft of Mayurbhanj and Dhenkanal districts of Orissa as well as the other brass ware, bamboo and other wooden craft **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "May show technological continuity from the remote past. 3. Mortuary practices",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The ethnographic study of mortuary practice is very much useful for interpretation of the burial sites of archaeological context.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

@@ -1,0 +1,364 @@
+{
+  "n": 501,
+  "title": "Why cities contracted",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indus civilisation",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "501-point0",
+      "key": "point0",
+      "name": "Climate",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Climate",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Stein’s 1931 proposal emphasised reduced rainfall. Regional lake and river evidence tests aridity models.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "501-point1",
+      "key": "point1",
+      "name": "Flooding",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Flooding",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "M. R. Sahni and R. L. Raikes discussed flood mechanisms. A single inundation cannot explain every settlement.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "501-point2",
+      "key": "point2",
+      "name": "Regional change",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Regional change",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Channel migration, resource pressure and weakened exchange could interact differently after 1900 BCE.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "501-point3",
+      "key": "point3",
+      "name": "Wheeler • 1947",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Wheeler • 1947",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Invasion hypothesis",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "501-point4",
+      "key": "point4",
+      "name": "Sahni • 1952",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sahni • 1952",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Flooding model",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "501-point5",
+      "key": "point5",
+      "name": "Raikes",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Raikes",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tectonic barrier proposal",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "501-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Aridity + floods + river shifts + resource pressure → uneven regional change",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "501-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Theories of Decline\nThe downfall of the Harappan Civilization has been one of the most puzzling issues in Indian archaeology. A number of explanations have been put forward such as:\n1. Climatic change\nThe hypothesis that the reduction in rainfall was a cause of the decline of the civilization was first mooted by **Stein (1931) and Marshall (1931), and was also supported by Stuart Piggott (1950) and Mortimer Wheeler (1953). **\nGurdip Singh (1971) claimed a causal relationship between increased rainfall and growth of the civilization, and between reduced rainfall and decline of the civilization.\nHis hypothesis is the basis of the paleontological data from salt lakes of Rajasthan. **2. Foreign invasion **\nForeign invasions have been considered another factor in the destruction and decline of civilization.\nThis theory was first mooted by Mortimer Wheeler in 1947 on the basis of description in the Rigveda of the destruction of fortified cities by Aryan Gods, particularly Indra, presence of fortifications at Harappa, and evidence for the massacre of defenseless citizens at Mohenjo-Daro.\nIt was strongly supported by **S. Piggott (1950) and D. H. Gordon (1958). **\nCriticism\nHowever, this theory was questioned by G. F. Dales (1964) and R. L. Raikes (1964) who argued that not all the skeletons at Mohenjo-Daro belonged to the last phase; there was no evidence of destruction or burning accompanying the skeletons, and no skeletons were found on the citadel where the real defence of the city should be expected to have taken place. 3. Tectonic Phenomena\nYet another theory first proposed by M. R. Sahni (1952) ascribes the decline of civilization due to the recurrent floods in the Indus River.\nIt was later elaborated by **R. L. Raikes (1964, 65, 67) **and D. F. Dales (1966),\nCriticism\nThe flood theory has been questioned by **H. T. Lambrick (1967) and G. L. Possehl (1967) **on the ground that the proponents of the theory have failed a) to establish the Stillwater origin of the silts,\nb) to produce barrier geomorphic evidence for the tectonic uplift and creation of the natural barrier across the Indus course.\n4. Environmental Deterioration\nThe theory that excessive exploitation of the natural resources like plants and soils, and inability of the populations to cope with the increasingly frequent inundation of Mohenjodaro by Indus floods was initiated by **Wheeler (1959). **\nThis theory has also been supported by G. L. Possehl, G. F. Dales (1964) and Fairservis (1967). 5. Hydrological Changes\nThe abandonment of Mohenjodaro was caused by the eastward shift of the Indus course and the consequent cessation of inundation of the arable land in the vicinity of the city and loss of productivity **(Lambrick 1967). **\nR. L. Raikes (1968) had ascribed the abandonment of the Kalibangan settlement to the eastward diversion of the Yamuna channel.\nSuraj Bhan (1973) has identified several former courses of the Yamuna west of its present course and located sites on them.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Theories of Decline",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The downfall of the Harappan Civilization has been one of the most puzzling issues in Indian archaeology. A number of explanations have been put forward such as:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "1. Climatic change",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The hypothesis that the reduction in rainfall was a cause of the decline of the civilization was first mooted by **Stein (1931) and Marshall (1931), and was also supported by Stuart Piggott (1950) and Mortimer Wheeler (1953). **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Gurdip Singh (1971) claimed a causal relationship between increased rainfall and growth of the civilization, and between reduced rainfall and decline of the civilization.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "His hypothesis is the basis of the paleontological data from salt lakes of Rajasthan. **2. Foreign invasion **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Foreign invasions have been considered another factor in the destruction and decline of civilization.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "This theory was first mooted by Mortimer Wheeler in 1947 on the basis of description in the Rigveda of the destruction of fortified cities by Aryan Gods, particularly Indra, presence of fortifications at Harappa, and evidence for the massacre of defenseless citizens at Mohenjo-Daro.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It was strongly supported by **S. Piggott (1950) and D. H. Gordon (1958). **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Criticism",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "However, this theory was questioned by G. F. Dales (1964) and R. L. Raikes (1964) who argued that not all the skeletons at Mohenjo-Daro belonged to the last phase; there was no evidence of destruction or burning accompanying the skeletons, and no skeletons were found on the citadel where the real defence of the city should be expected to have taken place. 3. Tectonic Phenomena",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Yet another theory first proposed by M. R. Sahni (1952) ascribes the decline of civilization due to the recurrent floods in the Indus River.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It was later elaborated by **R. L. Raikes (1964, 65, 67) **and D. F. Dales (1966),",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Criticism",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The flood theory has been questioned by **H. T. Lambrick (1967) and G. L. Possehl (1967) **on the ground that the proponents of the theory have failed a) to establish the Stillwater origin of the silts,",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "b) to produce barrier geomorphic evidence for the tectonic uplift and creation of the natural barrier across the Indus course.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "4. Environmental Deterioration",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The theory that excessive exploitation of the natural resources like plants and soils, and inability of the populations to cope with the increasingly frequent inundation of Mohenjodaro by Indus floods was initiated by **Wheeler (1959). **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "This theory has also been supported by G. L. Possehl, G. F. Dales (1964) and Fairservis (1967). 5. Hydrological Changes",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The abandonment of Mohenjodaro was caused by the eastward shift of the Indus course and the consequent cessation of inundation of the arable land in the vicinity of the city and loss of productivity **(Lambrick 1967). **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "R. L. Raikes (1968) had ascribed the abandonment of the Kalibangan settlement to the eastward diversion of the Yamuna channel.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Suraj Bhan (1973) has identified several former courses of the Yamuna west of its present course and located sites on them.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

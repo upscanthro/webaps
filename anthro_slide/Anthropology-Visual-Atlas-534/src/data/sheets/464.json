@@ -1,0 +1,327 @@
+{
+  "n": 464,
+  "title": "From ground stone to copper",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Chalcolithic and megalithic cultures",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "464-point0",
+      "key": "point0",
+      "name": "Mixed technology",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mixed technology",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "“Chalcolithic” describes copper and stone used together. Metal remained scarce in many villages.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "464-point1",
+      "key": "point1",
+      "name": "Settlement",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Settlement",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Farming, herding and craft specialisation developed on different regional schedules.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "464-point2",
+      "key": "point2",
+      "name": "Chronology",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chronology",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Some communities overlapped with Harappan cities. Others flourished after urban contraction.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "464-point3",
+      "key": "point3",
+      "name": "Copper",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Copper",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Selected tools and ornaments",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "464-point4",
+      "key": "point4",
+      "name": "Stone",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Stone",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Continued blades and grinding",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "464-point5",
+      "key": "point5",
+      "name": "Ceramics",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ceramics",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Regional painted wares",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "464-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Stone tools persist alongside new metal objects • regional overlap matters",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "464-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Neolithic Chaclolithic\nThis age has been regarded to be during the years between 3.000 B.C. and nearly 1.000 B.C.\nScholars believe that in south India this age did not exist. Rather, with the entry of the Aryans in south India, it entered the Iron Age after the Neolithic Age.\nBut new discoveries have proved that copper was in use at several places in south India as well prior to the entry of the Aryans in the South.\n**Therefore, it is believed now that south India also passed through the copper age. Besides, there are certain scholars who believe that India did not at all enter the Bronze Age. **\nFrom the Neolithic Age, it entered the Copper Age and then the Iron Age.\nDuring the Copper Age, along with copper implements and weapons, men used stone-implements also for a long time. Therefore, this age has been regarded as the Chalcolithic Age as well.\nHowever, latest discoveries have proved that the Indus valley people produced bronze on a large scale and therefore, India, certainly, passed through the Bronze age as well.\nBy this time, men had progressed in every field.\nThey cultivated land, lived in villages and cities, domesticated animals, used both cotton and woolen clothes, developed means of transport and communication, language and script, faith in religion and worship of gods and goddesses, rather, every means of livelihood which makes a group of people cultured and civilized.\nChalcolithic Age (Stone Copper Age)\nChalcolithic culture refers to the period of human culture preceding the Bronze Age, characterised by the use of copper and stone tools. It spans from around 4500-1000 BCE in the Indian context. Climate\nThe period is marked by a warm and dry climate, favourable for settlements. Material Culture\nThe technology was a mix of metals and stones.\nThe metal technology is seen in the smelting of copper, and manufacturing of copper tools and weapons. The lithic technology includes microliths, stone blades and axes.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Neolithic Chaclolithic",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "This age has been regarded to be during the years between 3.000 B.C. and nearly 1.000 B.C.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Scholars believe that in south India this age did not exist. Rather, with the entry of the Aryans in south India, it entered the Iron Age after the Neolithic Age.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "But new discoveries have proved that copper was in use at several places in south India as well prior to the entry of the Aryans in the South.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**Therefore, it is believed now that south India also passed through the copper age. Besides, there are certain scholars who believe that India did not at all enter the Bronze Age. **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "From the Neolithic Age, it entered the Copper Age and then the Iron Age.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "During the Copper Age, along with copper implements and weapons, men used stone-implements also for a long time. Therefore, this age has been regarded as the Chalcolithic Age as well.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "However, latest discoveries have proved that the Indus valley people produced bronze on a large scale and therefore, India, certainly, passed through the Bronze age as well.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "By this time, men had progressed in every field.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They cultivated land, lived in villages and cities, domesticated animals, used both cotton and woolen clothes, developed means of transport and communication, language and script, faith in religion and worship of gods and goddesses, rather, every means of livelihood which makes a group of people cultured and civilized.",
+      null,
+      0
+    ],
+    [
+      "h20",
+      "Chalcolithic Age (Stone Copper Age)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Chalcolithic culture refers to the period of human culture preceding the Bronze Age, characterised by the use of copper and stone tools. It spans from around 4500-1000 BCE in the Indian context. Climate",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The period is marked by a warm and dry climate, favourable for settlements. Material Culture",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The technology was a mix of metals and stones.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The metal technology is seen in the smelting of copper, and manufacturing of copper tools and weapons. The lithic technology includes microliths, stone blades and axes.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

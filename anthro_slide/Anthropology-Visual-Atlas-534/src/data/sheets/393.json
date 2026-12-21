@@ -1,0 +1,349 @@
+{
+  "n": 393,
+  "title": "Founders and inbreeding",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "393-point0",
+      "key": "point0",
+      "name": "Founder effect",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Founder effect",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ernst Mayr’s 1942 account describes an unrepresentative sample founding a new population.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "393-point1",
+      "key": "point1",
+      "name": "Related mating",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Related mating",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Inbreeding increases homozygosity and can expose recessive variants already present.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "393-point2",
+      "key": "point2",
+      "name": "Do not conflate",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Do not conflate",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Drift changes allele frequencies through sampling. Inbreeding changes genotype proportions directly.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "393-point3",
+      "key": "point3",
+      "name": "Founder example",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Founder example",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Polydactyly in isolated communities",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "393-point4",
+      "key": "point4",
+      "name": "Bottleneck contrast",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bottleneck contrast",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Survivors of a sharp population decline",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "393-point5",
+      "key": "point5",
+      "name": "Conservation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Conservation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Preserve diversity and connectivity",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "393-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Few founders → unusual frequencies • related parents → homozygosity ↑",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "393-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "- ### Inbreeding {#h.2r0uhxc}\n- Inbreeding is the mating of organisms closely related by ancestry. It goes against the biological aim of mating, which is the shuffling of DNA.\n- **Examples **of specific genetic disorders associated with inbreeding include schizophrenia, limb malformation, blindness, congenital heart disease, and neonatal diabetes.\n- ### Founder effect {#h.1664s55}\n- In population genetics, the founder effect is the loss of genetic variation that occurs when a new population is established by a very small number of individuals from a larger population.\n- It was first fully outlined by Ernst Mayr in 1942, using existing theoretical work by those such as Sewall Wright.\nImage Link\n- Example: Six finger dwarfism.\n- Bottlenecks occur when a population's size is reduced for at least one generation.\n- A founder effect occurs when a new colony is started by a few members of the original population.\nRole of Genetic Drift in evolution\nGenetic results in loss of diversity in the genetic pool where fixation of certain genes may be similar to its initial frequency in the population.\nAnother consequence of genetic drifting is the increase in differentiation among populations where different the population of the same species may have different alleles due to genetic drifting, this occurs if the frequency of one allele is fixed in a population, while its frequency decreases in another population since the frequencies of alleles in the genetic pool proceed in different directions.\nSampling error can cause more changes in small populations’ allele frequencies than the large ones.\nIn small populations, alleles are fixed more rapidly than large populations since the gene pool of large populations tends to be more stable.\nHowever, Large populations are affected by genetic drift since they become small as a result of a natural disaster that decreases the population size greatly until the conditions improve to allow the regrowth of the population (bottleneck effect) or when a small population leaves the group to establish a new colony when the population is threatened (founder effect).\nIn order to protect a small population from extinction, genetic diversity should be maintained, consequently, genetic drift should be minimized and mutation should be maintained to facilitate adaptation.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h4",
+      "- ### Inbreeding {#h.2r0uhxc}",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Inbreeding is the mating of organisms closely related by ancestry. It goes against the biological aim of mating, which is the shuffling of DNA.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- **Examples **of specific genetic disorders associated with inbreeding include schizophrenia, limb malformation, blindness, congenital heart disease, and neonatal diabetes.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "- ### Founder effect {#h.1664s55}",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- In population genetics, the founder effect is the loss of genetic variation that occurs when a new population is established by a very small number of individuals from a larger population.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- It was first fully outlined by Ernst Mayr in 1942, using existing theoretical work by those such as Sewall Wright.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "th0",
+      "Image Link",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Example: Six finger dwarfism.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Bottlenecks occur when a population's size is reduced for at least one generation.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- A founder effect occurs when a new colony is started by a few members of the original population.",
+      null,
+      0
+    ],
+    [
+      "h20",
+      "Role of Genetic Drift in evolution",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Genetic results in loss of diversity in the genetic pool where fixation of certain genes may be similar to its initial frequency in the population.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Another consequence of genetic drifting is the increase in differentiation among populations where different the population of the same species may have different alleles due to genetic drifting, this occurs if the frequency of one allele is fixed in a population, while its frequency decreases in another population since the frequencies of alleles in the genetic pool proceed in different directions.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Sampling error can cause more changes in small populations’ allele frequencies than the large ones.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "In small populations, alleles are fixed more rapidly than large populations since the gene pool of large populations tends to be more stable.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "However, Large populations are affected by genetic drift since they become small as a result of a natural disaster that decreases the population size greatly until the conditions improve to allow the regrowth of the population (bottleneck effect) or when a small population leaves the group to establish a new colony when the population is threatened (founder effect).",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "In order to protect a small population from extinction, genetic diversity should be maintained, consequently, genetic drift should be minimized and mutation should be maintained to facilitate adaptation.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ]
+  ],
+  "external": [
+    [
+      "Image Link",
+      "https://d20khd7ddkh5ls.cloudfront.net/founder_effect_illustration.jpg"
+    ]
+  ],
+  "tables": {}
+}

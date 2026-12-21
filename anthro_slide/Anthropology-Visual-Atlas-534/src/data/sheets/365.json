@@ -1,0 +1,328 @@
+{
+  "n": 365,
+  "title": "Archaeology in India • early fieldwork",
+  "paper": 1,
+  "unit": "1.3",
+  "topic": "Branches of anthropology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "365-point0",
+      "key": "point0",
+      "name": "Institutional base",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Institutional base",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Archaeological Survey of India established in 1861 under Alexander Cunningham’s early leadership.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "365-point1",
+      "key": "point1",
+      "name": "Pallavaram • 1863",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pallavaram • 1863",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Robert Bruce Foote recognised a stone handaxe near Madras, demonstrating a prehistoric tool tradition.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "365-point2",
+      "key": "point2",
+      "name": "Field development",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Field development",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Regional surveys and geological work connected artefacts to stratified deposits and changing landscapes.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "365-point3",
+      "key": "point3",
+      "name": "Cunningham",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cunningham",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Survey and documentation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "365-point4",
+      "key": "point4",
+      "name": "Foote",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Foote",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pallavaram handaxe, Tamil Nadu",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "365-point5",
+      "key": "point5",
+      "name": "Dharani Sen",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dharani Sen",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pleistocene deposits and prehistory",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "365-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Surveys → institutions → regional sequences",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "365-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "### Growth Of Prehistoric/ Archaeological Anthropology In India {#h.147n2zr}\n- Formative Phase:\n- The formative phase of Indian pre-historic/archeological anthropology began in the year **1863 **when Robert Bruce Foote discovered stone tools of Paleolithic period from **Pallavaram near Chennai. **\n- He also reported many pre-historic sites in southern peninsula and Gujarat.\n- In this period many scholars, mostly from other fields, emerged who probed into the human remains.\n- The Archeological Survey of India was established in 1861, during the period of formative phase of anthropology, when research was conducted on historical aspects.\n- After three decades it entered into the research of pre-history and proto-history. Until then anthropologist were working on pre-history to understand human past.\n- The turning point in pre-historic/archeological anthropology study came when Yale-Cambridge expedition carried out their work in Kashmir valley, Potwar Plateau, Narmada Valley and Madras Coast.\n- In this discovery they brought out the evidence of new Palaeolithic culture from Soan in the Potwar Plateau of Himalayas.\n- Constructive Phase:\n- **In 1922 **at the time period of constructive phase prehistory was made a component in the Department of Anthropology at Calcutta University.\n- The first excavation of Palaeolithic deposits was carried out by (1948) of Calcutta University at Kuliana in Mayurbhanj, Orissa.\n- **D. N. Majumdar **wrote a report on the human remains excavated at Nal in 1929 and in Mohenjodaro in 1931 and 1937.\n- Dharani P. Sen was a specialist in prehistoric archeology Pleistocene stratigraphy and Stone Age culture and chronology.\n- He also researched on human environments of West Punjab (Pakistan), East Punjab, Jammu and Kashmir, Poonch and Chennai.\n- He also excavated Stone Age sites in Mayurbhanj (Orissa) and Singhbhum (Jharkhand) and explored sites in Narmada Valley and Mirzapur.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h4",
+      "### Growth Of Prehistoric/ Archaeological Anthropology In India {#h.147n2zr}",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Formative Phase:",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The formative phase of Indian pre-historic/archeological anthropology began in the year **1863 **when Robert Bruce Foote discovered stone tools of Paleolithic period from **Pallavaram near Chennai. **",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- He also reported many pre-historic sites in southern peninsula and Gujarat.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- In this period many scholars, mostly from other fields, emerged who probed into the human remains.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The Archeological Survey of India was established in 1861, during the period of formative phase of anthropology, when research was conducted on historical aspects.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- After three decades it entered into the research of pre-history and proto-history. Until then anthropologist were working on pre-history to understand human past.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The turning point in pre-historic/archeological anthropology study came when Yale-Cambridge expedition carried out their work in Kashmir valley, Potwar Plateau, Narmada Valley and Madras Coast.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- In this discovery they brought out the evidence of new Palaeolithic culture from Soan in the Potwar Plateau of Himalayas.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Constructive Phase:",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- **In 1922 **at the time period of constructive phase prehistory was made a component in the Department of Anthropology at Calcutta University.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The first excavation of Palaeolithic deposits was carried out by (1948) of Calcutta University at Kuliana in Mayurbhanj, Orissa.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- **D. N. Majumdar **wrote a report on the human remains excavated at Nal in 1929 and in Mohenjodaro in 1931 and 1937.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Dharani P. Sen was a specialist in prehistoric archeology Pleistocene stratigraphy and Stone Age culture and chronology.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- He also researched on human environments of West Punjab (Pakistan), East Punjab, Jammu and Kashmir, Poonch and Chennai.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- He also excavated Stone Age sites in Mayurbhanj (Orissa) and Singhbhum (Jharkhand) and explored sites in Narmada Valley and Mirzapur.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

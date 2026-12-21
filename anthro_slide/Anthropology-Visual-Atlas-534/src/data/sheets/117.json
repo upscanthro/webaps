@@ -1,0 +1,825 @@
+{
+  "n": 117,
+  "title": "Classical evolutionism",
+  "paper": 1,
+  "unit": "6a",
+  "topic": "Classical evolutionism",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER I     /     6a     /     CLASSICAL EVOLUTIONISM",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER I     /     6a     /     CLASSICAL EVOLUTIONISM",
+          "subtitle"
+        ],
+        [
+          1461.51,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "117    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          87.08,
+          52,
+          1,
+          "#ffffff",
+          "Classical evolutionism",
+          "title"
+        ],
+        [
+          1043.05,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Tylor 1871 • Frazer 1890",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "117-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Classical evolutionism",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 125,
+          "crop": [
+            50.54,
+            6,
+            364.92,
+            242
+          ],
+          "bounds": [
+            -688.9,
+            4.08,
+            786.14,
+            987.44
+          ]
+        }
+      ],
+      "id": "117-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "Classical evolutionism organizes a",
+      "lines": [
+        [
+          16,
+          27.59,
+          21,
+          1,
+          "#006f64",
+          "Classical evolutionism organizes a",
+          "heading"
+        ],
+        [
+          16,
+          51.53,
+          21,
+          1,
+          "#006f64",
+          "universal sequence",
+          "heading"
+        ],
+        [
+          16,
+          77.49,
+          18.5,
+          0,
+          "#152c41",
+          "Frazer arranged dominant approaches to agency",
+          "body"
+        ],
+        [
+          16,
+          100.07,
+          18.5,
+          0,
+          "#152c41",
+          "and causation in a broad trajectory from magic to",
+          "body"
+        ],
+        [
+          16,
+          122.64,
+          18.5,
+          0,
+          "#152c41",
+          "religion and science, proposing general",
+          "body"
+        ],
+        [
+          16,
+          145.2,
+          18.5,
+          0,
+          "#152c41",
+          "developmental direction. · The Golden Bough",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "117-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "Unilineal evolution arranged customs into",
+      "lines": [
+        [
+          8,
+          25.59,
+          21,
+          1,
+          "#225698",
+          "Unilineal evolution arranged customs into",
+          "heading"
+        ],
+        [
+          8,
+          49.53,
+          21,
+          1,
+          "#225698",
+          "developmental stages",
+          "heading"
+        ],
+        [
+          8,
+          83.47,
+          21,
+          0,
+          "#152c41",
+          "Classical evolutionists compared varied",
+          "body"
+        ],
+        [
+          8,
+          109.09,
+          21,
+          0,
+          "#152c41",
+          "institutions through proposed universal",
+          "body"
+        ],
+        [
+          8,
+          134.71,
+          21,
+          0,
+          "#152c41",
+          "sequences, whose inference often depended on",
+          "body"
+        ],
+        [
+          8,
+          160.33,
+          21,
+          0,
+          "#152c41",
+          "uneven reporting and presumed survivals.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#225698",
+          "Tylor and Morgan",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M524 188.88L1031 188.88\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "117-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "Science tests causal relations through evidence",
+      "lines": [
+        [
+          8,
+          26.1,
+          21.64,
+          1,
+          "#68428f",
+          "Science tests causal relations through evidence",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Frazer contrasts conjectural associations with",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "experimentally grounded causal knowledge, while",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "seeing both magic and science as committed to",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "some form of regularity.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#68428f",
+          "comparison of magic and science",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 171L1561 171\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "117-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Colonial categories universalize unequal historical judgments",
+      "lines": [
+        [
+          8,
+          26.96,
+          22.74,
+          3,
+          "#97530f",
+          "Colonial categories universalize unequal historical judgments",
+          "heading"
+        ],
+        [
+          8,
+          68.59,
+          21,
+          0,
+          "#152c41",
+          "Rankings from primitive to advanced can turn local",
+          "body"
+        ],
+        [
+          8,
+          94.21,
+          21,
+          0,
+          "#152c41",
+          "variation into a hierarchy centred on European",
+          "body"
+        ],
+        [
+          8,
+          119.83,
+          21,
+          0,
+          "#152c41",
+          "modernity, masking power in the collection and",
+          "body"
+        ],
+        [
+          8,
+          145.45,
+          21,
+          0,
+          "#152c41",
+          "interpretation of evidence.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#97530f",
+          "historical critique of classical evolutionism",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M524 384L1031 384\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "117-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Family history intersected with changing property",
+      "lines": [
+        [
+          8,
+          25.43,
+          20.79,
+          1,
+          "#006f64",
+          "Family history intersected with changing property",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Accumulation of private property and",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "intergenerational transmission mattered to",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "Morgan's theory of monogamy, connecting",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "arrangements of intimacy to political and",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "economic change.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#006f64",
+          "Property arguments in Ancient Society",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 381L1561 381\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "117-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        494.67,
+        87
+      ],
+      "name": "Tylor 1871",
+      "lines": [
+        [
+          19.55,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "1",
+          "heading"
+        ],
+        [
+          210.51,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Tylor 1871",
+          "heading"
+        ],
+        [
+          190.5,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Primitive Culture",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L521.67 646C525.54 646 528.67 642.87 528.67 639L528.67 569C528.67 565.13 525.54 562 521.67 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M72 603C72 594.72 65.28 588 57 588C48.72 588 42 594.72 42 603C42 611.28 48.72 618 57 618C65.28 618 72 611.28 72 603\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M530.67 603L545.27 603\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "117-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        552.67,
+        561,
+        494.67,
+        87
+      ],
+      "name": "Morgan 1877",
+      "lines": [
+        [
+          17.96,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "2",
+          "heading"
+        ],
+        [
+          195.37,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Morgan 1877",
+          "heading"
+        ],
+        [
+          194.66,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Ancient Society",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M559.67 646L1040.33 646C1044.2 646 1047.33 642.87 1047.33 639L1047.33 569C1047.33 565.13 1044.2 562 1040.33 562L559.67 562C555.8 562 552.67 565.13 552.67 569L552.67 639C552.67 642.87 555.8 646 559.67 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M590.67 603C590.67 594.72 583.95 588 575.67 588C567.38 588 560.67 594.72 560.67 603C560.67 611.28 567.38 618 575.67 618C583.95 618 590.67 611.28 590.67 603\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M550.67 603L542.73 607.24L542.73 598.76L550.67 603\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M1049.33 603L1063.93 603\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "117-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        1071.33,
+        561,
+        494.67,
+        87
+      ],
+      "name": "Frazer 1890",
+      "lines": [
+        [
+          17.84,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "3",
+          "heading"
+        ],
+        [
+          200.61,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Frazer 1890",
+          "heading"
+        ],
+        [
+          183.38,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "The Golden Bough",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1078.33 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1078.33 562C1074.46 562 1071.33 565.13 1071.33 569L1071.33 639C1071.33 642.87 1074.46 646 1078.33 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M1109.33 603C1109.33 594.72 1102.62 588 1094.33 588C1086.05 588 1079.33 594.72 1079.33 603C1079.33 611.28 1086.05 618 1094.33 618C1102.62 618 1109.33 611.28 1109.33 603\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1069.33 603L1061.39 607.24L1061.39 598.76L1069.33 603\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "117-step3"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Sympathetic magic uses perceived connections",
+      "lines": [
+        [
+          15,
+          39.28,
+          26.93,
+          3,
+          "#225698",
+          "Sympathetic magic uses perceived connections",
+          "heading"
+        ],
+        [
+          15,
+          71.98,
+          21.5,
+          0,
+          "#152c41",
+          "The magical principles of similarity and",
+          "body"
+        ],
+        [
+          15,
+          98.21,
+          21.5,
+          0,
+          "#152c41",
+          "contagion infer effect through resemblance",
+          "body"
+        ],
+        [
+          15,
+          124.45,
+          21.5,
+          0,
+          "#152c41",
+          "or prior contact, creating patterned accounts",
+          "body"
+        ],
+        [
+          15,
+          150.67,
+          21.5,
+          0,
+          "#152c41",
+          "of relationships between action and outcome.",
+          "body"
+        ],
+        [
+          15,
+          223.22,
+          18,
+          1,
+          "#225698",
+          "Frazer's homeopathic and contagious magic",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "117-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "Edward Tylor",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#006f64",
+          "Edward Tylor",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Expansive definition and evolutionism ·",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "Primitive Culture (1871) · Learned social",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "inheritance and comparison",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "117-detail2"
+    },
+    {
+      "key": "detail3",
+      "type": "fact",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "Hawaiʻi, Pacific",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#68428f",
+          "Hawaiʻi, Pacific",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Missionary and early comparative records",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "used by Morgan · Generational terms do not",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "establish group marriage",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1078 892L1555 892C1560.53 892 1565 887.53 1565 882L1565 671C1565 665.47 1560.53 661 1555 661L1078 661C1072.47 661 1068 665.47 1068 671L1068 882C1068 887.53 1072.47 892 1078 892\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "117-detail3"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          78.51,
+          36.93,
+          25,
+          1,
+          "#ffffff",
+          "Survivals, social stages and magic–religion–science are different arguments. Test each against independent histories.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "117-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper I    /    6a     •     Bank entries 42, 258, 162",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper I    /    6a     •     Bank entries 42, 258, 162",
+          "source"
+        ],
+        [
+          1215.98,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper I dimension bank   /   117",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "117-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

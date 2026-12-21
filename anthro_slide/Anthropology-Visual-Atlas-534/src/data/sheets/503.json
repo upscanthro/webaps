@@ -1,0 +1,310 @@
+{
+  "n": 503,
+  "title": "Tribal communities in literary traditions",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Tribal contributions",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "503-point0",
+      "key": "point0",
+      "name": "Vedic references",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Vedic references",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The Aitareya Brahmana’s references to Sabaras offer evidence about textual categories and encounters.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "503-point1",
+      "key": "point1",
+      "name": "Epic figures",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Epic figures",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ekalavya and Hidimba illustrate literary representations of social boundaries and alliances.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "503-point2",
+      "key": "point2",
+      "name": "Method",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Method",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Read named communities in their textual setting. Direct identification with a living group needs independent corroboration.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "503-point3",
+      "key": "point3",
+      "name": "Sabaras",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sabaras",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Aitareya Brahmana",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "503-point4",
+      "key": "point4",
+      "name": "Ekalavya",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ekalavya",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mahabharata and archery",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "503-point5",
+      "key": "point5",
+      "name": "Hidimba",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hidimba",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Marriage narrative involving Bhima",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "503-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sabaras + Ekalavya + Hidimba → textual representations • distinguish history and epic",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "503-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Contributions of the tribal cultures to Indian civilization\nThe study of ethno-archaeological evidences and historical records provide information on the contribution of tribal cultures to the Indian civilisation.\nThe IVC is the ingenious work of the Indian tribes.\nLater invasion of Aryan tribes and their amalgamation into Indian society and establishment of Vedic civilization.\nLater Vedic period and interaction between Aboriginal and Aryan tribes i.e. Aryanisation of Indian Tribes and Tribalisation of Aryan people.\nMention of Indian tribes in ancient Indian texts (Panchatantra, Kathasaritsagara,Vishnu Purana, Harsha Charitra) and epics (Ramayana and Mahabharatha) is a testimony of the fact of their proactive role in gradual evolution of Indian society and culture. Examples :\nMention of Sabaras or Saoras in Aitreya Brahmana\nKinnaras and Kiratas in ancient texts\nEkalavya (Mahabharata) – Bhil tribe\nMundas and Nagar tribes are said to have fought alongside the Kauravas at Kurukshetra war.\nBhima married Hidimba a tribal lady\nMention of Arjuna marrying Chitrangada, a Naga princess\nThe contribution can be seen as follows: **Contributions to Language **",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Contributions of the tribal cultures to Indian civilization",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The study of ethno-archaeological evidences and historical records provide information on the contribution of tribal cultures to the Indian civilisation.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The IVC is the ingenious work of the Indian tribes.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Later invasion of Aryan tribes and their amalgamation into Indian society and establishment of Vedic civilization.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Later Vedic period and interaction between Aboriginal and Aryan tribes i.e. Aryanisation of Indian Tribes and Tribalisation of Aryan people.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Mention of Indian tribes in ancient Indian texts (Panchatantra, Kathasaritsagara,Vishnu Purana, Harsha Charitra) and epics (Ramayana and Mahabharatha) is a testimony of the fact of their proactive role in gradual evolution of Indian society and culture. Examples :",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Mention of Sabaras or Saoras in Aitreya Brahmana",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Kinnaras and Kiratas in ancient texts",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Ekalavya (Mahabharata) – Bhil tribe",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Mundas and Nagar tribes are said to have fought alongside the Kauravas at Kurukshetra war.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Bhima married Hidimba a tribal lady",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Mention of Arjuna marrying Chitrangada, a Naga princess",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The contribution can be seen as follows: **Contributions to Language **",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

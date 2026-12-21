@@ -1,0 +1,452 @@
+{
+  "n": 424,
+  "title": "Species comparisons and recent finds",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": true,
+  "parts": [
+    {
+      "id": "424-point0",
+      "key": "point0",
+      "name": "Compare species",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare species",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Separate chimpanzee, orangutan and gorilla traits. No single living ape represents a human ancestor.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "424-point1",
+      "key": "point1",
+      "name": "New cranial finds",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "New cranial finds",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Nesher Ramla in Israel and the Harbin cranium in China illustrate changing fossil interpretations.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "424-point2",
+      "key": "point2",
+      "name": "Mtoto • Kenya",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mtoto • Kenya",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "A child burial at Panga ya Saidi, about 78,000 years old, links skeletal position and sediment evidence to mortuary behaviour.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "424-point3",
+      "key": "point3",
+      "name": "Israel",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Israel",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Nesher Ramla remains",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "424-point4",
+      "key": "point4",
+      "name": "China",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "China",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Harbin cranium, called “Dragon Man”",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "424-point5",
+      "key": "point5",
+      "name": "Kenya",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kenya",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mtoto burial at Panga ya Saidi",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "424-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare ape specialisations • Nesher Ramla · Israel → Harbin · China → Mtoto · Kenya",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "424-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Man and Other Primate\nApe & Man\nSimilarities\nDissimilarities\n**\nChimpanzee & Man**\n- Skull and pigmentation of the body.\n- Chest portion is the same.\n- Canines\n**\nOrangutan & Man**\n- High forehead\n- Same number of pair of ribs\n- Shortness and degenerate character of the legs.\n- Adaptation of the feet for suspension.\n**\nGibbon & Man**\n- Length of leg\n- Erect gait\n- Excessive arm lengths,\n- General size of pelvis, hands and feet\n- Length of canine teeth\n- Size of brain\nGorilla & Man\n- Size of hands,feet ,pelvis and size of brain\n- Massive jaws of the gorillas\nNew Discoveries use in exam\nNesher Ramla Homo - New Type Of Early Human Discovered In Israel\nDragon Man Discovery of Massive Human Skull in China\nOldest Human Burial Discovered in Africa l 78,000 years old 'Mtoto' l Significance of burial sites\nLink reference notes\nInternal anchors (same document) were rewritten as [text](#h.xxxx). External Google Docs / Sheets links were mapped to local relative file references (see Sample_P1_Document-1_(1.1-1.5).docx.conversion.log for the full mapping table). Update the EXTERNAL_DOC_MAP in convert_html_to_md.py if you have specific local file names for those documents.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Man and Other Primate",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Ape & Man",
+      null,
+      823
+    ],
+    [
+      "th0",
+      "Similarities",
+      null,
+      823
+    ],
+    [
+      "th0",
+      "Dissimilarities",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "**",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "Chimpanzee & Man**",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "- Skull and pigmentation of the body.",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "- Chest portion is the same.",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "- Canines",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "**",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "Orangutan & Man**",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "- High forehead",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "- Same number of pair of ribs",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "- Shortness and degenerate character of the legs.",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "- Adaptation of the feet for suspension.",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "**",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "Gibbon & Man**",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "- Length of leg",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "- Erect gait",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "- Excessive arm lengths,",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "- General size of pelvis, hands and feet",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "- Length of canine teeth",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "- Size of brain",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "Gorilla & Man",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "- Size of hands,feet ,pelvis and size of brain",
+      null,
+      823
+    ],
+    [
+      "td0",
+      "- Massive jaws of the gorillas",
+      null,
+      823
+    ],
+    [
+      "h20",
+      "New Discoveries use in exam",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Nesher Ramla Homo - New Type Of Early Human Discovered In Israel",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Dragon Man Discovery of Massive Human Skull in China",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Oldest Human Burial Discovered in Africa l 78,000 years old 'Mtoto' l Significance of burial sites",
+      null,
+      0
+    ],
+    [
+      "h20",
+      "Link reference notes",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Internal anchors (same document) were rewritten as [text](#h.xxxx). External Google Docs / Sheets links were mapped to local relative file references (see Sample_P1_Document-1_(1.1-1.5).docx.conversion.log for the full mapping table). Update the EXTERNAL_DOC_MAP in convert_html_to_md.py if you have specific local file names for those documents.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {
+    "823": [
+      [
+        "Ape & Man",
+        "Similarities",
+        "Dissimilarities"
+      ],
+      [
+        "Chimpanzee & Man",
+        "Skull and pigmentation of the body.\nChest portion is the same.",
+        "Canines"
+      ],
+      [
+        "Orangutan & Man",
+        "High forehead\nSame number of pair of ribs",
+        "Shortness and degenerate character of the legs.\nAdaptation of the feet for suspension."
+      ],
+      [
+        "Gibbon & Man",
+        "Length of leg\nErect gait",
+        "Excessive arm lengths,\nGeneral size of pelvis, hands and feet\nLength of canine teeth\nSize of brain"
+      ],
+      [
+        "Gorilla & Man",
+        "Size of hands, feet, pelvis and size of brain",
+        "Massive jaws of the gorillas"
+      ]
+    ]
+  }
+}

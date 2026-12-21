@@ -1,0 +1,378 @@
+{
+  "n": 431,
+  "title": "Lower Palaeolithic • tools and habitats",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Palaeolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "431-point0",
+      "key": "point0",
+      "name": "Toolkit",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Toolkit",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Heavy handaxes and cleavers occur alongside simpler core and flake tools. Quartzite was widely available.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "431-point1",
+      "key": "point1",
+      "name": "Subsistence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Subsistence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hunting and gathering are inferred from the equipment and environmental setting.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "431-point2",
+      "key": "point2",
+      "name": "Fossil check",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Fossil check",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Arun Sonakia found the Hathnora skullcap in 1982. Nearby tools alone cannot identify its maker.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "431-point3",
+      "key": "point3",
+      "name": "Handaxe",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Handaxe",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Converging edges and pointed tip",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "431-point4",
+      "key": "point4",
+      "name": "Cleaver",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cleaver",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Broad transverse cutting edge",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "431-point5",
+      "key": "point5",
+      "name": "Hathnora",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hathnora",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Narmada Valley, Madhya Pradesh",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "431-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Quartzite → heavy bifaces and cleavers → foraging near water",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "431-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The Lower Palaeolithic Age\nTime Period:\nIt covers the greater part of the Ice Age.The Lower Palaeolithic is the earliest sub-division of Palaeolithic culture, and spans from around 500,000 BCE to 100,000 BCE in the Indian context. Climate\nThe Northern mountainous regions witnessed successive glacial and inter-glacial periods. The river valleys of Peninsular India meanwhile, witnessed successive pluvial and inter-pluvial periods.\nMaterial Culture:\nLower Palaeolithic is divided into two lithic industries-Abbevillian and Acheulian.\nThe Abbevillian stage is dominated by chopper-chopping tools and large, crude handaxes. The technique used for removing flakes was the direct hammer technique.\nDuring the Acheulian stage, the frequency of chopper-chopping tools declined. Handaxes became smaller and pear-shaped. A new tool appeared, called cleaver. Before the end of this period, the use of flake tools started, the two types being Clactonian and Levalloisian flakes.\nTools were rough and heavy.\nQuarzaite and Limestone was also used to make tools.\nSocio-Economic:\nMeans of subsistence:\nHunters and food gatherers\nHabitation:\nThere are habitation sites including caves and rock shelters.\n**Bhimbetka rock shelters **in Madhya Pradesh is a prominent example of their habitat. It became a world heritage site in 2003.\nAnother important feature is that they lived near water bodies as the stone was accessible there.\nMost of their hunting tools like axes made of Limestone and used for skinning, digging, and cutting of animals.\n**Hominin Fossil Record **\nNarmada Man was discovered by geologist Dr. Arun Sonakia, on the banks of the Narmada at Madhya Pradesh’s Hathnora village in the year 1982. It belongs to the **Lower Paleolithic phase of the middle Pleistocene. **\nGeographical Distribution:",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "The Lower Palaeolithic Age",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Time Period:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It covers the greater part of the Ice Age.The Lower Palaeolithic is the earliest sub-division of Palaeolithic culture, and spans from around 500,000 BCE to 100,000 BCE in the Indian context. Climate",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The Northern mountainous regions witnessed successive glacial and inter-glacial periods. The river valleys of Peninsular India meanwhile, witnessed successive pluvial and inter-pluvial periods.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Material Culture:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Lower Palaeolithic is divided into two lithic industries-Abbevillian and Acheulian.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The Abbevillian stage is dominated by chopper-chopping tools and large, crude handaxes. The technique used for removing flakes was the direct hammer technique.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "During the Acheulian stage, the frequency of chopper-chopping tools declined. Handaxes became smaller and pear-shaped. A new tool appeared, called cleaver. Before the end of this period, the use of flake tools started, the two types being Clactonian and Levalloisian flakes.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Tools were rough and heavy.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Quarzaite and Limestone was also used to make tools.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "li0",
+      "Socio-Economic:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Means of subsistence:",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Hunters and food gatherers",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Habitation:",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "There are habitation sites including caves and rock shelters.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "**Bhimbetka rock shelters **in Madhya Pradesh is a prominent example of their habitat. It became a world heritage site in 2003.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Another important feature is that they lived near water bodies as the stone was accessible there.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Most of their hunting tools like axes made of Limestone and used for skinning, digging, and cutting of animals.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Hominin Fossil Record **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Narmada Man was discovered by geologist Dr. Arun Sonakia, on the banks of the Narmada at Madhya Pradesh’s Hathnora village in the year 1982. It belongs to the **Lower Paleolithic phase of the middle Pleistocene. **",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      2
+    ],
+    [
+      "img",
+      "",
+      3
+    ],
+    [
+      "p0",
+      "Geographical Distribution:",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

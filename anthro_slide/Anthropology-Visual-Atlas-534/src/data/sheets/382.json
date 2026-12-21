@@ -1,0 +1,473 @@
+{
+  "n": 382,
+  "title": "Two timescales of change",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "382-point0",
+      "key": "point0",
+      "name": "Microevolution",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Microevolution",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Track allele-frequency changes within populations over generations.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "382-point1",
+      "key": "point1",
+      "name": "Macroevolution",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Macroevolution",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Speciation and extinction alter the branching pattern of lineages over longer periods.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "382-point2",
+      "key": "point2",
+      "name": "Reading the sequence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Reading the sequence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The source mnemonic groups names for recall. Neanderthals were relatives of Homo sapiens, and Ramapithecus was an ape.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "382-point3",
+      "key": "point3",
+      "name": "Genes",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Genes",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Inherited through reproduction",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "382-point4",
+      "key": "point4",
+      "name": "Practices",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Practices",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Transmitted by demonstration or language",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "382-point5",
+      "key": "point5",
+      "name": "Phylogeny",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Phylogeny",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Branching relationships, not a ladder",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "382-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Allele frequencies ↔ lineages • learning travels within and across generations",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "382-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Biological Evolution\nCultural Evolution\nTraits can be transmitted to a person only from parents\nTraits transmitted to a person by many and related people\nTransmission can only from one generation to the next\nTransmission can be within or between generation and can be widely separated in time and space\nOccur at a slow pace\nOccur at a fast pace\nTraits acquired in a lifetime cannot be transmitted by genetic inheritance\nCan be transmitted within lifetime via teaching and imitation\nData transmitted is encoded by genetic material(DNA)\nData transmitted in any form of written or spoken language\nMacro vs Micro Evolution\nOrganic Evolution Definition. “Changes in the genetic makeup of species in a population as a result of responding to environmental changes\n** Human evolution sequence**\n**Homo Sapiens **\n(S)tudents\nHomo Neanderthalensis\n(N)umber of\nHomo Erectus\n(E)nough\nHomo Habilis\n(H)as\nA****ustralopithecus\n(A)merica\nR****amapithecus\n(R)emember\nD****ryopithecus\n(D)o",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "th0",
+      "Biological Evolution",
+      null,
+      580
+    ],
+    [
+      "th0",
+      "Cultural Evolution",
+      null,
+      580
+    ],
+    [
+      "td0",
+      "Traits can be transmitted to a person only from parents",
+      null,
+      580
+    ],
+    [
+      "td0",
+      "Traits transmitted to a person by many and related people",
+      null,
+      580
+    ],
+    [
+      "td0",
+      "Transmission can only from one generation to the next",
+      null,
+      580
+    ],
+    [
+      "td0",
+      "Transmission can be within or between generation and can be widely separated in time and space",
+      null,
+      580
+    ],
+    [
+      "td0",
+      "Occur at a slow pace",
+      null,
+      580
+    ],
+    [
+      "td0",
+      "Occur at a fast pace",
+      null,
+      580
+    ],
+    [
+      "td0",
+      "Traits acquired in a lifetime cannot be transmitted by genetic inheritance",
+      null,
+      580
+    ],
+    [
+      "td0",
+      "Can be transmitted within lifetime via teaching and imitation",
+      null,
+      580
+    ],
+    [
+      "td0",
+      "Data transmitted is encoded by genetic material(DNA)",
+      null,
+      580
+    ],
+    [
+      "td0",
+      "Data transmitted in any form of written or spoken language",
+      null,
+      580
+    ],
+    [
+      "h20",
+      "Macro vs Micro Evolution",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Organic Evolution Definition. “Changes in the genetic makeup of species in a population as a result of responding to environmental changes",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "h4",
+      "** Human evolution sequence**",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Homo Sapiens **",
+      null,
+      586
+    ],
+    [
+      "th0",
+      "(S)tudents",
+      null,
+      586
+    ],
+    [
+      "td0",
+      "Homo Neanderthalensis",
+      null,
+      586
+    ],
+    [
+      "td0",
+      "(N)umber of",
+      null,
+      586
+    ],
+    [
+      "td0",
+      "Homo Erectus",
+      null,
+      586
+    ],
+    [
+      "td0",
+      "(E)nough",
+      null,
+      586
+    ],
+    [
+      "td0",
+      "Homo Habilis",
+      null,
+      586
+    ],
+    [
+      "td0",
+      "(H)as",
+      null,
+      586
+    ],
+    [
+      "td0",
+      "A****ustralopithecus",
+      null,
+      586
+    ],
+    [
+      "td0",
+      "(A)merica",
+      null,
+      586
+    ],
+    [
+      "td0",
+      "R****amapithecus",
+      null,
+      586
+    ],
+    [
+      "td0",
+      "(R)emember",
+      null,
+      586
+    ],
+    [
+      "td0",
+      "D****ryopithecus",
+      null,
+      586
+    ],
+    [
+      "td0",
+      "(D)o",
+      null,
+      586
+    ]
+  ],
+  "external": [],
+  "tables": {
+    "580": [
+      [
+        "Biological Evolution",
+        "Cultural Evolution"
+      ],
+      [
+        "Traits can be transmitted to a person only from parents",
+        "Traits transmitted to a person by many and related people"
+      ],
+      [
+        "Transmission can only from one generation to the next",
+        "Transmission can be within or between generation and can be widely separated in time and space"
+      ],
+      [
+        "Occur  at a slow pace",
+        "Occur at a fast pace"
+      ],
+      [
+        "Traits acquired in a lifetime cannot be transmitted by genetic inheritance",
+        "Can be transmitted within  lifetime via teaching and imitation"
+      ],
+      [
+        "Data transmitted is encoded by genetic material(DNA)",
+        "Data transmitted in any form of written or spoken language"
+      ]
+    ],
+    "586": [
+      [
+        "Homo Sapiens",
+        "(S)tudents"
+      ],
+      [
+        "Homo Neanderthalensis",
+        "(N)umber of"
+      ],
+      [
+        "Homo  Erectus",
+        "(E)nough"
+      ],
+      [
+        "Homo Habilis",
+        "(H)as"
+      ],
+      [
+        "Australopithecus",
+        "(A)merica"
+      ],
+      [
+        "Ramapithecus",
+        "(R)emember"
+      ],
+      [
+        "Dryopithecus",
+        "(D)o"
+      ]
+    ]
+  }
+}

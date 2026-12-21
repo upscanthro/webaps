@@ -1,0 +1,274 @@
+{
+  "n": 348,
+  "title": "Medicine through a cultural lens",
+  "paper": 1,
+  "unit": "1.2",
+  "topic": "Related disciplines",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "348-point0",
+      "key": "point0",
+      "name": "Disease and illness",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Disease and illness",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Biological processes and cultural interpretations shape different aspects of sickness.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "348-point1",
+      "key": "point1",
+      "name": "Inheritance",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Inheritance",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Consanguinity changes the chance of shared alleles. Sickle-cell trait illustrates environment-dependent selection.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "348-point2",
+      "key": "point2",
+      "name": "Care",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Care",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare growth patterns and local beliefs before interpreting differences in treatment uptake.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "348-point3",
+      "key": "point3",
+      "name": "Growth research",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Growth research",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Age, nutrition, development",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "348-point4",
+      "key": "point4",
+      "name": "Consanguinity",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Consanguinity",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shared ancestry and recessive traits",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "348-point5",
+      "key": "point5",
+      "name": "Care seeking",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Care seeking",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Local explanation → treatment choice",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "348-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Inheritance + exposure → illness → local explanations → treatment",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "348-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "C. Anthropology and Medical Science\nThe knowledge about the various concepts of disease and healing in various communities is very essential for a medical practitioner. Anthropological studies provide such information to us.\nWith regard to direct relationship between Anthropology and health, it may be specifically noted that cultural anthropology has exercised a remarkable influence upon the field of psychiatry and psychosomatics and many other forms of diseases.\nPhysical Anthropology significantly contributes in investigating the nature and extent of various diseases. E.g. whether concerned disease is hereditary that is running as a family trait or non hereditary.\nNot only this but also the growth studies relating to their pattern growth Trend abnormality and environmental effects are also assessed by physical anthropologists.\nFor example : Cross-cultural knowledge is important especially during a disaster pandemic. Culture produces likelihood of disease. The very recent example of Coronavirus origin in Wuhan ‘wet market’.\nExamples from Consanguinity, Hetrogygous advantage, Sickle Cell anemia in Africa and Asian tribe.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "C. Anthropology and Medical Science",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The knowledge about the various concepts of disease and healing in various communities is very essential for a medical practitioner. Anthropological studies provide such information to us.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "With regard to direct relationship between Anthropology and health, it may be specifically noted that cultural anthropology has exercised a remarkable influence upon the field of psychiatry and psychosomatics and many other forms of diseases.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Physical Anthropology significantly contributes in investigating the nature and extent of various diseases. E.g. whether concerned disease is hereditary that is running as a family trait or non hereditary.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Not only this but also the growth studies relating to their pattern growth Trend abnormality and environmental effects are also assessed by physical anthropologists.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "For example : Cross-cultural knowledge is important especially during a disaster pandemic. Culture produces likelihood of disease. The very recent example of Coronavirus origin in Wuhan ‘wet market’.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Examples from Consanguinity, Hetrogygous advantage, Sickle Cell anemia in Africa and Asian tribe.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

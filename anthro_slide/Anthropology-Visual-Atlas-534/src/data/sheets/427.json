@@ -1,0 +1,360 @@
+{
+  "n": 427,
+  "title": "Palaeolithic India • regional sequences",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Palaeolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "427-point0",
+      "key": "point0",
+      "name": "Lower",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lower",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Soan Valley pebble tools contrast with large peninsular handaxes and cleavers.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "427-point1",
+      "key": "point1",
+      "name": "Middle",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Middle",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Nevasa on the Pravara yielded prepared-core flakes. Raw materials and reduction sequences help define an industry.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "427-point2",
+      "key": "point2",
+      "name": "Upper",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Upper",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Worked bone at Kurnool and long blades elsewhere widen the range of preserved equipment.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "427-point3",
+      "key": "point3",
+      "name": "Soan",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Soan",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "De Terra and Paterson • 1935",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "427-point4",
+      "key": "point4",
+      "name": "Nevasa",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Nevasa",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sankalia • 1956",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "427-point5",
+      "key": "point5",
+      "name": "Kurnool",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kurnool",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Murty • 1970",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "427-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Soan · pebble tools → peninsular bifaces → Nevasa flakes → cave bone tools",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "427-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Paleolithic Age\nPaleolithics Culture in India\nOverview\nThe Paleolithic period (roughly 2 million years ago to 10,000 B.C.)\n**According **to Prof. Basham (Authored ****“the wonder that was India”), India like Europe of the Prehistoric age had passed through Ice Ages. The old stone age or palaeolithic age in India is divided into three phases according to the nature of the stone tools used by the people and also according to the nature of the change of climate.\n**Lower Palaeolithic Age: roughly 2 million years ago **up to 100,000 BC\n**Middle Palaeolithic Age: **100,000 BC – 40,000 BC\nUpper Palaeolithic Age: 40,000 BC – 10,000 BC Geographical Extent\n1. Soan Valley (Lower Palaeolithic)\nIt was excavated by De Terra and Patterson (1935). It shows a gradual refinement of tools from upper to lower terraces, merging with another implement-containing zone, Chauntra.\n2. Madrasian Culture (Lower Palaeolithic)\nIt is dominated by handaxes and cleavers, prepared by the** Vaal technique** of thinning a biface.\nH.D. Sankalia has claimed the presence of hafting on tools here, which if proved, would be one of the earliest known cases in the world. **3. Nevasa (Middle Palaeolithic) **\nExcavated by H.D. Sankalia (1956), Nevasa has yielded several Levallois-based flake tools prepared on jasper. **4. **Muchchatla Chintamani Gavi (Upper Palaeolithic)\nIt was excavated by Murthy (1970), and is the richest bone tool industry of Upper Palaeolithic in India. Common bone tools found here include shouldered points, scrapers and barbs. 5. Bhimbetka\nIt was discovered by V.S. Wakankar (1957).\nBetween 1973-1976, V.N. Misra excavated one of its largest cave shelters, numbered III F-23.\nThis shelter has yielded eight cultural formations (below figure), and is among the few Indian sites to yield all three phases of Palaeolithic period.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "Paleolithic Age",
+      null,
+      0
+    ],
+    [
+      "h20",
+      "Paleolithics Culture in India",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Overview",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The Paleolithic period (roughly 2 million years ago to 10,000 B.C.)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**According **to Prof. Basham (Authored ****“the wonder that was India”), India like Europe of the Prehistoric age had passed through Ice Ages. The old stone age or palaeolithic age in India is divided into three phases according to the nature of the stone tools used by the people and also according to the nature of the change of climate.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**Lower Palaeolithic Age: roughly 2 million years ago **up to 100,000 BC",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**Middle Palaeolithic Age: **100,000 BC – 40,000 BC",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Upper Palaeolithic Age: 40,000 BC – 10,000 BC Geographical Extent",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "p0",
+      "1. Soan Valley (Lower Palaeolithic)",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "It was excavated by De Terra and Patterson (1935). It shows a gradual refinement of tools from upper to lower terraces, merging with another implement-containing zone, Chauntra.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      2
+    ],
+    [
+      "p0",
+      "2. Madrasian Culture (Lower Palaeolithic)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It is dominated by handaxes and cleavers, prepared by the** Vaal technique** of thinning a biface.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "H.D. Sankalia has claimed the presence of hafting on tools here, which if proved, would be one of the earliest known cases in the world. **3. Nevasa (Middle Palaeolithic) **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Excavated by H.D. Sankalia (1956), Nevasa has yielded several Levallois-based flake tools prepared on jasper. **4. **Muchchatla Chintamani Gavi (Upper Palaeolithic)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It was excavated by Murthy (1970), and is the richest bone tool industry of Upper Palaeolithic in India. Common bone tools found here include shouldered points, scrapers and barbs. 5. Bhimbetka",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It was discovered by V.S. Wakankar (1957).",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Between 1973-1976, V.N. Misra excavated one of its largest cave shelters, numbered III F-23.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "This shelter has yielded eight cultural formations (below figure), and is among the few Indian sites to yield all three phases of Palaeolithic period.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      3
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

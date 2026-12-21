@@ -1,0 +1,307 @@
+{
+  "n": 381,
+  "title": "Culture as a channel of inheritance",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "381-point0",
+      "key": "point0",
+      "name": "Transmission",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Transmission",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Skills travel from parents, peers and unrelated teachers, including within a generation.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "381-point1",
+      "key": "point1",
+      "name": "Technology",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Technology",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Foraging and hunting reward planning, practice and increasingly specialised tools.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "381-point2",
+      "key": "point2",
+      "name": "Cooperation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cooperation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Group hunting coordinates roles and leadership. Cultural change can also simplify techniques or diversify them.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "381-point3",
+      "key": "point3",
+      "name": "Vertical",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Vertical",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Parents to offspring",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "381-point4",
+      "key": "point4",
+      "name": "Horizontal",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Horizontal",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Between peers",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "381-point5",
+      "key": "point5",
+      "name": "Oblique",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Oblique",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Other adults to younger learners",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "381-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Foraging → tools → cooperation → social learning",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "381-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cultural Evolution\nCultural evolution occurs through the development of customs and languages and involves the transfer of information either within a generation or across many generations.\nResult of cultural evolution has brought changes in the human species\nE.g. Food gathering as a cultural activity had an effect on expansion of the frontal lobe of the brain\nImage Link\nAfter food gathering the next state was hunting which brought about many direct or indirect effects on the brain and its activity.\nCultural revolution led to the evolution of tools for various purposes advancement in tool making technology and more importantly purpose specific tool had input on human evolution\nGroup habitation in a favourable environment, group living associated with friendship.\nBig hunting skill leadership in groups leading to political organisations.It provides an explanation for how culture and societies change over time and cultural evolution also covers.\nIt's a process that can lead to a decrease in complexity of culture that can produce variation or proliferation without any seemingly significant change in the complexity. Comparison",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Cultural Evolution",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Cultural evolution occurs through the development of customs and languages and involves the transfer of information either within a generation or across many generations.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Result of cultural evolution has brought changes in the human species",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "E.g. Food gathering as a cultural activity had an effect on expansion of the frontal lobe of the brain",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "p0",
+      "Image Link",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "After food gathering the next state was hunting which brought about many direct or indirect effects on the brain and its activity.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Cultural revolution led to the evolution of tools for various purposes advancement in tool making technology and more importantly purpose specific tool had input on human evolution",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Group habitation in a favourable environment, group living associated with friendship.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Big hunting skill leadership in groups leading to political organisations.It provides an explanation for how culture and societies change over time and cultural evolution also covers.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "It's a process that can lead to a decrease in complexity of culture that can produce variation or proliferation without any seemingly significant change in the complexity. Comparison",
+      null,
+      0
+    ]
+  ],
+  "external": [
+    [
+      "Image Link",
+      "https://i.pinimg.com/originals/13/a1/cf/13a1cf21764f4b82c973d57985b60d48.gif"
+    ]
+  ],
+  "tables": {}
+}

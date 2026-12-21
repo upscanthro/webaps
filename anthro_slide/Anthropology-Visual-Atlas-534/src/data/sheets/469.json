@@ -1,0 +1,316 @@
+{
+  "n": 469,
+  "title": "Eastern Chalcolithic • Pandu Rajar Dhibi",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Chalcolithic and megalithic cultures",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "469-point0",
+      "key": "point0",
+      "name": "Region",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Region",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bihar, Odisha and West Bengal preserve different eastern farming and craft traditions.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "469-point1",
+      "key": "point1",
+      "name": "Pandu Rajar Dhibi",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pandu Rajar Dhibi",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Small settlements combined stone blades with copper objects and varied pottery.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "469-point2",
+      "key": "point2",
+      "name": "Household evidence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Household evidence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Rice, livestock, bangles and terracotta objects connect food production with craft activity.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "469-point3",
+      "key": "point3",
+      "name": "Pandu Rajar Dhibi",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pandu Rajar Dhibi",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ajay valley, West Bengal",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "469-point4",
+      "key": "point4",
+      "name": "Village crafts",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Village crafts",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Terracotta and copper ornaments",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "469-point5",
+      "key": "point5",
+      "name": "Economy",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Economy",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cultivation and stock keeping",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "469-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Small settlements → blades and copper → cultivation and ornaments",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "469-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "4. Eastern Culture (1800-1400 BCE)\nIt is spread over Bihar, Odisha, West Bengal and Assam.\nThe most important site is Chirand (Bihar), Pandu (WB).\nThe pottery is of three types - handmade thick grey ware; wheel-thrown red ware; and black and redware.\nPandu Culture\nThe settlements were small in size and included round houses.\nStone blade industry flourished.\nCopper tools included flat, rectangular axes besides channeled, spouted pots, dishes on stand and bowls on stand.\nWheel made black-and-red ware pottery was widely prevalent. It was occasionally painted with white linear designs\nPeople of the Eastern culture zone domesticated animals like cows, sheep, and goats in good numbers.\nEverywhere people cultivated nice things.\nFish Hooks occur in large number\nOn the basis of the class system people buried the dead in different cemeteries.\nTerracotta figurines, copper bangles, and stone bead necklaces were characteristic of Eastern zone.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "4. Eastern Culture (1800-1400 BCE)",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "It is spread over Bihar, Odisha, West Bengal and Assam.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The most important site is Chirand (Bihar), Pandu (WB).",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The pottery is of three types - handmade thick grey ware; wheel-thrown red ware; and black and redware.",
+      null,
+      0
+    ],
+    [
+      "h40",
+      "Pandu Culture",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The settlements were small in size and included round houses.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Stone blade industry flourished.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Copper tools included flat, rectangular axes besides channeled, spouted pots, dishes on stand and bowls on stand.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Wheel made black-and-red ware pottery was widely prevalent. It was occasionally painted with white linear designs",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "People of the Eastern culture zone domesticated animals like cows, sheep, and goats in good numbers.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Everywhere people cultivated nice things.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Fish Hooks occur in large number",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "On the basis of the class system people buried the dead in different cemeteries.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Terracotta figurines, copper bangles, and stone bead necklaces were characteristic of Eastern zone.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

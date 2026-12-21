@@ -1,0 +1,328 @@
+{
+  "n": 442,
+  "title": "Why Palaeolithic dates differ",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Palaeolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "442-point0",
+      "key": "point0",
+      "name": "First problem",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "First problem",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "European terminology combines dates, tool forms and fossil associations that may separate in South Asia.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "442-point1",
+      "key": "point1",
+      "name": "Competing divisions",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Competing divisions",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare the two-stage Early and Middle Stone Age scheme with the Lower, Middle and Upper division.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "442-point2",
+      "key": "point2",
+      "name": "Stronger answer",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Stronger answer",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Explain which stratified sequences, dating methods and assemblage changes support a proposed boundary.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "442-point3",
+      "key": "point3",
+      "name": "Relative order",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Relative order",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Layering and tool types",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "442-point4",
+      "key": "point4",
+      "name": "Absolute estimates",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Absolute estimates",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Date appropriate material",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "442-point5",
+      "key": "point5",
+      "name": "Chronology debate",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chronology debate",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bridget Allchin and Indian sequences",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "442-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Typology ↔ stratigraphy ↔ absolute dates • regional sequences overlap",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "442-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Q Discuss the debate surrounding the chronology of Palaeolithic culture in India.\nPalaeolithic culture refers to the cultural debris recorded from the entire Pleistocene epoch.\nIndian Palaeolithic culture is accepted as emerging around the early Upper Pleistocene period, significantly late as compared to European and African Palaeolithic culture.\nIn 1960, various seminars were organised concerning the chronology of Palaeolithic culture in India.\nSubbarao and Bridget Allchin suggested that there is no possibility of naming Lower-Middle-Upper Palaeolithic in India like that in Europe, because\nMajority of the river valleys surveyed till then maintained only two gravels of Pleistocene period-first yielding core tools; and second yielding flake and blade tools. As only two stratigraphic units were present, a three-fold division was not possible.\nThe bone tool and art objects which formed a major characteristic of European Upper Palaeolithic, were more or less absent in India.\nThey therefore suggested a two-fold nomenclature for Indian Palaeolithic -\nEarly Stone Age and\nMiddle Stone Age.\nH.D. Sankalia, meanwhile, suggested a more expansive terminology-Early Stone Age, Middle Stone Age, Later Stone Age, and New Stone Age.\nHowever, from 1973, **V.N. Misra **started an excavation in shelter III F-23 of Bhimbetka.\nFour seasons (1973 1976) of excavation here yielded a continuous sequence of Palaeolithic culture.\nIn 1980, **GR. Sharma **described three implement-bearing gravels from Belan valley.\nThe third gravel was dated 19,000 BCE, confirming a clear Upper Palaeolithic tradition. Further discoveries and confirmations at different sites followed.\nThus, almost all archaeologists today agree that Indian Palaeolithic can be divided into the European pattern of three-fold structure, that is, Lower-Middle-Upper Palaeolithic.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Q Discuss the debate surrounding the chronology of Palaeolithic culture in India.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Palaeolithic culture refers to the cultural debris recorded from the entire Pleistocene epoch.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Indian Palaeolithic culture is accepted as emerging around the early Upper Pleistocene period, significantly late as compared to European and African Palaeolithic culture.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "In 1960, various seminars were organised concerning the chronology of Palaeolithic culture in India.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Subbarao and Bridget Allchin suggested that there is no possibility of naming Lower-Middle-Upper Palaeolithic in India like that in Europe, because",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Majority of the river valleys surveyed till then maintained only two gravels of Pleistocene period-first yielding core tools; and second yielding flake and blade tools. As only two stratigraphic units were present, a three-fold division was not possible.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The bone tool and art objects which formed a major characteristic of European Upper Palaeolithic, were more or less absent in India.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "They therefore suggested a two-fold nomenclature for Indian Palaeolithic -",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Early Stone Age and",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Middle Stone Age.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "H.D. Sankalia, meanwhile, suggested a more expansive terminology-Early Stone Age, Middle Stone Age, Later Stone Age, and New Stone Age.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "However, from 1973, **V.N. Misra **started an excavation in shelter III F-23 of Bhimbetka.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Four seasons (1973 1976) of excavation here yielded a continuous sequence of Palaeolithic culture.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "In 1980, **GR. Sharma **described three implement-bearing gravels from Belan valley.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The third gravel was dated 19,000 BCE, confirming a clear Upper Palaeolithic tradition. Further discoveries and confirmations at different sites followed.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Thus, almost all archaeologists today agree that Indian Palaeolithic can be divided into the European pattern of three-fold structure, that is, Lower-Middle-Upper Palaeolithic.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

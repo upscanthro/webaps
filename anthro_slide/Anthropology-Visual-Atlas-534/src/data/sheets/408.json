@@ -1,0 +1,404 @@
+{
+  "n": 408,
+  "title": "Trees, ground and sensory traits",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "408-point0",
+      "key": "point0",
+      "name": "Habitat",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Habitat",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare primarily arboreal species with terrestrial baboons. Ground travel can coexist with sleeping in trees.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "408-point1",
+      "key": "point1",
+      "name": "Sensory contrasts",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sensory contrasts",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Nocturnal activity often favours large eyes. Strepsirrhines retain a moist nose and strong olfactory cues.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "408-point2",
+      "key": "point2",
+      "name": "Classification",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Classification",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tarsiers resemble some nocturnal strepsirrhines externally but belong to Haplorhini.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "408-point3",
+      "key": "point3",
+      "name": "Lemurs",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lemurs",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Variable daily activity",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "408-point4",
+      "key": "point4",
+      "name": "Lorises",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lorises",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Slow, sustained grip",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "408-point5",
+      "key": "point5",
+      "name": "Tarsiers",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tarsiers",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Haplorhines with large nocturnal eyes",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "408-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Substrate → movement • activity period → vision and smell",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "408-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Arboreal and Terrestrial) Primate Taxonomy;\nMost of the primate species are mostly arboreal and inhabit forest or woodland ecological settings.\nCertain primate species (such as baboons) have adapted to life on the ground in places where trees are sparsely distributed.\nThe African apes, namely, gorillas, chimpanzees, and bonobos also invest much time on the ground in forested and wooded ecological settings.\nBut no nonhuman primate is adapted to a complete terrestrial lifestyle and thus they spend some time in the trees.\nCharacteristics of Prosimian\nIn comparison to anthropoids laterally placed eyes, eyeballs are not completely surrounded by bones.\nFor better hearing, long and mobile ears.\nDeveloped olfaction and organs associated with it.\nIn maxilla incisors are small and canines larger, in many species lower incisors and canines together are efficient in cleaning the body. Dental formula usually 2:1:3:3\nAll animals arboreal usually nocturnal\nFor locomotion in arboreal life, usually two types of adaptation are found.\nTarsius has long legs for holding branches and for jumping from one branch to another and muscles developed in compact.\nFor slow quaderplasim, lemurs have short forelimbs and limbs are of same size, mobile pelvis and talus for swinging, tail small or absent.\nLack of separate mobility of fingers, use of all of them possible, precision grip impossible, to increase the hold, grip digits of figures with pads (feature of Men)\nCharacteristics of Anthropoid are as follows:\nLarge and comparative round cranium.\nReduction in prognathism and size of nasal cavity, Face showing sign of coming right under frontal lobe of brain.\nFor front vision eyes are placed nearer to each other.\nFacial muscles developed.\nFingers of foot and hand with nails, third finger longer than the fourth or same as fourth.\nPinna small and movable\nLachrymal canal opens into orbital cavity\nGreater capacity for bipedalism\nHands prehensile.\nMany anthropologists classify anthropoids into two natural groups i.e. Platyrrhini and Catarrhini.\nPlatyrrhini, on the basis of their geographical distribution are known as New World Monkeys and Catarrhini are known as **Old World **",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Arboreal and Terrestrial) Primate Taxonomy;",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Most of the primate species are mostly arboreal and inhabit forest or woodland ecological settings.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Certain primate species (such as baboons) have adapted to life on the ground in places where trees are sparsely distributed.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The African apes, namely, gorillas, chimpanzees, and bonobos also invest much time on the ground in forested and wooded ecological settings.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "But no nonhuman primate is adapted to a complete terrestrial lifestyle and thus they spend some time in the trees.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "h30",
+      "Characteristics of Prosimian",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "In comparison to anthropoids laterally placed eyes, eyeballs are not completely surrounded by bones.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "For better hearing, long and mobile ears.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Developed olfaction and organs associated with it.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "In maxilla incisors are small and canines larger, in many species lower incisors and canines together are efficient in cleaning the body. Dental formula usually 2:1:3:3",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "All animals arboreal usually nocturnal",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "For locomotion in arboreal life, usually two types of adaptation are found.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Tarsius has long legs for holding branches and for jumping from one branch to another and muscles developed in compact.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "For slow quaderplasim, lemurs have short forelimbs and limbs are of same size, mobile pelvis and talus for swinging, tail small or absent.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Lack of separate mobility of fingers, use of all of them possible, precision grip impossible, to increase the hold, grip digits of figures with pads (feature of Men)",
+      null,
+      0
+    ],
+    [
+      "h30",
+      "Characteristics of Anthropoid are as follows:",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Large and comparative round cranium.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Reduction in prognathism and size of nasal cavity, Face showing sign of coming right under frontal lobe of brain.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "For front vision eyes are placed nearer to each other.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Facial muscles developed.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Fingers of foot and hand with nails, third finger longer than the fourth or same as fourth.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Pinna small and movable",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Lachrymal canal opens into orbital cavity",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Greater capacity for bipedalism",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Hands prehensile.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Many anthropologists classify anthropoids into two natural groups i.e. Platyrrhini and Catarrhini.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Platyrrhini, on the basis of their geographical distribution are known as New World Monkeys and Catarrhini are known as **Old World **",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

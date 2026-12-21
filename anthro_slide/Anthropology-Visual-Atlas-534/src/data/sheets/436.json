@@ -1,0 +1,356 @@
+{
+  "n": 436,
+  "title": "Middle Palaeolithic • prepared cores",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Palaeolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "436-point0",
+      "key": "point0",
+      "name": "Prepared core",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Prepared core",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shape the striking platform and core surface before detaching a predetermined flake.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "436-point1",
+      "key": "point1",
+      "name": "Raw material",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Raw material",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Siliceous stone often permits more controlled fracture than coarse quartzite.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "436-point2",
+      "key": "point2",
+      "name": "Products",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Products",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Retouched flakes become scrapers, points or borers. Record both discarded cores and finished implements.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "436-point3",
+      "key": "point3",
+      "name": "Agate and jasper",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Agate and jasper",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Fine-grained siliceous materials",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "436-point4",
+      "key": "point4",
+      "name": "Levallois",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Levallois",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Prepare core before removal",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "436-point5",
+      "key": "point5",
+      "name": "Retouch",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Retouch",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Modify flake edge after removal",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "436-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Prepare a core → detach a flake → retouch a scraper or point",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "436-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The Middle Palaeolithic Age\nTime Period:\nPalaeolithic culture refers to the cultural debris recorded from the entire Pleistocene epoch.\nThe Middle Palacolithic is the second sub-division of Palaeolithic culture, and spans from 100,000 BCE to 36,000 BCE.\nClimate\nThe climate on the whole does not appear to be very humid.\nThe Northern mountainous regions witnessed successive glacial and inter-glacial periods.\nThe river valleys of Peninsular India meanwhile, witnessed successive pluvial and inter-pluvial periods.\nMaterial Culture\nThe raw materials used for the manufacture of the tools of Middle Palaeolithic culture consist chiefly crypto –crystalline Silica of various kinds such as agate, jasper and chalcedony, which have a smoother and more regular fracture than the somewhat granular quartzites of the Lower Palaeolithic tools.\nThese materials were obtained in the form of **river pebbles. **\nOccasionally people employed fine-grained quartzites were also employed for making tools.\nThis variation in raw materials was probably due to changed environment and typo-technology which are intimately linked with people's ways of life.\nTools used were flakes, blades, pointers, scrapers and borers.\nThe tools were smaller, lighter and thinner.They were more pointed and sharp in appearance.\nThere was a decrease in the use of hand axes with respect to other tools Levalloisian Technique\nThe stone tool-making Levallois technique involves preparing a raw block of stone by striking pieces off the edges until it is shaped something like a turtle shell: flat on the bottom and humped on the top.\n**Blade technique **\nThis is the technique known to man for the first time during the Middle Palaeolithic. By this method long, narrow, thin and parallel sided flakes have been produced in different parts of the world (during the Palaeolithic period). But this technique has been regularly and extensively used during the Upper Palaeolithic, Mesolithic and later periods.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "The Middle Palaeolithic Age",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Time Period:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Palaeolithic culture refers to the cultural debris recorded from the entire Pleistocene epoch.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The Middle Palacolithic is the second sub-division of Palaeolithic culture, and spans from 100,000 BCE to 36,000 BCE.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Climate",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The climate on the whole does not appear to be very humid.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The Northern mountainous regions witnessed successive glacial and inter-glacial periods.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The river valleys of Peninsular India meanwhile, witnessed successive pluvial and inter-pluvial periods.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Material Culture",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The raw materials used for the manufacture of the tools of Middle Palaeolithic culture consist chiefly crypto –crystalline Silica of various kinds such as agate, jasper and chalcedony, which have a smoother and more regular fracture than the somewhat granular quartzites of the Lower Palaeolithic tools.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "These materials were obtained in the form of **river pebbles. **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Occasionally people employed fine-grained quartzites were also employed for making tools.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "This variation in raw materials was probably due to changed environment and typo-technology which are intimately linked with people's ways of life.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Tools used were flakes, blades, pointers, scrapers and borers.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The tools were smaller, lighter and thinner.They were more pointed and sharp in appearance.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "There was a decrease in the use of hand axes with respect to other tools Levalloisian Technique",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The stone tool-making Levallois technique involves preparing a raw block of stone by striking pieces off the edges until it is shaped something like a turtle shell: flat on the bottom and humped on the top.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "h4",
+      "**Blade technique **",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "This is the technique known to man for the first time during the Middle Palaeolithic. By this method long, narrow, thin and parallel sided flakes have been produced in different parts of the world (during the Palaeolithic period). But this technique has been regularly and extensively used during the Upper Palaeolithic, Mesolithic and later periods.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

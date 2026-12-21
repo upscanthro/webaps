@@ -1,0 +1,839 @@
+{
+  "n": 276,
+  "title": "Language rights and transmission",
+  "paper": 2,
+  "unit": "5.2",
+  "topic": "Minorities",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER II     /     5.2     /     MINORITIES",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER II     /     5.2     /     MINORITIES",
+          "subtitle"
+        ],
+        [
+          1454.01,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "276    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          85.5,
+          50,
+          1,
+          "#ffffff",
+          "Language rights and transmission",
+          "title"
+        ],
+        [
+          1081.77,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Grandparents • Public use",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "276-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Language rights and transmission",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 295,
+          "crop": [
+            50.54,
+            6,
+            364.92,
+            242
+          ],
+          "bounds": [
+            -320.14,
+            4.08,
+            1154.91,
+            987.44
+          ]
+        }
+      ],
+      "id": "276-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "Articles 29 and 350",
+      "lines": [
+        [
+          16,
+          29.96,
+          24,
+          1,
+          "#97530f",
+          "Articles 29 and 350",
+          "heading"
+        ],
+        [
+          16,
+          60.01,
+          19,
+          0,
+          "#152c41",
+          "Article 29(1) protects the conservation of a",
+          "body"
+        ],
+        [
+          16,
+          83.19,
+          19,
+          0,
+          "#152c41",
+          "distinct language, script or culture. Article 350A",
+          "body"
+        ],
+        [
+          16,
+          106.37,
+          19,
+          0,
+          "#152c41",
+          "concerns primary mother-tongue instruction",
+          "body"
+        ],
+        [
+          16,
+          129.55,
+          19,
+          0,
+          "#152c41",
+          "facilities for linguistic minorities. Article 350B",
+          "body"
+        ],
+        [
+          16,
+          152.73,
+          19,
+          0,
+          "#152c41",
+          "provides a Special Officer.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "276-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "Religious patterns (Census 2011)",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#225698",
+          "Religious patterns (Census 2011)",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Hindus are a minority in several states/UTs (J&K,",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "Mizoram, Nagaland, Meghalaya, Arunachal,",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "Manipur, Punjab, Lakshadweep) · Linguistic",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "patterns (Census 2011): 22 scheduled languages",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "(≈97% of population), 99 non-scheduled",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 171L1031 171\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "276-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "Language",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#68428f",
+          "Language",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Article 29(1) protects distinctive culture, script or",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "language of any qualifying section of citizens.",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "Articles 350A and 350B address mother-tongue",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "facilities and the special officer.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 171L1561 171\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "276-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Severely Endangered",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#97530f",
+          "Severely Endangered",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Language spoken by grandparents and older",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "generations · parent generation may understand",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "but not speak to children or among themselves.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 381L1031 381\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "276-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Outcomes",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#006f64",
+          "Outcomes",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Sachar Committee (2006) examined Muslim",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "education, employment and credit. Compare",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "gender, locality and class within groups. Small",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "languages also face intergenerational loss.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 381L1561 381\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "276-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        298.4,
+        87
+      ],
+      "name": "Grandparents",
+      "lines": [
+        [
+          75.91,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Grandparents",
+          "heading"
+        ],
+        [
+          88.15,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Fluent speech",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L325.4 646C329.27 646 332.4 642.87 332.4 639L332.4 569C332.4 565.13 329.27 562 325.4 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M36 637L37 637C38.11 637 39 636.11 39 635L39 573C39 571.89 38.11 571 37 571L36 571C34.89 571 34 571.89 34 573L34 635C34 636.11 34.89 637 36 637\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "276-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        342.4,
+        561,
+        298.4,
+        87
+      ],
+      "name": "Parents",
+      "lines": [
+        [
+          108.62,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Parents",
+          "heading"
+        ],
+        [
+          94.24,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Bilingual use",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M349.4 646L633.8 646C637.67 646 640.8 642.87 640.8 639L640.8 569C640.8 565.13 637.67 562 633.8 562L349.4 562C345.53 562 342.4 565.13 342.4 569L342.4 639C342.4 642.87 345.53 646 349.4 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M344.4 637L345.4 637C346.51 637 347.4 636.11 347.4 635L347.4 573C347.4 571.89 346.51 571 345.4 571L344.4 571C343.29 571 342.4 571.89 342.4 573L342.4 635C342.4 636.11 343.29 637 344.4 637\" fill=\"#225698\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "276-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        650.8,
+        561,
+        298.4,
+        87
+      ],
+      "name": "Children",
+      "lines": [
+        [
+          104.44,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Children",
+          "heading"
+        ],
+        [
+          85.33,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Transmission?",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M657.8 646L942.2 646C946.07 646 949.2 642.87 949.2 639L949.2 569C949.2 565.13 946.07 562 942.2 562L657.8 562C653.93 562 650.8 565.13 650.8 569L650.8 639C650.8 642.87 653.93 646 657.8 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M652.8 637L653.8 637C654.91 637 655.8 636.11 655.8 635L655.8 573C655.8 571.89 654.91 571 653.8 571L652.8 571C651.69 571 650.8 571.89 650.8 573L650.8 635C650.8 636.11 651.69 637 652.8 637\" fill=\"#68428f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "276-step3"
+    },
+    {
+      "key": "step4",
+      "type": "step",
+      "box": [
+        959.2,
+        561,
+        298.4,
+        87
+      ],
+      "name": "Classroom",
+      "lines": [
+        [
+          92.36,
+          32.38,
+          22,
+          1,
+          "#97530f",
+          "Classroom",
+          "heading"
+        ],
+        [
+          114.52,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Medium",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M966.2 646L1250.6 646C1254.47 646 1257.6 642.87 1257.6 639L1257.6 569C1257.6 565.13 1254.47 562 1250.6 562L966.2 562C962.33 562 959.2 565.13 959.2 569L959.2 639C959.2 642.87 962.33 646 966.2 646\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/><path d=\"M961.2 637L962.2 637C963.31 637 964.2 636.11 964.2 635L964.2 573C964.2 571.89 963.31 571 962.2 571L961.2 571C960.09 571 959.2 571.89 959.2 573L959.2 635C959.2 636.11 960.09 637 961.2 637\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "276-step4"
+    },
+    {
+      "key": "step5",
+      "type": "step",
+      "box": [
+        1267.6,
+        561,
+        298.4,
+        87
+      ],
+      "name": "Public use",
+      "lines": [
+        [
+          94.69,
+          32.38,
+          22,
+          1,
+          "#b83a25",
+          "Public use",
+          "heading"
+        ],
+        [
+          66.87,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Language domains",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1274.6 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1274.6 562C1270.73 562 1267.6 565.13 1267.6 569L1267.6 639C1267.6 642.87 1270.73 646 1274.6 646\" fill=\"#fbede8\" fill-rule=\"evenodd\"/><path d=\"M1269.6 637L1270.6 637C1271.71 637 1272.6 636.11 1272.6 635L1272.6 573C1272.6 571.89 1271.71 571 1270.6 571L1269.6 571C1268.49 571 1267.6 571.89 1267.6 573L1267.6 635C1267.6 636.11 1268.49 637 1269.6 637\" fill=\"#b83a25\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "276-step5"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Endangered Languages in India",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#225698",
+          "Endangered Languages in India",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "India is a linguistic hotspot with high number",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "of endangered languages (UNESCO lists ~197",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "· People's Linguistic Survey of India – PLSI",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "suggests even more).",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "276-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "Endangered Language Defined",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#006f64",
+          "Endangered Language Defined",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "A language whose intergenerational",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "transmission is threatened · younger",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "generations are not learning/using it",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "proficiently. Social Stigmatization &",
+          "body"
+        ],
+        [
+          15,
+          173.91,
+          21.5,
+          0,
+          "#152c41",
+          "Stereotyping — Negative portrayal in media,",
+          "body"
+        ],
+        [
+          15,
+          200.14,
+          21.5,
+          0,
+          "#152c41",
+          "public discourse.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "276-detail2"
+    },
+    {
+      "key": "detail3",
+      "type": "fact",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "Institutions",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#68428f",
+          "Institutions",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Article 30 protects religious and linguistic",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "minorities’ educational institutions. T.M.A. Pai",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "(2002) uses the state as the unit for minority",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "determination.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1078 892L1555 892C1560.53 892 1565 887.53 1565 882L1565 671C1565 665.47 1560.53 661 1555 661L1078 661C1072.47 661 1068 665.47 1068 671L1068 882C1068 887.53 1072.47 892 1078 892\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "276-detail3"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          188.27,
+          36.93,
+          25,
+          1,
+          "#ffffff",
+          "A language can have many adult speakers and still be endangered when children cease to acquire it.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "276-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper II    /    5.2     •     Bank entries 227, 116     •     Indian society bank A3",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper II    /    5.2     •     Bank entries 227, 116     •     Indian society bank A3",
+          "source"
+        ],
+        [
+          1225.41,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper II answer bank   /   276",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "276-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

@@ -1,0 +1,340 @@
+{
+  "n": 513,
+  "title": "Sivapithecus • species and distribution",
+  "paper": 2,
+  "unit": "1.2",
+  "topic": "Siwaliks and Narmada",
+  "extension": true,
+  "fossil": true,
+  "parts": [
+    {
+      "id": "513-point0",
+      "key": "point0",
+      "name": "S. indicus",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "S. indicus",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The chapter places this form at roughly 12–10 million years ago in the Siwalik sequence.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "513-point1",
+      "key": "point1",
+      "name": "S. sivalensis",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "S. sivalensis",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The source uses about 9–8 million years and emphasises orangutan-like facial form.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "513-point2",
+      "key": "point2",
+      "name": "S. parvada",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "S. parvada",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "A markedly larger form reported in the 1970s illustrates variation within the genus. Species boundaries remain debated.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "513-point3",
+      "key": "point3",
+      "name": "S. indicus",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "S. indicus",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Older Siwalik material",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "513-point4",
+      "key": "point4",
+      "name": "S. sivalensis",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "S. sivalensis",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Later Miocene sample",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "513-point5",
+      "key": "point5",
+      "name": "S. parvada",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "S. parvada",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Larger-bodied form",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "513-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Siwaliks → S. indicus, S. sivalensis and S. parvada • compare age and size",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "513-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sivapithecus PYQ 2018\nIntroduction/Discovery and Distribution of Sivapithecus\n**Sivapithecus, fossil primate genus dating from the ****Miocene Epoch (23.7 to 5.3 million years ago) **\nSivapithecus is closely related to Ramapithecus, and fossils of the two primates have often been recovered from **the same deposits in the Siwālik Hills of northern Pakistan **in the late 19th century by GE Lewis.\nIn 1982, **David Pilbeam **published a description of a significant fossil find, and strengthened the theory (previously suggested by others) that Sivapithecus was closely related to orangutans. Species of Sivapithecus/Ramapithecus\nThere are three named species of Sivapithecus, each dating to slightly different time frames.\nThe type species,\nSivapithecus indicus\nS. indicus, discovered in India in the late 19th century, lived from about 12 million to 10 million years ago;\nSivapithecus sivalensis\nS. sivalensis, discovered in northern India and Pakistan in the early 1930's, lived from about 9 million to 8 million years ago;\nThe fossil was about the size of a chimpanzee but had the facial morphology of an orangutan; it ate soft fruit (detected in the tooth wear pattern) and was probably mainly arboreal.\nSivapithecus parvada\nS. parvada, discovered on the Indian subcontinent in the 1970's, was significantly bigger than the other two and helped drive home the affinities of Sivapithecus with modern orangutans. Anatomical Characteristics Of Sivapithecus\n**Height: **\nSivapithecus was about 1.5 metres (4.9 ft) in body length, similar in size to a modern orangutan\nFace:\nA concave face markedly upward in profile, a condition called airorhynchy.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Sivapithecus PYQ 2018",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Introduction/Discovery and Distribution of Sivapithecus",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**Sivapithecus, fossil primate genus dating from the ****Miocene Epoch (23.7 to 5.3 million years ago) **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Sivapithecus is closely related to Ramapithecus, and fossils of the two primates have often been recovered from **the same deposits in the Siwālik Hills of northern Pakistan **in the late 19th century by GE Lewis.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "In 1982, **David Pilbeam **published a description of a significant fossil find, and strengthened the theory (previously suggested by others) that Sivapithecus was closely related to orangutans. Species of Sivapithecus/Ramapithecus",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "There are three named species of Sivapithecus, each dating to slightly different time frames.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The type species,",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Sivapithecus indicus",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "S. indicus, discovered in India in the late 19th century, lived from about 12 million to 10 million years ago;",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Sivapithecus sivalensis",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "S. sivalensis, discovered in northern India and Pakistan in the early 1930's, lived from about 9 million to 8 million years ago;",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The fossil was about the size of a chimpanzee but had the facial morphology of an orangutan; it ate soft fruit (detected in the tooth wear pattern) and was probably mainly arboreal.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Sivapithecus parvada",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "S. parvada, discovered on the Indian subcontinent in the 1970's, was significantly bigger than the other two and helped drive home the affinities of Sivapithecus with modern orangutans. Anatomical Characteristics Of Sivapithecus",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Height: **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Sivapithecus was about 1.5 metres (4.9 ft) in body length, similar in size to a modern orangutan",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Face:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "A concave face markedly upward in profile, a condition called airorhynchy.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

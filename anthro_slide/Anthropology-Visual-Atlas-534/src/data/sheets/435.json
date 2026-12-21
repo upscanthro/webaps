@@ -1,0 +1,367 @@
+{
+  "n": 435,
+  "title": "Madrasian handaxes and cleavers",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Palaeolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "435-point0",
+      "key": "point0",
+      "name": "Pallavaram",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pallavaram",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Foote’s 1863 find anchors the Madrasian label for peninsular bifacial industries.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "435-point1",
+      "key": "point1",
+      "name": "Reduction",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Reduction",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Quartzite bifaces were thinned by flake removal. Compare the pointed handaxe with a cleaver’s transverse edge.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "435-point2",
+      "key": "point2",
+      "name": "Hafting",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hafting",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "H. D. Sankalia proposed hafting for some pieces. Treat attachment as a hypothesis requiring supporting traces.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "435-point3",
+      "key": "point3",
+      "name": "Early locality",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Early locality",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pallavaram, Tamil Nadu",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "435-point4",
+      "key": "point4",
+      "name": "Technique",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Technique",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Vaal thinning in the chapter",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "435-point5",
+      "key": "point5",
+      "name": "Test for hafting",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Test for hafting",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Residue and use-wear evidence",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "435-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pallavaram → quartzite bifaces → thinning and possible hafting",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "435-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "5. Madrasian Culture (Peninsular India)\nDiscovery:\nRobert Bruce Foot identified this culture in 1863 at Attirampakkam in Tamil Nadu\nTime Period:\nThe Madrasian culture is a prehistoric archaeological culture of India, dated to the Lower Paleolithic, the earliest subdivision of the Stone Age.\nClimate\nThe region, except for the central peninsular area, experienced pluvial climate.\nGeography\nMaterial Culture\nMadrasian tool industry is dominated by sophisticated handaxes and cleavers.\nIt belongs to the Acheulian industry, and some scholars consider the distinction between the Madrasian and the broader, regional Acheulian tradition defunct.\nIt is dominated by handaxes and cleavers, prepared by the Vaal technique of thinning a biface, H.D. Sankalia has claimed the presence of hafting on tools here, which if proved, would be one of the earliest known cases in the world.\nMost were made from quartzite.\nThe oldest tools at Attirampakkam have been dated to 1.5 million years ago using cosmic-ray exposure dating.\nKrishnaswami (1938) excavated Kortalayer Valley, and found that cleavers and handaxes were prepared by the Vaal Technique.\n**H.D. Sankalia **has claimed the presence of hafting of tools on wooden or bamboo frame. If proved, it will be one of the oldest instances of hafting in the world.\nSocial Life\nBased on the tools found, the economy was built on hunting-gathering.\nThe social organisation remains unknown. Conclusion:\nIn 2011, a team from Madras University claimed to have found 1.5 million years old microliths from Gudiyam caves in Tamil Nadu. If this is verified, then it will be among the oldest such findings in the world.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "5. Madrasian Culture (Peninsular India)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Discovery:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Robert Bruce Foot identified this culture in 1863 at Attirampakkam in Tamil Nadu",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Time Period:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The Madrasian culture is a prehistoric archaeological culture of India, dated to the Lower Paleolithic, the earliest subdivision of the Stone Age.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Climate",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The region, except for the central peninsular area, experienced pluvial climate.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Geography",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "p0",
+      "Material Culture",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Madrasian tool industry is dominated by sophisticated handaxes and cleavers.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It belongs to the Acheulian industry, and some scholars consider the distinction between the Madrasian and the broader, regional Acheulian tradition defunct.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "It is dominated by handaxes and cleavers, prepared by the Vaal technique of thinning a biface, H.D. Sankalia has claimed the presence of hafting on tools here, which if proved, would be one of the earliest known cases in the world.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Most were made from quartzite.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The oldest tools at Attirampakkam have been dated to 1.5 million years ago using cosmic-ray exposure dating.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Krishnaswami (1938) excavated Kortalayer Valley, and found that cleavers and handaxes were prepared by the Vaal Technique.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "li0",
+      "**H.D. Sankalia **has claimed the presence of hafting of tools on wooden or bamboo frame. If proved, it will be one of the oldest instances of hafting in the world.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      2
+    ],
+    [
+      "p0",
+      "Social Life",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Based on the tools found, the economy was built on hunting-gathering.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The social organisation remains unknown. Conclusion:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "In 2011, a team from Madras University claimed to have found 1.5 million years old microliths from Gudiyam caves in Tamil Nadu. If this is verified, then it will be among the oldest such findings in the world.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

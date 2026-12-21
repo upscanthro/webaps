@@ -1,0 +1,396 @@
+{
+  "n": 401,
+  "title": "Trends in the primate lineage",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "401-point0",
+      "key": "point0",
+      "name": "Dentition",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dentition",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Retained generalised teeth coexist with specialisations for leaves, fruit, insects or hard foods.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "401-point1",
+      "key": "point1",
+      "name": "Vision",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Vision",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Greater overlap of visual fields supports distance judgement during movement.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "401-point2",
+      "key": "point2",
+      "name": "Brain and hand",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Brain and hand",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Integrating visual information with flexible digits enables exploration, manipulation and learnt techniques.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "401-point3",
+      "key": "point3",
+      "name": "Dentition",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dentition",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tooth form and food processing",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "401-point4",
+      "key": "point4",
+      "name": "Forelimb",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Forelimb",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Reach, support and manipulation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "401-point5",
+      "key": "point5",
+      "name": "Learning",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Learning",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Extended juvenile experience",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "401-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Diet ↔ dentition • vision ↔ brain • grasp ↔ manipulation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "401-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Evolutionary Trend and Primate Taxonomy;\nPrimates Constitute:\nClassification of primates is primarily based on the similarities and dissimilarities of external morphology, although phylogenetic classifications have also been done.\nPrimates consist of two suborders:\nProsimians(Strepsirhini)- lower primates.\n**Anthropoidea(Haplorhini)- higher primates.\n** They live in different habitats and exhibit diversification in behaviour. They showed different trends in terms of dentition, brain, hand, feet etc. This Revolutionary trend has led to the emergence of man from apes.\nEvolutionary trends in Primates\nOther than man All apes live on tree branches. They are quadrupled and mainly Herbivores. They did not have culture where as man is biped living on ground, they are Omnivores, having culture.\nAs a result following trends in primates are found: 1.Dentition\nThe general trend on the evolution of dentition in Primates are as follow:\nRetention of a fairly simple teeth structure.\nReduction and size of teeth\nThe lower the teeth is different in various primate group as given below:\n2. Brain\nThe evolution of the Primate brain is characterized by a general increase in size relative to the body size.\nAs the size of the body increases so does the size of various parts including the brain.\nAreas associated with sense of smell have undergone reduction.\nAreas associated with vision and sense of touch have become elaborate.\nDevelopment of tool making and other human cultures have affected the development of the brain.\nThe cortical area associated with hand coordination is about three times as extensive in the Apes brain and expansion of areas concerned with language is even greater.\nThere is also a gradual increase in size of cerebellum, which is associated with balance or equilibrium. 3. Hand\nGreater flexibility In the finger permitting the grasping and manipulating object.\nBeside locomotion behind has also been used for exploring the surrounding among other things. 4. Orthograde Posture",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Evolutionary Trend and Primate Taxonomy;",
+      null,
+      0
+    ],
+    [
+      "h30",
+      "Primates Constitute:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Classification of primates is primarily based on the similarities and dissimilarities of external morphology, although phylogenetic classifications have also been done.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Primates consist of two suborders:",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Prosimians(Strepsirhini)- lower primates.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "**Anthropoidea(Haplorhini)- higher primates.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "** They live in different habitats and exhibit diversification in behaviour. They showed different trends in terms of dentition, brain, hand, feet etc. This Revolutionary trend has led to the emergence of man from apes.",
+      null,
+      0
+    ],
+    [
+      "h30",
+      "Evolutionary trends in Primates",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Other than man All apes live on tree branches. They are quadrupled and mainly Herbivores. They did not have culture where as man is biped living on ground, they are Omnivores, having culture.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "As a result following trends in primates are found: 1.Dentition",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The general trend on the evolution of dentition in Primates are as follow:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Retention of a fairly simple teeth structure.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Reduction and size of teeth",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The lower the teeth is different in various primate group as given below:",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "img",
+      "",
+      2
+    ],
+    [
+      "img",
+      "",
+      3
+    ],
+    [
+      "p0",
+      "2. Brain",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The evolution of the Primate brain is characterized by a general increase in size relative to the body size.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "As the size of the body increases so does the size of various parts including the brain.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Areas associated with sense of smell have undergone reduction.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Areas associated with vision and sense of touch have become elaborate.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Development of tool making and other human cultures have affected the development of the brain.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The cortical area associated with hand coordination is about three times as extensive in the Apes brain and expansion of areas concerned with language is even greater.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "There is also a gradual increase in size of cerebellum, which is associated with balance or equilibrium. 3. Hand",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Greater flexibility In the finger permitting the grasping and manipulating object.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Beside locomotion behind has also been used for exploring the surrounding among other things. 4. Orthograde Posture",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

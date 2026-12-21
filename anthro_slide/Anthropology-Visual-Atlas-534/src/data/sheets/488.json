@@ -1,0 +1,340 @@
+{
+  "n": 488,
+  "title": "Damb Sadaat and Sothi–Siswal",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indus civilisation",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "488-point0",
+      "key": "point0",
+      "name": "Damb Sadaat",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Damb Sadaat",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Settlements near Quetta linked highland routes with passes towards the Indus Valley.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "488-point1",
+      "key": "point1",
+      "name": "Mundigak",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mundigak",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The Afghan site broadens the comparison to settlement and trade west of the Indus.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "488-point2",
+      "key": "point2",
+      "name": "Sothi–Siswal",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sothi–Siswal",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare ceramics and house forms in Rajasthan and Haryana with adjacent early traditions.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "488-point3",
+      "key": "point3",
+      "name": "Damb Sadaat",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Damb Sadaat",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Quetta valley",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "488-point4",
+      "key": "point4",
+      "name": "Mundigak",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mundigak",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Southern Afghanistan",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "488-point5",
+      "key": "point5",
+      "name": "Sothi–Siswal",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sothi–Siswal",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Rajasthan and Haryana",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "488-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Quetta valley ↔ Mundigak ↔ Ghaggar settlements • compare ceramics",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "488-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Damb Sadat\nthis type, with more than thirty-five known sites, represents** a culture mainly in the Quetta valley of central Balochistan**.\nThe pottery of this culture too is influenced by Kot Diji, but it has so many distinct plant, animal and geometric motifs that makes it stand out on its own.\nThe Quetta valley is linked to the Indus Valley via passes through the mountain ranges.\nThe largest site is Quetta Miri (23 hectares), located at a site occupied from prehistoric to modern times.\nMundigak in Afghanistan, 200 km northwest of Miri, is another large site, with Damb Sadat pottery.\nMiri Qalat was probably occupied from 4500 BCE and, before 3000 BCE, had close contacts with southeast Iran and Afghanistan. Miri Qalat also had a Mature Harappan site.\nThere was influence from the Indus Valley and Central Asia too.\nSothi-Siswal\nThe two sites- Sothi in Rajasthan and Siswal in Haryana were excavated in 1955 and 1970 respectively.\nBoth of them revealed identical pottery.\nIn the 1960’s,** A. Ghosh **noted its similarities with the Kot Diji pottery.\nThere are similarities in the motifs but certain important differences exist in shape and surface features.\nAs a result, the Sothi-Siswal culture has been identified as a subculture of KotDiji\n**The site of Kunal, north of Hissar (Haryana), **\nhas local pottery and house styles as well as a treasure trove of gold-leaf and silver ornaments and beads of semi-precious stones in an earthen pot. This may have been through Harappan contacts.\n**The Kulli culture in southern Balochistan, **\nrepresented by Kulli and related sites had some Harappan influence, but was otherwise distinctive. Kulli material also occurs at some Harappan sites.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h40",
+      "Damb Sadat",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "this type, with more than thirty-five known sites, represents** a culture mainly in the Quetta valley of central Balochistan**.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The pottery of this culture too is influenced by Kot Diji, but it has so many distinct plant, animal and geometric motifs that makes it stand out on its own.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The Quetta valley is linked to the Indus Valley via passes through the mountain ranges.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The largest site is Quetta Miri (23 hectares), located at a site occupied from prehistoric to modern times.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Mundigak in Afghanistan, 200 km northwest of Miri, is another large site, with Damb Sadat pottery.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Miri Qalat was probably occupied from 4500 BCE and, before 3000 BCE, had close contacts with southeast Iran and Afghanistan. Miri Qalat also had a Mature Harappan site.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "There was influence from the Indus Valley and Central Asia too.",
+      null,
+      0
+    ],
+    [
+      "h40",
+      "Sothi-Siswal",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The two sites- Sothi in Rajasthan and Siswal in Haryana were excavated in 1955 and 1970 respectively.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Both of them revealed identical pottery.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "In the 1960’s,** A. Ghosh **noted its similarities with the Kot Diji pottery.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "There are similarities in the motifs but certain important differences exist in shape and surface features.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "As a result, the Sothi-Siswal culture has been identified as a subculture of KotDiji",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**The site of Kunal, north of Hissar (Haryana), **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "has local pottery and house styles as well as a treasure trove of gold-leaf and silver ornaments and beads of semi-precious stones in an earthen pot. This may have been through Harappan contacts.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**The Kulli culture in southern Balochistan, **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "represented by Kulli and related sites had some Harappan influence, but was otherwise distinctive. Kulli material also occurs at some Harappan sites.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

@@ -1,0 +1,321 @@
+{
+  "n": 480,
+  "title": "Chalcolithic worlds compared",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Metal ages",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "480-point0",
+      "key": "point0",
+      "name": "Copper and stone",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Copper and stone",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Soft copper served selected purposes while chipped and ground stone remained useful.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "480-point1",
+      "key": "point1",
+      "name": "Europe",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Europe",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Megalithic construction and copper metallurgy overlap in some regions. The chronology varies.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "480-point2",
+      "key": "point2",
+      "name": "South Asia",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "South Asia",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare Ahar–Banas, Malwa and Jorwe by pottery, settlement evidence and metal supply.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "480-point3",
+      "key": "point3",
+      "name": "Stone and metal",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Stone and metal",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Coexistence rather than replacement",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "480-point4",
+      "key": "point4",
+      "name": "Europe",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Europe",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Copper axes and monuments",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "480-point5",
+      "key": "point5",
+      "name": "India",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "India",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Painted wares and small settlements",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "480-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Europe · monuments and copper ↔ India · regional village traditions",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "480-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Features of the Chalcolithic culture of the world.\nChalcolithic culture refers to the period of human culture preceding the Bronze Age, characterised by the use of copper and stone tools. It spans from around $500-2000 BCE. Climate\nThe period is marked by a warm and dry climate, favourable for settlements. Material Culture\nThe technology was a mix of metals and stones. The metal technology is seen in the smelting of copper, and manufacturing of copper tools and weapons. The lithic technology includes microliths, stone blades and axes.\nAnother identifying characteristic of the period is polychrome painted pottery. Regional\n1. Europe\nEuropean Chalcolithic period is characterised by Megaliths; significant economic stratification; and probably the earliest presence of Indo-European speakers. Certain cultures include Yamna, Corded Ware and Kurgan culture. 2. Africa\nChalcolithic culture first reached Egypt, seen through the Naqada culture.\nBut, for most of Africa, iron and copper smelting appeared together, and thus, there was no distinct Chalcolithic period. **3. India **\nChalcolithic culture in India is not uniform.\nFor convenience, it is divided into six cultural zones-Ahar-Banas, Madhya Pradesh, Gangetic Doab, Eastern, Northern Deccan and Southern Chalcolithic culture. All zones are chiefly distinguished by their ceramic industry. Social Life\nThe period saw the emergence of full-fledged villages.\nThe economy centred around cultivation of cereals and domesticated animals. Societies engaged in long-distance trading. Mud-brick and thatched houses were common.\nReligious life centred around the cults of Mother Goddess, sacred bull and a belief in afterlife. Towards the end, copper got gradually replaced by the alloy bronze, giving rise to the Bronze Age.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Features of the Chalcolithic culture of the world.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Chalcolithic culture refers to the period of human culture preceding the Bronze Age, characterised by the use of copper and stone tools. It spans from around $500-2000 BCE. Climate",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The period is marked by a warm and dry climate, favourable for settlements. Material Culture",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The technology was a mix of metals and stones. The metal technology is seen in the smelting of copper, and manufacturing of copper tools and weapons. The lithic technology includes microliths, stone blades and axes.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Another identifying characteristic of the period is polychrome painted pottery. Regional",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "p0",
+      "1. Europe",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "European Chalcolithic period is characterised by Megaliths; significant economic stratification; and probably the earliest presence of Indo-European speakers. Certain cultures include Yamna, Corded Ware and Kurgan culture. 2. Africa",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Chalcolithic culture first reached Egypt, seen through the Naqada culture.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "But, for most of Africa, iron and copper smelting appeared together, and thus, there was no distinct Chalcolithic period. **3. India **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Chalcolithic culture in India is not uniform.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "For convenience, it is divided into six cultural zones-Ahar-Banas, Madhya Pradesh, Gangetic Doab, Eastern, Northern Deccan and Southern Chalcolithic culture. All zones are chiefly distinguished by their ceramic industry. Social Life",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The period saw the emergence of full-fledged villages.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The economy centred around cultivation of cereals and domesticated animals. Societies engaged in long-distance trading. Mud-brick and thatched houses were common.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Religious life centred around the cults of Mother Goddess, sacred bull and a belief in afterlife. Towards the end, copper got gradually replaced by the alloy bronze, giving rise to the Bronze Age.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

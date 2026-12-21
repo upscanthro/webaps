@@ -1,0 +1,370 @@
+{
+  "n": 455,
+  "title": "Five regional signatures",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Neolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "455-point0",
+      "key": "point0",
+      "name": "Northwest",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Northwest",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Burzahom in Kashmir preserves pits and bone implements. Mehrgarh in Baluchistan documents early farming.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "455-point1",
+      "key": "point1",
+      "name": "East and northeast",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "East and northeast",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chirand has a strong bone industry. Daojali Hading is associated with shouldered celts.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "455-point2",
+      "key": "point2",
+      "name": "South",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "South",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tekkalakota, Sanganakallu and Piklihal connect ground stone technology with cattle keeping.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "455-point3",
+      "key": "point3",
+      "name": "Northwest",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Northwest",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mehrgarh • Jarrige",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "455-point4",
+      "key": "point4",
+      "name": "Kashmir",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kashmir",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Burzahom • ASI",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "455-point5",
+      "key": "point5",
+      "name": "Assam",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Assam",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Daojali Hading • Sharma",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "455-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Burzahom pits → Mehrgarh wheat → Chirand bone → Daojali celts → southern ash",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "455-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "1. Burzahom (Jammu and Kashmir)\nIt was excavated in detail by the Archaeological Survey of India (1960-71).\nA variety of celts and bone tools have been found, along with hand-made coarse pottery\nPeople in Burzhom experienced cool weather because of the higher elevation and also the lake situated to the north of the settlement.\nThe surroundings of Burzhom contained a thick forest supporting plenty of plant life and small as well as large fauna.\nThe nearby lake provided excellent fishing grounds 2. Mehrgarh (Pakistan)\nIt was excavated by Jarrige (1974-86).\nDated around 7000 BCE, evidence of wheat, barley and cattle mark Mehrgarh as one of the earliest evidences of farming and herding in South Asia.\nFeatures like properly-built settlements, wheel-made pottery and trade-based items make Mehrgarh a precursor to the Indus Valley Civilisation. 3. Chirand (Bihar)\nUnlike most Neolithic sites, Chirand shows a greater frequency of bone and antler tools than celts.\nChirand is also noted for terracotta objects, especially snake figurines that indicates a serpent cult.\nAt Chirand people experienced mild cool weather.\nThe people of Chirand had plenty of forest wealth in their surroundings.\nThe fossil evidence shows a rich variety of small, medium and large animals living in this forest.\nThe river was a perpetual source for fishing. 4. Daojali Hading (Assam)\nIt was excavated by **T.C. Sharma (1967). **\nThe Neolithic celts found here are distinctively shouldered at butt ends and have border ground sharp. 5. South Neolithic/Neolithic-Chalcolithic culture\nSouth Indian sites like Tekkalakote, Sanganakallu and Piklihal show a mix of Neolithic and Chalcolithic traits.\nA unique feature are the Neolithic ash mounds, that are basically burnt heaps of cow dung, indicating some unique ritual.\nThe people living in the South experienced a hot climate. Conclusion:\nThe chief characteristic that distinguishes men from animals is their ability to think and move from progress to more progress.\nAs time passed, men naturally acquired more knowledge than what they possessed during the Mesolithic phase and gradually entered into Neolithic culture.\nThe development was gradual and down through ages, but the pace of progress is difficult to estimate. Thus, the large-scale changes in such a short span of time made V.G. Childe term Neolithic period as the first revolution in mankind.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "1. Burzahom (Jammu and Kashmir)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It was excavated in detail by the Archaeological Survey of India (1960-71).",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "A variety of celts and bone tools have been found, along with hand-made coarse pottery",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "People in Burzhom experienced cool weather because of the higher elevation and also the lake situated to the north of the settlement.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The surroundings of Burzhom contained a thick forest supporting plenty of plant life and small as well as large fauna.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The nearby lake provided excellent fishing grounds 2. Mehrgarh (Pakistan)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It was excavated by Jarrige (1974-86).",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Dated around 7000 BCE, evidence of wheat, barley and cattle mark Mehrgarh as one of the earliest evidences of farming and herding in South Asia.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Features like properly-built settlements, wheel-made pottery and trade-based items make Mehrgarh a precursor to the Indus Valley Civilisation. 3. Chirand (Bihar)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Unlike most Neolithic sites, Chirand shows a greater frequency of bone and antler tools than celts.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Chirand is also noted for terracotta objects, especially snake figurines that indicates a serpent cult.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "At Chirand people experienced mild cool weather.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The people of Chirand had plenty of forest wealth in their surroundings.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The fossil evidence shows a rich variety of small, medium and large animals living in this forest.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The river was a perpetual source for fishing. 4. Daojali Hading (Assam)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It was excavated by **T.C. Sharma (1967). **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The Neolithic celts found here are distinctively shouldered at butt ends and have border ground sharp. 5. South Neolithic/Neolithic-Chalcolithic culture",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "South Indian sites like Tekkalakote, Sanganakallu and Piklihal show a mix of Neolithic and Chalcolithic traits.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "A unique feature are the Neolithic ash mounds, that are basically burnt heaps of cow dung, indicating some unique ritual.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The people living in the South experienced a hot climate. Conclusion:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The chief characteristic that distinguishes men from animals is their ability to think and move from progress to more progress.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "As time passed, men naturally acquired more knowledge than what they possessed during the Mesolithic phase and gradually entered into Neolithic culture.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The development was gradual and down through ages, but the pace of progress is difficult to estimate. Thus, the large-scale changes in such a short span of time made V.G. Childe term Neolithic period as the first revolution in mankind.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

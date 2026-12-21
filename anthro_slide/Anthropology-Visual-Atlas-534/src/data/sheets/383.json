@@ -1,0 +1,410 @@
+{
+  "n": 383,
+  "title": "Lamarck • use and disuse",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "383-point0",
+      "key": "point0",
+      "name": "Lamarck • 1809",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lamarck • 1809",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Environmental change was thought to generate new needs and habits.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "383-point1",
+      "key": "point1",
+      "name": "Proposed mechanism",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Proposed mechanism",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Repeated use would enlarge an organ. Disuse would reduce it. Offspring would inherit the acquired result.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "383-point2",
+      "key": "point2",
+      "name": "Giraffe example",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Giraffe example",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Stretching for leaves illustrates the historical claim. Compare with selection acting on inherited variation in neck length.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "383-point3",
+      "key": "point3",
+      "name": "New demand",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "New demand",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Organ use changes with environment",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "383-point4",
+      "key": "point4",
+      "name": "Disuse",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Disuse",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Proposed reduction across generations",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "383-point5",
+      "key": "point5",
+      "name": "Critical gap",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Critical gap",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Acquired change requires inheritance",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "383-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Changed conditions → new habits → use or disuse → proposed inheritance",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "383-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "1.4 Human Evolution and Emergence of Man :\n(b) Theories of Organic Evolution (Pre-Darwinian, Darwinian and Post-Darwinian).\nOrganic evolution: Organic Evolution Definition. “Changes in the genetic makeup of species in a population as a result of responding to environmental changes\nPre-Darwinism\nLamarckism (Theory of inheritance of acquired character)\nJean Baptise de Lamarck is a French biologist.\nHe gave his theory in his book ‘Philosophique Zoologique’. Theory\n“Modification with the organism acquired is adaptation to the environment which it made during its lifetime automatically handed down to its descendant and so become part of hereditary”. Assumption\nOrganism evolved from simple to complex\nThe changes in environment places demand on the organism for adjustment.\nThe new organ resulted from that demand. ** The evolutionary theory of Jean Baptiste Lamarck was based on the principle of:**\n** Principle of use and disuse:**\nFor an organism, new structures appeared in the course of evolution because they were needed.\nStructures that were present and were used become better developed and increased in size.\nStructures that we do not use decreased in size and eventually disappeared.\n**E.g. ** Human appendix and little toes are gradually disappearing\n** Inheritance of acquired trait:**\nUseful characteristics acquired by an individual during its lifetime can be transmitted to its offspring.\nAcquired traits result in species that are better adapted to their environment.\nExample:\nGiraffe necks become longer as a result of structure into higher branches; this acquired trait was passed on to the offspring.\nDevelopment of web feet in aquatic Birds like ducks.\nThey are considered to have arisen from the terrestrial ancestors.\nDevelopment of speed in deer through continuous effort of running in order to protect itself from enemies.\n** Significance of Lamarckism:**\nThough, theory has been rejected on scientific grounds.\nBut still his pioneering work deserves a lot of appreciation because this theory established for the first time that evolution is a biological fact.\nRejecting the theory of origin of man in religious terms. Critical analysis of Lamarck's proposition:",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h10",
+      "1.4 Human Evolution and Emergence of Man :",
+      null,
+      0
+    ],
+    [
+      "h20",
+      "(b) Theories of Organic Evolution (Pre-Darwinian, Darwinian and Post-Darwinian).",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Organic evolution: Organic Evolution Definition. “Changes in the genetic makeup of species in a population as a result of responding to environmental changes",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "h30",
+      "Pre-Darwinism",
+      null,
+      0
+    ],
+    [
+      "h40",
+      "Lamarckism (Theory of inheritance of acquired character)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Jean Baptise de Lamarck is a French biologist.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "He gave his theory in his book ‘Philosophique Zoologique’. Theory",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "“Modification with the organism acquired is adaptation to the environment which it made during its lifetime automatically handed down to its descendant and so become part of hereditary”. Assumption",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Organism evolved from simple to complex",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The changes in environment places demand on the organism for adjustment.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The new organ resulted from that demand. ** The evolutionary theory of Jean Baptiste Lamarck was based on the principle of:**",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "** Principle of use and disuse:**",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "For an organism, new structures appeared in the course of evolution because they were needed.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Structures that were present and were used become better developed and increased in size.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Structures that we do not use decreased in size and eventually disappeared.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**E.g. ** Human appendix and little toes are gradually disappearing",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "** Inheritance of acquired trait:**",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Useful characteristics acquired by an individual during its lifetime can be transmitted to its offspring.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Acquired traits result in species that are better adapted to their environment.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Example:",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Giraffe necks become longer as a result of structure into higher branches; this acquired trait was passed on to the offspring.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Development of web feet in aquatic Birds like ducks.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "They are considered to have arisen from the terrestrial ancestors.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Development of speed in deer through continuous effort of running in order to protect itself from enemies.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "h4",
+      "** Significance of Lamarckism:**",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Though, theory has been rejected on scientific grounds.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "But still his pioneering work deserves a lot of appreciation because this theory established for the first time that evolution is a biological fact.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Rejecting the theory of origin of man in religious terms. Critical analysis of Lamarck's proposition:",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

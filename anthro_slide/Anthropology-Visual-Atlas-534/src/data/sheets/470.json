@@ -1,0 +1,328 @@
+{
+  "n": 470,
+  "title": "Daimabad • the bronze hoard",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Chalcolithic and megalithic cultures",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "470-point0",
+      "key": "point0",
+      "name": "Location",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Location",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Daimabad in Maharashtra preserves several cultural phases along the Pravara.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "470-point1",
+      "key": "point1",
+      "name": "Four objects",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Four objects",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "A chariot and driver, buffalo, elephant and rhinoceros form the celebrated bronze group.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "470-point2",
+      "key": "point2",
+      "name": "Interpretation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Interpretation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Complex casting demonstrates metallurgical skill. The exact cultural attribution of the hoard remains debated.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "470-point3",
+      "key": "point3",
+      "name": "Watercourse",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Watercourse",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pravara, Godavari basin",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "470-point4",
+      "key": "point4",
+      "name": "Location",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Location",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Maharashtra, western Deccan",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "470-point5",
+      "key": "point5",
+      "name": "Objects",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Objects",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "One vehicle and three animal sculptures",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "470-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chariot driver + buffalo + elephant + rhinoceros → lost-wax metalwork",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "470-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "5. Northern Deccan Chalcolithic Culture (1400-1300 BCE)\nDaimabad\nDaimabad is the southernmost archaeological site of the Indus valley civilization. It lies on the left bank of Pravara River, a tributary of Godavari River, in Maharashtra.\nThe site was discovered by B. P. Bopardikar in 1958, and later excavated by teams of Archaeological Survey of India. The site reveals that late Harappan civilization extended to Deccan plateau. The exacavations at Daimabad reveals five-fold cultural sequence with a break in Period II (Late Harappan) and Period III (Daimabad) culture. The finding is based on the characterstics of painted ceramics.\nPeriod I: **Savalda culture **(before 2300/2200 BCE)\nPeriod II: Late Harappan culture (2300/2200-1800 BCE)\nPeriod III: Daimabad culture (1800-1600 BCE)\nPeriod IV: Malwa culture (1600-1400 BCE)\nPeriod V: Jorwe culture (1400-1000 BCE) The site seems to be abandoned after Jorwe culture.\nDiamabad Hoards\nThe most interesting discovery from this site was not from the well-established archaeologists, but it was made by the members of Bhil community. They found four bronze hoards:\nDiamabad man (a sculpture of a chariot, yoked to two oxes, driven by man),\nwater buffalo,\nelephant, and\nrhinoceros.\nThe Diamabad man hoard is one of the most interesting and intruiging objects ever found in the exacavations of Indus Valley Civilization sites. It is linked to earlier form of Pashupati, the Proto Shiva.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "5. Northern Deccan Chalcolithic Culture (1400-1300 BCE)",
+      null,
+      0
+    ],
+    [
+      "h40",
+      "Daimabad",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Daimabad is the southernmost archaeological site of the Indus valley civilization. It lies on the left bank of Pravara River, a tributary of Godavari River, in Maharashtra.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The site was discovered by B. P. Bopardikar in 1958, and later excavated by teams of Archaeological Survey of India. The site reveals that late Harappan civilization extended to Deccan plateau. The exacavations at Daimabad reveals five-fold cultural sequence with a break in Period II (Late Harappan) and Period III (Daimabad) culture. The finding is based on the characterstics of painted ceramics.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Period I: **Savalda culture **(before 2300/2200 BCE)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Period II: Late Harappan culture (2300/2200-1800 BCE)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Period III: Daimabad culture (1800-1600 BCE)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Period IV: Malwa culture (1600-1400 BCE)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Period V: Jorwe culture (1400-1000 BCE) The site seems to be abandoned after Jorwe culture.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Diamabad Hoards",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The most interesting discovery from this site was not from the well-established archaeologists, but it was made by the members of Bhil community. They found four bronze hoards:",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Diamabad man (a sculpture of a chariot, yoked to two oxes, driven by man),",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "water buffalo,",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "elephant, and",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "rhinoceros.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The Diamabad man hoard is one of the most interesting and intruiging objects ever found in the exacavations of Indus Valley Civilization sites. It is linked to earlier form of Pashupati, the Proto Shiva.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

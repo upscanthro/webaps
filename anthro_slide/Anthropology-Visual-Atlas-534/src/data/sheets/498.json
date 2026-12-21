@@ -1,0 +1,370 @@
+{
+  "n": 498,
+  "title": "Trade, transport and crafts",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indus civilisation",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "498-point0",
+      "key": "point0",
+      "name": "Transport",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Transport",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Terracotta carts indicate land transport. Coastal settlements and boat images support maritime links.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "498-point1",
+      "key": "point1",
+      "name": "Trade",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Trade",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Seals, standard weights and imported materials connect local markets with distant centres including Mesopotamia.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "498-point2",
+      "key": "point2",
+      "name": "Crafts",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Crafts",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bead drilling, metalworking, shell decoration and textile impressions preserve different stages of production.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "498-point3",
+      "key": "point3",
+      "name": "Mesopotamia",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mesopotamia",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Meluhha references",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "498-point4",
+      "key": "point4",
+      "name": "Materials",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Materials",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Carnelian, shell, wood and metals",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "498-point5",
+      "key": "point5",
+      "name": "Measurement",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Measurement",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Standardised cubical weights",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "498-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bullock carts + boats → standard weights and seals → Mesopotamian links",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "498-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The Indus civilization's economy appears to have depended significantly on trade, which was facilitated by major advances in transport technology.\nThese advances included bullock carts that are identical to those seen throughout South Asia today, as well as boats.\nArchaeologists have discovered a massive, dredged canal and docking facility at the coastal city of Lothal.\nAlso The importance of trade in the life of the Indus people is witnessed by the presence of numerous seals, uniform script and regulated weights and measures in a wide area.\nThe Harappans carried on considerable trade in stone, metal, shell, etc.\nMetal money was not used and trade was carried by barter systems.\nThey practiced navigation on the coast of the Arabian Sea.\nThey also carried commerce with those in the land of the Tigris and the Euphrates.\nThe evidence for trade/exchange is primarily artifacts made from raw materials with regionally restricted sources, such as marine shell, agate, carnelian, lapis lazuli, turquoise, coloured cherts and jaspers, serpentine, steatite and copper.\nTransport of objects was probably overland by human porters, cattle carts, and on the backs of sheep, goat, cattle etc.\nThe locations of major settlements were related to the importance of riverine or sea transport as is the case with settlements like Lothal, Balakot, Sutkagendor etc. (Ratnagar, 1981; Jansen, 1989).\nEvidence from sites in Mesopotamia suggests that the Harappans (Meluhha) exported wood, shell, ivory, gold, decorated carnelian beads, lapis lazuli and perishable items like textiles, cotton and food grains; and much of this trade would have been routed via the Gujarat coast due to its strategic location at the delta of the Indus River.\nOther goods found are indicative of the trade networks include gold from southern India or Afghanistan, silver and copper from Oman or Rajasthan, lapis lazuli from Afghanistan and turquoise from Iran and Afghanistan.\nIt is believed that trade existed between Egypt and the Harappans on the basis of two terracotta mummies from Lothal. **Also the blue colour used by the Egyptians is said to have come from Indigo cultivated in India (Zarins, 1992), evidence of which is found at Rojdi. **\nTrade with the west seem to have received a major boost around 2300-2200 BC, and this is when the Harappans set-up small industrial centres all along the resource and coastal regions for promoting their trade.\nHowever by 1900 BC trade with Mesopotamia started to decline and by 1700 it had completely disappeared (Dhavalikar, 1997). The presence of cubical weights of precise measures and impressions of seals (sealings) also point to a well-developed and structured system of trade with control and distribution methods.\nThe well developed though undeciphered script was probably also an integral part of this network.\nCrafts\nTextile impressions have also been found on several objects.\nHuge brick structures suggest that brick-laying was an important craft. This also attests the existence of a class of masons.\nThe Harappans practised boat-making, bead making and seal-making. Terracotta manufacture was also an important craft.\nThe goldsmiths made jewellery of silver, gold and precious stones.\nThe potter's wheel was in full use, and the Harappans produced their own characteristic pottery, which was glossy and shining.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "The Indus civilization's economy appears to have depended significantly on trade, which was facilitated by major advances in transport technology.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "These advances included bullock carts that are identical to those seen throughout South Asia today, as well as boats.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Archaeologists have discovered a massive, dredged canal and docking facility at the coastal city of Lothal.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Also The importance of trade in the life of the Indus people is witnessed by the presence of numerous seals, uniform script and regulated weights and measures in a wide area.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The Harappans carried on considerable trade in stone, metal, shell, etc.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Metal money was not used and trade was carried by barter systems.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "They practiced navigation on the coast of the Arabian Sea.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They also carried commerce with those in the land of the Tigris and the Euphrates.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The evidence for trade/exchange is primarily artifacts made from raw materials with regionally restricted sources, such as marine shell, agate, carnelian, lapis lazuli, turquoise, coloured cherts and jaspers, serpentine, steatite and copper.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Transport of objects was probably overland by human porters, cattle carts, and on the backs of sheep, goat, cattle etc.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The locations of major settlements were related to the importance of riverine or sea transport as is the case with settlements like Lothal, Balakot, Sutkagendor etc. (Ratnagar, 1981; Jansen, 1989).",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Evidence from sites in Mesopotamia suggests that the Harappans (Meluhha) exported wood, shell, ivory, gold, decorated carnelian beads, lapis lazuli and perishable items like textiles, cotton and food grains; and much of this trade would have been routed via the Gujarat coast due to its strategic location at the delta of the Indus River.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Other goods found are indicative of the trade networks include gold from southern India or Afghanistan, silver and copper from Oman or Rajasthan, lapis lazuli from Afghanistan and turquoise from Iran and Afghanistan.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It is believed that trade existed between Egypt and the Harappans on the basis of two terracotta mummies from Lothal. **Also the blue colour used by the Egyptians is said to have come from Indigo cultivated in India (Zarins, 1992), evidence of which is found at Rojdi. **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Trade with the west seem to have received a major boost around 2300-2200 BC, and this is when the Harappans set-up small industrial centres all along the resource and coastal regions for promoting their trade.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "However by 1900 BC trade with Mesopotamia started to decline and by 1700 it had completely disappeared (Dhavalikar, 1997). The presence of cubical weights of precise measures and impressions of seals (sealings) also point to a well-developed and structured system of trade with control and distribution methods.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The well developed though undeciphered script was probably also an integral part of this network.",
+      null,
+      0
+    ],
+    [
+      "h30",
+      "Crafts",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Textile impressions have also been found on several objects.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Huge brick structures suggest that brick-laying was an important craft. This also attests the existence of a class of masons.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The Harappans practised boat-making, bead making and seal-making. Terracotta manufacture was also an important craft.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The goldsmiths made jewellery of silver, gold and precious stones.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The potter's wheel was in full use, and the Harappans produced their own characteristic pottery, which was glossy and shining.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

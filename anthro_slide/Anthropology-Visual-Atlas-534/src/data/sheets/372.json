@@ -1,0 +1,328 @@
+{
+  "n": 372,
+  "title": "Applied work across the branches",
+  "paper": 1,
+  "unit": "1.3",
+  "topic": "Branches of anthropology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "372-point0",
+      "key": "point0",
+      "name": "Education",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Education",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Language research informs classroom practice. Satellite instruction experiments raise questions about local reception.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "372-point1",
+      "key": "point1",
+      "name": "Health",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Health",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare cultural explanations and biological evidence. The New Guinea kuru investigations illustrate interdisciplinary work.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "372-point2",
+      "key": "point2",
+      "name": "Planning",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Planning",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "S. C. Dube and tribal development feature alongside family planning, industrial relations and community programmes.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "372-point3",
+      "key": "point3",
+      "name": "Public health",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Public health",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Nutrition, ageing, genetic counselling",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "372-point4",
+      "key": "point4",
+      "name": "Communication",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Communication",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Satellite Instructional Television Experiment",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "372-point5",
+      "key": "point5",
+      "name": "Planning",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Planning",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tribal Sub-Plan and community development",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "372-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Education + adaptation + planning → evaluate who benefits",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "372-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Linguistic anthropologists:\nIt finds out how many languages there are, how those languages are distributed across the world and their contemporary and historical relationship with the study of different areas of language.\nScientists try to find a deeper meaning of our past and present.\nLinguistic anthropology frequently works with schools in districts with multiple languages understanding tribals.\nBiological anthropology:\nBiological anthropologists work in public health nutrition, genetic counseling, substance abuse, aging, mental illness, and forensic.\nTo understand how organisms that survived in the harsh climate of arctic using clever behavioral adaptation as well as biological adaptation another example, is the presence of strange disease in New Guinea, native people led to the discovery of whole new class of infectious organism and also won its Discover Dr Carlton the Nobel Prize(His identification and description of kuru, the exotic disease of a remote tribe in New Guinea that was caused by a family of mysterious agents called prions)\nOther:\nApplied anthropologists have also taken part in other areas other than tribal and backward sections. B.C. Agarwal and his band of young and many other devoted anthropologists have conducted a founding work for The Space Application Centre, Ahmedabad to develop social research plan of programme production for telecasting. Satellite Television Experiment (SITE) was one of the largest and progressive experiments conducted on human communication and in this type of experiment anthropologists contributed depth, qualitative and descriptive knowledge for understanding the process of communication\nMajor area of focus :\nEducation\nHealth care and family planning\nTSP reccomendation by SC Dube Committee.\nCommunity development programme understanding criminology and crime pattern\nIndustrial and Auburn problem solving\nFor example: During WW2 anthropologists worked for the US government to study Japanese and German culture.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p1",
+      "Linguistic anthropologists:",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "It finds out how many languages there are, how those languages are distributed across the world and their contemporary and historical relationship with the study of different areas of language.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Scientists try to find a deeper meaning of our past and present.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Linguistic anthropology frequently works with schools in districts with multiple languages understanding tribals.",
+      null,
+      0
+    ],
+    [
+      "p1",
+      "Biological anthropology:",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Biological anthropologists work in public health nutrition, genetic counseling, substance abuse, aging, mental illness, and forensic.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "To understand how organisms that survived in the harsh climate of arctic using clever behavioral adaptation as well as biological adaptation another example, is the presence of strange disease in New Guinea, native people led to the discovery of whole new class of infectious organism and also won its Discover Dr Carlton the Nobel Prize(His identification and description of kuru, the exotic disease of a remote tribe in New Guinea that was caused by a family of mysterious agents called prions)",
+      null,
+      0
+    ],
+    [
+      "p1",
+      "Other:",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Applied anthropologists have also taken part in other areas other than tribal and backward sections. B.C. Agarwal and his band of young and many other devoted anthropologists have conducted a founding work for The Space Application Centre, Ahmedabad to develop social research plan of programme production for telecasting. Satellite Television Experiment (SITE) was one of the largest and progressive experiments conducted on human communication and in this type of experiment anthropologists contributed depth, qualitative and descriptive knowledge for understanding the process of communication",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Major area of focus :",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Education",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Health care and family planning",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "TSP reccomendation by SC Dube Committee.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Community development programme understanding criminology and crime pattern",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Industrial and Auburn problem solving",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "For example: During WW2 anthropologists worked for the US government to study Japanese and German culture.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

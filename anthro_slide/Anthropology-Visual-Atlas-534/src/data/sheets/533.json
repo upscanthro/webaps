@@ -1,0 +1,310 @@
+{
+  "n": 533,
+  "title": "Art and craft as archaeological evidence",
+  "paper": 2,
+  "unit": "1.3",
+  "topic": "Ethnoarchaeology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "533-point0",
+      "key": "point0",
+      "name": "Learning",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Learning",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Skills pass through families, workshops and apprenticeships. Record how designs and techniques travel.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "533-point1",
+      "key": "point1",
+      "name": "Prehistoric imagery",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Prehistoric imagery",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare Bhimbetka, Adamgarh and Mirzapur through subject, technique and archaeological context.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "533-point2",
+      "key": "point2",
+      "name": "Craft specialists",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Craft specialists",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Asur and Kolha ironworking illustrates how specialised knowledge can leave recognisable material traces.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "533-point3",
+      "key": "point3",
+      "name": "Training",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Training",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Transmission between generations",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "533-point4",
+      "key": "point4",
+      "name": "Circulation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Circulation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Workshops, markets, consumers",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "533-point5",
+      "key": "point5",
+      "name": "Evidence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Evidence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Motifs, waste, tools and residues",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "533-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Learning → production → circulation • motifs connect ecological and social evidence",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "533-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "## Art and Craft {#h.338fx5o}\n- Art and craft Art and craft is an important aspect of human culture.\n- Art and craft include the artifacts for decorative or artistic elements created through the process and products of applying skills to any activity that transforms matter, sound or motion into forms considered aesthetically pleasing to people in a society.\n- Ethnoarchaeologists try to show the pattern of distribution of material items results from the interaction of certain modes of specialist production with particular means of distribution and consumption, and how such patterns relate to socio-cultural entities of various kinds.\n- The knowledge of art and craft is, usually, transmitted from generation to generation by the process of socialization.\n- An ethno archaeologist studies the route and routes of transmission of this technology from the present ethnic communities and supplies this knowledge to archaeologists to reconstruct the past technology of the region.\n- Since Upper Paleolithic (oldest known prehistoric Art) the human linkage with the surroundings and various social, economic and life features are expressed through art and craft only, thus helping in understanding of Indian archaeology.\n- For example:\n- the upper Paleolithic and Mesolithic art work from caves of Bhimbetka (700+), found from these caves includes some geometric patterns, animals and trees, hunting scenes, various celebrations and cultural practices like exchange.\n- Similar art works are found from Adamgarh and Mirzapur of the Mesolithic age.\n- India in general and eastern India in particular is very rich and well known for its art and craft products.\n- While the tribes like** Asur and Kolha are famous for their traditional iron smelting technique, the Mahali is famous for bamboo craft and Birhor is known for rope making. Similarly, the Soura possess expertise in wall painting. **\n- Apart from these, most of the tribes decorate their houses, grain bins, and different kinds of materials in different ways.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h4",
+      "## Art and Craft {#h.338fx5o}",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Art and craft Art and craft is an important aspect of human culture.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Art and craft include the artifacts for decorative or artistic elements created through the process and products of applying skills to any activity that transforms matter, sound or motion into forms considered aesthetically pleasing to people in a society.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Ethnoarchaeologists try to show the pattern of distribution of material items results from the interaction of certain modes of specialist production with particular means of distribution and consumption, and how such patterns relate to socio-cultural entities of various kinds.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The knowledge of art and craft is, usually, transmitted from generation to generation by the process of socialization.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- An ethno archaeologist studies the route and routes of transmission of this technology from the present ethnic communities and supplies this knowledge to archaeologists to reconstruct the past technology of the region.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Since Upper Paleolithic (oldest known prehistoric Art) the human linkage with the surroundings and various social, economic and life features are expressed through art and craft only, thus helping in understanding of Indian archaeology.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- For example:",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- the upper Paleolithic and Mesolithic art work from caves of Bhimbetka (700+), found from these caves includes some geometric patterns, animals and trees, hunting scenes, various celebrations and cultural practices like exchange.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Similar art works are found from Adamgarh and Mirzapur of the Mesolithic age.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- India in general and eastern India in particular is very rich and well known for its art and craft products.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- While the tribes like** Asur and Kolha are famous for their traditional iron smelting technique, the Mahali is famous for bamboo craft and Birhor is known for rope making. Similarly, the Soura possess expertise in wall painting. **",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Apart from these, most of the tribes decorate their houses, grain bins, and different kinds of materials in different ways.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

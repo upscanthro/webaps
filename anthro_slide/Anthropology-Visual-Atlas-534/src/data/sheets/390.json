@@ -1,0 +1,435 @@
+{
+  "n": 390,
+  "title": "Three patterns of selection",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "390-point0",
+      "key": "point0",
+      "name": "Stabilising",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Stabilising",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Intermediate phenotypes leave more descendants. Variation usually narrows around the centre.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "390-point1",
+      "key": "point1",
+      "name": "Directional",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Directional",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "One end of the range has higher fitness, shifting the mean towards it.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "390-point2",
+      "key": "point2",
+      "name": "Disruptive",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Disruptive",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Both extremes outperform intermediates. Distinct resource types can favour different feeding structures.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "390-point3",
+      "key": "point3",
+      "name": "Stabilising",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Stabilising",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Variance often falls",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "390-point4",
+      "key": "point4",
+      "name": "Directional",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Directional",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mean shifts towards one extreme",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "390-point5",
+      "key": "point5",
+      "name": "Disruptive",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Disruptive",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Intermediate frequency declines",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "390-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Stabilising · centre ↑    Directional · mean shifts    Disruptive · extremes ↑",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "390-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Natural selection\nNatural selection produces a change in the frequency of the genes from one generation to the other favouring the differential form of the reproduction.\nThe natural selection process creates an adaptive relation between the environment and the population through various combinations of genes.\nExample: Natural Selection and the Peppered Moth\n- Natural selection is defined as a process or a “force” that allows for organisms better adapted to their environment to better survive and produce more offspring. The theory of natural selection was first founded by Charles Darwin. In his book Origin of Species.\n- The process of natural selection is important and is a driving force for evolution.\n- For organisms to evolve, there needs to be differences in traits between organisms that provide certain advantages or disadvantages, and it is these traits that natural selection acts upon.\n- When it comes to natural selection, there are three different types of selection that can occur.\nThese types include the following:- **Stabilizing Natural Selection **\n- This type of natural selection occurs when there are selective pressures working against two extremes of a trait and therefore the intermediate or “middle” trait is selected for.\n- If we look at a distribution of traits in the population, it is noticeable that a standard distribution is followed:\n- **Example: **\n- For a plant, the plants that are very tall are exposed to more wind and are at risk of being blown over.\n- The plants that are very short fail to get enough sunlight to prosper.\n- Therefore, the plants that are a middle height between the two get both enough sunlight and protection from the wind.\n- **Directional Natural Selection **\n- This type of natural selection occurs when selective pressures are working in favor of one extreme of a trait.\n- Therefore when looking at a distribution of traits in a population, a graph tends to lean more to one side:\n- **Example: **\n- Giraffes with the longest necks are able to reach more leaves to each.\n- Selective pressures will work in the advantage of the longer neck giraffes and therefore the distribution of the trait within the population will shift towards the longer neck trait.\n- **Disruptive Natural Selection **\n- This type of natural selection occurs when selective pressures are working in favour of the two extremes and against the intermediate trait. This type of selection is not as common.\n- When looking at a trait distribution, there are two higher peaks on both ends with a minimum in the middle as such:\n- Example:\n- An area that has black, white and grey bunnies contains both black and white rocks.\n- Both the traits for white and black will be favored by natural selection since they both prove useful for camouflage.\n- The intermediate trait of grey does not prove as useful and therefore selective pressures act against the trait.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "li0",
+      "Natural selection",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Natural selection produces a change in the frequency of the genes from one generation to the other favouring the differential form of the reproduction.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The natural selection process creates an adaptive relation between the environment and the population through various combinations of genes.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Example: Natural Selection and the Peppered Moth",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "th0",
+      "- Natural selection is defined as a process or a “force” that allows for organisms better adapted to their environment to better survive and produce more offspring. The theory of natural selection was first founded by Charles Darwin. In his book Origin of Species.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The process of natural selection is important and is a driving force for evolution.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- For organisms to evolve, there needs to be differences in traits between organisms that provide certain advantages or disadvantages, and it is these traits that natural selection acts upon.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- When it comes to natural selection, there are three different types of selection that can occur.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "These types include the following:- **Stabilizing Natural Selection **",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- This type of natural selection occurs when there are selective pressures working against two extremes of a trait and therefore the intermediate or “middle” trait is selected for.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- If we look at a distribution of traits in the population, it is noticeable that a standard distribution is followed:",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      2
+    ],
+    [
+      "th0",
+      "- **Example: **",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- For a plant, the plants that are very tall are exposed to more wind and are at risk of being blown over.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The plants that are very short fail to get enough sunlight to prosper.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Therefore, the plants that are a middle height between the two get both enough sunlight and protection from the wind.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- **Directional Natural Selection **",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- This type of natural selection occurs when selective pressures are working in favor of one extreme of a trait.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Therefore when looking at a distribution of traits in a population, a graph tends to lean more to one side:",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      3
+    ],
+    [
+      "th0",
+      "- **Example: **",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Giraffes with the longest necks are able to reach more leaves to each.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Selective pressures will work in the advantage of the longer neck giraffes and therefore the distribution of the trait within the population will shift towards the longer neck trait.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- **Disruptive Natural Selection **",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- This type of natural selection occurs when selective pressures are working in favour of the two extremes and against the intermediate trait. This type of selection is not as common.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- When looking at a trait distribution, there are two higher peaks on both ends with a minimum in the middle as such:",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      4
+    ],
+    [
+      "th0",
+      "- Example:",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- An area that has black, white and grey bunnies contains both black and white rocks.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Both the traits for white and black will be favored by natural selection since they both prove useful for camouflage.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The intermediate trait of grey does not prove as useful and therefore selective pressures act against the trait.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      5
+    ],
+    [
+      "img",
+      "",
+      6
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

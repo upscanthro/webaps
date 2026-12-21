@@ -1,0 +1,274 @@
+{
+  "n": 516,
+  "title": "Narmada • disputed placement",
+  "paper": 2,
+  "unit": "1.2",
+  "topic": "Siwaliks and Narmada",
+  "extension": true,
+  "fossil": true,
+  "parts": [
+    {
+      "id": "516-point0",
+      "key": "point0",
+      "name": "De Lumley",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "De Lumley",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "A combination of robust cranial traits and estimated volume prompted an “evolved Homo erectus” interpretation.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "516-point1",
+      "key": "point1",
+      "name": "Kennedy and colleagues",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kennedy and colleagues",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Comparisons included Bodo, Kabwe, Petralona, Dali and Ngandong among Middle Pleistocene fossils.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "516-point2",
+      "key": "point2",
+      "name": "Answer strategy",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Answer strategy",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Describe the preserved vault and comparative sample before presenting competing classifications.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "516-point3",
+      "key": "point3",
+      "name": "De Lumley",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "De Lumley",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "“Evolved Homo erectus”",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "516-point4",
+      "key": "point4",
+      "name": "African comparison",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "African comparison",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bodo and Kabwe",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "516-point5",
+      "key": "point5",
+      "name": "Asian comparison",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Asian comparison",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dali and Ngandong",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "516-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Erectus-like traits ↔ other archaic Homo affinities • fragment limits diagnosis",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "516-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Debate on the position of Narmada Man\nThe French investigator, Dr. Marie-Antoinette de Lumley, recognized that some physical features of the calvaria were not typically those found in Homo erectus fossils from southeast Asia, China, and Africa.\nFor example, the cranial capacity of these Early and Middle Pleistocene specimens’ averages 1,000 cm3 but estimates for the Narmada cranial vault fell between 1200-1300cc, values within the range of anatomically archaic Homo sapiens.\nDr. de Lumley christened Narmada Man as an “evolved Homo erectus.”\nAside from learned debates over this matter, the American investigator, Dr. Kenneth A. R. Kennedy, broadened de Lumley’s observations by an extensive examination of the calvaria using measurements, morphological analyses, and statistical procedures that support the thesis that Narmada Man (actually a young adult female) **merited reassignment as an early Homo sapiens. **\nThe specimen was compared with crania of other hominid fossils of the Middle Pleistocene (Bodo, Kabwe, Petralona, Dali, Ngandong, Saldanha, Sambungmachen, and those from other sites in Africa, Asia, and Europe), with which it exhibited a significant number of anatomical similarities. In Sonakia’s description, published in 1984 in the Records of the Geological Survey of India, he assigned “Narmada Man” to the hominid taxon Homo erectus narmadensis. Conclusion:\nThe discovery bridges the gap between African Homo erectus and asian Homo erectus, it gives continuity and provides the starting link of the human development ancestral line in India.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Debate on the position of Narmada Man",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The French investigator, Dr. Marie-Antoinette de Lumley, recognized that some physical features of the calvaria were not typically those found in Homo erectus fossils from southeast Asia, China, and Africa.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "For example, the cranial capacity of these Early and Middle Pleistocene specimens’ averages 1,000 cm3 but estimates for the Narmada cranial vault fell between 1200-1300cc, values within the range of anatomically archaic Homo sapiens.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Dr. de Lumley christened Narmada Man as an “evolved Homo erectus.”",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Aside from learned debates over this matter, the American investigator, Dr. Kenneth A. R. Kennedy, broadened de Lumley’s observations by an extensive examination of the calvaria using measurements, morphological analyses, and statistical procedures that support the thesis that Narmada Man (actually a young adult female) **merited reassignment as an early Homo sapiens. **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The specimen was compared with crania of other hominid fossils of the Middle Pleistocene (Bodo, Kabwe, Petralona, Dali, Ngandong, Saldanha, Sambungmachen, and those from other sites in Africa, Asia, and Europe), with which it exhibited a significant number of anatomical similarities. In Sonakia’s description, published in 1984 in the Records of the Geological Survey of India, he assigned “Narmada Man” to the hominid taxon Homo erectus narmadensis. Conclusion:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The discovery bridges the gap between African Homo erectus and asian Homo erectus, it gives continuity and provides the starting link of the human development ancestral line in India.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

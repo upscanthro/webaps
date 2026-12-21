@@ -1,0 +1,316 @@
+{
+  "n": 467,
+  "title": "Malwa and Kayatha",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Chalcolithic and megalithic cultures",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "467-point0",
+      "key": "point0",
+      "name": "Malwa",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Malwa",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Central Indian settlements such as Navdatoli combine village layouts, blade tools and painted ceramics.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "467-point1",
+      "key": "point1",
+      "name": "Kayatha",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kayatha",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mud-plastered floors, distinctive pottery and sharp-edged copper implements form a different assemblage.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "467-point2",
+      "key": "point2",
+      "name": "Sequence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sequence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Use stratigraphy and associated material to distinguish local traditions rather than equating a pottery style with a people.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "467-point3",
+      "key": "point3",
+      "name": "Kayatha",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kayatha",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Madhya Pradesh, Kali Sindh region",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "467-point4",
+      "key": "point4",
+      "name": "Navdatoli",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Navdatoli",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Narmada valley",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "467-point5",
+      "key": "point5",
+      "name": "Malwa ware",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Malwa ware",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dark painting on buff or red surfaces",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "467-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Central India → distinct pottery styles, toolkits and settlement plans",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "467-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "2. Madhya Pradesh Zone (2000-1100 BCE)\nMalwa Culture\nThe settlements of Malwa culture are mostly located on the Narmada and its tributaries.** It provides evidence of the richest chalcolithic ceramics, and also spindle whorls.**\nThe technology of Malwa culture was almost similar to that of Ahar culture.\nLarge number of copper tools weapons and bangles existed everywhere\nThe people of Malwa culture domesticated cattle, sheep and goats for their meat.\nPeople knew the art of spinning and weaving.\nSpindle whorls occurred in good numbers.\nIn accordance with the rules of social stratification they buried their dead in separate burial sites in all the sites in Malwa area.\nKayastha Culture\nThe settlement of Kayatha culture was mostly located on the Chambal River and its tributaries.\nHouses had mud-plastered floors, pre-Harappan elements in pottery along with copper objects with sharp cutting edges were found.\nAt Kayatha, the predominant pottery type is the thick, sturdy brown slipped ware, painted violet or deep red.\nA neighbouring culture called the Malwa culture is marked by the Malwa ware, a buff or orange slipped pottery painted black/dark brown.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "2. Madhya Pradesh Zone (2000-1100 BCE)",
+      null,
+      0
+    ],
+    [
+      "h40",
+      "Malwa Culture",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The settlements of Malwa culture are mostly located on the Narmada and its tributaries.** It provides evidence of the richest chalcolithic ceramics, and also spindle whorls.**",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The technology of Malwa culture was almost similar to that of Ahar culture.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Large number of copper tools weapons and bangles existed everywhere",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The people of Malwa culture domesticated cattle, sheep and goats for their meat.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "People knew the art of spinning and weaving.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Spindle whorls occurred in good numbers.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "In accordance with the rules of social stratification they buried their dead in separate burial sites in all the sites in Malwa area.",
+      null,
+      0
+    ],
+    [
+      "h40",
+      "Kayastha Culture",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The settlement of Kayatha culture was mostly located on the Chambal River and its tributaries.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Houses had mud-plastered floors, pre-Harappan elements in pottery along with copper objects with sharp cutting edges were found.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "At Kayatha, the predominant pottery type is the thick, sturdy brown slipped ware, painted violet or deep red.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "A neighbouring culture called the Malwa culture is marked by the Malwa ware, a buff or orange slipped pottery painted black/dark brown.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

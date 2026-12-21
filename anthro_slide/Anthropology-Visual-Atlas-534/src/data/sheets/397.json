@@ -1,0 +1,302 @@
+{
+  "n": 397,
+  "title": "Parallel evolution and convergence",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "397-point0",
+      "key": "point0",
+      "name": "Parallel change",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Parallel change",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Related lineages may evolve similar traits independently from comparable starting conditions.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "397-point1",
+      "key": "point1",
+      "name": "Convergence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Convergence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Similar selection can produce streamlined bodies in distantly related sharks and dolphins.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "397-point2",
+      "key": "point2",
+      "name": "Test",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Test",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Establish whether the similarity was inherited from a common ancestor before inferring independent change.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "397-point3",
+      "key": "point3",
+      "name": "Homology",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Homology",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shared origin",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "397-point4",
+      "key": "point4",
+      "name": "Analogy",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Analogy",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Similar function",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "397-point5",
+      "key": "point5",
+      "name": "Independent origins",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Independent origins",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Check the phylogenetic tree",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "397-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Independent similarity → check ancestry, structure and function",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "397-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Concepts and terminology in Evolutionary Biology:\nParallelism\nThis refers to the common ancestor of two organisms that was not very ancient and evolution and the descendant line for load more or less the same course.\nParallelism implies a similarity in biological makeup of the ancestral form.\nExample lack of tale in Gibbon great Apes and humans could be as their common ancestors had tails but evolution devoid them in a parallel fashion in separate Revolutionary lines after they diverged.\nConvergence\nIt refers to the development of similar characteristics or adaptation in animals that differ in direct and ancestry.\nIt usually applies to one or a few characteristics of the animals then to its entirety.\nExample retinal cells i.e. rod which are more sensitive to dim light at present in deep sea fish, bat, lizards, and Lemurs.\nParallelism implies of similarity in biological makeup of the ancestral forms where as conversions does not",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Concepts and terminology in Evolutionary Biology:",
+      null,
+      0
+    ],
+    [
+      "h30",
+      "Parallelism",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "This refers to the common ancestor of two organisms that was not very ancient and evolution and the descendant line for load more or less the same course.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Parallelism implies a similarity in biological makeup of the ancestral form.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "li0",
+      "Example lack of tale in Gibbon great Apes and humans could be as their common ancestors had tails but evolution devoid them in a parallel fashion in separate Revolutionary lines after they diverged.",
+      null,
+      0
+    ],
+    [
+      "h30",
+      "Convergence",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It refers to the development of similar characteristics or adaptation in animals that differ in direct and ancestry.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It usually applies to one or a few characteristics of the animals then to its entirety.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "li0",
+      "Example retinal cells i.e. rod which are more sensitive to dim light at present in deep sea fish, bat, lizards, and Lemurs.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Parallelism implies of similarity in biological makeup of the ancestral forms where as conversions does not",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

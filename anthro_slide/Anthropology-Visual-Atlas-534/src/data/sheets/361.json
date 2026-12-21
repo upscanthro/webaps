@@ -1,0 +1,364 @@
+{
+  "n": 361,
+  "title": "A new physical anthropology",
+  "paper": 1,
+  "unit": "1.3",
+  "topic": "Branches of anthropology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "361-point0",
+      "key": "point0",
+      "name": "Washburn",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Washburn",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shift the question from classifying bodies to explaining evolutionary processes and adaptation.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "361-point1",
+      "key": "point1",
+      "name": "Palaeopathology",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Palaeopathology",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lesions, teeth and growth disturbances offer evidence of past disease and nutrition.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "361-point2",
+      "key": "point2",
+      "name": "Related fields",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Related fields",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Osteology links bones with their archaeological context. Neuroanthropology studies brain, behaviour and culture.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "361-point3",
+      "key": "point3",
+      "name": "Classical focus",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Classical focus",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Description and measurement",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "361-point4",
+      "key": "point4",
+      "name": "New physical anthropology",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "New physical anthropology",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Washburn • 1951",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "361-point5",
+      "key": "point5",
+      "name": "Applied example",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Applied example",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Teeth and bones record physiological stress",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "361-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Washburn → process and adaptation • skeletons record growth and disease",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "361-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Claasical vs New Physical Anthropology- The classical physical anthropology was interested in classification and not in interpretation.\n- For example, while studying the nose, the classical anthropologist used to take a series of measurements of the nose which was regarded as an independent entity. On the basis of the measurements they attempted to classify the noses into the various groups. But it has now been seen that the nose is an integral part of the face and, therefore, there are many difficulties in studying it as a separate entity. The form of the nose is dependent on various factors.\n- **Benninghoff and the Seipel are of opinion that the facial is greatly influenced by the stresses of mystification. **\n- According to Baker, the force of the development teeth increases the size of the bones of the neighboring region. The classical physical anthropology did not give stress to these inter-relating factors. Here lies the difference with the new physical anthropology.\n**Scope: **\nPhysical Anthropology has contributed to the studies of primatology, primate paleontology, raciology, eugenics, forensic science etc.\nIt studies human evolution and human variation.\nIt is the branch of Anthropology that considers humans as biological organisms.\nIt helps to understand the physical differences and changes among humans.\nStudy of origin and evolution of humans and analyses their diversity.\nIt examines the bio-social adaptation of different human populations living in different geographical and ecological settings. **Contemporary applications of Biological Anthropology: **\n**Paleopathology: **\nIt is the study of disease in antiquity.\nIt studies the traces of disease and injury in human skeletal remains.\nIt focuses on pathogenic conditions observable in bones or mummified soft tissue.\nIt also studies nutritional disorders, variation in stature or the morphology of bones over time.\nBio-archaeology:\nIt is a combination of human osteology and archeology.\nIt studies the human bones associating them with the location of its recovery in order to understand the past human populations.\nExamples from 1.4 Australopithecus, Narmada Man etc.\nNeuro-Anthropology:\nStudy of the human brain, evolution, and culture as neurological adaptation and environment.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "th0",
+      "Claasical vs New Physical Anthropology- The classical physical anthropology was interested in classification and not in interpretation.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- For example, while studying the nose, the classical anthropologist used to take a series of measurements of the nose which was regarded as an independent entity. On the basis of the measurements they attempted to classify the noses into the various groups. But it has now been seen that the nose is an integral part of the face and, therefore, there are many difficulties in studying it as a separate entity. The form of the nose is dependent on various factors.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- **Benninghoff and the Seipel are of opinion that the facial is greatly influenced by the stresses of mystification. **",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- According to Baker, the force of the development teeth increases the size of the bones of the neighboring region. The classical physical anthropology did not give stress to these inter-relating factors. Here lies the difference with the new physical anthropology.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Scope: **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Physical Anthropology has contributed to the studies of primatology, primate paleontology, raciology, eugenics, forensic science etc.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It studies human evolution and human variation.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It is the branch of Anthropology that considers humans as biological organisms.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It helps to understand the physical differences and changes among humans.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Study of origin and evolution of humans and analyses their diversity.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It examines the bio-social adaptation of different human populations living in different geographical and ecological settings. **Contemporary applications of Biological Anthropology: **",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Paleopathology: **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It is the study of disease in antiquity.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It studies the traces of disease and injury in human skeletal remains.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It focuses on pathogenic conditions observable in bones or mummified soft tissue.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It also studies nutritional disorders, variation in stature or the morphology of bones over time.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Bio-archaeology:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It is a combination of human osteology and archeology.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "It studies the human bones associating them with the location of its recovery in order to understand the past human populations.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Examples from 1.4 Australopithecus, Narmada Man etc.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Neuro-Anthropology:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Study of the human brain, evolution, and culture as neurological adaptation and environment.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

@@ -1,0 +1,304 @@
+{
+  "n": 338,
+  "title": "Policy, climate and heritage",
+  "paper": 1,
+  "unit": "1.1",
+  "topic": "Scope and development",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "338-point0",
+      "key": "point0",
+      "name": "Policy",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Policy",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ask whose wellbeing a programme measures and whether its intended beneficiaries share those priorities.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "338-point1",
+      "key": "point1",
+      "name": "Land stewardship",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Land stewardship",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Carbon credits can conflict with Indigenous land rights. Local practice offers alternative management strategies.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "338-point2",
+      "key": "point2",
+      "name": "Archaeology",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Archaeology",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Development threatens sites. Salvage work preserves evidence, while past environmental crises offer comparisons.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "338-point3",
+      "key": "point3",
+      "name": "Health policy",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Health policy",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Who can reach services?",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "338-point4",
+      "key": "point4",
+      "name": "Conservation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Conservation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Who holds customary rights?",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "338-point5",
+      "key": "point5",
+      "name": "Maya example",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Maya example",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Test resources alongside political change",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "338-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Carbon credits ↔ land rights • excavation → heritage protection",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "338-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Contemporary Relevance of Anthropology:\nPolicy Making:\nAnthropologists study topics that are essential to understanding human well-being and what it means to be human. Moreover, most anthropologists apply their knowledge and skills to real world problems.\nFor example, many anthropologists work at the intersection of law, policy, and ethics. considering such vital issues as migration. They help governments develop policies and advise businesses on analyzing human behavior using \"anthropology intelligence.\"\nEnvironment:\nAnthropologists also address human-caused issues related to the environment, such as plastic waste, climate change, deforestation, and destructive wildfires.\nThey can uncover tensions between carbon credit programs and Indigenous communities.\nOr they can highlight Indigenous methods of sustainable land stewardship.\nWhen archaeological sites lie in the path of development projects, they record and preserve objects found there.\nArcheology:\nArchaeologists sometimes use lessons from the past to look forward like decline of Mayan Empire due to excessive resource exploitation..\n**For example, **they offer insights into how to survive the next apocalypse.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Contemporary Relevance of Anthropology:",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Policy Making:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Anthropologists study topics that are essential to understanding human well-being and what it means to be human. Moreover, most anthropologists apply their knowledge and skills to real world problems.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "For example, many anthropologists work at the intersection of law, policy, and ethics. considering such vital issues as migration. They help governments develop policies and advise businesses on analyzing human behavior using \"anthropology intelligence.\"",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Environment:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Anthropologists also address human-caused issues related to the environment, such as plastic waste, climate change, deforestation, and destructive wildfires.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "They can uncover tensions between carbon credit programs and Indigenous communities.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Or they can highlight Indigenous methods of sustainable land stewardship.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "When archaeological sites lie in the path of development projects, they record and preserve objects found there.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Archeology:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Archaeologists sometimes use lessons from the past to look forward like decline of Mayan Empire due to excessive resource exploitation..",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**For example, **they offer insights into how to survive the next apocalypse.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

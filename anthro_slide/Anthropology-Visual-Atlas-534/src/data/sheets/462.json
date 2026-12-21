@@ -1,0 +1,298 @@
+{
+  "n": 462,
+  "title": "Southern herders and ashmounds",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Neolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "462-point0",
+      "key": "point0",
+      "name": "Subsistence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Subsistence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Millets, pulses and legumes complement cattle, sheep and goats in mixed farming systems.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "462-point1",
+      "key": "point1",
+      "name": "Ashmounds",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ashmounds",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Burnt dung accumulated in or near cattle enclosures. Hoof impressions strengthen this interpretation.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "462-point2",
+      "key": "point2",
+      "name": "Utnur and Budihal",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Utnur and Budihal",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare ash, pen surfaces, bones and terracotta cattle to assess the role of herding.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "462-point3",
+      "key": "point3",
+      "name": "Crops",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Crops",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Millets and pulses",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "462-point4",
+      "key": "point4",
+      "name": "Pen surfaces",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Pen surfaces",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hoof impressions",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "462-point5",
+      "key": "point5",
+      "name": "Burning",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Burning",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Accumulated cattle dung",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "462-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cattle pens → accumulated dung → burning → ash deposits",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "462-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "**Southern Neolithic people practised an agro-pastoral economy. **\nThe domesticated animals comprise cattle, buffalo, sheep, goat, pig, dog and fowl.\nCattle played a predominant role in the economy as is evident by the abundance of bone refuse.\nFurther evidence comes from the presence of ash mounds, terracotta figurines, and portrayal in the bruising on rocks near archaeological sites.\nThe Neolithic people also cultivated a variety of crops on hill tops and in narrow valleys between the hills using rain fed gravity-flow irrigation as also on alluvial banks of rivers.\nTheir main crops were millets, pulses and legumes. The only cereals known to have been cultivated are barley and rice but they are known only from one site each.\nA very distinctive feature of the southern groups of Neolithic culture is ash mounds, which are heaps of ash produced by the burning of cow dung.\n**It is believed that dung from cattle pens was allowed to accumulate and periodically set ablaze, probably in a ceremonial way as is done at annual cattle festivals in south India even today. **\nAt Utnur and Budihal hoof impressions of cattle have been found beneath the cow dung, showing evidence of cattle penning.\nBesides, Budihal has also produced evidence of a butchering floor.\nThe study of burial practices indicates that the dead, both children and adults, were buried in double or multiple clay urns beneath the floors of their houses.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "li0",
+      "**Southern Neolithic people practised an agro-pastoral economy. **",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The domesticated animals comprise cattle, buffalo, sheep, goat, pig, dog and fowl.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Cattle played a predominant role in the economy as is evident by the abundance of bone refuse.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Further evidence comes from the presence of ash mounds, terracotta figurines, and portrayal in the bruising on rocks near archaeological sites.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The Neolithic people also cultivated a variety of crops on hill tops and in narrow valleys between the hills using rain fed gravity-flow irrigation as also on alluvial banks of rivers.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Their main crops were millets, pulses and legumes. The only cereals known to have been cultivated are barley and rice but they are known only from one site each.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "A very distinctive feature of the southern groups of Neolithic culture is ash mounds, which are heaps of ash produced by the burning of cow dung.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**It is believed that dung from cattle pens was allowed to accumulate and periodically set ablaze, probably in a ceremonial way as is done at annual cattle festivals in south India even today. **",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "At Utnur and Budihal hoof impressions of cattle have been found beneath the cow dung, showing evidence of cattle penning.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Besides, Budihal has also produced evidence of a butchering floor.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The study of burial practices indicates that the dead, both children and adults, were buried in double or multiple clay urns beneath the floors of their houses.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

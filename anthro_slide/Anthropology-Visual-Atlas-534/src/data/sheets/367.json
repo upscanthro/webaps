@@ -1,0 +1,296 @@
+{
+  "n": 367,
+  "title": "Language as archaeological evidence",
+  "paper": 1,
+  "unit": "1.3",
+  "topic": "Branches of anthropology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "367-point0",
+      "key": "point0",
+      "name": "Shared evidence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shared evidence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "An inscription has a linguistic form, a material support and an archaeological context.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "367-point1",
+      "key": "point1",
+      "name": "Kinship terms",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kinship terms",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Morgan compared relationship terms to understand social classification.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "367-point2",
+      "key": "point2",
+      "name": "Limits",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Limits",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare names and symbols with independent evidence. A shared motif alone cannot identify a language.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "367-point3",
+      "key": "point3",
+      "name": "An inscription",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "An inscription",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Language + material + context",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "367-point4",
+      "key": "point4",
+      "name": "Kinship",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kinship",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Terms of address and reference",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "367-point5",
+      "key": "point5",
+      "name": "Diffusion test",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Diffusion test",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Borrowing or common descent?",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "367-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Objects + place names + inscriptions → histories of contact",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "367-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Archeological anthropology and linguistics anthropology also have notable links with Cultural anthropology.\n(d) Linguistic Anthropology PYQ 2013\nDefinition:\nLinguistic anthropology is the branch of anthropology that deals with the study of language in relation to the biological as well as cultural aspects of human beings.\nIt examines the structure of language, its uses origin development and classification in relation to the specific culture.\nLinguistic Anthropology work may involve developing a way to write a formal and written language.\nUntil the 19th century the focus of this study was classical language and its branch of knowledge known as philology.\nTill 1950 ‘s it dealt with only descriptive studies such as origin of language classification similarities and was called anthropological linguistics.\nMorgan Kinship terminology, Edward Sapir Theory",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Archeological anthropology and linguistics anthropology also have notable links with Cultural anthropology.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "h20",
+      "(d) Linguistic Anthropology PYQ 2013",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Definition:",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Linguistic anthropology is the branch of anthropology that deals with the study of language in relation to the biological as well as cultural aspects of human beings.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "It examines the structure of language, its uses origin development and classification in relation to the specific culture.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Linguistic Anthropology work may involve developing a way to write a formal and written language.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Until the 19th century the focus of this study was classical language and its branch of knowledge known as philology.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Till 1950 ‘s it dealt with only descriptive studies such as origin of language classification similarities and was called anthropological linguistics.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Morgan Kinship terminology, Edward Sapir Theory",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

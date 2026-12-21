@@ -1,0 +1,357 @@
+{
+  "n": 386,
+  "title": "After Darwin • three proposals",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "386-point0",
+      "key": "point0",
+      "name": "Moritz Wagner",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Moritz Wagner",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Geographic separation restricts interbreeding and allows populations to diverge.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "386-point1",
+      "key": "point1",
+      "name": "Hugo de Vries",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hugo de Vries",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Evening primrose experiments drew attention to discontinuous inherited variation.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "386-point2",
+      "key": "point2",
+      "name": "August Weismann",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "August Weismann",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Germ-line continuity distinguished hereditary transmission from changes to the body.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "386-point3",
+      "key": "point3",
+      "name": "Isolation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Isolation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Reduces exchange of genes",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "386-point4",
+      "key": "point4",
+      "name": "Mutation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mutation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Introduces new alleles",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "386-point5",
+      "key": "point5",
+      "name": "Germ plasm",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Germ plasm",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hereditary continuity",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "386-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Wagner · isolation • de Vries · mutation • Weismann · germ line",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "386-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Post-Darwinian\nDarwin's explanation of evolution by natural selection followed by various theories where other forces of evolution have been given.\nTheory of isolation:\nProposed by Wagner, which says the two or more population of same species get separated because of some physical or geographical various or they may occupy different areas natural selections thus, occur independently in each segregating population\nTheory of mutation:\n**Hugo De vries **stated that evolution is preceded by large, discrete and certain changes or variations called mutation These mutations are inheritable by the progeny.\nMutation may occur in any direction,nature selects those which are suitable for survival and continuity.Other on suitable mutants are eliminated by nature.\nGenetics have shown that the origin of species by mutation is common not only among plants but also among animals.\nTheory of continuity of germplasm:\n**August Weisman **proposed that somatoplasm makeup all body organs except reproductive cells and formation of complex organs during which they lose capacity to reproduce.\nA somatic cell is any cell of the body except sperm and egg cells.\nGermplasm remains undifferentiated and retains its power to generate new life.\nGerm cells are cells that create reproductive cells called gametes.\nThus, changes in somatoplasm are not transmitted but those in germplasm are transmitted to the next generation.\nExample: Wrestler children do not inherit muscle from father/ mother.\n​​Tails of rats cut of generations\nPiercing of ear pinna and nose of Indian women\nEuropean women’s tight waist Garments\nChinese Women Iron shoes\nCircumcision of Penis in Jews and Muslims",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Post-Darwinian",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Darwin's explanation of evolution by natural selection followed by various theories where other forces of evolution have been given.",
+      null,
+      0
+    ],
+    [
+      "h40",
+      "Theory of isolation:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Proposed by Wagner, which says the two or more population of same species get separated because of some physical or geographical various or they may occupy different areas natural selections thus, occur independently in each segregating population",
+      null,
+      0
+    ],
+    [
+      "h40",
+      "Theory of mutation:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**Hugo De vries **stated that evolution is preceded by large, discrete and certain changes or variations called mutation These mutations are inheritable by the progeny.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Mutation may occur in any direction,nature selects those which are suitable for survival and continuity.Other on suitable mutants are eliminated by nature.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Genetics have shown that the origin of species by mutation is common not only among plants but also among animals.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "h40",
+      "Theory of continuity of germplasm:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "**August Weisman **proposed that somatoplasm makeup all body organs except reproductive cells and formation of complex organs during which they lose capacity to reproduce.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "A somatic cell is any cell of the body except sperm and egg cells.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Germplasm remains undifferentiated and retains its power to generate new life.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Germ cells are cells that create reproductive cells called gametes.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Thus, changes in somatoplasm are not transmitted but those in germplasm are transmitted to the next generation.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Example: Wrestler children do not inherit muscle from father/ mother.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "​​Tails of rats cut of generations",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Piercing of ear pinna and nose of Indian women",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "European women’s tight waist Garments",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Chinese Women Iron shoes",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Circumcision of Penis in Jews and Muslims",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

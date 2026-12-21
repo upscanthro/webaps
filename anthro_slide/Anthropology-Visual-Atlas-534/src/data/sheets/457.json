@@ -1,0 +1,364 @@
+{
+  "n": 457,
+  "title": "Mehrgarh • households and exchange",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Neolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "457-point0",
+      "key": "point0",
+      "name": "Housing",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Housing",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mud-brick rooms and storage features suggest investment in repeated occupation.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "457-point1",
+      "key": "point1",
+      "name": "Crafts",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Crafts",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Beads, ornaments, terracotta figurines and later pottery reflect increasing specialisation.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "457-point2",
+      "key": "point2",
+      "name": "Long sequence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Long sequence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Successive phases make Mehrgarh useful for tracing links between early villages and later urban developments.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "457-point3",
+      "key": "point3",
+      "name": "Built space",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Built space",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mud-brick compartments",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "457-point4",
+      "key": "point4",
+      "name": "Ornaments",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ornaments",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Beads and bangles",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "457-point5",
+      "key": "point5",
+      "name": "Long-distance links",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Long-distance links",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Trace nonlocal raw materials",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "457-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Settled farming → specialised crafts → exchange → regional links",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "457-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Social Life:\nThe earliest Neolithic site, where people lived in houses built of sun-dried bricks and cultivated crops like cotton and wheat.\nNumerous burials have been found, the dead were buried under the floors of the houses where people lived.\nSome of the skeletons which were buried have been found sprinkled with red ochre.\nThe houses were made of mud and mud-bricks.\nMultiple rooms without doors are believed to have been used for storing grain.\nNecklaces of steatite microbeads along with beads of turquoise, lapis lazuli and sea shell, stone axes and microliths have also been found in the graves.\nEvidence of handmade, basket-impressed coarse ware.\nTerracotta human figurines and bangles also appear.\nEmergence of monumental architecture evident from a large brick platform.\nTheories\nAccording to the famous Indologist Asko Parpola, around 2500 BCE, the Mehrgarh culture migrated into the Indus Valley and became the Indus Valley Civilisation.\n**Excavations of Period VII **suggest that Mehrgarh had been largely abandoned around 2500 BCE.\nThis supports the assertion that Mehrgarh was a precursor to the Indus Valley Civilisation.\nThe people are believed to have migrated to the more fertile Indus Valley region.\n**Some archaeologists believe that Mehrgarh culture arose due to contact with the Neolithic culture of the Near East. **\nHowever, Jarrige believed in an independent origin of Mehrgarh.\nHe says despite the similarities between the two, Mehrgarh displays enough originality to be treated as an independently-arisen culture.\nConclusion:\nIn April 2006, it was announced in the scientific journal Nature that the oldest (and first early Neolithic) evidence in human history for the** drilling of teeth in a living person was found in Mehrgarh.**\nMehrgarh is now seen as a precursor to the Indus Valley Civilization.\n“Discoveries at Mehrgarh changed the entire concept of the Indus civilization,”",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "li1",
+      "Social Life:",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The earliest Neolithic site, where people lived in houses built of sun-dried bricks and cultivated crops like cotton and wheat.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Numerous burials have been found, the dead were buried under the floors of the houses where people lived.",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "Some of the skeletons which were buried have been found sprinkled with red ochre.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The houses were made of mud and mud-bricks.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Multiple rooms without doors are believed to have been used for storing grain.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Necklaces of steatite microbeads along with beads of turquoise, lapis lazuli and sea shell, stone axes and microliths have also been found in the graves.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Evidence of handmade, basket-impressed coarse ware.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Terracotta human figurines and bangles also appear.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Emergence of monumental architecture evident from a large brick platform.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Theories",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "According to the famous Indologist Asko Parpola, around 2500 BCE, the Mehrgarh culture migrated into the Indus Valley and became the Indus Valley Civilisation.",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "**Excavations of Period VII **suggest that Mehrgarh had been largely abandoned around 2500 BCE.",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "This supports the assertion that Mehrgarh was a precursor to the Indus Valley Civilisation.",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "The people are believed to have migrated to the more fertile Indus Valley region.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "**Some archaeologists believe that Mehrgarh culture arose due to contact with the Neolithic culture of the Near East. **",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "However, Jarrige believed in an independent origin of Mehrgarh.",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "He says despite the similarities between the two, Mehrgarh displays enough originality to be treated as an independently-arisen culture.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Conclusion:",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "In April 2006, it was announced in the scientific journal Nature that the oldest (and first early Neolithic) evidence in human history for the** drilling of teeth in a living person was found in Mehrgarh.**",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Mehrgarh is now seen as a precursor to the Indus Valley Civilization.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "“Discoveries at Mehrgarh changed the entire concept of the Indus civilization,”",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

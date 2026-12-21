@@ -1,0 +1,380 @@
+{
+  "n": 454,
+  "title": "Cultivation and settlement",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Neolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "454-point0",
+      "key": "point0",
+      "name": "Food production",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Food production",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cultivation and livestock management alter the seasonal schedule of labour.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "454-point1",
+      "key": "point1",
+      "name": "Residential change",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Residential change",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Storage, durable housing and household equipment become more visible at many sites.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "454-point2",
+      "key": "point2",
+      "name": "Burials",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Burials",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Intentional burial predates farming. The useful Neolithic comparison concerns placement, objects and settlement context.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "454-point3",
+      "key": "point3",
+      "name": "Domestication",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Domestication",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Plant or animal population change",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "454-point4",
+      "key": "point4",
+      "name": "Sedentism",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sedentism",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Longer residential occupation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "454-point5",
+      "key": "point5",
+      "name": "Excavated traces",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Excavated traces",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Postholes, hearths, storage pits",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "454-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Crops + herds → storage → durable dwellings → burial within settlements",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "454-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "**Socio Economic\n**\nAgriculture\nThe people of the Neolithic age cultivated land and grew fruits and corn like ragi and horse gram (kulati).\nThey also domesticated cattle, sheep and goats.\nThe major crops grown were ragi, horse gram, cotton, rice, wheat, and barley.\nThe people of this age domesticated cattle, sheep, and goats. They resided in pits near a lake side and had a hunting and fishing economy.\nThe tools made of bones and stones were present for farming.\nThe life and living of the Neolithic men showed a distinct advance from those of the previous ages.\nAgriculture became known to them, domestication of animals like ox, goat etc., production of fire by friction of bamboo or pieces of wood or flint, making of painted pottery were all known to them.\nThey lived in caves, decorated their frails by painting scenes of hunting, dancing etc. They knew spinning and weaving, as well as making boats.\nSettlement Pattern and liestyle\nThe lifestyle of humans changed from nomadic to a settled one.\nThese people had common right over the property and made circular houses of mud and reed.\nThey were interested in Art and Pottery as well.\n**This was also the start of using clothes to cover the human body. **\nBurial\nIntentional disposal of the dead started in this period.\nEvidences relating to this period have been obtained from almost all over India and kept in the museums of Calcutta, Madras, Mysore and Hyderabad.\nThey had also started to think about religion and worship of gods and devils.\nSome tombs of the Neolithic men which have been discovered show that they used to bury their dead in large earthen urn. There were also tombs with stone-slab roof on stone pillars. **Environment **\nThe climatic conditions varied from one zone to another. **Geographical Extent\n**",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "**Socio Economic",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "p0",
+      "Agriculture",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The people of the Neolithic age cultivated land and grew fruits and corn like ragi and horse gram (kulati).",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They also domesticated cattle, sheep and goats.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The major crops grown were ragi, horse gram, cotton, rice, wheat, and barley.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The people of this age domesticated cattle, sheep, and goats. They resided in pits near a lake side and had a hunting and fishing economy.",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "The tools made of bones and stones were present for farming.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The life and living of the Neolithic men showed a distinct advance from those of the previous ages.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Agriculture became known to them, domestication of animals like ox, goat etc., production of fire by friction of bamboo or pieces of wood or flint, making of painted pottery were all known to them.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They lived in caves, decorated their frails by painting scenes of hunting, dancing etc. They knew spinning and weaving, as well as making boats.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Settlement Pattern and liestyle",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The lifestyle of humans changed from nomadic to a settled one.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "These people had common right over the property and made circular houses of mud and reed.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "They were interested in Art and Pottery as well.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "**This was also the start of using clothes to cover the human body. **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Burial",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Intentional disposal of the dead started in this period.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Evidences relating to this period have been obtained from almost all over India and kept in the museums of Calcutta, Madras, Mysore and Hyderabad.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They had also started to think about religion and worship of gods and devils.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Some tombs of the Neolithic men which have been discovered show that they used to bury their dead in large earthen urn. There were also tombs with stone-slab roof on stone pillars. **Environment **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The climatic conditions varied from one zone to another. **Geographical Extent",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

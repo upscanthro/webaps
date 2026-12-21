@@ -1,0 +1,387 @@
+{
+  "n": 400,
+  "title": "Brains, development and distribution",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "400-point0",
+      "key": "point0",
+      "name": "Life history",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Life history",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Relatively long gestation and juvenile dependence provide time for learning.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "400-point1",
+      "key": "point1",
+      "name": "Social learning",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Social learning",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Extended association with caregivers helps young primates acquire food-handling and social skills.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "400-point2",
+      "key": "point2",
+      "name": "Geography",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Geography",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lemurs occur naturally in Madagascar. Lorises inhabit Africa and Asia. Monkeys occur in both Old and New Worlds.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "400-point3",
+      "key": "point3",
+      "name": "Africa and Asia",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Africa and Asia",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Old World monkeys and apes",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "400-point4",
+      "key": "point4",
+      "name": "Americas",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Americas",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Platyrrhines",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "400-point5",
+      "key": "point5",
+      "name": "Madagascar",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Madagascar",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lemurs",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "400-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Prolonged care → learning • habitat constrains primate ranges",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "400-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Brain\nThey possess relatively larger and complex brains.\nReproductive system\nMost female primates have a simple unicornuate uterus.\nThey are placental mammals with longer gestation periods and generally give birth to only one or two infants at a time.\nThey have year round fertility.\nTheir infants have prolonged physical and emotional dependence upon their mothers, i.e. they have a longer period of infant dependency and parenting.\nThey have prolonged growth and maturation periods and long life spans.\nTeeth\nThey display a reduction in the number of teeth, i.e. they have an incisor and premolar less in each half of the upper and lower jaws unlike those in the primitive placental mammals.\nThey have retained a primitive clavicle(Collar bone)\nOthers\nThey possess a separate radius and an ulna in the forearm and a separate tibia and a fibula in the lower leg (excepting tarsier).\nThey show reduction in the length of their external tail.\nThey possess a shortened vertebral column.\nSome have prehensile tails.\nHabitat\nPrimary in the tropical and subtropical region of the new and old world.Never lived in Australia and most of the islands in the Pacific Ocean.\nThough, there is evidence that around 55-50 million years ago the earliest primate lived in North America and Europe.\nIn present scenario, the living primates can be categorized into following six natural groups- (Martin, 1994) i. Lemurs of Madagascar\nii. The Lorises and bush babies of Africa and Asia\niii. The Tarsiers of Southeast Asia\niv. The New World Monkeys of Central and South America\nv. The Old World Monkeys of Africa and Asia and\nvi. The apes of Africa and Asia and Humans",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "Brain",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They possess relatively larger and complex brains.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Reproductive system",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Most female primates have a simple unicornuate uterus.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They are placental mammals with longer gestation periods and generally give birth to only one or two infants at a time.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They have year round fertility.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Their infants have prolonged physical and emotional dependence upon their mothers, i.e. they have a longer period of infant dependency and parenting.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They have prolonged growth and maturation periods and long life spans.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Teeth",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They display a reduction in the number of teeth, i.e. they have an incisor and premolar less in each half of the upper and lower jaws unlike those in the primitive placental mammals.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They have retained a primitive clavicle(Collar bone)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Others",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They possess a separate radius and an ulna in the forearm and a separate tibia and a fibula in the lower leg (excepting tarsier).",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They show reduction in the length of their external tail.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "They possess a shortened vertebral column.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Some have prehensile tails.",
+      null,
+      0
+    ],
+    [
+      "h30",
+      "Habitat",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Primary in the tropical and subtropical region of the new and old world.Never lived in Australia and most of the islands in the Pacific Ocean.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Though, there is evidence that around 55-50 million years ago the earliest primate lived in North America and Europe.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "li0",
+      "In present scenario, the living primates can be categorized into following six natural groups- (Martin, 1994) i. Lemurs of Madagascar",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "ii. The Lorises and bush babies of Africa and Asia",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "iii. The Tarsiers of Southeast Asia",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "iv. The New World Monkeys of Central and South America",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "v. The Old World Monkeys of Africa and Asia and",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "vi. The apes of Africa and Asia and Humans",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

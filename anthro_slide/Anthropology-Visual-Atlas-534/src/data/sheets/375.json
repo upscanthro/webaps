@@ -1,0 +1,370 @@
+{
+  "n": 375,
+  "title": "Human evolution • variation and fitness",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "375-point0",
+      "key": "point0",
+      "name": "Population level",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Population level",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Individuals develop during their lives. Evolution tracks inherited change across generations.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "375-point1",
+      "key": "point1",
+      "name": "Fitness",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Fitness",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Survival contributes to fitness when it leads to successful reproduction.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "375-point2",
+      "key": "point2",
+      "name": "Anatomy",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Anatomy",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Trace erect posture from the base of the skull through the vertebral column, pelvis, femur and foot.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "375-point3",
+      "key": "point3",
+      "name": "Variation",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Variation",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Inherited differences among individuals",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "375-point4",
+      "key": "point4",
+      "name": "Selection",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Selection",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Survival plus reproductive success",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "375-point5",
+      "key": "point5",
+      "name": "Response",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Response",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Population frequencies shift",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "375-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Heritable variation → differential survival and reproduction → population change",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "375-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "1.4 Human Evolution and Emergence of Man :\n(a) Biological and Cultural factors in Human Evolution.\nBiological Evolution\nIt is a population level process guided in large part by selection and by a random process in a small population.\nAlso in the biological world there are two types of selection targeted at individuals and based on differences in their genes.\nThese types of selections are called natural selection as described by Charles Darwin in 1859 and sexual selection also described by Darwin.\nIn the theory of evolution the concept of fitness is central.\nIn general fitness has two component\nSurvival component and\nProductive component\nIn addition to this, a third component of fitness is Nursing or Fostering. Homo sapiens, the first modern humans, evolved from their early hominid predecessors between 200,000 and 300,000 years ago. It includes all the aspects of structural and behavioral changes that occurred in the hominid. Finally leading to the evolution of modern man.\nThe biological factors are:\ni) **Erect posture and Bipedal locomotion ****PYQ 2019 **PYQ 2016\nThe history of primate evolution evolved from non-human primates.\nGradual evolution from:\nTerrestrial quadrupedalism (pronograde)>>> Semi-erect posture (clinograde)>>> Fully erect posture (orthograde) with bipedal locomotion.\nErect posture has consequences on our skeletal system. Anatomical modifications that took place on the skeletal system due to assumption of erect posture vary in magnitude in different parts of the skeleton.\nChanges are observed to be more prominent on:\n**Skull- Foraman Magnum, **\n**Vertebral column, **\n**Pelvic girdle, **\n**Femur and **\nFoot",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h10",
+      "1.4 Human Evolution and Emergence of Man :",
+      null,
+      0
+    ],
+    [
+      "h20",
+      "(a) Biological and Cultural factors in Human Evolution.",
+      null,
+      0
+    ],
+    [
+      "h30",
+      "Biological Evolution",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "It is a population level process guided in large part by selection and by a random process in a small population.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Also in the biological world there are two types of selection targeted at individuals and based on differences in their genes.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "These types of selections are called natural selection as described by Charles Darwin in 1859 and sexual selection also described by Darwin.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "In the theory of evolution the concept of fitness is central.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "In general fitness has two component",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Survival component and",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Productive component",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "In addition to this, a third component of fitness is Nursing or Fostering. Homo sapiens, the first modern humans, evolved from their early hominid predecessors between 200,000 and 300,000 years ago. It includes all the aspects of structural and behavioral changes that occurred in the hominid. Finally leading to the evolution of modern man.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The biological factors are:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "i) **Erect posture and Bipedal locomotion ****PYQ 2019 **PYQ 2016",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The history of primate evolution evolved from non-human primates.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Gradual evolution from:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Terrestrial quadrupedalism (pronograde)>>> Semi-erect posture (clinograde)>>> Fully erect posture (orthograde) with bipedal locomotion.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Erect posture has consequences on our skeletal system. Anatomical modifications that took place on the skeletal system due to assumption of erect posture vary in magnitude in different parts of the skeleton.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Changes are observed to be more prominent on:",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Skull- Foraman Magnum, **",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Vertebral column, **",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Pelvic girdle, **",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Femur and **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Foot",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

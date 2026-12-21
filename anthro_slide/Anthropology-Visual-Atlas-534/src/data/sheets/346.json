@@ -1,0 +1,325 @@
+{
+  "n": 346,
+  "title": "Exchange and social obligation",
+  "paper": 1,
+  "unit": "1.2",
+  "topic": "Related disciplines",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "346-point0",
+      "key": "point0",
+      "name": "George Dalton",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "George Dalton",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Colonial contact transformed exchange in stateless societies alongside wider social institutions.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "346-point1",
+      "key": "point1",
+      "name": "Formalist question",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Formalist question",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "How do people choose among alternative uses of scarce resources?",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "346-point2",
+      "key": "point2",
+      "name": "Substantivist question",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Substantivist question",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "How do kinship and obligation organise exchange? Compare Kula circulation and big-man feasts.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "346-point3",
+      "key": "point3",
+      "name": "Kula",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kula",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shell necklaces and armbands",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "346-point4",
+      "key": "point4",
+      "name": "Big-man feast",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Big-man feast",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Generosity converts wealth into prestige",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "346-point5",
+      "key": "point5",
+      "name": "Dalton",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dalton",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Colonialism changes exchange relations",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "346-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kula valuables ↔ reciprocal partners • big-man feast → prestige",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "346-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Anthropology and Economy\nSimilarities\nBoth the subjects considered humans as social beings.\nThe economic life of the individual is examined in both the subjects.\nAny change in the economic system in turn causes changes in other aspects of society and culture.Hence the study of culture requires an insight into the economic system as well.\nFor instance, George Dalton, studied the impact of colonization on aboriginal economies in stateless societies Differences\nEconomy\n** Anthropology**\nIt only deals with the economic life of people.\nIt is related to the whole of social-economic cultural life\nGive importance to the economic life of modern Complex society\nAnthropologist are interested in simple economic and its evolutionary linked with modern economy\nGive examples of Kula Ring, Big Man feast, Mention Substantivist and Formalist debate",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Anthropology and Economy",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Similarities",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Both the subjects considered humans as social beings.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The economic life of the individual is examined in both the subjects.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Any change in the economic system in turn causes changes in other aspects of society and culture.Hence the study of culture requires an insight into the economic system as well.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "For instance, George Dalton, studied the impact of colonization on aboriginal economies in stateless societies Differences",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Economy",
+      null,
+      500
+    ],
+    [
+      "h4",
+      "** Anthropology**",
+      null,
+      500
+    ],
+    [
+      "td0",
+      "It only deals with the economic life of people.",
+      null,
+      500
+    ],
+    [
+      "td0",
+      "It is related to the whole of social-economic cultural life",
+      null,
+      500
+    ],
+    [
+      "td0",
+      "Give importance to the economic life of modern Complex society",
+      null,
+      500
+    ],
+    [
+      "td0",
+      "Anthropologist are interested in simple economic and its evolutionary linked with modern economy",
+      null,
+      500
+    ],
+    [
+      "p0",
+      "Give examples of Kula Ring, Big Man feast, Mention Substantivist and Formalist debate",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {
+    "500": [
+      [
+        "Economy",
+        "Anthropology"
+      ],
+      [
+        "It only deals with the economic life of people.",
+        "It is related to the whole of social-economic cultural  life"
+      ],
+      [
+        "Give importance to the economic life of modern Complex society",
+        "Anthropologist are interested in simple economic and its evolutionary linked with modern economy"
+      ]
+    ]
+  }
+}

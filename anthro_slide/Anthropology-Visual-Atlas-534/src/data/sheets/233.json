@@ -1,0 +1,859 @@
+{
+  "n": 233,
+  "title": "Megaliths and living memorials",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER II     /     1.1     /     INDIAN ARCHAEOLOGY",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER II     /     1.1     /     INDIAN ARCHAEOLOGY",
+          "subtitle"
+        ],
+        [
+          1452.92,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "233    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          85.5,
+          50,
+          1,
+          "#ffffff",
+          "Megaliths and living memorials",
+          "title"
+        ],
+        [
+          1095.79,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Dolmen • Menhir",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "233-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Megaliths and living memorials",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 244,
+          "crop": [
+            50.54,
+            6,
+            364.92,
+            242
+          ],
+          "bounds": [
+            -688.9,
+            -241.76,
+            786.14,
+            741.6
+          ]
+        }
+      ],
+      "id": "233-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "Recognise the structure",
+      "lines": [
+        [
+          16,
+          29.96,
+          24,
+          1,
+          "#97530f",
+          "Recognise the structure",
+          "heading"
+        ],
+        [
+          16,
+          60.01,
+          19,
+          0,
+          "#152c41",
+          "A dolmen supports a capstone on upright slabs.",
+          "body"
+        ],
+        [
+          16,
+          83.19,
+          19,
+          0,
+          "#152c41",
+          "A cist forms a stone-lined box. A cairn piles",
+          "body"
+        ],
+        [
+          16,
+          106.37,
+          19,
+          0,
+          "#152c41",
+          "stones. A menhir stands upright. An urn can",
+          "body"
+        ],
+        [
+          16,
+          129.55,
+          19,
+          0,
+          "#152c41",
+          "hold remains without a large surface monument.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "233-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "North-East living megalithism",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#225698",
+          "North-East living megalithism",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Khasi-Jaintia hills (Nartiang monoliths · male",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "menhirs, female table stones), Naga hills (Feast of",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "Merit, Angami, Mao, Konyak, Zeliangrong ·",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "Dimapur monoliths), Mizoram (Vangchhia),",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "Manipur, Garo hills.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 171L1031 171\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "233-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "Dolmen + cist",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#68428f",
+          "Dolmen + cist",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Hire Benakal, Karnataka → above-ground slab",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "chambers. A cist is a stone-lined box, often below",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "ground. Brahmagiri → Wheeler’s sequence.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 171L1561 171\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "233-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Living memorials",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#97530f",
+          "Living memorials",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Nartiang, Meghalaya → Jaintia monoliths. Munda",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "and Ho sasandiri mark ancestors. Present practice",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "supplies hypotheses to test.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 381L1031 381\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "233-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Urns + circles",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#006f64",
+          "Urns + circles",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Adichanallur, Tamil Nadu → urn burials. Junapani,",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "Vidarbha → stone circles. Iron objects and",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "black-and-red ware recur unevenly.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 381L1561 381\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "233-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Dolmen",
+      "lines": [
+        [
+          147.64,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Dolmen",
+          "heading"
+        ],
+        [
+          128.35,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Slab chamber",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L402.5 646C406.37 646 409.5 642.87 409.5 639L409.5 569C409.5 565.13 406.37 562 402.5 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M36 637L37 637C38.11 637 39 636.11 39 635L39 573C39 571.89 38.11 571 37 571L36 571C34.89 571 34 571.89 34 573L34 635C34 636.11 34.89 637 36 637\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "233-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        419.5,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Cist",
+      "lines": [
+        [
+          167.44,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Cist",
+          "heading"
+        ],
+        [
+          146.04,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Lined box",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M426.5 646L788 646C791.87 646 795 642.87 795 639L795 569C795 565.13 791.87 562 788 562L426.5 562C422.63 562 419.5 565.13 419.5 569L419.5 639C419.5 642.87 422.63 646 426.5 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M421.5 637L422.5 637C423.61 637 424.5 636.11 424.5 635L424.5 573C424.5 571.89 423.61 571 422.5 571L421.5 571C420.39 571 419.5 571.89 419.5 573L419.5 635C419.5 636.11 420.39 637 421.5 637\" fill=\"#225698\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "233-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        805,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Cairn circle",
+      "lines": [
+        [
+          127.37,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Cairn circle",
+          "heading"
+        ],
+        [
+          130.33,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Stone mound",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M812 646L1173.5 646C1177.37 646 1180.5 642.87 1180.5 639L1180.5 569C1180.5 565.13 1177.37 562 1173.5 562L812 562C808.13 562 805 565.13 805 569L805 639C805 642.87 808.13 646 812 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M807 637L808 637C809.11 637 810 636.11 810 635L810 573C810 571.89 809.11 571 808 571L807 571C805.89 571 805 571.89 805 573L805 635C805 636.11 805.89 637 807 637\" fill=\"#68428f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "233-step3"
+    },
+    {
+      "key": "step4",
+      "type": "step",
+      "box": [
+        1190.5,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Menhir",
+      "lines": [
+        [
+          150.79,
+          32.38,
+          22,
+          1,
+          "#97530f",
+          "Menhir",
+          "heading"
+        ],
+        [
+          122.32,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Upright marker",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1197.5 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1197.5 562C1193.63 562 1190.5 565.13 1190.5 569L1190.5 639C1190.5 642.87 1193.63 646 1197.5 646\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/><path d=\"M1192.5 637L1193.5 637C1194.61 637 1195.5 636.11 1195.5 635L1195.5 573C1195.5 571.89 1194.61 571 1193.5 571L1192.5 571C1191.39 571 1190.5 571.89 1190.5 573L1190.5 635C1190.5 636.11 1191.39 637 1192.5 637\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "233-step4"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Sites",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#225698",
+          "Sites",
+          "heading"
+        ],
+        [
+          15,
+          68.59,
+          21,
+          0,
+          "#152c41",
+          "Brahmagiri (Wheeler), Adichanallur (Tirunelveli",
+          "body"
+        ],
+        [
+          15,
+          94.21,
+          21,
+          0,
+          "#152c41",
+          "· Alexander Rea 1899-1904 · ASI 2004-05 urn",
+          "body"
+        ],
+        [
+          15,
+          119.83,
+          21,
+          0,
+          "#152c41",
+          "burials), Hire Benkal (Karnataka · one of India's",
+          "body"
+        ],
+        [
+          15,
+          145.45,
+          21,
+          0,
+          "#152c41",
+          "largest, UNESCO tentative list 2021), Sanur,",
+          "body"
+        ],
+        [
+          15,
+          171.07,
+          21,
+          0,
+          "#152c41",
+          "Kodumanal, Hallur (early iron c. 1100 BCE),",
+          "body"
+        ],
+        [
+          15,
+          196.69,
+          21,
+          0,
+          "#152c41",
+          "Mahurjhari, Junapani, Takalghat-Khapa",
+          "body"
+        ],
+        [
+          15,
+          222.31,
+          21,
+          0,
+          "#152c41",
+          "(Vidarbha).",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "233-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "Other living traditions",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#006f64",
+          "Other living traditions",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Munda and Ho (sasandiri burial stones),",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "Gond.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "233-detail2"
+    },
+    {
+      "key": "map",
+      "type": "map",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "Regional comparison",
+      "lines": [
+        [
+          174.44,
+          60.01,
+          13,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          235.98,
+          70.28,
+          14,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          258,
+          72.66,
+          17.5,
+          1,
+          "#152c41",
+          "Nartiang · monolith",
+          "label"
+        ],
+        [
+          59.31,
+          97.61,
+          13,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          234.59,
+          111.28,
+          14,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          258,
+          113.66,
+          17.5,
+          1,
+          "#152c41",
+          "Junapani · circle",
+          "label"
+        ],
+        [
+          37.56,
+          147.63,
+          13,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          234.48,
+          152.28,
+          14,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          258,
+          154.66,
+          17.5,
+          1,
+          "#152c41",
+          "Hire Benakal · dolmen",
+          "label"
+        ],
+        [
+          49.27,
+          206.01,
+          13,
+          1,
+          "#ffffff",
+          "4",
+          "label"
+        ],
+        [
+          234.27,
+          193.28,
+          14,
+          1,
+          "#ffffff",
+          "4",
+          "label"
+        ],
+        [
+          258,
+          195.66,
+          17.5,
+          1,
+          "#152c41",
+          "Adichanallur · urn",
+          "label"
+        ],
+        [
+          1,
+          23.17,
+          23,
+          1,
+          "#0d2845",
+          "Regional comparison",
+          "label"
+        ],
+        [
+          368.2,
+          22.06,
+          14,
+          2,
+          "#364f63",
+          "Approximate sites",
+          "label"
+        ]
+      ],
+      "vectors": "<svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1068 873L1287 873L1287 694L1068 694L1068 873\" fill=\"#e1f2f4\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1255.5 808.86L1255.54 809.53L1255.37 809.63L1255.5 808.86\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1257.97 802.78L1258.39 802.31L1258.21 802.68L1257.97 802.78\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1264.12 792.94L1266.19 792.29L1264.23 794.33L1264.12 792.94\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1267.01 794.51L1267.69 794.7L1267.21 794.67L1267.01 794.51\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1256.44 759.42L1256.55 760.64L1255.61 758.85L1256.44 759.42\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1251.42 757.68L1252.27 759.26L1252.35 759.93L1251.42 757.68\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1257.5 767.84L1257.7 769.84L1256.31 768.15L1257.5 767.84\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1258.38 762.27L1259.06 764.69L1257.74 762.65L1258.38 762.27\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1296.91 801.63L1304.66 811.31L1309.31 829.03L1299.94 844.79L1302.95 830.08L1293.02 788.12L1285.62 780.38L1283.87 787.99L1279.49 786.29L1272.81 795.39L1272.5 791.66L1268.06 794.75L1269.32 790.78L1265.65 793.5L1266.62 791.9L1267.08 788.42L1262.83 793.15L1266.07 779.61L1261.34 763.72L1260.16 768.29L1256.34 764.19L1259.33 765.02L1260.65 763.74L1258.52 759.09L1253.25 757.63L1253.59 760.11L1251.88 757.33L1252.77 753.66L1251 757.4L1245.02 748.31L1253.64 738.96L1254.92 723.26L1261.87 725.21L1270.53 701.35L1279.24 695.86L1287.66 697.33L1285.44 692.91L1291.34 684.81L1301.11 693.1L1301.77 701.32L1291.09 724.45L1302.72 722.7L1302.67 731.03L1308.52 733.21L1305.13 739.88L1312.01 740.81L1314.12 746.13L1322.58 744.32L1313.36 755.71L1295.47 760.15L1289.66 770.94L1303.04 789.65L1296.91 801.63\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1433.95 736.64L1431.77 731.56L1428.21 731.74L1426.45 733.4L1428.79 739.86L1426.04 736.24L1428.08 739.65L1425.35 739.41L1423.85 742.44L1401.83 746.07L1400.09 751.13L1403.35 754.32L1401.16 756.27L1395.24 743.39L1375.87 744.66L1369.93 741.52L1371.06 734.33L1358.31 729.42L1346.65 736.83L1327.28 736.96L1327.65 748.59L1321.84 743.21L1313.91 746.06L1312.01 740.81L1305.13 739.88L1308.52 733.21L1302.67 731.03L1302.72 722.7L1291.09 724.45L1301.77 701.32L1301.11 693.1L1292.42 685.05L1282.28 685.82L1279.23 677.66L1266.2 678.08L1247.2 691L1226.88 686.48L1216.71 695.36L1214.14 688.54L1191.45 690.39L1157.91 669.3L1149.38 671.97L1129.21 660.93L1126.1 650.24L1135.68 649.11L1129.52 641.57L1131.04 634.78L1123.16 624.85L1106.97 622.14L1103.73 614.54L1091.59 610.75L1098.33 608.39L1095.47 599.22L1086.7 598.16L1085.12 590.73L1095.46 581.59L1108.24 583.01L1112.96 577.24L1142.02 568.44L1141.27 563.17L1146.87 558.81L1144.28 545.2L1138.81 543.68L1161.93 541.79L1166.09 523.83L1187.45 525.16L1189.35 513.89L1199.18 507.45L1207.44 506.93L1208.6 512.02L1229.24 519.93L1235.28 529.48L1233.8 541.25L1272.82 549.06L1281.17 562.49L1325.66 564.09L1355.4 572.29L1402.25 562.1L1415.42 554.09L1410.79 548.14L1414.64 542.51L1430.09 545.04L1462.5 529.3L1483.72 528.54L1472.41 517.27L1449.75 519.71L1446.3 515.85L1456.39 501.26L1466.32 503.97L1478.95 499.05L1491.7 481.47L1485.26 475.93L1492.27 471.51L1516.15 469.01L1533.46 473.33L1549.99 501.55L1577.05 509.59L1580.22 519.77L1611.91 514.71L1597.94 541.92L1587.2 539.94L1579.27 544.22L1582.26 556.82L1575.79 564.15L1570.18 560.14L1568.66 564.91L1554.27 568.78L1555.23 574.1L1542.58 571L1520.49 587.41L1512.96 587.58L1495.15 597L1501.73 591.15L1495.53 590.04L1504.83 581.64L1501.09 577.39L1475.72 593.47L1465.28 593.64L1465.28 599.96L1475.93 602.38L1477.61 610.3L1491.34 604.65L1508.16 608.31L1506.6 612.72L1485.82 618.52L1478.02 629.09L1487.2 635.03L1492.14 648.95L1501.63 657.32L1481.64 651.91L1481.58 653.26L1485.04 655.39L1491.45 655.15L1502.03 664.32L1492.15 669.58L1491 668.81L1489.11 668.73L1488.69 668.85L1488.25 669.85L1487.2 669.64L1486.25 670.5L1495.8 669.21L1499.83 672.55L1501.67 673.18L1503.4 673.21L1497.43 676.31L1501.98 675.72L1497.13 679.44L1498.96 683.11L1494.83 682.16L1498.85 687.13L1489.81 688.49L1492.47 690.47L1486.14 701.13L1481.12 700.25L1484.55 703.56L1477.16 705.45L1478.48 706.99L1479.2 707.19L1482.35 706.68L1482 712.24L1478.99 710.12L1473.08 719.25L1469.12 717.97L1465.93 719.92L1468.82 721.69L1455 728.97L1454.75 733.1L1433.95 736.64\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1257.97 868.99L1259.93 872.21L1259.33 872.75L1257.97 868.99\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1258.15 866.72L1258.42 867.65L1257.47 868.31L1258.15 866.72\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1257.38 857.02L1257.56 857.74L1257.4 858.15L1257.27 857.12L1257.38 857.02\" fill=\"#f4e9ce\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1257.38 857.02L1257.27 857.12L1257.4 858.15L1257.56 857.74Z\" fill=\"none\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1253.04 859.56L1252.71 859.62L1252.86 858.86L1253.04 859.56\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1255.11 861.83L1256.06 863.06L1254.78 862.46L1255.11 861.83\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1257.02 861.94L1257.09 862.58L1256.54 862.1L1257.02 861.94\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1256.72 860.09L1255.99 860.6L1256.49 859.98L1256.72 860.09\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1249.99 851.06L1250.69 852.06L1249.82 852.18L1249.99 851.06\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1076.63 839.74L1076.55 839.86L1076.45 839.9L1076.63 839.74\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1085.24 843.96L1085.12 844.19L1085.22 843.87L1085.24 843.96\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1079.86 859.57L1080.23 859.6L1079.95 859.78L1079.86 859.57\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1072.77 837.23L1072.58 837.37L1072.77 837.11L1072.77 837.23\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1263.02 815.11L1263.27 815.17L1263.13 815.19L1263.02 815.11\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1252.43 812.95L1252.59 813.29L1252.06 813.06L1252.43 812.95\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1147.69 794.26L1148.16 795.18L1147.52 794.56L1147.69 794.26\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1247.21 837.35L1248.13 840.16L1246.83 840.12L1247.21 837.35\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1077.68 834.31L1077.9 833.84L1077.73 834.45L1077.68 834.31\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1245.39 830.9L1245.97 831.37L1245.69 831.5L1245.39 830.9\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1249.52 832.14L1248.63 832.8L1249 831.68L1249.52 832.14\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1079.7 831.78L1079.76 831.83L1079.71 831.93L1079.7 831.78\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1259.56 825.01L1259.5 825.19L1259.48 825.1L1259.56 825.01\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1253.03 825.8L1252.95 826.65L1252.65 826.11L1253.03 825.8\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1252.36 827.17L1252.71 828.31L1251.68 827.53L1252.36 827.17\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1252.24 813.83L1249.7 831.8L1248.04 828.67L1252.24 813.83\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1249.4 819.14L1249.76 819.91L1249.4 820.56L1249.4 819.14\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1062.47 752.1L1044.69 738.66L1055.33 736.35L1058.13 731.68L1046.91 733.85L1040.2 728.73L1043.63 725L1038.12 725.31L1042.99 721.1L1063.13 720.4L1049.78 697L1056.74 689.36L1069.84 689.89L1093.97 662.86L1093.03 656.45L1100.01 652.71L1088.19 644.54L1090.64 638.04L1086.39 634.3L1090.75 631.08L1103.77 633.34L1123.16 624.85L1135.72 648.52L1126.1 650.24L1129.21 660.93L1148.68 670.38L1140.34 682.24L1190.29 701.82L1209.08 703.52L1209.86 690.29L1214.14 688.54L1218.48 699.62L1242.47 699.78L1240.35 691.53L1266.2 678.08L1279.23 677.66L1282.28 685.82L1289.42 687.58L1287.66 697.33L1279.24 695.86L1270.53 701.35L1261.87 725.21L1254.92 723.26L1251.08 741.57L1245.76 726.52L1239.94 733.06L1236.1 727.3L1247.69 715.95L1224.71 712.87L1223.28 704.79L1212.23 701.43L1209.78 708.16L1217.49 712.96L1209.21 718.39L1215.38 721.48L1218.36 744.5L1214.71 739.43L1211.21 745.04L1210.73 739.75L1208.21 737.54L1210.44 740.43L1199.69 747L1195.45 758.46L1185.46 760.35L1159.93 787.94L1142.44 795.52L1138.75 842.25L1134.04 842.37L1130.68 849.4L1134.35 850.59L1135.32 851.94L1126.34 852.45L1119.03 861.22L1110.23 854.06L1083.55 792.43L1076.64 759.72L1075.91 746.5L1080.8 743.29L1075.37 741.41L1076 739.52L1077.49 739.79L1078.94 739.28L1078.85 738.77L1074.46 738.04L1072.32 738.8L1071.94 748.06L1062.47 752.1\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1216.25 745.24L1216.88 744.94L1216.85 745.25L1216.25 745.24\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1214.06 742.7L1214.8 742L1214.59 743.03L1214.06 742.7\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1210.22 744.39L1210.05 742.41L1210.29 742.32L1210.22 744.39\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1210.1 742.16L1209.66 742.13L1209.93 741.65L1210.1 742.16\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1080.84 872.79L1080.98 872.72L1080.8 872.93L1080.84 872.79\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1081.41 871.4L1081.5 871.38L1081.42 871.55L1081.41 871.4\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1042.99 721.1L1032.05 724.89L1032.52 723.35L1029.23 718.64L1030.04 717.38L1024.94 716.72L1025.48 713.34L1022.54 709.93L982.39 715.01L983.36 704.76L996.18 697.07L974.84 673.43L1002.79 677.5L1020.98 673.63L1025.31 661.9L1047.77 655.47L1049.29 646.24L1056.33 643.59L1052.69 637.57L1062.96 637.25L1067.68 616.52L1094 611.37L1103.73 614.54L1114.46 628.79L1103.77 633.34L1087.59 632.17L1088.31 644.81L1100.01 652.71L1093.03 656.45L1093.97 662.86L1069.84 689.89L1056.74 689.36L1049.78 697L1063.13 720.4L1042.99 721.1\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1231.32 732.28L1232.02 733.28L1230.65 732.79L1231.32 732.28\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1230.2 732.04L1230.71 732.13L1230.32 732.51L1230.2 732.04\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1231.32 729.97L1230.47 729.83L1229.97 729.26L1230.92 729.56L1231.32 729.97\" fill=\"#f4e9ce\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1231.32 729.97L1230.92 729.56L1229.97 729.26L1230.47 729.83Z\" fill=\"none\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1218.04 741.92L1218.79 743.6L1218.09 742.98L1218.04 741.92\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1242.25 743.57L1243.36 744.75L1242.55 745.68L1242.25 743.57\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1242.55 742.35L1242.07 743.57L1242.37 741.79L1242.55 742.35\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1229.13 741.73L1229.67 741.2L1229.05 742.55L1229.13 741.73\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1229.61 740.79L1229.2 741.44L1229.36 741L1229.61 740.79\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1230.61 742.39L1231.5 741.73L1230.93 742.27L1230.61 742.39\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1229.67 741.73L1230.46 741.4L1229.85 742.06L1229.67 741.73\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1231.61 737.54L1231.95 737.93L1231.79 738.54L1231.61 737.54\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1234.69 739.6L1234.74 738.97L1234.87 739.17L1234.69 739.6\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1234.84 738.6L1234.35 739.19L1234.69 738.07L1234.84 738.6\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1230.75 741.25L1230.44 740.9L1231.56 739.79L1230.75 741.25\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1235.54 737.85L1236.5 739.24L1235.22 740.41L1235.54 737.85\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1232.15 737.36L1233.64 737.45L1231.94 741.26L1232.15 737.36\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1234.2 739.82L1234.52 739.95L1234.28 740.19L1234.2 739.82\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1228.43 728.55L1228.71 742.31L1226.35 736.97L1219.46 744.18L1215.38 721.48L1209.21 718.39L1217.49 712.96L1209.78 708.16L1212.23 701.43L1223.28 704.79L1224.71 712.87L1247.69 715.95L1236.03 726.36L1239.94 733.06L1245.76 726.52L1246.32 752.08L1242.72 737.54L1239.12 733.4L1234.39 736.15L1231.68 727.37L1228.43 728.55\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1231.85 737.54L1231.9 737.03L1232.02 737.41L1231.85 737.54\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1235.96 736.98L1236.62 737.13L1235.87 737.22L1235.96 736.98\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1238.74 737.29L1239.69 737.08L1239.68 737.73L1238.74 737.29\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1230.35 733.74L1230.76 735.06L1230.2 734.58L1230.35 733.74\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1138.3 852.89L1138.66 852.64L1139.25 853.54L1138.3 852.89\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1139.84 847.93L1138.66 847.28L1139.02 846.75L1139.84 847.93\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1137.61 848.79L1137.15 849.07L1137.09 848.52L1137.61 848.79\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1155.62 866.42L1154.91 864.18L1155.61 865.39L1155.62 866.42\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1146.32 879.39L1138.85 872.22L1140.49 848.17L1145.33 849.46L1139.93 846.21L1142.28 846.27L1147.14 850.98L1156.25 867.74L1154.26 875.46L1146.32 879.39\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1242.47 699.78L1215.34 696.8L1225.08 686.91L1240.39 689.98L1244.28 695.56L1242.47 699.78\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1183.85 686.6L1210.44 690.79L1209.66 702.79L1168.34 695.23L1140.32 681.56L1143.21 674.3L1153.95 668.62L1183.85 686.6\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><path d=\"M1256.24 710.5C1256.24 704.42 1251.31 699.5 1245.24 699.5C1239.16 699.5 1234.24 704.42 1234.24 710.5C1234.24 716.58 1239.16 721.5 1245.24 721.5C1251.31 721.5 1256.24 716.58 1256.24 710.5\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 720.5C1319 713.87 1313.63 708.5 1307 708.5C1300.37 708.5 1295 713.87 1295 720.5C1295 727.13 1300.37 732.5 1307 732.5C1313.63 732.5 1319 727.13 1319 720.5\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1142.41 748.1C1142.41 742.02 1137.48 737.1 1131.41 737.1C1125.33 737.1 1120.41 742.02 1120.41 748.1C1120.41 754.17 1125.33 759.1 1131.41 759.1C1137.48 759.1 1142.41 754.17 1142.41 748.1\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 761.5C1319 754.87 1313.63 749.5 1307 749.5C1300.37 749.5 1295 754.87 1295 761.5C1295 768.13 1300.37 773.5 1307 773.5C1313.63 773.5 1319 768.13 1319 761.5\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1120.76 798.12C1120.76 792.04 1115.84 787.12 1109.76 787.12C1103.69 787.12 1098.76 792.04 1098.76 798.12C1098.76 804.19 1103.69 809.12 1109.76 809.12C1115.84 809.12 1120.76 804.19 1120.76 798.12\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 802.5C1319 795.87 1313.63 790.5 1307 790.5C1300.37 790.5 1295 795.87 1295 802.5C1295 809.13 1300.37 814.5 1307 814.5C1313.63 814.5 1319 809.13 1319 802.5\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1132.66 856.5C1132.66 850.42 1127.74 845.5 1121.66 845.5C1115.59 845.5 1110.66 850.42 1110.66 856.5C1110.66 862.58 1115.59 867.5 1121.66 867.5C1127.74 867.5 1132.66 862.58 1132.66 856.5\" fill=\"#97530f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 843.5C1319 836.87 1313.63 831.5 1307 831.5C1300.37 831.5 1295 836.87 1295 843.5C1295 850.13 1300.37 855.5 1307 855.5C1313.63 855.5 1319 850.13 1319 843.5\" fill=\"#97530f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "233-map"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          94.35,
+          22.93,
+          25,
+          1,
+          "#ffffff",
+          "A standing stone need not cover a body. Compare excavated deposits with living commemorative practices without",
+          "summary"
+        ],
+        [
+          671.53,
+          50.93,
+          25,
+          1,
+          "#ffffff",
+          "assuming continuity.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "233-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper II    /    1.1     •     Archaeology bank A10",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper II    /    1.1     •     Archaeology bank A10",
+          "source"
+        ],
+        [
+          1224.73,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper II answer bank   /   233",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "233-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

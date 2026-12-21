@@ -1,0 +1,904 @@
+{
+  "n": 230,
+  "title": "Seals, workshops and maritime trade",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER II     /     1.1     /     INDIAN ARCHAEOLOGY",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER II     /     1.1     /     INDIAN ARCHAEOLOGY",
+          "subtitle"
+        ],
+        [
+          1452.41,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "230    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          85.5,
+          50,
+          1,
+          "#ffffff",
+          "Seals, workshops and maritime trade",
+          "title"
+        ],
+        [
+          1136.28,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Chanhudaro • Meluhha",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "230-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Seals, workshops and maritime trade",
+      "lines": [],
+      "vectors": "",
+      "images": [
+        {
+          "asset": 244,
+          "crop": [
+            50.54,
+            6,
+            364.92,
+            242
+          ],
+          "bounds": [
+            -1057.67,
+            4.08,
+            417.38,
+            987.44
+          ]
+        }
+      ],
+      "id": "230-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "From bead blank to port",
+      "lines": [
+        [
+          16,
+          29.96,
+          24,
+          1,
+          "#97530f",
+          "From bead blank to port",
+          "heading"
+        ],
+        [
+          16,
+          60.01,
+          19,
+          0,
+          "#152c41",
+          "Carnelian roughouts, specialised drills and",
+          "body"
+        ],
+        [
+          16,
+          83.19,
+          19,
+          0,
+          "#152c41",
+          "wasters locate production. Cubical weights",
+          "body"
+        ],
+        [
+          16,
+          106.37,
+          19,
+          0,
+          "#152c41",
+          "support measurement. Gulf finds and",
+          "body"
+        ],
+        [
+          16,
+          129.55,
+          19,
+          0,
+          "#152c41",
+          "Mesopotamian references to Meluhha widen",
+          "body"
+        ],
+        [
+          16,
+          152.73,
+          19,
+          0,
+          "#152c41",
+          "the network beyond the Indus drainage.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "230-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "Trade",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#225698",
+          "Trade",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Meluhha (Indus), Dilmun (Bahrain), Magan (Oman)",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "· Imports: lapis lazuli (Shortugai, Afghanistan),",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "copper (Oman, Khetri-Ganeshwar), tin, silver,",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "turquoise · exports: carnelian beads, shell, ivory,",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "cotton, timber.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 171L1031 171\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "230-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "Lothal",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#68428f",
+          "Lothal",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Gujarat → beads, seals, basin and proposed dock.",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "Mesopotamian Meluhha references support wider",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "trade. The basin’s exact function is debated.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 171L1561 171\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "230-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Harappan seals",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#97530f",
+          "Harappan seals",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "beads, pottery found at Mesopotamian sites (Ur,",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "Kish, Tell Asmar). Mesopotamian texts mention",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "trade with \"Meluhha\" (widely believed to be IVC),",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "referring to imports like carnelian, lapis, copper,",
+          "body"
+        ],
+        [
+          8,
+          168.07,
+          21,
+          0,
+          "#152c41",
+          "gold, exotic woods, peacocks",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M524 381L1031 381\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "230-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Seals",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#006f64",
+          "Seals",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "also tablets and sealings · used for ownership,",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "trade, administration, religion · Gulf-type seals",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "found at Lothal · Harappan seals found in Ur, Kish,",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "Susa.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 381L1561 381\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "230-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Chanhudaro",
+      "lines": [
+        [
+          122.29,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Chanhudaro",
+          "heading"
+        ],
+        [
+          116.12,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Bead production",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L402.5 646C406.37 646 409.5 642.87 409.5 639L409.5 569C409.5 565.13 406.37 562 402.5 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M36 637L37 637C38.11 637 39 636.11 39 635L39 573C39 571.89 38.11 571 37 571L36 571C34.89 571 34 571.89 34 573L34 635C34 636.11 34.89 637 36 637\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "230-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        419.5,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Lothal",
+      "lines": [
+        [
+          155.54,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Lothal",
+          "heading"
+        ],
+        [
+          130,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Coastal trade",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M426.5 646L788 646C791.87 646 795 642.87 795 639L795 569C795 565.13 791.87 562 788 562L426.5 562C422.63 562 419.5 565.13 419.5 569L419.5 639C419.5 642.87 422.63 646 426.5 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M421.5 637L422.5 637C423.61 637 424.5 636.11 424.5 635L424.5 573C424.5 571.89 423.61 571 422.5 571L421.5 571C420.39 571 419.5 571.89 419.5 573L419.5 635C419.5 636.11 420.39 637 421.5 637\" fill=\"#225698\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "230-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        805,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Gulf routes",
+      "lines": [
+        [
+          128.87,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Gulf routes",
+          "heading"
+        ],
+        [
+          157.95,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Dilmun",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M812 646L1173.5 646C1177.37 646 1180.5 642.87 1180.5 639L1180.5 569C1180.5 565.13 1177.37 562 1173.5 562L812 562C808.13 562 805 565.13 805 569L805 639C805 642.87 808.13 646 812 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M807 637L808 637C809.11 637 810 636.11 810 635L810 573C810 571.89 809.11 571 808 571L807 571C805.89 571 805 571.89 805 573L805 635C805 636.11 805.89 637 807 637\" fill=\"#68428f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "230-step3"
+    },
+    {
+      "key": "step4",
+      "type": "step",
+      "box": [
+        1190.5,
+        561,
+        375.5,
+        87
+      ],
+      "name": "Meluhha",
+      "lines": [
+        [
+          142.04,
+          32.38,
+          22,
+          1,
+          "#97530f",
+          "Meluhha",
+          "heading"
+        ],
+        [
+          98.9,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Mesopotamian texts",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1197.5 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1197.5 562C1193.63 562 1190.5 565.13 1190.5 569L1190.5 639C1190.5 642.87 1193.63 646 1197.5 646\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/><path d=\"M1192.5 637L1193.5 637C1194.61 637 1195.5 636.11 1195.5 635L1195.5 573C1195.5 571.89 1194.61 571 1193.5 571L1192.5 571C1191.39 571 1190.5 571.89 1190.5 573L1190.5 635C1190.5 636.11 1191.39 637 1192.5 637\" fill=\"#97530f\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "230-step4"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Sealing Goods",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#225698",
+          "Sealing Goods",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Impressed on clay tags attached to bales of",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "merchandise (trade goods) to mark",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "ownership, origin, contents, or authorize",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "transaction. Seal impressions found at Lothal",
+          "body"
+        ],
+        [
+          15,
+          173.91,
+          21.5,
+          0,
+          "#152c41",
+          "(warehouse).",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "230-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "Leshnik",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#006f64",
+          "Leshnik",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Lothal basin interpretation · The Harappan",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "“Port” at Lothal: Another View (1968). Use as",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "a competing interpretation of the built basin",
+          "body"
+        ],
+        [
+          15,
+          147.67,
+          21.5,
+          0,
+          "#152c41",
+          "rather than dismissing the site's exchange",
+          "body"
+        ],
+        [
+          15,
+          173.91,
+          21.5,
+          0,
+          "#152c41",
+          "evidence.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "230-detail2"
+    },
+    {
+      "key": "map",
+      "type": "map",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "Regional comparison",
+      "lines": [
+        [
+          170.9,
+          137.02,
+          13,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          235.98,
+          70.28,
+          14,
+          1,
+          "#ffffff",
+          "1",
+          "label"
+        ],
+        [
+          258,
+          72.66,
+          17.5,
+          1,
+          "#152c41",
+          "Chanhudaro · beads",
+          "label"
+        ],
+        [
+          197.41,
+          162.7,
+          13,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          234.59,
+          111.28,
+          14,
+          1,
+          "#ffffff",
+          "2",
+          "label"
+        ],
+        [
+          258,
+          113.66,
+          17.5,
+          1,
+          "#152c41",
+          "Lothal · seals",
+          "label"
+        ],
+        [
+          44.62,
+          137.51,
+          13,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          234.48,
+          152.28,
+          14,
+          1,
+          "#ffffff",
+          "3",
+          "label"
+        ],
+        [
+          258,
+          154.66,
+          17.5,
+          1,
+          "#152c41",
+          "Dilmun · Bahrain",
+          "label"
+        ],
+        [
+          13.1,
+          103.32,
+          13,
+          1,
+          "#ffffff",
+          "4",
+          "label"
+        ],
+        [
+          234.27,
+          193.28,
+          14,
+          1,
+          "#ffffff",
+          "4",
+          "label"
+        ],
+        [
+          258,
+          195.66,
+          17.5,
+          1,
+          "#152c41",
+          "Ur · trade",
+          "label"
+        ],
+        [
+          1,
+          23.17,
+          23,
+          1,
+          "#0d2845",
+          "Regional comparison",
+          "label"
+        ],
+        [
+          368.2,
+          22.06,
+          14,
+          2,
+          "#364f63",
+          "Approximate sites",
+          "label"
+        ]
+      ],
+      "vectors": "<svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1068 873L1287 873L1287 694L1068 694L1068 873\" fill=\"#e1f2f4\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1563.85 813.13L1562.07 808.99L1559.17 809.13L1557.73 810.49L1559.63 815.76L1557.39 812.8L1559.06 815.59L1556.83 815.39L1555.61 817.86L1537.64 820.82L1536.22 824.95L1538.88 827.56L1537.09 829.14L1532.27 818.64L1516.46 819.67L1511.61 817.11L1512.53 811.24L1502.14 807.24L1492.62 813.28L1476.81 813.39L1477.11 822.88L1472.38 818.49L1465.9 820.82L1464.35 816.53L1458.74 815.77L1461.51 810.33L1456.73 808.55L1456.78 801.75L1447.28 803.18L1456 784.31L1455.46 777.61L1448.37 771.04L1440.1 771.67L1437.61 765.01L1426.98 765.35L1411.48 775.89L1394.89 772.21L1386.6 779.45L1384.5 773.88L1365.99 775.4L1338.62 758.19L1331.66 760.37L1315.2 751.36L1312.67 742.64L1320.48 741.72L1315.46 735.56L1316.69 730.02L1310.27 721.92L1297.05 719.71L1294.41 713.5L1284.51 710.42L1290.01 708.49L1287.67 701.01L1280.52 700.14L1279.23 694.08L1287.67 686.62L1298.09 687.78L1301.94 683.07L1325.66 675.89L1325.04 671.59L1329.61 668.04L1327.49 656.93L1323.03 655.69L1341.9 654.15L1345.29 639.5L1362.72 640.58L1364.27 631.38L1372.3 626.13L1379.03 625.7L1379.98 629.86L1396.82 636.31L1401.75 644.1L1400.54 653.71L1432.38 660.08L1439.19 671.04L1475.49 672.34L1499.76 679.04L1537.98 670.72L1548.72 664.19L1544.95 659.33L1548.09 654.74L1560.7 656.8L1587.15 643.96L1604.46 643.34L1595.23 634.15L1576.74 636.13L1573.92 632.98L1582.15 621.08L1590.26 623.29L1600.57 619.27L1610.97 604.93L1605.72 600.41L1611.44 596.8L1630.92 594.76L1645.04 598.29L1658.53 621.31L1680.61 627.87L1683.19 636.18L1709.05 632.05L1697.65 654.26L1688.89 652.64L1682.42 656.13L1684.86 666.41L1679.58 672.39L1675 669.12L1673.76 673.01L1662.02 676.17L1662.8 680.51L1652.48 677.98L1634.46 691.37L1628.32 691.51L1613.78 699.2L1619.16 694.42L1614.09 693.52L1621.68 686.66L1618.63 683.19L1597.93 696.32L1589.41 696.45L1589.41 701.61L1598.1 703.59L1599.47 710.05L1610.68 705.44L1624.4 708.42L1623.13 712.02L1606.17 716.75L1599.81 725.38L1607.29 730.22L1611.33 741.58L1619.07 748.41L1602.76 743.99L1602.71 745.1L1605.53 746.84L1610.76 746.64L1619.4 754.12L1611.34 758.41L1610.4 757.79L1608.86 757.72L1608.51 757.82L1608.15 758.64L1607.3 758.46L1606.52 759.16L1614.31 758.11L1617.6 760.84L1619.1 761.35L1620.52 761.37L1615.64 763.91L1619.35 763.42L1615.4 766.46L1616.89 769.46L1613.52 768.68L1616.8 772.73L1609.42 773.84L1611.59 775.46L1606.43 784.16L1602.33 783.44L1605.13 786.14L1599.11 787.68L1600.19 788.94L1600.77 789.1L1603.34 788.69L1603.05 793.22L1600.6 791.49L1595.78 798.94L1592.54 797.9L1589.94 799.49L1592.3 800.94L1581.02 806.87L1580.82 810.24L1563.85 813.13\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1260.75 825.74L1246.24 814.78L1254.92 812.9L1257.21 809.08L1248.05 810.86L1242.58 806.68L1245.38 803.64L1240.88 803.89L1244.85 800.45L1261.29 799.88L1250.39 780.79L1256.07 774.55L1266.76 774.98L1286.45 752.94L1285.69 747.71L1291.38 744.65L1281.73 737.98L1283.73 732.68L1280.26 729.63L1283.82 727.01L1294.45 728.84L1310.27 721.92L1320.51 741.23L1312.67 742.64L1315.2 751.36L1331.09 759.06L1324.29 768.74L1365.04 784.72L1380.37 786.1L1381.01 775.31L1384.5 773.88L1388.04 782.93L1407.61 783.06L1405.88 776.33L1426.98 765.35L1437.61 765.01L1440.1 771.67L1445.93 773.1L1444.49 781.06L1437.62 779.86L1430.51 784.34L1423.45 803.81L1417.77 802.22L1414.64 817.15L1410.3 804.87L1405.56 810.21L1402.42 805.51L1411.87 796.25L1393.12 793.74L1391.95 787.14L1382.94 784.4L1380.94 789.9L1387.23 793.81L1380.47 798.24L1385.51 800.76L1387.94 819.54L1384.97 815.41L1382.11 819.99L1381.71 815.67L1379.67 813.86L1381.48 816.22L1372.71 821.59L1369.25 830.93L1361.1 832.47L1340.27 854.99L1326 861.18L1322.98 899.3L1319.14 899.4L1316.4 905.14L1319.4 906.1L1320.19 907.21L1312.86 907.62L1306.9 914.78L1299.71 908.94L1277.95 858.66L1272.31 831.97L1271.71 821.17L1275.71 818.56L1271.27 817.02L1271.79 815.48L1273.01 815.7L1274.19 815.28L1274.11 814.87L1270.54 814.27L1268.79 814.9L1268.48 822.45L1260.75 825.74\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1118.51 791.31L1118.69 791.21L1118.65 791.3L1118.51 791.31\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1118.44 790.5L1118.5 790.43L1118.51 790.47L1118.44 790.5\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1118.16 791L1118.58 790.6L1118.27 791.66L1118.16 791\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1118.6 790.96L1118.71 790.97L1118.63 791.07L1118.6 790.96\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1115.66 787.84L1115.89 787.54L1115.92 787.86L1115.66 787.84\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1117.25 787.01L1117.55 786.76L1117.68 787.28L1117.25 787.01\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1116.24 787.04L1117.19 789.73L1116.92 790.19L1116.24 787.04\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1154.01 848.58L1154.19 848.38L1154.39 848.48L1154.01 848.58\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1154.91 848.38L1155.83 848.38L1154.97 848.53L1154.91 848.38\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1173.79 828.33L1175.92 827.34L1173.82 829.73L1173.79 828.33\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1156.61 794.15L1156.99 793.41L1157.58 793.87L1156.61 794.15\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1157.12 791.33L1155.7 788.28L1158.69 786.18L1157.47 787.49L1157.12 791.33\" fill=\"#f4e9ce\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1157.12 791.33L1157.47 787.49L1158.69 786.18L1155.7 788.28Z\" fill=\"none\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1126.91 838.1L1147.97 830.96L1154.44 795.96L1182.18 813.51L1172.88 827.99L1168.22 829.09L1168.11 837.85L1151.26 846.12L1148.31 851.96L1134.69 854.55L1126.91 838.1\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1126.97 801.24L1127.19 801.05L1127.07 801.3L1126.97 801.24\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1139.5 801.86L1140.02 800.84L1140.84 801.57L1139.5 801.86\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1142.41 800.83L1141.88 800.87L1141.9 800.54L1142.41 800.83\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1130.93 800.62L1131.59 800.49L1131.18 801L1130.93 800.62\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1143.05 800.22L1143.45 800.31L1143.26 800.57L1143.05 800.22\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1142.72 800.26L1142.65 800.78L1142.35 800.52L1142.72 800.26\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1137.15 800.38L1135.35 800.76L1136.98 799.87L1137.15 800.38\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1143.78 799.69L1143.88 799.1L1144.4 799.79L1143.78 799.69\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1129.01 799.28L1129.4 799.25L1129.22 799.43L1129.01 799.28\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1124.99 798.61L1125.18 798.62L1125.12 798.8L1124.99 798.61\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1134.48 796.49L1134.61 796.51L1134.61 796.77L1134.48 796.49\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1142.48 794.11L1142.71 794.03L1142.78 794.28L1142.48 794.11\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1157.15 793.95L1156.99 793.8L1157.09 793.76L1157.15 793.95\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1153.75 797.9L1155.15 802.21L1151.34 803.04L1148.86 812.48L1130.94 810.25L1124.01 801.88L1124.16 800.07L1126.51 803.03L1131.24 801.31L1138.67 802.44L1143.78 800.99L1156.3 788.19L1157.76 792.04L1157.86 795.9L1153.75 797.9\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1083.15 693.28L1085.75 698.19L1076.17 692.29L1083.15 693.28\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1098.57 692.26L1088.41 698.06L1088.4 693.24L1081.82 690.31L1084.67 688.71L1081.46 687.09L1080.39 685.62L1081.98 684.13L1077.78 681.12L1088.29 682.85L1087.83 676.9L1097.56 681.77L1102.94 677.21L1115.41 687.48L1109.37 689.11L1105.02 701.22L1098.96 698.49L1098.57 692.26\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1083.45 691.24L1088.4 693.24L1088.41 698.06L1068.37 689.42L1066.79 682.41L1077.78 681.12L1081.98 684.13L1080.39 685.62L1081.46 687.09L1084.67 688.71L1083.45 691.24\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1100.76 764.57L1101.61 764.61L1101.67 764.87L1100.76 764.57\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1101.29 762.04L1100.01 763.17L1099.81 760.63L1101.29 762.04\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1099.64 760.36L1099.09 760.77L1098.94 760.7L1099.64 760.36\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1098.5 760.6L1101.91 770.83L1088.54 766.92L1094.35 759.91L1098.5 760.6\" fill=\"#f4e9ce\" fill-rule=\"evenodd\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1098.5 760.6L1094.35 759.91L1088.54 766.92L1101.91 770.83Z\" fill=\"none\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1102.6 760.83L1092.85 760.54L1088.54 766.92L1075.77 766.24L1057.18 752.96L1036.57 745.66L1033.95 736.84L1049.37 729.59L1052.53 714.63L1062.08 708.67L1075.89 710.13L1080.01 718.38L1087.05 719.63L1080.44 732.6L1085.48 739.77L1094.76 743.76L1102.6 760.83\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1158.23 781.11L1158.65 781.3L1158.22 781.28L1158.23 781.11\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1157.83 782.81L1157.56 782.52L1158 782.42L1157.83 782.81\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1148.21 789.54L1148.51 789.66L1148.25 789.69L1148.21 789.54\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1144.67 789.31L1144.98 789.41L1144.7 789.39L1144.67 789.31\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1144.52 786.61L1144.94 786.66L1144.75 786.94L1144.52 786.61\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1136.74 783.06L1135.62 783.08L1135.1 782.74L1136.74 783.06\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1154.14 784.17L1154.48 784.17L1154.13 784.34L1154.14 784.17\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1138.55 783.86L1138.6 784.08L1138.28 783.92L1138.55 783.86\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1150.17 784.85L1153.46 781.99L1157.18 781.99L1150.17 784.85\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1141.22 784.8L1140.77 785.24L1140.4 784.93L1141.22 784.8\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1114.94 765.71L1115.3 765.78L1115.24 766.13L1114.94 765.71\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1191.22 750.37L1195.99 754.6L1189.25 761.56L1206.66 780.85L1196.2 787.12L1193.24 795.33L1164.39 790.23L1160.85 780.69L1156.03 780.54L1146.65 785.22L1139.09 783.72L1122.79 775.11L1113.3 759.1L1105.78 756.93L1102.06 760.55L1094.76 743.76L1085.48 739.77L1080.44 732.6L1087.05 719.63L1080.01 718.38L1072.17 704.94L1070.83 694.6L1074.88 691.81L1088.41 698.06L1098.57 692.26L1098.96 698.49L1105.02 701.22L1106.36 706.53L1126.37 714.24L1141.19 712.57L1140.48 708.9L1158.23 702.48L1178.47 707.58L1191.66 714.37L1192.38 721.52L1186.74 731.85L1191.22 750.37\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1014.75 940.38L1005.31 924.61L993.25 915.94L1000.99 911.45L1002.33 897.31L1015.24 882.28L1018.14 871.29L1025.36 872.4L1027.74 866.95L1048.44 872.4L1059.32 883.94L1055.01 894.33L1063.15 894.26L1062.54 899.82L1070.62 908.27L1098.72 915.38L1077.35 937.09L1067.41 937.58L1055.5 943.86L1047.95 941.5L1039.32 947.69L1014.75 940.38\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1235.63 693.82L1242.13 703.05L1238.05 709.98L1229.18 708.74L1229.68 704.18L1209.41 695.89L1196.52 682.28L1183.97 680.42L1183.59 674.81L1173.37 670.56L1170.09 671.73L1172.68 674.03L1162.04 676.86L1162.27 681.37L1155.01 680.9L1154.99 655.06L1172.97 651.09L1197.58 665.71L1217.94 664.03L1226.23 669.16L1225.58 676.11L1229.07 676.17L1230.36 681.76L1239.16 681.75L1242.84 686.08L1261.03 674.08L1254.84 679.5L1261.97 682.4L1265.43 679.31L1275.82 684.47L1265.58 689.21L1256.28 687.63L1259.07 685.01L1256.49 682.88L1249.23 684.64L1243.24 693.38L1235.63 693.82\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1189.25 761.56L1196.16 753.28L1189.09 750.04L1187.27 739.04L1189.78 735.85L1186.77 731.44L1192.24 721.03L1202.26 723.63L1223.84 707.24L1239.77 711.83L1248.8 710.48L1260.36 700.94L1264.91 704.99L1265 713.38L1276.86 708.04L1279.77 709.78L1284.03 708.3L1286.46 708.54L1288.09 709.68L1265 715.12L1261.15 732.03L1252.77 732.3L1255.74 737.21L1250 739.37L1248.75 746.9L1230.43 752.15L1226.9 761.72L1212.06 764.88L1189.25 761.56\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1128.62 861.77L1066.94 882.34L1060.94 864.39L1065.21 849.31L1092.97 852.4L1106.16 840.92L1126.86 837.99L1134.69 854.55L1129.07 857.21L1128.62 861.77\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1124.04 789.55L1119.14 798.3L1121.22 787.72L1124.04 789.55\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1070.83 694.6L1076.11 710.31L1018.93 712.52L1015.53 719.59L1014.58 711.83L991.94 718.15L977.05 712.07L975.02 716.89L969.91 717.48L961.32 712.13L958.4 714.37L953.71 713.57L960.46 711.09L952.96 711.57L955.42 709.52L952.79 704.36L945.72 702.34L946.98 699.49L948.81 702.11L952.26 701.13L949.13 699.68L950.71 693.29L944.59 693.9L949.25 687.36L965.42 687.63L971.79 685.03L966.37 681.52L980.88 682.51L995.61 675.99L1007.57 675.47L1030.83 683.74L1061.3 679.02L1068.16 683.63L1068.37 689.42L1073.4 690.13L1076.4 692.73L1070.83 694.6\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1235.56 802.73L1235.31 802.43L1235.97 802.44L1235.56 802.73\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1244.85 800.45L1235.93 803.54L1236.31 802.29L1233.63 798.45L1234.28 797.42L1230.13 796.87L1230.57 794.12L1228.17 791.34L1195.41 795.48L1196.2 787.12L1206.66 780.85L1189.25 761.56L1212.06 764.88L1226.9 761.72L1230.43 752.15L1248.75 746.9L1250 739.37L1255.74 737.21L1252.77 732.3L1261.15 732.03L1265 715.12L1286.47 710.92L1294.41 713.5L1303.17 725.14L1294.45 728.84L1281.25 727.9L1281.83 738.2L1291.38 744.65L1285.69 747.71L1286.45 752.94L1266.76 774.98L1256.07 774.55L1250.39 780.79L1261.29 799.88L1244.85 800.45\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1094.85 851.38L1066.59 848.38L1062.21 856.46L1047.82 832.49L1037.63 824.42L1032.73 805.82L1024.49 800.2L1023.17 794.51L1008.92 774.25L1004.4 773.97L1007.04 765.12L1014.92 766.19L1028.38 757.05L1021.18 750.07L1036.57 745.66L1045.56 747.05L1075.77 766.24L1101.91 770.83L1104.72 777.36L1114.06 784.03L1112.87 788.69L1118.29 797.6L1123.48 798.67L1130.94 810.25L1149.44 811.9L1152.61 817L1147.97 830.96L1106.16 840.92L1094.85 851.38\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1109.88 779.2L1110.75 779.44L1109.12 779.63L1109.88 779.2\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1134.33 697.89L1134.63 696.55L1134.77 698.96L1134.33 697.89\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1223.84 707.24L1199.39 724.39L1192.24 721.03L1191.51 713.87L1163.43 702.32L1140.48 708.9L1140.97 697.83L1135.19 695.97L1134.65 694.42L1135.99 692.56L1135.58 693.54L1138.05 693.94L1139.21 693.52L1132.2 686.79L1133.46 682.56L1139.12 685.8L1146.49 682.9L1139.81 675.25L1133.77 676.24L1133.22 682.81L1130.09 677.89L1133.9 675.23L1141.95 673.75L1151.29 681.2L1162.27 681.37L1161.84 677.07L1172.68 674.03L1171.05 671.27L1182.36 673.99L1183.97 680.42L1194.95 681.41L1201.55 690.97L1230 704.51L1228.7 709.03L1223.84 707.24\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><svg x=\"1068\" y=\"694\" width=\"219\" height=\"179\" viewBox=\"1068 694 219 179\" overflow=\"hidden\"><path d=\"M1238.05 709.98L1242.13 703.05L1235.63 693.82L1243.24 693.38L1249.23 684.64L1256.49 682.88L1259.07 685.01L1256.28 687.63L1260.56 688.69L1250.28 689.32L1248.74 693.61L1279.23 694.08L1280.52 700.14L1287.67 701.01L1290.01 708.49L1276.86 708.04L1265.63 713.57L1264.91 704.99L1260.36 700.94L1248.8 710.48L1238.05 709.98\" fill=\"#f4e9ce\" fill-rule=\"evenodd\" stroke=\"#cbbc9d\" stroke-width=\"0.6\"/></svg><path d=\"M1252.71 787.51C1252.71 781.44 1247.78 776.51 1241.71 776.51C1235.63 776.51 1230.71 781.44 1230.71 787.51C1230.71 793.59 1235.63 798.51 1241.71 798.51C1247.78 798.51 1252.71 793.59 1252.71 787.51\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 720.5C1319 713.87 1313.63 708.5 1307 708.5C1300.37 708.5 1295 713.87 1295 720.5C1295 727.13 1300.37 732.5 1307 732.5C1313.63 732.5 1319 727.13 1319 720.5\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1280.5 813.19C1280.5 807.12 1275.57 802.19 1269.5 802.19C1263.43 802.19 1258.5 807.12 1258.5 813.19C1258.5 819.27 1263.43 824.19 1269.5 824.19C1275.57 824.19 1280.5 819.27 1280.5 813.19\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 761.5C1319 754.87 1313.63 749.5 1307 749.5C1300.37 749.5 1295 754.87 1295 761.5C1295 768.13 1300.37 773.5 1307 773.5C1313.63 773.5 1319 768.13 1319 761.5\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1127.81 788C1127.81 781.93 1122.89 777 1116.81 777C1110.74 777 1105.81 781.93 1105.81 788C1105.81 794.08 1110.74 799 1116.81 799C1122.89 799 1127.81 794.08 1127.81 788\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 802.5C1319 795.87 1313.63 790.5 1307 790.5C1300.37 790.5 1295 795.87 1295 802.5C1295 809.13 1300.37 814.5 1307 814.5C1313.63 814.5 1319 809.13 1319 802.5\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1096.5 753.81C1096.5 747.73 1091.57 742.81 1085.5 742.81C1079.43 742.81 1074.5 747.73 1074.5 753.81C1074.5 759.88 1079.43 764.81 1085.5 764.81C1091.57 764.81 1096.5 759.88 1096.5 753.81\" fill=\"#97530f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1319 843.5C1319 836.87 1313.63 831.5 1307 831.5C1300.37 831.5 1295 836.87 1295 843.5C1295 850.13 1300.37 855.5 1307 855.5C1313.63 855.5 1319 850.13 1319 843.5\" fill=\"#97530f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "230-map"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          100.16,
+          22.93,
+          25,
+          1,
+          "#ffffff",
+          "Weights and sealings support regulated transactions. The undeciphered script limits claims about rulers or spoken",
+          "summary"
+        ],
+        [
+          739.12,
+          50.93,
+          25,
+          1,
+          "#ffffff",
+          "language.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "230-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper II    /    1.1     •     Bank entries 47, 143     •     Archaeology bank A8",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper II    /    1.1     •     Bank entries 47, 143     •     Archaeology bank A8",
+          "source"
+        ],
+        [
+          1224.54,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper II answer bank   /   230",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "230-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

@@ -1,0 +1,386 @@
+{
+  "n": 385,
+  "title": "Darwin • selection and descent",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "385-point0",
+      "key": "point0",
+      "name": "Darwin • 1859",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Darwin • 1859",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "On the Origin of Species connects variation, competition and unequal reproductive success.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "385-point1",
+      "key": "point1",
+      "name": "Galápagos finches",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Galápagos finches",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Drought changes the seed supply and the feeding advantage associated with beak size.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "385-point2",
+      "key": "point2",
+      "name": "Sexual selection",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sexual selection",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Peacock tails and deer antlers can enhance mating success despite survival costs. Darwin lacked Mendelian genetics.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "385-point3",
+      "key": "point3",
+      "name": "Natural selection",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Natural selection",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Finch beaks and drought",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "385-point4",
+      "key": "point4",
+      "name": "Mate choice",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mate choice",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Peahen preferences",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "385-point5",
+      "key": "point5",
+      "name": "Male competition",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Male competition",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Antlers and access to mates",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "385-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Variation + competition → differential reproduction → descent with modification",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "385-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Darwinisn-Darwin Theory of Evolution PYQ 2015\nHe presented the logical theory regarding the major mechanism of evolution and natural selection\n‘Theory of evolution’ by Natural Selection.\n‘The origin of species’ by Natural Selection\n‘The preservation of favoured race’ in the struggle for life.\nPropositions\nVariation is the characteristic of every group of animal and plants and that's why organisms may differ in many ways.\nThere is a natural tendency among the organism to reproduce more and more but remained stable under natural conditions\nThere would be struggle for existence among the organism and the struggle can be intraspecies inter species or against nature\nSurvival of fittest-Core theory of natural selection.\nSurvival of only those that is satisfactory adopted and other get eliminated\n**Inheritance of variations-**The operation of natural selection over many generations may produce descendants which are quite different from the ancestor, different enough to be a separate species.\nExamples:\nPeacock females pick their mate according to the males tail.\nThe one with the largest and brightest tail made more of the. Today peacock male that do not have bright feathers are very rare.\nGalapagos finches all have different type of beaks.\nDuring drought the finches with the largest beak survived better than the smaller beaks. During rainy Times more small seeds were produced and the finches with smaller beaks fared better.The finches had to adapt to their new environments and food sources. They gradually evolved into different species. **Demerits of Darwinism: **\nOver emphasis on natural selection, ignoring the role of other factors like mutation, variation, isolation and genetic drift.\nIt did not explain the origin and transmission of variations. His Penguin hypothesis proved wrong against knowledge of genetics.\nHis theory did not explain the phenomena of the degeneracy\nIn certain animals, some organs have developed beyond the stage of usefulness.\nEg., Antlers of deer, tusks of elephants etc. These organs instead of providing usefulness to the possessors, offer hindrance in their daily life.\nOver-specialisation by certain organisms was not explained by Darwin.\nHe did not explain the cause of variations and did not specify the significance of macro variations.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "Darwinisn-Darwin Theory of Evolution PYQ 2015",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "He presented the logical theory regarding the major mechanism of evolution and natural selection",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "‘Theory of evolution’ by Natural Selection.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "‘The origin of species’ by Natural Selection",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "‘The preservation of favoured race’ in the struggle for life.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "p0",
+      "Propositions",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Variation is the characteristic of every group of animal and plants and that's why organisms may differ in many ways.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "There is a natural tendency among the organism to reproduce more and more but remained stable under natural conditions",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "There would be struggle for existence among the organism and the struggle can be intraspecies inter species or against nature",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Survival of fittest-Core theory of natural selection.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Survival of only those that is satisfactory adopted and other get eliminated",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**Inheritance of variations-**The operation of natural selection over many generations may produce descendants which are quite different from the ancestor, different enough to be a separate species.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Examples:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Peacock females pick their mate according to the males tail.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "The one with the largest and brightest tail made more of the. Today peacock male that do not have bright feathers are very rare.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Galapagos finches all have different type of beaks.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "During drought the finches with the largest beak survived better than the smaller beaks. During rainy Times more small seeds were produced and the finches with smaller beaks fared better.The finches had to adapt to their new environments and food sources. They gradually evolved into different species. **Demerits of Darwinism: **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Over emphasis on natural selection, ignoring the role of other factors like mutation, variation, isolation and genetic drift.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It did not explain the origin and transmission of variations. His Penguin hypothesis proved wrong against knowledge of genetics.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "His theory did not explain the phenomena of the degeneracy",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "In certain animals, some organs have developed beyond the stage of usefulness.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Eg., Antlers of deer, tusks of elephants etc. These organs instead of providing usefulness to the possessors, offer hindrance in their daily life.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Over-specialisation by certain organisms was not explained by Darwin.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "He did not explain the cause of variations and did not specify the significance of macro variations.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

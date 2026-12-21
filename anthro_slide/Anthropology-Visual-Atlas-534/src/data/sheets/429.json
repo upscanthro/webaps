@@ -1,0 +1,351 @@
+{
+  "n": 429,
+  "title": "Palaeolithic cultures across regions",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Palaeolithic India",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "429-point0",
+      "key": "point0",
+      "name": "Lower Palaeolithic",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lower Palaeolithic",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Core tools, choppers and bifacial handaxes mark different early technological traditions.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "429-point1",
+      "key": "point1",
+      "name": "Middle Palaeolithic",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Middle Palaeolithic",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Prepared-core techniques permit greater control over flake shape.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "429-point2",
+      "key": "point2",
+      "name": "Upper Palaeolithic",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Upper Palaeolithic",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Blades, worked bone and art appear in varied combinations. European dates cannot simply be transferred to India.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "429-point3",
+      "key": "point3",
+      "name": "Core tool",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Core tool",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Worked nucleus retained",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "429-point4",
+      "key": "point4",
+      "name": "Flake tool",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Flake tool",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Detached blank modified",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "429-point5",
+      "key": "point5",
+      "name": "Blade",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Blade",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Elongated, parallel-sided blank",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "429-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare stone industries and ecology before correlating local dates",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "429-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "## Paleolithic Culture of World {#h.3znysh7}\n- Palaeolithic culture refers to the cultural debris recorded from the entire Pleistocene epoch.\nIt is divided into three phases\n- **Lower Palaeolithic Age: **up to 100,000 BC\n- **Middle Palaeolithic Age: **100,000 BC – 40,000 BC\n- Upper Palaeolithic Age: 40,000 BC – 10,000 BC\n**1. **Europe- Lower Palaeolithic sites include **Abbeville **and **St. Acheul in France. **\n- From the sites of Levallois (France) and Clacton-on-Sea (U.K.), flakes were discovered, subsequently named **Levalloisian and Clactonian flakes. **\n- The Middle Palacolithic culture is best seen at the type site of Le Moustier (France), and thus referred to as **Mousterian culture. **\n- The Upper Palacolithic culture is divided into four stages - Perigordian, Aurignacian, Solutrean and Magdalenian.\n2. Africa- Olduvai Gorge (Tanzania) is among the oldest Lower Palacolithic sites in the world.\n- Kenya and Uganda are homes to sites representing Middle and Upper Palacolithic tradition.\n3. India- Soan valley in North and Madrasian industry in South are the main Lower Palacolithic cultures.\n- Nevasa was the first Middle Palaeolithic site to be discovered,\n- Belan valley has been key in establishing a distinct Upper Palacolithic tradition.\n- Bhimbetka, meanwhile, shows a highly specialised Acheulian tradition.\nSocial Life- As can be deduced from the tools, the economy was based on hunting and gathering. Burials found with implements at certain sites indicate the start of rites and rituals.\n- Cave art and figures from the Upper Palaeolithic period. especially found in European and Asian sites, depict a developing social organisation towards the end of this period.\n- The Palaeolithic period represents the evolution of humans from Homo erectus (Lower Palaeolithic) to Neanderthal Middle Palaeolithic) and finally, Homo sapiens (Upper Palacolithic). Thus, it is of immense significance in human history",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h4",
+      "## Paleolithic Culture of World {#h.3znysh7}",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Palaeolithic culture refers to the cultural debris recorded from the entire Pleistocene epoch.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "It is divided into three phases",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- **Lower Palaeolithic Age: **up to 100,000 BC",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- **Middle Palaeolithic Age: **100,000 BC – 40,000 BC",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Upper Palaeolithic Age: 40,000 BC – 10,000 BC",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "th0",
+      "**1. **Europe- Lower Palaeolithic sites include **Abbeville **and **St. Acheul in France. **",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- From the sites of Levallois (France) and Clacton-on-Sea (U.K.), flakes were discovered, subsequently named **Levalloisian and Clactonian flakes. **",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The Middle Palacolithic culture is best seen at the type site of Le Moustier (France), and thus referred to as **Mousterian culture. **",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The Upper Palacolithic culture is divided into four stages - Perigordian, Aurignacian, Solutrean and Magdalenian.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "2. Africa- Olduvai Gorge (Tanzania) is among the oldest Lower Palacolithic sites in the world.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Kenya and Uganda are homes to sites representing Middle and Upper Palacolithic tradition.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "3. India- Soan valley in North and Madrasian industry in South are the main Lower Palacolithic cultures.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Nevasa was the first Middle Palaeolithic site to be discovered,",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Belan valley has been key in establishing a distinct Upper Palacolithic tradition.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Bhimbetka, meanwhile, shows a highly specialised Acheulian tradition.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Social Life- As can be deduced from the tools, the economy was based on hunting and gathering. Burials found with implements at certain sites indicate the start of rites and rituals.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- Cave art and figures from the Upper Palaeolithic period. especially found in European and Asian sites, depict a developing social organisation towards the end of this period.",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "- The Palaeolithic period represents the evolution of humans from Homo erectus (Lower Palaeolithic) to Neanderthal Middle Palaeolithic) and finally, Homo sapiens (Upper Palacolithic). Thus, it is of immense significance in human history",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

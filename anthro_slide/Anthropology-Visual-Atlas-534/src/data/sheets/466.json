@@ -1,0 +1,322 @@
+{
+  "n": 466,
+  "title": "Ahar–Banas • Rajasthan",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Chalcolithic and megalithic cultures",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "466-point0",
+      "key": "point0",
+      "name": "Setting",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Setting",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Southeastern Rajasthan’s Ahar–Banas settlements had access to copper-bearing zones and agricultural land.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "466-point1",
+      "key": "point1",
+      "name": "Ceramics",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ceramics",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "White-painted geometric designs on black-and-red ware distinguish a major regional tradition.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "466-point2",
+      "key": "point2",
+      "name": "Economy",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Economy",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare metalworking with cultivation, stock keeping and exchange at Ahar and Gilund.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "466-point3",
+      "key": "point3",
+      "name": "Chapter range",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter range",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "c. 2600–1500 BCE",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "466-point4",
+      "key": "point4",
+      "name": "Sites",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sites",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ahar, Gilund, Balathal",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "466-point5",
+      "key": "point5",
+      "name": "Diagnostic ware",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Diagnostic ware",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "White paint on black-and-red",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "466-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Copper resources → metalworking • black-and-red ware → white-painted designs",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "466-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "**Chalcolithic culture in India is not uniform. For convenience, it is divided into **six cultural zones\n1. Ahar-Banas Zone (2600-1500 BCE)\nSpreading over South East Rajasthan, this zone includes sites like Ahar, Banas valley, Gilund and Ganeshwar. Material Culture\nIn the Ahar cultural zone people did not use microlithic tools.\nAs an exception microlithic tools occurred at one site Ganeshwar.\nGaneshwar yielded copper arrowheads, spearheads, fish hooks and chisels\nStone blade industry was discovered in Gilund Social\nThe settlements contained stone-built houses even though mud brick houses were common.\nThe inhabitants of Ahar culture complex developed wheel turned blackand-red ware pottery with inverted firing and decoration with streaks of white colour.\nThe pottery is marked by black and redware, painted in white on exterior.\nThey used pots for cooking, eating, drinking and storing. They also used Terracotta spindles and bangles.\nPeople were food-producers. They domesticated animals like cow, sheep, goats, pigs and buffaloes\nDifferent groups of people buried their dead in different sites\nPresence of terracotta figurines of women suggests that people worshiped the Mother-Goddess.\nThe people of this region practised smelting and metallurgy, supplied copper tools to other contemporary communities. Rice was cultivated here.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "**Chalcolithic culture in India is not uniform. For convenience, it is divided into **six cultural zones",
+      null,
+      0
+    ],
+    [
+      "h30",
+      "1. Ahar-Banas Zone (2600-1500 BCE)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Spreading over South East Rajasthan, this zone includes sites like Ahar, Banas valley, Gilund and Ganeshwar. Material Culture",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "In the Ahar cultural zone people did not use microlithic tools.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "As an exception microlithic tools occurred at one site Ganeshwar.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Ganeshwar yielded copper arrowheads, spearheads, fish hooks and chisels",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Stone blade industry was discovered in Gilund Social",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The settlements contained stone-built houses even though mud brick houses were common.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The inhabitants of Ahar culture complex developed wheel turned blackand-red ware pottery with inverted firing and decoration with streaks of white colour.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The pottery is marked by black and redware, painted in white on exterior.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "They used pots for cooking, eating, drinking and storing. They also used Terracotta spindles and bangles.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "People were food-producers. They domesticated animals like cow, sheep, goats, pigs and buffaloes",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Different groups of people buried their dead in different sites",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Presence of terracotta figurines of women suggests that people worshiped the Mother-Goddess.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The people of this region practised smelting and metallurgy, supplied copper tools to other contemporary communities. Rice was cultivated here.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

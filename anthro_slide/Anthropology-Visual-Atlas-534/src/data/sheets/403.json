@@ -1,0 +1,368 @@
+{
+  "n": 403,
+  "title": "Two ways to classify primates",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "403-point0",
+      "key": "point0",
+      "name": "Older grouping",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Older grouping",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "“Prosimians” grouped lemurs, lorises and tarsiers by selected similarities.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "403-point1",
+      "key": "point1",
+      "name": "Modern division",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Modern division",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Strepsirrhini includes lemurs, lorises and galagos. Haplorhini includes tarsiers and simians.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "403-point2",
+      "key": "point2",
+      "name": "Nested groups",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Nested groups",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Simians divide into Platyrrhini and Catarrhini. Catarrhines include Old World monkeys and apes.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "403-point3",
+      "key": "point3",
+      "name": "Strepsirrhini",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Strepsirrhini",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lemurs and loris relatives",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "403-point4",
+      "key": "point4",
+      "name": "Haplorhini",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Haplorhini",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tarsiers and simians",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "403-point5",
+      "key": "point5",
+      "name": "Catarrhini",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Catarrhini",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Old World monkeys and apes",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "403-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Strepsirrhini ↔ Haplorhini • tarsiers group with monkeys and apes",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "403-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Primates Taxonomy:\nTraditionally, the order Primates was divided into:\nProsimians (the primitive primates: lemurs, lorises, and tarsiers) i.e lower primates\n**Anthropoidea **(the bigger-brained monkeys and apes, including humans) i.e. higher primates.\nThe present classification was adopted in the early 1970s, when the logic of phylogenetic systematics was beginning to be appreciated, and the taxonomy of the order Primates was reorganized so as to make taxa equivalent, as far as possible, to clades.\nIn this classification, the order is divided into the suborder **Strepsirrhini **and Haplorrhini, and these in turn are divided into infraorders.\nDetailed Taxonomy-Image Link\nThere are now only about 20 living species of apes and they are divided into two major groups.These are the: Lesser Apes, containing the gibbons.Great Apes, containing the orangutans, gorillas, chimpanzees and humans.\nThis division is mainly based on the brain size of both the orders.\nBrains sizes of lower primates have similar size to other mammals while higher primates have large brain size relative to body size.\nOrder primate of class Mammalia includes various types of animals.\nAt the one end it has prosimian which may be small as squirrels and on the other hand, has large sized animals such as Man and Gorilla.\nAt both the ends of primate there is a lot of difference in terms of structure, behaviours , and intelligence.\nSuch a large difference is not found in members of any other order.\nBut still on the basis of many similarities keeping all members of order primates in a single group seems logical, yet it is very difficult to define this order because of many differences.\nImage Link\n**Cladogram of Primates: **",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Primates Taxonomy:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Traditionally, the order Primates was divided into:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Prosimians (the primitive primates: lemurs, lorises, and tarsiers) i.e lower primates",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "**Anthropoidea **(the bigger-brained monkeys and apes, including humans) i.e. higher primates.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "p0",
+      "The present classification was adopted in the early 1970s, when the logic of phylogenetic systematics was beginning to be appreciated, and the taxonomy of the order Primates was reorganized so as to make taxa equivalent, as far as possible, to clades.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "In this classification, the order is divided into the suborder **Strepsirrhini **and Haplorrhini, and these in turn are divided into infraorders.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Detailed Taxonomy-Image Link",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "img",
+      "",
+      2
+    ],
+    [
+      "th0",
+      "There are now only about 20 living species of apes and they are divided into two major groups.These are the: Lesser Apes, containing the gibbons.Great Apes, containing the orangutans, gorillas, chimpanzees and humans.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "This division is mainly based on the brain size of both the orders.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Brains sizes of lower primates have similar size to other mammals while higher primates have large brain size relative to body size.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Order primate of class Mammalia includes various types of animals.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "At the one end it has prosimian which may be small as squirrels and on the other hand, has large sized animals such as Man and Gorilla.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "At both the ends of primate there is a lot of difference in terms of structure, behaviours , and intelligence.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Such a large difference is not found in members of any other order.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "But still on the basis of many similarities keeping all members of order primates in a single group seems logical, yet it is very difficult to define this order because of many differences.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      3
+    ],
+    [
+      "p0",
+      "Image Link",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Cladogram of Primates: **",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      4
+    ]
+  ],
+  "external": [
+    [
+      "Image Link",
+      "https://sites.google.com/a/morris.umn.edu/anth-1201/_/rsrc/1488653602532/project-definition/primate-taxonomic-groups/Primate%20Taxonomy%20Lecture.jpg"
+    ],
+    [
+      "Image Link",
+      "https://stars.library.ucf.edu/oer-images/1029/fullsize.jpg"
+    ]
+  ],
+  "tables": {}
+}

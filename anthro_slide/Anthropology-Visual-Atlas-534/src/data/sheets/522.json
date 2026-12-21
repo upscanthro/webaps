@@ -1,0 +1,316 @@
+{
+  "n": 522,
+  "title": "Limits of present-day comparisons",
+  "paper": 2,
+  "unit": "1.3",
+  "topic": "Ethnoarchaeology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "522-point0",
+      "key": "point0",
+      "name": "Oral history",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Oral history",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Present accounts can preserve local meanings but also reinterpret an object after its original use has ended.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "522-point1",
+      "key": "point1",
+      "name": "Unequal records",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Unequal records",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ethnography can observe actions. Excavation often preserves only a fraction of their physical consequences.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "522-point2",
+      "key": "point2",
+      "name": "Research ethics",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Research ethics",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Explain the comparison and recognise communities as participants with changing histories.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "522-point3",
+      "key": "point3",
+      "name": "Direct analogy",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Direct analogy",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Propose historical continuity",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "522-point4",
+      "key": "point4",
+      "name": "General analogy",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "General analogy",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare similar conditions",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "522-point5",
+      "key": "point5",
+      "name": "Control",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Control",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Use independent archaeological evidence",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "522-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Analogy → explicit assumptions → independent checks • communities change over time",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "522-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ethno-archaeological research into North-east Indian tribes is a veritable treasure trove of hunting practices, with peculiar beliefs such as the thunder axe. Challenges:\nAvailability of Archaeological data belonging to past society.\nGenerally, in the process of interpreting the traditional oral history, there is a tendency of overinterpretation on the subject matter.\nAvailability of ethnographic data belonging to contemporary society\nA researcher of this discipline might not find all his relevant information in an ethnographic report, since an ethnographer is concerned more about social aspects of people which are not directly represented in archaeological remains. Criticism\nCriticism of the use of ethnoarchaeology is almost as old as the discipline itself.\n**Origin **\narchaeology lies at the interface of several speeds concerned with the studies of society in all their diversity.\nFocus of interest\nIn this case human group is by no means a subject that is neutral verifiable or reproducible at will\nDevelopment of field\ncoincided with a wider growing awareness in western Society of the other name of human group in the context of the colonization Conclusion\nEthnoarchaeology is the methodological manifestation of logic deductive reasoning in archaeology and anthropological discipline.\nIt does meaningful integration of archeology with ethnology or social anthropology holds promise for new understanding.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "li1",
+      "Ethno-archaeological research into North-east Indian tribes is a veritable treasure trove of hunting practices, with peculiar beliefs such as the thunder axe. Challenges:",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Availability of Archaeological data belonging to past society.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Generally, in the process of interpreting the traditional oral history, there is a tendency of overinterpretation on the subject matter.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Availability of ethnographic data belonging to contemporary society",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "A researcher of this discipline might not find all his relevant information in an ethnographic report, since an ethnographer is concerned more about social aspects of people which are not directly represented in archaeological remains. Criticism",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Criticism of the use of ethnoarchaeology is almost as old as the discipline itself.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**Origin **",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "archaeology lies at the interface of several speeds concerned with the studies of society in all their diversity.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Focus of interest",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "In this case human group is by no means a subject that is neutral verifiable or reproducible at will",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Development of field",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "coincided with a wider growing awareness in western Society of the other name of human group in the context of the colonization Conclusion",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Ethnoarchaeology is the methodological manifestation of logic deductive reasoning in archaeology and anthropological discipline.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It does meaningful integration of archeology with ethnology or social anthropology holds promise for new understanding.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

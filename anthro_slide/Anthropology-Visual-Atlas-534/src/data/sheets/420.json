@@ -1,0 +1,411 @@
+{
+  "n": 420,
+  "title": "What humans share with other apes",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "420-point0",
+      "key": "point0",
+      "name": "Position",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Position",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Homo sapiens belongs within Primates, Hominoidea and Hominidae.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "420-point1",
+      "key": "point1",
+      "name": "Shared traits",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shared traits",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Grasping hands, stereoscopic vision, flexible shoulders and a long learning period reflect common ancestry.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "420-point2",
+      "key": "point2",
+      "name": "Distinctive combination",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Distinctive combination",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Habitual bipedalism, cumulative culture and extensive symbolic communication occur together in humans.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "420-point3",
+      "key": "point3",
+      "name": "Order",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Order",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Primates",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "420-point4",
+      "key": "point4",
+      "name": "Superfamily",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Superfamily",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hominoidea",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "420-point5",
+      "key": "point5",
+      "name": "Family",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Family",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hominidae",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "420-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shared hominoid anatomy + habitual bipedalism → compare trait by trait",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "420-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Homo\nHumans (Homo sapiens)\nThe only living species in the family Hominidae.\nCharacteristics:\nPrimate heritage is evident in anatomy, genetic makeup and aspects of behavior.\nHuman teeth are typical primate teeth.\nDependence on vision for orientation to the world,\nFlexible limbs and grasping hands\nOmnivorous diet\nCognitive abilities are the result of dramatic increases in brain size\nBipedal\n1.5 Comparative Anatomy of Man and Apes; Skeletal changes due to erect posture and its implications.- Part V\nComparative Anatomy of Man and Apes; PYQ 2017\nDarwin's declaration regarding the descent of man from non-human ancestors caused a great deal of controversy among the scientists and the general public of those times.\nIt was a matter of great degradation when any attempt was made to draw any line of relation between Man and Apes.\nHowever, in due course, with newer inventions and discoveries in this area, Darwin’s views were accepted by all and thereby the people were forced to embrace their strange relatives.\nApes and Man are members of the family Pongidae, Hylobatidae and Hominidae.\nThey belong to the suborder Anthropoidea and the order Primates.\nThe relationship of apes and man will be understood if attempts are made to study the various anatomical features critically.\nSimilarities between Apes and Man\nBesides the characters of Hominoidea listed, higher apes and man have many interesting similarities. Both have similar blood proteins.\nBoth live in small groups and both are prone to diseases like flu and syphilis. **So can man be considered similar to apes? **\nNo, because both of them have significant differences, important of these are listed here.\nIn comparison to apes knuckle walking, quadrupedalism and pronograde posture, man is bipedal and orthograde.\nHallux / great toe more developed and not opposable\nFoot with curves to distribute body weight\nForamen magnum and occipital condyle placed lower and forward (sign of bipedalism)\nStereoscopic vision\nWell-developed mastoid process.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h61",
+      "Homo",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Humans (Homo sapiens)",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "The only living species in the family Hominidae.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Characteristics:",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "Primate heritage is evident in anatomy, genetic makeup and aspects of behavior.",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "Human teeth are typical primate teeth.",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "Dependence on vision for orientation to the world,",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "Flexible limbs and grasping hands",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "Omnivorous diet",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "Cognitive abilities are the result of dramatic increases in brain size",
+      null,
+      0
+    ],
+    [
+      "li3",
+      "Bipedal",
+      null,
+      0
+    ],
+    [
+      "h10",
+      "1.5 Comparative Anatomy of Man and Apes; Skeletal changes due to erect posture and its implications.- Part V",
+      null,
+      0
+    ],
+    [
+      "h20",
+      "Comparative Anatomy of Man and Apes; PYQ 2017",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Darwin's declaration regarding the descent of man from non-human ancestors caused a great deal of controversy among the scientists and the general public of those times.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "It was a matter of great degradation when any attempt was made to draw any line of relation between Man and Apes.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "However, in due course, with newer inventions and discoveries in this area, Darwin’s views were accepted by all and thereby the people were forced to embrace their strange relatives.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Apes and Man are members of the family Pongidae, Hylobatidae and Hominidae.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "li0",
+      "They belong to the suborder Anthropoidea and the order Primates.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The relationship of apes and man will be understood if attempts are made to study the various anatomical features critically.",
+      null,
+      0
+    ],
+    [
+      "h20",
+      "Similarities between Apes and Man",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Besides the characters of Hominoidea listed, higher apes and man have many interesting similarities. Both have similar blood proteins.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Both live in small groups and both are prone to diseases like flu and syphilis. **So can man be considered similar to apes? **",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "No, because both of them have significant differences, important of these are listed here.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "In comparison to apes knuckle walking, quadrupedalism and pronograde posture, man is bipedal and orthograde.",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Hallux / great toe more developed and not opposable",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Foot with curves to distribute body weight",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Foramen magnum and occipital condyle placed lower and forward (sign of bipedalism)",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Stereoscopic vision",
+      null,
+      0
+    ],
+    [
+      "li2",
+      "Well-developed mastoid process.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

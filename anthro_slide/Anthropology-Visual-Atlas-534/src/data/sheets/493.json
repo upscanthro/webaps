@@ -1,0 +1,437 @@
+{
+  "n": 493,
+  "title": "Lothal, Surkotada and Banawali",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indus civilisation",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "493-point0",
+      "key": "point0",
+      "name": "Lothal • Gujarat",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lothal • Gujarat",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "S. R. Rao investigated a large brick basin, bead workshops and rice remains. Its proposed dock function is debated.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "493-point1",
+      "key": "point1",
+      "name": "Surkotada",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Surkotada",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "J. P. Joshi’s Kachchh site yielded fortifications and disputed equid remains.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "493-point2",
+      "key": "point2",
+      "name": "Banawali",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Banawali",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "R. S. Bisht’s Haryana sequence includes barley, beads and both earlier and urban Harappan occupations.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "493-point3",
+      "key": "point3",
+      "name": "Lothal",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lothal",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bhogava, Gujarat",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "493-point4",
+      "key": "point4",
+      "name": "Surkotada",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Surkotada",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kachchh • equid debate",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "493-point5",
+      "key": "point5",
+      "name": "Banawali",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Banawali",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Haryana • barley",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "493-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Basin and beads → disputed equid remains → barley and town plans",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "493-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lothal\nSR.Rao in 1953\nGujarat on Bhogva river near Gulf of Cambay\n- First manmade port\n- Dockyard\n- Rice husk\n- Fire altars\n- Chess playing\n- Only Indus site with an artificial brick dockyard. It must have served as the main seaport of the Indus people\n- It was surrounded by a massive brick wall, probably as flood protection.\n- Lothal has evidence for the earliest cultivation of rice (1800 BC) The only other Indus site where rice husk has been found is Rangpur near Ahmedabad.\n- Fire altars, indicating the probable existence of a fire cult, have been found.\n- A doubtful terracotta figurine of horse is found here.\nSurkotada\nJ.P Joshi in 1964\nGujarat\n- Bones of horses\n- Beads\n- Excavations reveal a citadel and a lower town, both of which were fortified.\n- It is the only Indus site where the remains of a horse have actually been around.\nBanawali\nR.S Bisht in 1974\nHisar district of Haryana\n- Beads\n- Barley\n- Evidence of both pre-Harappan and Harappan culture\n- Like **Kalibangan, Amri, Kot Diji and Harappa, Banwali **also saw two cultural phases - pre-Harappan and Harappan.\n- Human and animal figures, clay bangles and statue of mother Goddess found here.\n- Here we find a large quantity of barely, sesame and mustard.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "td0",
+      "Lothal",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "SR.Rao in 1953",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "Gujarat on Bhogva river near Gulf of Cambay",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- First manmade port",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Dockyard",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Rice husk",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Fire altars",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Chess playing",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Only Indus site with an artificial brick dockyard. It must have served as the main seaport of the Indus people",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- It was surrounded by a massive brick wall, probably as flood protection.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Lothal has evidence for the earliest cultivation of rice (1800 BC) The only other Indus site where rice husk has been found is Rangpur near Ahmedabad.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Fire altars, indicating the probable existence of a fire cult, have been found.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- A doubtful terracotta figurine of horse is found here.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "Surkotada",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "J.P Joshi in 1964",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "Gujarat",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Bones of horses",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Beads",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Excavations reveal a citadel and a lower town, both of which were fortified.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- It is the only Indus site where the remains of a horse have actually been around.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "Banawali",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "R.S Bisht in 1974",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "Hisar district of Haryana",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Beads",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Barley",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Evidence of both pre-Harappan and Harappan culture",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Like **Kalibangan, Amri, Kot Diji and Harappa, Banwali **also saw two cultural phases - pre-Harappan and Harappan.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Human and animal figures, clay bangles and statue of mother Goddess found here.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Here we find a large quantity of barely, sesame and mustard.",
+      null,
+      476
+    ]
+  ],
+  "external": [],
+  "tables": {
+    "476": [
+      [
+        "Site",
+        "Excavated by",
+        "Location",
+        "Important Findings",
+        "Features"
+      ],
+      [
+        "Lothal",
+        "SR.Rao in 1953",
+        "Gujarat on Bhogva river near Gulf of Cambay",
+        "First manmade port\nDockyard\nRice husk\nFire altars\nChess playing",
+        "Only Indus site with an artificial brick dockyard. It must have served as the main seaport of the Indus people\nIt was surrounded by a massive brick wall, probably as flood protection.\nLothal has evidence for the earliest cultivation of rice (1800 BC) The only other Indus site where rice husk has been found is Rangpur near Ahmedabad.\nFire altars, indicating the probable existence of a fire cult, have been found.\nA doubtful terracotta figurine of horse is found here."
+      ],
+      [
+        "Surkotada",
+        "J.P Joshi in 1964",
+        "Gujarat",
+        "Bones of horses\nBeads",
+        "Excavations reveal a citadel and a lower town, both of which were fortified.\nIt is the only Indus site where the remains of a horse have actually been around."
+      ],
+      [
+        "Banawali",
+        "R.S Bisht in 1974",
+        "Hisar district of Haryana",
+        "Beads\nBarley\nEvidence of both pre-Harappan and Harappan culture",
+        "Like Kalibangan, Amri, Kot Diji and Harappa, Banwali also saw two cultural phases - pre-Harappan and Harappan.\nHuman and animal figures, clay bangles and statue of mother Goddess found here.\nHere we find a large quantity of barely, sesame and mustard."
+      ]
+    ]
+  }
+}

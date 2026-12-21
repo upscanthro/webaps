@@ -1,0 +1,334 @@
+{
+  "n": 363,
+  "title": "Process and meaning in archaeology",
+  "paper": 1,
+  "unit": "1.3",
+  "topic": "Branches of anthropology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "363-point0",
+      "key": "point0",
+      "name": "Processual turn",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Processual turn",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sally and Lewis Binford’s New Perspectives in Archaeology (1968) emphasised processes and testable explanations.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "363-point1",
+      "key": "point1",
+      "name": "Post-processual critique",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Post-processual critique",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Interpretive work asks how identity, agency, symbolism and power shape material life.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "363-point2",
+      "key": "point2",
+      "name": "Method",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Method",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Mapping and spatial analysis locate recurring patterns. Several interpretations may fit one distribution.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "363-point3",
+      "key": "point3",
+      "name": "Binford",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Binford",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Behaviour and site formation",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "363-point4",
+      "key": "point4",
+      "name": "Hodder",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hodder",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Meaning, agency and context",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "363-point5",
+      "key": "point5",
+      "name": "Field techniques",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Field techniques",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Aerial survey and computer mapping",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "363-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Binford · explanation ↔ Hodder · interpretation → test against context",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "363-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "New archaeology or processual archaeology\nNew archaeology or processual archaeology involves studying the processes by which humans lived, i.e. how humans in the past did things like create artifacts and how they finally got decayed.\nThe archaeologist studies how artefacts are created and what natural or cultural reasons made the archaeological site look like the way it does during time of study. This is termed as a site formation process.\nProcessual archaeologists made use of the cultural historical method in the study of past human societies.\nThis trend set in from the 1960s in the U.S. especially after **Sally R. Binford's **and Lewis Binford's book on New Perspectives in Archaeology (1968) came out, where they suggested the use of computer technology for the analysis of information gathered.\nPost-processual archaeology\nPost-processual archaeology, also known as interpretative archaeology, is a controversial process.\nIt is often referred to as a movement which started in archaeological theory. The theory of post-processual archaeology came into existence as a reaction and critique of processual archaeology.\nPost-processual thinkers are influenced by theories of society, more specifically by **neo marxism, post-modernism, feminist archaeology, critical theory, structuralism, etc. **\nAround the late 1970s and early 1980s post-processual archaeology made its appearance in the United Kingdom followed by United States.\nThe main propounders of post-processual archaeology in the United Kingdom are lan Hodder, who also coined the term, Post-processual archaeology displays any archaeological knowledge as open to interpretations which emphasizes on reflexivity (being aware of one's own position relative to the material) and multivocality (accepting multiple interpretations and approaches as being complementary in understanding archaeological material). **Recent application of Anthropology Archeology: **\nApplied archeological anthropology It includes salvage archaeology, industrial archaeology and museology.\nAerial Survey (Remote sensing).\nGround Survey.\nComputer-Aided Mapping.\nUrban Water Archaeology. **Case Study Dholavira\n**Dholavira, the archaeological site of a Harappan-era city, received the UNESCO world heritage site tag.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h30",
+      "New archaeology or processual archaeology",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "New archaeology or processual archaeology involves studying the processes by which humans lived, i.e. how humans in the past did things like create artifacts and how they finally got decayed.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The archaeologist studies how artefacts are created and what natural or cultural reasons made the archaeological site look like the way it does during time of study. This is termed as a site formation process.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Processual archaeologists made use of the cultural historical method in the study of past human societies.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "This trend set in from the 1960s in the U.S. especially after **Sally R. Binford's **and Lewis Binford's book on New Perspectives in Archaeology (1968) came out, where they suggested the use of computer technology for the analysis of information gathered.",
+      null,
+      0
+    ],
+    [
+      "h50",
+      "Post-processual archaeology",
+      null,
+      0
+    ],
+    [
+      "p1",
+      "Post-processual archaeology, also known as interpretative archaeology, is a controversial process.",
+      null,
+      0
+    ],
+    [
+      "p1",
+      "It is often referred to as a movement which started in archaeological theory. The theory of post-processual archaeology came into existence as a reaction and critique of processual archaeology.",
+      null,
+      0
+    ],
+    [
+      "p1",
+      "Post-processual thinkers are influenced by theories of society, more specifically by **neo marxism, post-modernism, feminist archaeology, critical theory, structuralism, etc. **",
+      null,
+      0
+    ],
+    [
+      "p1",
+      "Around the late 1970s and early 1980s post-processual archaeology made its appearance in the United Kingdom followed by United States.",
+      null,
+      0
+    ],
+    [
+      "p1",
+      "The main propounders of post-processual archaeology in the United Kingdom are lan Hodder, who also coined the term, Post-processual archaeology displays any archaeological knowledge as open to interpretations which emphasizes on reflexivity (being aware of one's own position relative to the material) and multivocality (accepting multiple interpretations and approaches as being complementary in understanding archaeological material). **Recent application of Anthropology Archeology: **",
+      null,
+      0
+    ],
+    [
+      "p1",
+      "Applied archeological anthropology It includes salvage archaeology, industrial archaeology and museology.",
+      null,
+      0
+    ],
+    [
+      "p1",
+      "Aerial Survey (Remote sensing).",
+      null,
+      0
+    ],
+    [
+      "p1",
+      "Ground Survey.",
+      null,
+      0
+    ],
+    [
+      "p1",
+      "Computer-Aided Mapping.",
+      null,
+      0
+    ],
+    [
+      "p1",
+      "Urban Water Archaeology. **Case Study Dholavira",
+      null,
+      0
+    ],
+    [
+      "p1",
+      "**Dholavira, the archaeological site of a Harappan-era city, received the UNESCO world heritage site tag.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

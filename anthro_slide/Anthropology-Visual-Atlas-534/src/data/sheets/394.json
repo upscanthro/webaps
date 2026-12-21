@@ -1,0 +1,327 @@
+{
+  "n": 394,
+  "title": "Dollo’s law • irreversibility",
+  "paper": 1,
+  "unit": "1.4",
+  "topic": "Human evolution",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "394-point0",
+      "key": "point0",
+      "name": "Louis Dollo",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Louis Dollo",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "A complex structure lost during evolution is unlikely to reappear through exactly the same pathway.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "394-point1",
+      "key": "point1",
+      "name": "Dental example",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dental example",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ask whether a lost tooth position returns with its former structure and developmental relationships.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "394-point2",
+      "key": "point2",
+      "name": "Qualification",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Qualification",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "A similar function may evolve independently. Apparent reversals require developmental and phylogenetic evidence.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "394-point3",
+      "key": "point3",
+      "name": "Tooth loss",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tooth loss",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Check serial position and development",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "394-point4",
+      "key": "point4",
+      "name": "Reversal",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Reversal",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Return to an ancestral character state",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "394-point5",
+      "key": "point5",
+      "name": "Convergence",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Convergence",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Similar result by a different route",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "394-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Loss of a complex trait → exact evolutionary reversal unlikely",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "394-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "1.4 Human Evolution and Emergence of Man : (c) Synthetic theory of evolution; Brief outline of terms and concepts of evolutionary biology (Dollo’s rule, Cope’s rule, Gause’s rule, parallelism, convergence, adaptive radiation, and mosaic evolution Part IV\nDollo’s rule(Doctrine of irreversibility of evolution)\nDollo’s law, named for the 19th-century paleontologist Louis Dollo.\nIt states that evolution always moves forward — that an organism cannot redevelop an organ or attribute discarded by its ancestors.\nMany times during the long history of life advanced organisms have returned to ancestral habits and mode of life.\nThis gives selected value to adaptation similar to those of the ancestral species, and raised the question whether evolution is Irreversible.\nStudy of such cases suggest that due to commonality of environment and resultant function of adaptation, always a gross similarity between ancestral and descendant structure is achieved without any genuine reversal at all.\nThus,reptiles and mammals have reverted to aquatic mode of life; they have assumed a generally streamlined fish like form and the lamb have become shortened web and finlike.\nYet the skeleton of such flippers is always distinctly that of the class to which animals belong rather than that of a fish fin. The evidence indicates that major evolutionary steps once taken are never reversed. It might even be expected that major evolutionary steps are composed of many smaller steps each preserved by natural selection.\nSuch a sequence of occurring by chance once shut by chance be exactly reversed would be the most extraordinary thing if not impossible it is at least most improbable for the whole organism.\nExample:\nIn dentition, one of a particular series is lost; it does not reoccur again in the same series in the same form.\nAfter the extinction of flying reptiles the combination of wind and reptile did not come together.\n** Criticism:**\nBeing descriptive generalization it could not be considered as a law of nature but only a property of Living Organism.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h10",
+      "1.4 Human Evolution and Emergence of Man : (c) Synthetic theory of evolution; Brief outline of terms and concepts of evolutionary biology (Dollo’s rule, Cope’s rule, Gause’s rule, parallelism, convergence, adaptive radiation, and mosaic evolution Part IV",
+      null,
+      0
+    ],
+    [
+      "h20",
+      "Dollo’s rule(Doctrine of irreversibility of evolution)",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Dollo’s law, named for the 19th-century paleontologist Louis Dollo.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It states that evolution always moves forward — that an organism cannot redevelop an organ or attribute discarded by its ancestors.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Many times during the long history of life advanced organisms have returned to ancestral habits and mode of life.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "This gives selected value to adaptation similar to those of the ancestral species, and raised the question whether evolution is Irreversible.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Study of such cases suggest that due to commonality of environment and resultant function of adaptation, always a gross similarity between ancestral and descendant structure is achieved without any genuine reversal at all.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Thus,reptiles and mammals have reverted to aquatic mode of life; they have assumed a generally streamlined fish like form and the lamb have become shortened web and finlike.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Yet the skeleton of such flippers is always distinctly that of the class to which animals belong rather than that of a fish fin. The evidence indicates that major evolutionary steps once taken are never reversed. It might even be expected that major evolutionary steps are composed of many smaller steps each preserved by natural selection.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Such a sequence of occurring by chance once shut by chance be exactly reversed would be the most extraordinary thing if not impossible it is at least most improbable for the whole organism.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Example:",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "In dentition, one of a particular series is lost; it does not reoccur again in the same series in the same form.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "After the extinction of flying reptiles the combination of wind and reptile did not come together.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "h4",
+      "** Criticism:**",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Being descriptive generalization it could not be considered as a law of nature but only a property of Living Organism.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

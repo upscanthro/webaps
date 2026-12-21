@@ -1,0 +1,332 @@
+{
+  "n": 482,
+  "title": "Iron Age • regional contrasts",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Metal ages",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "482-point0",
+      "key": "point0",
+      "name": "Metallurgy",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Metallurgy",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ironworking requires control of furnace atmosphere and temperature, followed by working the bloom.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "482-point1",
+      "key": "point1",
+      "name": "Europe",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Europe",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Farming villages and defended settlements coexist with specialist metal production.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "482-point2",
+      "key": "point2",
+      "name": "South Asia",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "South Asia",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Regional ceramic and mortuary traditions provide a better guide than a single global date.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "482-point3",
+      "key": "point3",
+      "name": "Bloomery",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Bloomery",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Reduce iron ore to a solid bloom",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "482-point4",
+      "key": "point4",
+      "name": "Smithing",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Smithing",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Forge and remove slag",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "482-point5",
+      "key": "point5",
+      "name": "Archaeological traces",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Archaeological traces",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Furnace, tuyère, slag",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "482-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Iron production → new tools • timing varies across Europe and Asia",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "482-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Features of the Iron Age of the world\nIron Age refers to the period of human culture succeeding the Bronze Age, characterised by ferrous metallurgy as the dominant metalworking technology. It spans from around 1500-500 BCE. Climate\nThe period is marked by a warm and dry climate, favourable for settlements. Material Culture\nIron implements are found extensively, including axes, sickles and arrowheads. These were harnessed to clear forests, work on farms, and settle permanent colonies.\nRegional variation\n1. Europe\nEuropean Iron Age was primarily rural and agricultural in nature. Tribes such as Celts lived in small communities or clans. They lived in mud houses inside guarded hill forts.\nWeapons, implements and utensils were elaborately designed. Few European Iron Age cultures include Hallstatt, Nordic and Jastorf culture. 2. Africa\nIn most of Africa, except Egypt, the Iron Age is not preceded by Bronze Age. Iron and copper smelting appeared together. African Iron Age cultures include Akan, Chifumbaze and Urewe. 3. India\nIron Age of India is divided into Northern (Gangetic region) and Southern zones.\nThe Northern zone is characterised by the Painted Grey Ware culture, while the Southern zone is distinguished by Megalithic traditions. Social Life\nIron Age shows a village character with a large-scale colonisation and multiple specialised craft activities.\nPeople lived in roundhouses, made of mud and wood, with thatched roofs.\nRice, wheat and barley were the chief cultivated cereals.\nSheep, cattle and horse were the main domesticated animals. To conclude, it is the development of a complex management and social order that gave rise to the Iron Age.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Features of the Iron Age of the world",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Iron Age refers to the period of human culture succeeding the Bronze Age, characterised by ferrous metallurgy as the dominant metalworking technology. It spans from around 1500-500 BCE. Climate",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The period is marked by a warm and dry climate, favourable for settlements. Material Culture",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Iron implements are found extensively, including axes, sickles and arrowheads. These were harnessed to clear forests, work on farms, and settle permanent colonies.",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "p0",
+      "Regional variation",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "p0",
+      "1. Europe",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "European Iron Age was primarily rural and agricultural in nature. Tribes such as Celts lived in small communities or clans. They lived in mud houses inside guarded hill forts.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Weapons, implements and utensils were elaborately designed. Few European Iron Age cultures include Hallstatt, Nordic and Jastorf culture. 2. Africa",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "In most of Africa, except Egypt, the Iron Age is not preceded by Bronze Age. Iron and copper smelting appeared together. African Iron Age cultures include Akan, Chifumbaze and Urewe. 3. India",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Iron Age of India is divided into Northern (Gangetic region) and Southern zones.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The Northern zone is characterised by the Painted Grey Ware culture, while the Southern zone is distinguished by Megalithic traditions. Social Life",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Iron Age shows a village character with a large-scale colonisation and multiple specialised craft activities.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "People lived in roundhouses, made of mud and wood, with thatched roofs.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Rice, wheat and barley were the chief cultivated cereals.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Sheep, cattle and horse were the main domesticated animals. To conclude, it is the development of a complex management and social order that gave rise to the Iron Age.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

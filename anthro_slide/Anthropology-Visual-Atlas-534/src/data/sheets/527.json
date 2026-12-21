@@ -1,0 +1,358 @@
+{
+  "n": 527,
+  "title": "Settlement, subsistence and rock art",
+  "paper": 2,
+  "unit": "1.3",
+  "topic": "Ethnoarchaeology",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "527-point0",
+      "key": "point0",
+      "name": "Settlement",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Settlement",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Record the relationship between houses, fields, water and seasonal resource use.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "527-point1",
+      "key": "point1",
+      "name": "Exchange",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Exchange",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Track the movement of goods to distinguish household manufacture from regional distribution.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "527-point2",
+      "key": "point2",
+      "name": "Eastern India",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Eastern India",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sambalpur and Sundargarh rock paintings and engravings invite comparison with living wall and floor decoration.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "527-point3",
+      "key": "point3",
+      "name": "House plan",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "House plan",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Activities and storage",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "527-point4",
+      "key": "point4",
+      "name": "Resource routes",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Resource routes",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Movement of raw materials",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "527-point5",
+      "key": "point5",
+      "name": "Rock art",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Rock art",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Painting and engraving",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "527-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Households + exchange + landscape → spatial pattern • compare painted scenes",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "527-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sources of Ethno Archaeological Data\nThe ethnographic data can answer many difficult or unsolved questions of archaeologists.\nBasa in this context mentioned that \"ethnographic studies could work as flesh and blood for the skeleton of archaeological research\". The following ethnographic data are used for solving archaeological problems.\n**1. Settlement patterns **\n**2. Site structure and activities **\n3. Mortuary/Burial practices\n4. Material culture\n**1. Settlement & Subsistence systems **\nThe settlement and subsistence system of different tribes residing in different region could help to study the primitive settlement and subsistence system of the region.\nBesides, it could also provide data in relation to the primitive ecology, environment, climate, flora, fauna, etc.\nThe type and nature of the house and other architectural remains, daily use materials as well as other materials or artefacts, waste products can be deposited directly or indirectly in and around a structure or activity area would help to reconstruct the past culture.\nThe shifting cultivation and terrace cultivation practiced by different tribal groups of Orissa and Jharkhand make available evidence to the subsistence strategies of early Neolithic culture of the region.\nMost of the tribes of the region believe in a simple exchange system.\nGoods against goods, goods against services, services against goods, gifts, etc. are very common in the exchange system of the tribes.\nThe area of their exchange network is also very limited.\nThe intra racial inter-tribal dependence between the hill and plain people helps in analyzing the trade and exchange system of our ancestors. 2. Site structure and activities\nBoth Orissa and Jharkhand are very rich in Prehistoric as well as Early Historic Rock Art Heritage.\nThere are a number of Rock art sites discovered from Sambalpur, Sundargarh, Jharsuguda, Rairangpur and some other parts of southern Orissa as well as from the Hazaribagh region of Jharkhand.\nOut of these, some rock arts bear only paintings and engraving whereas some possess both paintings and engravings.\nThe subject matter and symbols of these rock paintings vary from site to site.\nThe art and painting in general and the wall painting and floor design of Eastern Indian tribe may provide clue to analyze the prehistoric rock art.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h20",
+      "Sources of Ethno Archaeological Data",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "The ethnographic data can answer many difficult or unsolved questions of archaeologists.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Basa in this context mentioned that \"ethnographic studies could work as flesh and blood for the skeleton of archaeological research\". The following ethnographic data are used for solving archaeological problems.",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**1. Settlement patterns **",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**2. Site structure and activities **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "3. Mortuary/Burial practices",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "4. Material culture",
+      null,
+      0
+    ],
+    [
+      "h4",
+      "**1. Settlement & Subsistence systems **",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The settlement and subsistence system of different tribes residing in different region could help to study the primitive settlement and subsistence system of the region.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Besides, it could also provide data in relation to the primitive ecology, environment, climate, flora, fauna, etc.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The type and nature of the house and other architectural remains, daily use materials as well as other materials or artefacts, waste products can be deposited directly or indirectly in and around a structure or activity area would help to reconstruct the past culture.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The shifting cultivation and terrace cultivation practiced by different tribal groups of Orissa and Jharkhand make available evidence to the subsistence strategies of early Neolithic culture of the region.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Most of the tribes of the region believe in a simple exchange system.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "Goods against goods, goods against services, services against goods, gifts, etc. are very common in the exchange system of the tribes.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The area of their exchange network is also very limited.",
+      null,
+      0
+    ],
+    [
+      "li1",
+      "The intra racial inter-tribal dependence between the hill and plain people helps in analyzing the trade and exchange system of our ancestors. 2. Site structure and activities",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Both Orissa and Jharkhand are very rich in Prehistoric as well as Early Historic Rock Art Heritage.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "There are a number of Rock art sites discovered from Sambalpur, Sundargarh, Jharsuguda, Rairangpur and some other parts of southern Orissa as well as from the Hazaribagh region of Jharkhand.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Out of these, some rock arts bear only paintings and engraving whereas some possess both paintings and engravings.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The subject matter and symbols of these rock paintings vary from site to site.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "The art and painting in general and the wall painting and floor design of Eastern Indian tribe may provide clue to analyze the prehistoric rock art.",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

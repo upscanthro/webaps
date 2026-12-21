@@ -1,0 +1,363 @@
+{
+  "n": 409,
+  "title": "New World monkeys and apes",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "409-point0",
+      "key": "point0",
+      "name": "Platyrrhini",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Platyrrhini",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Widely separated nostrils face laterally. The usual dental formula is 2.1.3.3, with variation among callitrichids.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "409-point1",
+      "key": "point1",
+      "name": "Tails",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Tails",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "A grasping tail occurs in some American lineages, especially atelids.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "409-point2",
+      "key": "point2",
+      "name": "Hominoidea",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Hominoidea",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "No external tail, a broad chest and highly mobile shoulders distinguish living apes.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "409-point3",
+      "key": "point3",
+      "name": "Most platyrrhines",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Most platyrrhines",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "2.1.3.3 per quadrant",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "409-point4",
+      "key": "point4",
+      "name": "Many callitrichids",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Many callitrichids",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "2.1.3.2 per quadrant",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "409-point5",
+      "key": "point5",
+      "name": "Catarrhines",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Catarrhines",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "2.1.2.3 per quadrant",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "409-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Platyrrhines · lateral nostrils ↔ hominoids · broad shoulders and no external tail",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "409-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Characteristics of New World Monkey( Platyrrhini)\nBrain more developed and complex than Prosomii but less than Hominoids.\nDental formula 2,1,3,3 or 2,1,3,2\nMolars and premolars usually squarish\nZygomatic-Temporal fossa is bigger\nLack of buccal pouch\nLack of ischial callosities\nThumb not opposable and usually small or absent\nLong big toe, more strong and distantly placed from fingers\nLong and prehensile tail\nCharacteristics of Hominoidea\nFrom an anthropological point of view Hominoidea is the most interesting group of the living primate world. Members of this group are considered as most intelligent among the entire animal kingdom.\nIncrease in size but characteristics decrease in size of facial bones.\nChange in dental arch from V shape to U shape.\nMolars showing signs of increase in size\nLower third molar having characteristic Dryopithecus Y-5 cusp pattern.\nForamen magnum and occipital condyle showing signs of forward movement.\nNeck and forelimbs are long\nBroad shoulders and iliac bone.\nMore developed use of forelimbs. Hind limbs are comparatively less developed.\nLack of externally visible tail",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h40",
+      "Characteristics of New World Monkey( Platyrrhini)",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Brain more developed and complex than Prosomii but less than Hominoids.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Dental formula 2,1,3,3 or 2,1,3,2",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Molars and premolars usually squarish",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Zygomatic-Temporal fossa is bigger",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Lack of buccal pouch",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Lack of ischial callosities",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Thumb not opposable and usually small or absent",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Long big toe, more strong and distantly placed from fingers",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Long and prehensile tail",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "p0",
+      "Characteristics of Hominoidea",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "From an anthropological point of view Hominoidea is the most interesting group of the living primate world. Members of this group are considered as most intelligent among the entire animal kingdom.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Increase in size but characteristics decrease in size of facial bones.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Change in dental arch from V shape to U shape.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Molars showing signs of increase in size",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Lower third molar having characteristic Dryopithecus Y-5 cusp pattern.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Foramen magnum and occipital condyle showing signs of forward movement.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Neck and forelimbs are long",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Broad shoulders and iliac bone.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "More developed use of forelimbs. Hind limbs are comparatively less developed.",
+      null,
+      0
+    ],
+    [
+      "li0",
+      "Lack of externally visible tail",
+      null,
+      0
+    ]
+  ],
+  "external": [],
+  "tables": {}
+}

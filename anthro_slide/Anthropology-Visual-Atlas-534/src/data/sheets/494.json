@@ -1,0 +1,371 @@
+{
+  "n": 494,
+  "title": "Dholavira, Kot Diji and Ropar",
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indus civilisation",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "494-point0",
+      "key": "point0",
+      "name": "Dholavira",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dholavira",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Stone construction, connected reservoirs and multiple town divisions distinguish this Kachchh city.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "494-point1",
+      "key": "point1",
+      "name": "Kot Diji",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kot Diji",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "An early fortified occupation and a later Harappan phase are separated by evidence of burning.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "494-point2",
+      "key": "point2",
+      "name": "Ropar",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ropar",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "The Sutlej sequence includes a reported dog burial associated with a human interment.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "494-point3",
+      "key": "point3",
+      "name": "Dholavira",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dholavira",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Khadir island, Kachchh",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "494-point4",
+      "key": "point4",
+      "name": "Kot Diji",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Kot Diji",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Sindh, fortified settlement",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "494-point5",
+      "key": "point5",
+      "name": "Ropar",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Ropar",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Rupnagar, Punjab",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "494-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Reservoirs and town divisions → settlement layers → burial contexts",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "494-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Dholavira\nR.S Bisht in 1985\nGujarat in Rann of Kachchh\n- Water harnessing system\n- Water reservoir\n- It is the latest and one of the two largest Harappan settlements in India, the other being Rakhigarhi in Haryana\n- The other Harappan towns were divided into two parts — Citadel and the Lower Town, but Dholavira was divided into three principal divisions, two of which were strongly protected by rectangular fortifications.\n- There are two inner enclosures — the first one hemmed in the citadel (which probably housed the highest authority)and the second one protected the middle town (meant for the close relatives of the rulers and other officials).\n- The existence of this middle town, apart from the lower town, is the real exclusive feature of this city.\nKot Diji\n- Pre-Harappan and Harappan phases found.\n- According to excavations, the city was probably destroyed due to fire\n- Wheel made painted pottery, traces of a defensive wall and well-aligned streets, knowledge of metallurgy, artistic toys etc.\n- Five figurines of Mother Goddess discovered\nRopar\n- The excavations have yielded a five-fold sequence of cultures — Harappan, PGW, NBP, Kushana-Gupta and Medieval.\n- The evidence of burying a dog below the human burial is very interesting\n- One example of a rectangular mudbrick ‘chamber was noticed.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "td0",
+      "Dholavira",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "R.S Bisht in 1985",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "Gujarat in Rann of Kachchh",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Water harnessing system",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Water reservoir",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- It is the latest and one of the two largest Harappan settlements in India, the other being Rakhigarhi in Haryana",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- The other Harappan towns were divided into two parts — Citadel and the Lower Town, but Dholavira was divided into three principal divisions, two of which were strongly protected by rectangular fortifications.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- There are two inner enclosures — the first one hemmed in the citadel (which probably housed the highest authority)and the second one protected the middle town (meant for the close relatives of the rulers and other officials).",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- The existence of this middle town, apart from the lower town, is the real exclusive feature of this city.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "Kot Diji",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Pre-Harappan and Harappan phases found.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- According to excavations, the city was probably destroyed due to fire",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Wheel made painted pottery, traces of a defensive wall and well-aligned streets, knowledge of metallurgy, artistic toys etc.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- Five figurines of Mother Goddess discovered",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "Ropar",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- The excavations have yielded a five-fold sequence of cultures — Harappan, PGW, NBP, Kushana-Gupta and Medieval.",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- The evidence of burying a dog below the human burial is very interesting",
+      null,
+      476
+    ],
+    [
+      "td0",
+      "- One example of a rectangular mudbrick ‘chamber was noticed.",
+      null,
+      476
+    ]
+  ],
+  "external": [],
+  "tables": {
+    "476": [
+      [
+        "Site",
+        "Excavated by",
+        "Location",
+        "Important Findings",
+        "Features"
+      ],
+      [
+        "Dholavira",
+        "R.S Bisht in 1985",
+        "Gujarat in Rann of Kachchh",
+        "Water harnessing system\nWater reservoir",
+        "It is the latest and one of the two largest Harappan settlements in India, the other being Rakhigarhi in Haryana\nThe other Harappan towns were divided into two parts — Citadel and the Lower Town, but Dholavira was divided into three principal divisions, two of which were strongly protected by rectangular fortifications.\nThere are two inner enclosures — the first one hemmed in the citadel (which probably housed the highest authority)and the second one protected the middle town (meant for the close relatives of the rulers and other officials).\nThe existence of this middle town, apart from the lower town, is the real exclusive feature of this city."
+      ],
+      [
+        "Kot Diji",
+        "",
+        "",
+        "",
+        "Pre-Harappan and Harappan phases found.\nAccording to excavations, the city was probably destroyed due to fire\nWheel made painted pottery, traces of a defensive wall and well-aligned streets, knowledge of metallurgy, artistic toys etc.\nFive figurines of Mother Goddess discovered"
+      ],
+      [
+        "Ropar",
+        "",
+        "",
+        "",
+        "The excavations have yielded a five-fold sequence of cultures — Harappan, PGW, NBP, Kushana-Gupta and Medieval.\nThe evidence of burying a dog below the human burial is very interesting\nOne example of a rectangular mudbrick ‘chamber was noticed."
+      ]
+    ]
+  }
+}

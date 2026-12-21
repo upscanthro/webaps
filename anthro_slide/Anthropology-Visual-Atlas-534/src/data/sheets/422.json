@@ -1,0 +1,452 @@
+{
+  "n": 422,
+  "title": "Dentition, nose and lips",
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and comparative anatomy",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "422-point0",
+      "key": "point0",
+      "name": "Teeth",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Teeth",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Reduced canines and a more parabolic arcade distinguish most modern human dentitions from great ape patterns.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "422-point1",
+      "key": "point1",
+      "name": "Nose",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Nose",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "An externally projecting nasal bridge is more prominent in humans.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "422-point2",
+      "key": "point2",
+      "name": "Lips",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Lips",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare the exposed lip margin and facial profile alongside jaw projection and dental structure.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "422-point3",
+      "key": "point3",
+      "name": "Canines",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Canines",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare size and projecting height",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "422-point4",
+      "key": "point4",
+      "name": "Diastema",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Diastema",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Space accommodating a projecting tooth",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "422-point5",
+      "key": "point5",
+      "name": "Arcade",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Arcade",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "More parallel sides ↔ parabolic outline",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "422-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Canines + arcade shape → chewing apparatus • bridge + lips → facial profile",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "422-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Teeth\nMan\nApes\n- Smaller in size than those of apes\n- Canines do not project forward beyond the level of other teeth\n- Chewing motion is side to side and also up and down known as rotary motion\n- Dental arch takes the shape of a parabola.\n- Dental arch is U shaped\n- Size of teeth are large\n- Canines projects beyond the level of other teeth, due to this nature canine of apes interlock when jaws are closed\n- This arrangement prevents the lateral movement in chewing so only up-down chewing motion is present.\nNose\nMan\nApes\n- Nose is well developed\n- The root and bridge of the nose have a slightly marked elevation\n- Tip of the man has a thick bulb\n- The nasal wings are strongly developed.\n- Nostrils are smaller and generally pointed downwards\n- The elevation at the root and bridge is very little or absent\n- Tip of the nose is lacking in apes\n- The cartilaginous portion of the nose is very wide unlike man and it is little raised on the surface of the face.\nLips\nMan\nApes\n- Integumental upper lip shows a median furrow which starts from nasal septum and continues up to the edge of the membranous lip.\n- Median furrow is a characteristic feature of Man.\n- The lips of the apes are seen starched over their bulging jaws and they are loose and protrusive.\n- The apse lips are thin and the red portion of the lips are rarely seen when the mouth is closed. The integumental lip has little quantity of fat.",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "p0",
+      "Teeth",
+      null,
+      0
+    ],
+    [
+      "img",
+      "",
+      0
+    ],
+    [
+      "th0",
+      "Man",
+      null,
+      806
+    ],
+    [
+      "th0",
+      "Apes",
+      null,
+      806
+    ],
+    [
+      "td0",
+      "- Smaller in size than those of apes",
+      null,
+      806
+    ],
+    [
+      "td0",
+      "- Canines do not project forward beyond the level of other teeth",
+      null,
+      806
+    ],
+    [
+      "td0",
+      "- Chewing motion is side to side and also up and down known as rotary motion",
+      null,
+      806
+    ],
+    [
+      "td0",
+      "- Dental arch takes the shape of a parabola.",
+      null,
+      806
+    ],
+    [
+      "td0",
+      "- Dental arch is U shaped",
+      null,
+      806
+    ],
+    [
+      "td0",
+      "- Size of teeth are large",
+      null,
+      806
+    ],
+    [
+      "td0",
+      "- Canines projects beyond the level of other teeth, due to this nature canine of apes interlock when jaws are closed",
+      null,
+      806
+    ],
+    [
+      "td0",
+      "- This arrangement prevents the lateral movement in chewing so only up-down chewing motion is present.",
+      null,
+      806
+    ],
+    [
+      "p0",
+      "Nose",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Man",
+      null,
+      808
+    ],
+    [
+      "th0",
+      "Apes",
+      null,
+      808
+    ],
+    [
+      "td0",
+      "- Nose is well developed",
+      null,
+      808
+    ],
+    [
+      "td0",
+      "- The root and bridge of the nose have a slightly marked elevation",
+      null,
+      808
+    ],
+    [
+      "td0",
+      "- Tip of the man has a thick bulb",
+      null,
+      808
+    ],
+    [
+      "td0",
+      "- The nasal wings are strongly developed.",
+      null,
+      808
+    ],
+    [
+      "td0",
+      "- Nostrils are smaller and generally pointed downwards",
+      null,
+      808
+    ],
+    [
+      "td0",
+      "- The elevation at the root and bridge is very little or absent",
+      null,
+      808
+    ],
+    [
+      "td0",
+      "- Tip of the nose is lacking in apes",
+      null,
+      808
+    ],
+    [
+      "td0",
+      "- The cartilaginous portion of the nose is very wide unlike man and it is little raised on the surface of the face.",
+      null,
+      808
+    ],
+    [
+      "img",
+      "",
+      1
+    ],
+    [
+      "p0",
+      "Lips",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "Man",
+      null,
+      811
+    ],
+    [
+      "th0",
+      "Apes",
+      null,
+      811
+    ],
+    [
+      "td0",
+      "- Integumental upper lip shows a median furrow which starts from nasal septum and continues up to the edge of the membranous lip.",
+      null,
+      811
+    ],
+    [
+      "td0",
+      "- Median furrow is a characteristic feature of Man.",
+      null,
+      811
+    ],
+    [
+      "td0",
+      "- The lips of the apes are seen starched over their bulging jaws and they are loose and protrusive.",
+      null,
+      811
+    ],
+    [
+      "td0",
+      "- The apse lips are thin and the red portion of the lips are rarely seen when the mouth is closed. The integumental lip has little quantity of fat.",
+      null,
+      811
+    ],
+    [
+      "img",
+      "",
+      2
+    ]
+  ],
+  "external": [],
+  "tables": {
+    "806": [
+      [
+        "Man",
+        "Apes"
+      ],
+      [
+        "Smaller in size than those of apes\nCanines do not project forward beyond the level of other teeth\nChewing motion is side to side and also up and down known as rotary motion\nDental arch takes the shape of a parabola.",
+        "Dental arch is U shaped\nSize of teeth are large\nCanines projects beyond the level of other teeth, due to this nature canine of apes interlock when jaws are closed\nThis arrangement prevents the lateral movement in chewing so only up-down chewing motion is present."
+      ]
+    ],
+    "808": [
+      [
+        "Man",
+        "Apes"
+      ],
+      [
+        "Nose is well developed\nThe root and bridge of the nose have a slightly marked elevation\nTip of the man has a thick bulb\nThe nasal wings are strongly developed.",
+        "Nostrils are smaller and generally pointed downwards\nThe elevation at the root and bridge is very little or absent\nTip of the nose is lacking in apes\nThe cartilaginous portion of the nose is very wide unlike man and it is little raised on the surface of the face."
+      ]
+    ],
+    "811": [
+      [
+        "Man",
+        "Apes"
+      ],
+      [
+        "Integumental upper lip shows a median furrow which starts from nasal septum and continues up to the edge of the membranous lip.\nMedian furrow is a characteristic feature of Man.",
+        "The lips of the apes are seen starched over their bulging jaws and they are loose and protrusive.\nThe apse lips are thin and the red portion of the lips are rarely seen when the mouth is closed. The integumental lip has little quantity of fat."
+      ]
+    ]
+  }
+}

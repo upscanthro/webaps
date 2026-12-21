@@ -1,0 +1,387 @@
+{
+  "n": 342,
+  "title": "Anthropology and history",
+  "paper": 1,
+  "unit": "1.2",
+  "topic": "Related disciplines",
+  "extension": true,
+  "fossil": false,
+  "parts": [
+    {
+      "id": "342-point0",
+      "key": "point0",
+      "name": "Different records",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Different records",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "A document may date a decision. Oral traditions can show how differently families experienced it.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "342-point1",
+      "key": "point1",
+      "name": "Historical reach",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Historical reach",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Archaeology extends comparison beyond written records. Ethnography links present practice to remembered change.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "342-point2",
+      "key": "point2",
+      "name": "Shared question",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Shared question",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Trace how a social institution emerged, persisted and acquired different meanings.",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "342-point3",
+      "key": "point3",
+      "name": "Women’s history",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Women’s history",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Cross-check records with oral testimony",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "342-point4",
+      "key": "point4",
+      "name": "Migration",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Migration",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Compare movement with settlement memory",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "342-point5",
+      "key": "point5",
+      "name": "Slavery",
+      "type": "study",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Slavery",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Trace institutions into present inequalities",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "342-recap",
+      "key": "recap",
+      "name": "Connections",
+      "type": "recap",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Connections",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Archives + oral memory + artefacts → change through time",
+          "body"
+        ]
+      ]
+    },
+    {
+      "id": "342-passage",
+      "key": "passage",
+      "name": "Chapter text",
+      "type": "source",
+      "images": [],
+      "lines": [
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "Chapter text",
+          "heading"
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          "",
+          "1.2 Relationships with other disciplines : Social Sciences, Behavioural Sciences, Life Sciences, Medical Sciences, Earth Sciences and Humanities.\nA. Anthropology relation with Social, Behavioural Science and Humanities\nDifferent social sciences study the different aspects of human beings and society in different ways.\nAnthropology is the science of humans Anthropology studies human life at all time, place and types.\nHence, historical comparative and interdisciplinary analysis is indispensable for Anthropological studies.\nIt is clear that Anthropology gains significant knowledge from History, Sociology Psychology, Political science, Economy and many other Social Sciences.\nAnthropology and History\nSimilarities\nHistory studies about the social life of the past. It resorts to written documents to analyse the past culture and Society.It examines how humans live and how their life is deferred in different societies.\nAnthropology also deals with the social life of humans. It examines how they lived, how their life changed over time and how they gave birth to different social Institutions like family political systems etc.\nQuote examples of women studies, slavery, migration and impact on present etc\nDifferences\nHistory\n** Anthropology**\nHistory is a social science\nAnthropology is a bio-social science\nHistory deals with past\nIt deals with human beings of all time\nIt examine the cause and effect of event\nIts exam in the socio cultural aspect of the event\nIt uses secondary data\nIt gives importance to primary data",
+          "body"
+        ]
+      ]
+    }
+  ],
+  "links": [],
+  "original": [
+    [
+      "h10",
+      "1.2 Relationships with other disciplines : Social Sciences, Behavioural Sciences, Life Sciences, Medical Sciences, Earth Sciences and Humanities.",
+      null,
+      0
+    ],
+    [
+      "h20",
+      "A. Anthropology relation with Social, Behavioural Science and Humanities",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Different social sciences study the different aspects of human beings and society in different ways.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Anthropology is the science of humans Anthropology studies human life at all time, place and types.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Hence, historical comparative and interdisciplinary analysis is indispensable for Anthropological studies.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "It is clear that Anthropology gains significant knowledge from History, Sociology Psychology, Political science, Economy and many other Social Sciences.",
+      null,
+      0
+    ],
+    [
+      "h30",
+      "Anthropology and History",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Similarities",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "History studies about the social life of the past. It resorts to written documents to analyse the past culture and Society.It examines how humans live and how their life is deferred in different societies.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Anthropology also deals with the social life of humans. It examines how they lived, how their life changed over time and how they gave birth to different social Institutions like family political systems etc.",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Quote examples of women studies, slavery, migration and impact on present etc",
+      null,
+      0
+    ],
+    [
+      "p0",
+      "Differences",
+      null,
+      0
+    ],
+    [
+      "th0",
+      "History",
+      null,
+      490
+    ],
+    [
+      "h4",
+      "** Anthropology**",
+      null,
+      490
+    ],
+    [
+      "td0",
+      "History is a social science",
+      null,
+      490
+    ],
+    [
+      "td0",
+      "Anthropology is a bio-social science",
+      null,
+      490
+    ],
+    [
+      "td0",
+      "History deals with past",
+      null,
+      490
+    ],
+    [
+      "td0",
+      "It deals with human beings of all time",
+      null,
+      490
+    ],
+    [
+      "td0",
+      "It examine the cause and effect of event",
+      null,
+      490
+    ],
+    [
+      "td0",
+      "Its exam in the socio cultural aspect of the event",
+      null,
+      490
+    ],
+    [
+      "td0",
+      "It uses secondary data",
+      null,
+      490
+    ],
+    [
+      "td0",
+      "It gives importance to primary data",
+      null,
+      490
+    ]
+  ],
+  "external": [],
+  "tables": {
+    "490": [
+      [
+        "History",
+        "Anthropology"
+      ],
+      [
+        "History is a social science",
+        "Anthropology is a bio-social science"
+      ],
+      [
+        "History deals with past",
+        "It deals with human beings of all time"
+      ],
+      [
+        "It examine the cause and effect of event",
+        "Its exam in the socio cultural aspect of the event"
+      ],
+      [
+        "It uses secondary data",
+        "It gives importance to primary data"
+      ]
+    ]
+  }
+}

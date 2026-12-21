@@ -1,0 +1,71 @@
+{
+  "n": 226,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Inside an Inamgaon household",
+  "fossil": false,
+  "recap": "Smaller late houses, changed crops and burial variation require separate tests for mobility, stress and status.",
+  "images": [
+    {
+      "slide": 226,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Inside an Inamgaon household",
+      "image_id": "226-01",
+      "visual_label": "Inamgaon Chalcolithic House Cluster Plan",
+      "file": "assets/images/226/01-inamgaon-chalcolithic-house-cluster-plan.webp",
+      "image_url": "https://www.researchgate.net/profile/Veena-Mushrif/publication/272403915/figure/fig3/AS%3A613448975151133%401523269041897/Line-drawing-of-house-cluster-from-Chalcolithic-site-Inamgaon-H-House-S-Silo-FP-Fire.png",
+      "source_page": "https://www.researchgate.net/figure/Line-drawing-of-house-cluster-from-Chalcolithic-site-Inamgaon-H-House-S-Silo-FP-Fire_fig3_272403915",
+      "source_title": "Line drawing of house cluster from Chalcolithic site Inamgaon (H-House,... | Download Scientific Diagram",
+      "width": 850,
+      "height": 482,
+      "sha256": "4de8b991b98c5551f2c3b9006db151f1474657aa089d94be8da23dd9a0ada24c"
+    },
+    {
+      "slide": 226,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Inside an Inamgaon household",
+      "image_id": "226-02",
+      "visual_label": "Storage Jar from Early Jorwe Phase",
+      "file": "assets/images/226/02-storage-jar-from-early-jorwe-phase.webp",
+      "image_url": "https://cdn.exoticindia.com/images/products/original/books-2019-002/bab255l.jpg",
+      "source_page": "https://www.exoticindiaart.com/book/details/excavations-at-inamgaon-volume-1-part-1-bab255/?srsltid=AfmBOoqE3UHfftZH39hK9H4rTG7vcoDQIKwlQiQ7ORYgn-e_xqCX1fwC",
+      "source_title": "Excavations At Inamgaon: Volume- 1 (Part- 1) | Exotic India Art",
+      "width": 600,
+      "height": 849,
+      "sha256": "8a8a7168a8ecee5317e7150978fd997a18312a38b762273f4d6a0e779c6f5a25"
+    },
+    {
+      "slide": 226,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Inside an Inamgaon household",
+      "image_id": "226-03",
+      "visual_label": "Early Jorwe Phase Burial Jar",
+      "file": "assets/images/226/03-early-jorwe-phase-burial-jar.webp",
+      "image_url": "https://files.yappe.in/place/full/deccan-college-archaeology-museum-132809.webp",
+      "source_page": "https://yappe.in/maharashtra/pune/deccan-college-archaeology-museum/132807",
+      "source_title": "Deccan College - Archaeology Museum - Museum - Pune - Maharashtra | Yappe.in",
+      "width": 462,
+      "height": 1000,
+      "sha256": "f24d17b2c632969663de956ad0df85477e706d0119ea63ee0a0782c0e44e002e"
+    },
+    {
+      "slide": 226,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Inside an Inamgaon household",
+      "image_id": "226-04",
+      "visual_label": "Terracotta Bull Figure from the Indus Valley",
+      "file": "assets/images/226/04-terracotta-bull-figure-from-the-indus-valley.webp",
+      "image_url": "https://jameelcentre.ashmolean.org/media/collection/w800/Collections/Single_Objects/EA/EA_Ch/EA_Ch_4-a-L.jpg",
+      "source_page": "https://jameelcentre.ashmolean.org/collection/4/6739/6741",
+      "source_title": "Ashmolean − Eastern Art Online, Yousef Jameel Centre for Islamic and Asian Art",
+      "width": 800,
+      "height": 600,
+      "sha256": "cd35e5a838d2cc26984b05202b284d601f8f8b82da5bf0b6d8bb8586c77af7ce"
+    }
+  ]
+}

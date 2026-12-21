@@ -1,0 +1,71 @@
+{
+  "n": 300,
+  "paper": 2,
+  "unit": "6.3",
+  "topic": "Development and forests",
+  "title": "Forest policy over time",
+  "fossil": false,
+  "recap": "Track who controls forests, who may use produce and whose claims the state recognises at each stage.",
+  "images": [
+    {
+      "slide": 300,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Forest policy over time",
+      "image_id": "300-01",
+      "visual_label": "Timber Hauling with Elephants in Coorg",
+      "file": "assets/images/300/01-timber-hauling-with-elephants-in-coorg.webp",
+      "image_url": "https://dam.media.un.org/AssetLink/u8384lqs0vv21a1naaomkc51f0awcv3v",
+      "source_page": "https://media.un.org/photo/en/asset/oun7/oun7542131",
+      "source_title": "Development of Resources: Timber Industry in India | UN Photo",
+      "width": 800,
+      "height": 541,
+      "sha256": "cd1f7047689cc30d8509d7e6d6bf4253c870935b8f38a4b989c7efb6359da7c5"
+    },
+    {
+      "slide": 300,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Forest policy over time",
+      "image_id": "300-02",
+      "visual_label": "Kurumbapatti Reserve Forest Signboard",
+      "file": "assets/images/300/02-kurumbapatti-reserve-forest-signboard.webp",
+      "image_url": "https://cdn.download.ams.birds.cornell.edu/api/v2/asset/654256405/640",
+      "source_page": "https://ebird.org/region/L3247113",
+      "source_title": "Oh noes!",
+      "width": 640,
+      "height": 480,
+      "sha256": "5fc269bee036d6fe218c55b7d7baffb357bf1bc2250aef1d8a3f221d6e1f965a"
+    },
+    {
+      "slide": 300,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Forest policy over time",
+      "image_id": "300-03",
+      "visual_label": "Community Forest Stewards in the Himalayas",
+      "file": "assets/images/300/03-community-forest-stewards-in-the-himalayas.webp",
+      "image_url": "https://www.fao.org/media/images/faoinindialibraries/news-images/photo-3-master.jpg?sfvrsn=8dc5684f_1",
+      "source_page": "https://www.fao.org/india/resources/success-stories/sarmoli-jainti-van-panchayat--an-initiative-in-community-managed-forests.-a-case-study-by-malika-virdi/en",
+      "source_title": "Sarmoli-Jainti Van Panchayat: An Initiative in Community-Managed Forests. A Case Study by Malika Virdi",
+      "width": 1080,
+      "height": 554,
+      "sha256": "c35d48872ce3b296c2b72fea8207933223c9afa33c5235d414ec3b4666bc8359"
+    },
+    {
+      "slide": 300,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Forest policy over time",
+      "image_id": "300-04",
+      "visual_label": "Forest Rights Titles Distribution in Bamunigaon",
+      "file": "assets/images/300/04-forest-rights-titles-distribution-in-bamunigaon.webp",
+      "image_url": "https://media.assettype.com/sentinelassam-english/2026-03-13/nwwb5sep/Land-rights-titles-distributed-in-Bamunigaon.jpg?ar=40%3A21&auto=format%2Ccompress&enlarge=true&mode=crop&ogImage=true&overlay=false&overlay_position=bottom&overlay_width=100&w=1200",
+      "source_page": "https://www.sentinelassam.com/north-east-india-news/assam-news/892-forest-land-rights-titles-distributed-in-kamrup-total-reaches-6427-under-forest-rights-act",
+      "source_title": "892 Forest Land Rights Titles Distributed in Kamrup, Total Reaches 6,427 Under Forest Rights Act",
+      "width": 1080,
+      "height": 608,
+      "sha256": "562fcfe101efbd91607e489bea2bbeb60cca54f84785c5988d2be382e071f921"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 78,
+  "paper": 1,
+  "unit": "1.8b",
+  "topic": "World prehistory",
+  "title": "Magdalenian hunters and artists",
+  "fossil": false,
+  "recap": "Bone and antler preserve manufacture and decoration. Site seasonality requires faunal evidence beyond the images.",
+  "images": [
+    {
+      "slide": 78,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Magdalenian hunters and artists",
+      "image_id": "078-01",
+      "visual_label": "Prehistoric Reindeer Engraving",
+      "file": "assets/images/078/01-prehistoric-reindeer-engraving.webp",
+      "image_url": "https://woody.cloudly.space/app/uploads/pyrenees-ariegeoises/2023/04/thumbs/11067/ratio_4_3_medium/gravure-rupestre-de-renne-640x480.webp",
+      "source_page": "https://www.pyrenees-ariegeoises.com/experiences/en-amoureux-autour-de-la-prehistoire/",
+      "source_title": "En amoureux autour de la Préhistoire | Office de Tourisme des Pyrénées Ariégeoises",
+      "width": 640,
+      "height": 480,
+      "sha256": "aa042794bc4efe1680c31ce19cfa2dc08055901ae0d5d1ce0ac1afa72f8e6946"
+    },
+    {
+      "slide": 78,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Magdalenian hunters and artists",
+      "image_id": "078-02",
+      "visual_label": "Ibex‑Shaped Magdalenian Spear‑Thrower",
+      "file": "assets/images/078/02-ibexshaped-magdalenian-spearthrower.webp",
+      "image_url": "https://donsmaps.com/images25/horsebaton.jpg",
+      "source_page": "https://donsmaps.com/masdazil.html",
+      "source_title": "Mas d'Azil Cave - La Grotte du Mas d'Azil",
+      "width": 1080,
+      "height": 546,
+      "sha256": "759a1fdb78d8498eb91461ab3411c5e35696c6c87ea0bda60bcb80f80b5fe319"
+    },
+    {
+      "slide": 78,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Magdalenian hunters and artists",
+      "image_id": "078-03",
+      "visual_label": "Magdalenian Reindeer Bone Harpoons",
+      "file": "assets/images/078/03-magdalenian-reindeer-bone-harpoons.webp",
+      "image_url": "https://p.monumentum.fr/galerie/maxi/00129/129575-english-harpoon-reindeer-bones-some-views-of-the-same-object-satge-magdalenian-locality-archaeological-site-of-the-four-rock-shelters-bruniquels-castle-bruniquel-tarn-et-garonne-franceexcavation-excav.jpg",
+      "source_page": "https://monumentum.fr/monument-historique/pa82000001/bruniquel-site-archeologique-des-quatre-abris-sous-roche-du-chateau-de-bruniquel",
+      "source_title": "Site archéologique des quatre abris sous roche du château de Bruniquel à Bruniquel - PA82000001 - Monumentum",
+      "width": 800,
+      "height": 487,
+      "sha256": "23fcddacbfc03379d63e8b2862690d4e3b0106751055634b44df67269d7af44d"
+    },
+    {
+      "slide": 78,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Magdalenian hunters and artists",
+      "image_id": "078-04",
+      "visual_label": "Groitzsch Slate Plaquette",
+      "file": "assets/images/078/04-groitzsch-slate-plaquette.webp",
+      "image_url": "https://journals.openedition.org/paleo/docannexe/image/3756/img-28-small480.jpg",
+      "source_page": "https://journals.openedition.org/paleo/3756",
+      "source_title": "Upper Palaeolithic portable art objects in Central Germany and supra-regional parallels",
+      "width": 480,
+      "height": 633,
+      "sha256": "d17484ae6ec1872eca8fdd7bc829afde0bee9cb43f59fa807a315975053c965a"
+    }
+  ]
+}

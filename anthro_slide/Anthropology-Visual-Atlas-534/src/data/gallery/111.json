@@ -1,0 +1,71 @@
+{
+  "n": 111,
+  "paper": 1,
+  "unit": "4",
+  "topic": "Politics",
+  "title": "Where states come from",
+  "fossil": false,
+  "recap": "Compare Wittfogel’s water management, Carneiro’s circumscription and conflict accounts of control over surplus.",
+  "images": [
+    {
+      "slide": 111,
+      "paper": 1,
+      "unit": "4",
+      "slide_title": "Where states come from",
+      "image_id": "111-01",
+      "visual_label": "Irrigated Farming in Ancient Mesopotamia",
+      "file": "assets/images/111/01-irrigated-farming-in-ancient-mesopotamia.webp",
+      "image_url": "https://spadok.org.ua/images/mesopotamia/davnia-mesopotamia.jpg",
+      "source_page": "https://spadok.org.ua/ariyi/12-faktiv-pro-shumeriv-i-davniu-mesopotamiiu",
+      "source_title": "12 фактів про шумерів і Давню Месопотамію | SPADOK.ORG.UA",
+      "width": 1080,
+      "height": 846,
+      "sha256": "c3c55baf511b6d8a0140e8f41b24e22ca0f4cd8261f309d49ff0eb25bab3a173"
+    },
+    {
+      "slide": 111,
+      "paper": 1,
+      "unit": "4",
+      "slide_title": "Where states come from",
+      "image_id": "111-02",
+      "visual_label": "Reconstruction of Uruk’s City Center",
+      "file": "assets/images/111/02-reconstruction-of-uruks-city-center.webp",
+      "image_url": "https://vpk.name/file/img/vid-na-centr-shumerskogo-goroda-uruk-arheologicheskaya-rekonstrukciya-hudozhnika-bal-z5fzrwcs-1655122861.jpg",
+      "source_page": "https://vpk.name/images/i609170.html",
+      "source_title": "Вид на центр шумерского города Урук. Археологическая реконструкция художника Балажа Балога. [#609170] - Галерея - ВПК.name",
+      "width": 928,
+      "height": 586,
+      "sha256": "252ec00d03beeb325b50892fe560ea899accf330a952a00dcd31147a4190bdcb"
+    },
+    {
+      "slide": 111,
+      "paper": 1,
+      "unit": "4",
+      "slide_title": "Where states come from",
+      "image_id": "111-03",
+      "visual_label": "Carneiro’s Circumscription and Warfare Hypothesis",
+      "file": "assets/images/111/03-carneiros-circumscription-and-warfare-hypothesis.webp",
+      "image_url": "https://image1.slideserve.com/3012567/carneiro-s-circumscription-and-warfare-hypothesis-l.jpg",
+      "source_page": "https://www.slideserve.com/ciro/chapter-15-powerpoint-ppt-presentation",
+      "source_title": "PPT - Key Transitions in World Prehistory: Understanding Agricultural and Societal Evolution PowerPoint Presentation - ID:3012567",
+      "width": 1024,
+      "height": 768,
+      "sha256": "3272f02697e41e77e5f48e83352870ac595d2f3bfa791b95f59dcbdcd9cb69f3"
+    },
+    {
+      "slide": 111,
+      "paper": 1,
+      "unit": "4",
+      "slide_title": "Where states come from",
+      "image_id": "111-04",
+      "visual_label": "Distribution of Barley Rations Tablet from Girsu",
+      "file": "assets/images/111/04-distribution-of-barley-rations-tablet-from-girsu.webp",
+      "image_url": "https://www.worldhistory.org/img/c/p/1600x900/4853.jpg",
+      "source_page": "https://www.worldhistory.org/image/4853/distribution-of-barley-rations-tablet-from-girsu/",
+      "source_title": "Distribution of Barley Rations Tablet from Girsu - World History Encyclopedia",
+      "width": 1080,
+      "height": 608,
+      "sha256": "1f0bf5d396e01a87ff1b2076ba745bafabbe3cce63fa129aa3f6d2ef3d5465a0"
+    }
+  ]
+}

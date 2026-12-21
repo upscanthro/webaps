@@ -1,0 +1,71 @@
+{
+  "n": 143,
+  "paper": 1,
+  "unit": "8a",
+  "topic": "Fieldwork",
+  "title": "Fieldwork across sites",
+  "fossil": false,
+  "recap": "Haddon’s team combined specialists. Malinowski stressed prolonged participation. Marcus followed connections between sites.",
+  "images": [
+    {
+      "slide": 143,
+      "paper": 1,
+      "unit": "8a",
+      "slide_title": "Fieldwork across sites",
+      "image_id": "143-01",
+      "visual_label": "Group Portrait at Las, Mer Island",
+      "file": "assets/images/143/01-group-portrait-at-las-mer-island.webp",
+      "image_url": "https://collections.maa.cam.ac.uk/media/library_images/web/1010687_N.23139.ACH2_003.png",
+      "source_page": "https://collections.maa.cam.ac.uk/photographs/316411/",
+      "source_title": "Photograph",
+      "width": 1080,
+      "height": 824,
+      "sha256": "5fb06dbf501ea7ef9bcf4d617dbfd4f408b62e57664a9861b64022d55c2b55f4"
+    },
+    {
+      "slide": 143,
+      "paper": 1,
+      "unit": "8a",
+      "slide_title": "Fieldwork across sites",
+      "image_id": "143-02",
+      "visual_label": "Malinowski Among the Trobriand Islanders",
+      "file": "assets/images/143/02-malinowski-among-the-trobriand-islanders.webp",
+      "image_url": "https://derechoaleer.org/media/img/2013/pdd/malinowski-trobriand.jpg",
+      "source_page": "https://derechoaleer.org/blog/2013/01/bienvenidos-al-dominio-publico-malinowski-boas.html",
+      "source_title": "Bienvenidos al Dominio Público: Boas y Malinowski",
+      "width": 650,
+      "height": 421,
+      "sha256": "342b764c9c5e25c655eeb0a09241a1da9203222ade61d1b4f16444da1596a231"
+    },
+    {
+      "slide": 143,
+      "paper": 1,
+      "unit": "8a",
+      "slide_title": "Fieldwork across sites",
+      "image_id": "143-03",
+      "visual_label": "Migrant Workers’ Journey",
+      "file": "assets/images/143/03-migrant-workers-journey.webp",
+      "image_url": "https://media.assettype.com/deccanherald%2Fimport%2Fsites%2Fdh%2Ffiles%2Farticleimages%2F2022%2F08%2F15%2Ffile7f1x0x7dcsn1d4fc4kgi-1135199-1660528598.jpg?ar=40%3A21&auto=format%2Ccompress&mode=crop&ogImage=true&w=1200",
+      "source_page": "https://www.deccanherald.com/india/independence-day-india-at-75-india-s-soul-from-rural-to-urban-1135199.html",
+      "source_title": "India’s soul: From rural to urban",
+      "width": 1080,
+      "height": 618,
+      "sha256": "a8c475fc880a00cdcdfd01d6a9cd41032228b28254920555fca0cf942a821175"
+    },
+    {
+      "slide": 143,
+      "paper": 1,
+      "unit": "8a",
+      "slide_title": "Fieldwork across sites",
+      "image_id": "143-04",
+      "visual_label": "Global Jeans Supply Chain Map",
+      "file": "assets/images/143/04-global-jeans-supply-chain-map.webp",
+      "image_url": "https://media.diercke.net/omeda/D1261_1_deutsch_D1-1_Web300RGB.jpg",
+      "source_page": "https://diercke.de/content/globale-warenketten-am-beispiel-jeans-978-3-14-100800-5-271-4-1",
+      "source_title": "Globale Warenketten (am Beispiel Jeans)-978-3-14-100800-5-271-4-1 | Diercke.de",
+      "width": 867,
+      "height": 1000,
+      "sha256": "d0ffd5f37b6fbef4185288b45b2f5577e1a72e67e406f1b650d5529055e1bbe8"
+    }
+  ]
+}

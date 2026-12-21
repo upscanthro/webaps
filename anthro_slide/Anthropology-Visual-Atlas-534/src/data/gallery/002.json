@@ -1,0 +1,71 @@
+{
+  "n": 2,
+  "paper": 1,
+  "unit": "1.1",
+  "topic": "Scope and development",
+  "title": "From the study to the field",
+  "fossil": false,
+  "recap": "Follow the observer from comparing reports to living locally, then tracing connections across sites.",
+  "images": [
+    {
+      "slide": 2,
+      "paper": 1,
+      "unit": "1.1",
+      "slide_title": "From the study to the field",
+      "image_id": "002-01",
+      "visual_label": "Torres Strait Islander Assistants on Mabuiag Island",
+      "file": "assets/images/002/01-torres-strait-islander-assistants-on-mabuiag-island.webp",
+      "image_url": "https://collections.maa.cam.ac.uk/media/library_images/web/1010440_N.22988.ACH2.opt.png",
+      "source_page": "https://collections.maa.cam.ac.uk/photographs/316260/",
+      "source_title": "Photograph",
+      "width": 1080,
+      "height": 808,
+      "sha256": "ffa7b5ee2941ef63dd9cdb24aaf74caff9f1382e719e2d2d551fce2d9c88cbdd"
+    },
+    {
+      "slide": 2,
+      "paper": 1,
+      "unit": "1.1",
+      "slide_title": "From the study to the field",
+      "image_id": "002-02",
+      "visual_label": "Malinowski’s Field Photography in the Trobriands",
+      "file": "assets/images/002/02-malinowskis-field-photography-in-the-trobriands.webp",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/651fe357005a1a2b2a3d829d/1696605169385-8XK4KOZWFJ3EFEQYZNRM/billy-hancock-669131245-1537372883412.jpg",
+      "source_page": "https://www.casoar.org/du-cote-de-lanthropologie/2018/09/19/2508",
+      "source_title": "Malinowski ou le désamour de la photographie de terrain — CASOAR",
+      "width": 1080,
+      "height": 690,
+      "sha256": "0b2c778615130830ef0d2cb9f6583176a313c587e47a416d49c37954bd3f6564"
+    },
+    {
+      "slide": 2,
+      "paper": 1,
+      "unit": "1.1",
+      "slide_title": "From the study to the field",
+      "image_id": "002-03",
+      "visual_label": "Fieldwork Among the Baka in Cameroon",
+      "file": "assets/images/002/03-fieldwork-among-the-baka-in-cameroon.webp",
+      "image_url": "https://journals.openedition.org/ethnoecologie/docannexe/image/6357/img-11-small580.jpg",
+      "source_page": "https://journals.openedition.org/ethnoecologie/6357",
+      "source_title": "Igor de Garine et l’anthropologie de l’alimentation",
+      "width": 580,
+      "height": 388,
+      "sha256": "f4d639221011c744e1a2e461ffa9d21e2a1df285882fe2b28b5e079e1c9b1a2d"
+    },
+    {
+      "slide": 2,
+      "paper": 1,
+      "unit": "1.1",
+      "slide_title": "From the study to the field",
+      "image_id": "002-04",
+      "visual_label": "Edison Phonograph with Wax Cylinders",
+      "file": "assets/images/002/04-edison-phonograph-with-wax-cylinders.webp",
+      "image_url": "https://p1.liveauctioneers.com/323/82581/42783320_1_x.jpg?height=512&quality=70&version=1448489329",
+      "source_page": "https://www.liveauctioneers.com/item/42783320_edison-phonograph-with-wax-cylinders",
+      "source_title": "Edison Phonograph With Wax Cylinders",
+      "width": 696,
+      "height": 512,
+      "sha256": "fa559555ebba5be417335abdf9205204553904cd41292f955f27e0e013f0d95f"
+    }
+  ]
+}

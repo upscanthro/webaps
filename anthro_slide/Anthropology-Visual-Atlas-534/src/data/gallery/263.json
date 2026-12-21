@@ -1,0 +1,71 @@
+{
+  "n": 263,
+  "paper": 2,
+  "unit": "3.4",
+  "topic": "Religious influence",
+  "title": "Christianity and Indian social life",
+  "fossil": false,
+  "recap": "Distinguish older Kerala Christian traditions from later missionary networks. Conversion can coexist with inherited social distinctions.",
+  "images": [
+    {
+      "slide": 263,
+      "paper": 2,
+      "unit": "3.4",
+      "slide_title": "Christianity and Indian social life",
+      "image_id": "263-01",
+      "visual_label": "St. Thomas Christian Church in Kerala",
+      "file": "assets/images/263/01-st-thomas-christian-church-in-kerala.webp",
+      "image_url": "https://www.sahapedia.org/sites/default/files/010273.jpg",
+      "source_page": "https://www.sahapedia.org/st-thomas-churches-of-kerala",
+      "source_title": "St. Thomas Churches of Kerala | Sahapedia",
+      "width": 1080,
+      "height": 809,
+      "sha256": "4e4ecf81a0b9037c6f9803ba418fc56815edd1b7247e75d5f8eccb7aacdca43c"
+    },
+    {
+      "slide": 263,
+      "paper": 2,
+      "unit": "3.4",
+      "slide_title": "Christianity and Indian social life",
+      "image_id": "263-02",
+      "visual_label": "Sacred Taali Ceremony in Kerala Syrian Christian Wedding",
+      "file": "assets/images/263/02-sacred-taali-ceremony-in-kerala-syrian-christian-weddi.webp",
+      "image_url": "https://i0.wp.com/bigfatweddingsite.wordpress.com/wp-content/uploads/2017/01/kerala-syrian-christian-wedding_20100208_13.jpg?ssl=1",
+      "source_page": "https://bigfatweddingsite.wordpress.com/2017/01/07/the-mallu-syrian-christian-rituals/",
+      "source_title": "The Mallu Syrian Christian Rituals ! – MANGALAYAMAE!!",
+      "width": 900,
+      "height": 599,
+      "sha256": "b063ba3033f5b416a8a304880dcc7bd2f93284a9ddce487695dfb265741681f1"
+    },
+    {
+      "slide": 263,
+      "paper": 2,
+      "unit": "3.4",
+      "slide_title": "Christianity and Indian social life",
+      "image_id": "263-03",
+      "visual_label": "Title Page of Gundert’s Malayalam–English Dictionary",
+      "file": "assets/images/263/03-title-page-of-gunderts-malayalamenglish-dictionary.webp",
+      "image_url": "https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_8661431_000/gallery/images/ldpd_8661431_000_00000003.jpg",
+      "source_page": "https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_8661431_000/",
+      "source_title": "A Malayalam and English dictionary",
+      "width": 800,
+      "height": 1000,
+      "sha256": "7362e8865eb8017b5fa5112c2def89e1e9d29047207dcd23213ae5cf025362d1"
+    },
+    {
+      "slide": 263,
+      "paper": 2,
+      "unit": "3.4",
+      "slide_title": "Christianity and Indian social life",
+      "image_id": "263-04",
+      "visual_label": "London Mission Girls’ Boarding School, Bangalore",
+      "file": "assets/images/263/04-london-mission-girls-boarding-school-bangalore.webp",
+      "image_url": "https://content.ngv.vic.gov.au/retrieve.php?size=1280&type=image&vernonID=12281",
+      "source_page": "https://www.ngv.vic.gov.au/explore/collection/work/12281/",
+      "source_title": "London Mission, Bengalore, Girl's Boarding School, Henry DIXON | NGV",
+      "width": 1080,
+      "height": 791,
+      "sha256": "ea075db224ad0cf56df7625e1669596542f73045e8d862134060a1707c2ffa21"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 332,
+  "paper": 2,
+  "unit": "9.3",
+  "topic": "Regionalism and movements",
+  "title": "Region, ethnicity and communalism",
+  "fossil": false,
+  "recap": "A dispute over jobs may be framed through residence, ethnic membership or religion. Identify the boundary actually being invoked.",
+  "images": [
+    {
+      "slide": 332,
+      "paper": 2,
+      "unit": "9.3",
+      "slide_title": "Region, ethnicity and communalism",
+      "image_id": "332-01",
+      "visual_label": "India’s State Boundaries: 1950 vs. 1956 Reorganisation",
+      "file": "assets/images/332/01-indias-state-boundaries-1950-vs-1956-reorganisation.webp",
+      "image_url": "https://images.indianexpress.com/2025/08/map.jpg",
+      "source_page": "https://indianexpress.com/article/explained/explained-history/what-r-n-ravis-criticism-of-linguistic-states-misses-10162580/lite/",
+      "source_title": "What R N Ravi’s criticism of linguistic states misses | Explained News - The Indian Express",
+      "width": 705,
+      "height": 553,
+      "sha256": "fa57e2c32081522e8b49a2aa9d98bcc144b5c3610864d959df3c6702be506259"
+    },
+    {
+      "slide": 332,
+      "paper": 2,
+      "unit": "9.3",
+      "slide_title": "Region, ethnicity and communalism",
+      "image_id": "332-02",
+      "visual_label": "Ethnic Composition of Manipur",
+      "file": "assets/images/332/02-ethnic-composition-of-manipur.webp",
+      "image_url": "https://figures.academia-assets.com/121266126/figure_001.jpg",
+      "source_page": "https://www.academia.edu/Documents/in/Kuki_Studies",
+      "source_title": "Kuki Studies Research Papers - Academia.edu",
+      "width": 1080,
+      "height": 921,
+      "sha256": "4055a89c58b2ea21993417c917250c9fc26409f7fee6010ef81418f771cbc376"
+    },
+    {
+      "slide": 332,
+      "paper": 2,
+      "unit": "9.3",
+      "slide_title": "Region, ethnicity and communalism",
+      "image_id": "332-03",
+      "visual_label": "All-Faith Harmony Rally in Kolkata",
+      "file": "assets/images/332/03-all-faith-harmony-rally-in-kolkata.webp",
+      "image_url": "https://files.prokerala.com/news/photos/imgs/1024/west-bengal-cm-mamata-banerjee-during-all-faith-1686771.jpg",
+      "source_page": "https://www.prokerala.com/news/photos/west-bengal-cm-mamata-banerjee-during-all-faith-harmony-rally-3646941.html",
+      "source_title": "West Bengal CM Mamata Banerjee during all-faith harmony rally",
+      "width": 1024,
+      "height": 687,
+      "sha256": "4985380818ba5ca3e7d331192b9c858e416ed71b3085183c68472a557029c126"
+    },
+    {
+      "slide": 332,
+      "paper": 2,
+      "unit": "9.3",
+      "slide_title": "Region, ethnicity and communalism",
+      "image_id": "332-04",
+      "visual_label": "ABSU Statehood Rally",
+      "file": "assets/images/332/04-absu-statehood-rally.webp",
+      "image_url": "https://media.assettype.com/deccanherald/import/sites/dh/files/article_images/2016/08/26/566946.jpg?auto=format%2Ccompress&enlarge=true&fit=max&h=675&w=1200",
+      "source_page": "https://www.deccanherald.com/india/2-years-bodo-leaders-restatehood-2083202",
+      "source_title": "2 years on, Bodo leaders to renew statehood protest",
+      "width": 900,
+      "height": 675,
+      "sha256": "bc098b9322810853823278419f87fde18b44281d52905f8347c6c374c7dc81fb"
+    }
+  ]
+}

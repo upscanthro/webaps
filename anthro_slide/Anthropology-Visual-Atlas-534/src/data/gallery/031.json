@@ -1,0 +1,71 @@
+{
+  "n": 31,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Homo erectus beyond Africa",
+  "fossil": false,
+  "recap": "Early Eurasian occupation did not require a fully developed Acheulean toolkit at every site.",
+  "images": [
+    {
+      "slide": 31,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo erectus beyond Africa",
+      "image_id": "031-01",
+      "visual_label": "Early Homo Migrations Map",
+      "file": "assets/images/031/01-early-homo-migrations-map.webp",
+      "image_url": "https://becominghuman.org/wp-content/uploads/2019/10/bh-migration-map-science.jpg",
+      "source_page": "https://becominghuman.org/pathways-to-discovery/the-human-diaspora/early-migrations/",
+      "source_title": "Early Migrations—The Genus Homo Leaving Africa • Becoming Human",
+      "width": 900,
+      "height": 631,
+      "sha256": "55d85d3695cd2a259cdacb094fb1a79f1e9fa3a7812b5ad2acb75334823cb069"
+    },
+    {
+      "slide": 31,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo erectus beyond Africa",
+      "image_id": "031-02",
+      "visual_label": "Dmanisi Archaeological Site",
+      "file": "assets/images/031/02-dmanisi-archaeological-site.webp",
+      "image_url": "https://nationalgeographic.ge/app/uploads/2020/04/01_Dmanisi-4.jpg",
+      "source_page": "https://bade.ge/topic/4450-zezva-da-mzia/",
+      "source_title": "ზეზვა და მზია - ზოგადი დისკუსიები - სადისკუსიო ბადე",
+      "width": 1080,
+      "height": 608,
+      "sha256": "e030c2bb39dc99847819ba15eb80d9aa5f2e273e4dcf40d6aef94476d982918a"
+    },
+    {
+      "slide": 31,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo erectus beyond Africa",
+      "image_id": "031-03",
+      "visual_label": "Dubois’s Trinil Discoveries",
+      "file": "assets/images/031/03-duboiss-trinil-discoveries.webp",
+      "image_url": "https://www.frontiersin.org/files/Articles/1413780/fnsys-18-1413780-HTML/image_m/fnsys-18-1413780-g001.jpg",
+      "source_page": "https://www.frontiersin.org/journals/systems-neuroscience/articles/10.3389/fnsys.2024.1413780/full",
+      "source_title": "Frontiers | Variation and convergence in the morpho-functional properties of the mammalian neocortex",
+      "width": 839,
+      "height": 1000,
+      "sha256": "362c903a5c569417bff9010eb34477421ea367ef0acd0cd63f1223a500ad0354"
+    },
+    {
+      "slide": 31,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo erectus beyond Africa",
+      "image_id": "031-04",
+      "visual_label": "Zhoukoudian Peking Man Cave Entrance",
+      "file": "assets/images/031/04-zhoukoudian-peking-man-cave-entrance.webp",
+      "image_url": "https://world-heritage.s3-ap-northeast-1.amazonaws.com/img/1493843122_imgF1492437804_28682231176_fbccf6511f_c.jpg",
+      "source_page": "https://si-p.net/heritages/968",
+      "source_title": "北京原人化石出土の周口店遺跡 | 世界遺産プラス | 世界遺産をもっと楽しむためのソーシャルメディア",
+      "width": 800,
+      "height": 534,
+      "sha256": "e53fd56ee39b4ddb69e99505953f4dfbda4b15fe7c5120b7535133f8b214fa3d"
+    }
+  ]
+}

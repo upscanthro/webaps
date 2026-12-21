@@ -1,0 +1,71 @@
+{
+  "n": 39,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "A. afarensis · Lucy",
+  "fossil": true,
+  "recap": "Locomotor change preceded major brain expansion. Species range roughly 3.85–2.95 Ma.",
+  "images": [
+    {
+      "slide": 39,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "A. afarensis · Lucy",
+      "image_id": "039-01",
+      "visual_label": "Lucy • partial skeleton",
+      "file": "assets/images/039/01-lucy-partial-skeleton.webp",
+      "image_url": "https://www.americanscientist.org/sites/americanscientist.org/files/2024-112-6-326-spotlight-2-figrt.jpg",
+      "source_page": "https://www.americanscientist.org/article/paleo-anthropology%E2%80%99s-superstar",
+      "source_title": "Paleo-anthropology’s Superstar | American Scientist",
+      "width": 495,
+      "height": 610,
+      "sha256": "515a1ecf9ed08d128b2fe6231c00b3ed11e86d5ca0f61147383f79f7539c0c6a"
+    },
+    {
+      "slide": 39,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "A. afarensis · Lucy",
+      "image_id": "039-02",
+      "visual_label": "Compare the pelvis and lower limbs",
+      "file": "assets/images/039/02-compare-the-pelvis-and-lower-limbs.webp",
+      "image_url": "https://www.svt-lycee-elorn.ovh/images/phototheque/biosciences/biologie_organisme/hominisation/fulls/bipedie2.png",
+      "source_page": "https://www.svt-lycee-elorn.ovh/hominisation.php",
+      "source_title": "hominisation",
+      "width": 1080,
+      "height": 811,
+      "sha256": "1e4b14d4d485a5f0e2831f50de177d7b44b8f00ed7dc1c69719c441756122afd"
+    },
+    {
+      "slide": 39,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "A. afarensis · Lucy",
+      "image_id": "039-03",
+      "visual_label": "Leg muscles and single-leg support",
+      "file": "assets/images/039/03-leg-muscles-and-single-leg-support.webp",
+      "image_url": "https://static.independent.co.uk/2023/06/14/00/13142357-b89cf559-773f-4e7b-97cd-b3b701eedc4f.png?fit=crop&height=1200&width=1200",
+      "source_page": "https://www.independent.co.uk/news/uk/university-of-cambridge-east-africa-b2357008.html",
+      "source_title": "Human ancestor Lucy ‘had knee joints that allowed her to walk fully upright’ | The Independent",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "4b2294d2c612c48eea3e587190359df7557b9cdd545943fbe20d3eabec2497d3"
+    },
+    {
+      "slide": 39,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "A. afarensis · Lucy",
+      "image_id": "039-04",
+      "visual_label": "Examining the evidence in the field",
+      "file": "assets/images/039/04-examining-the-evidence-in-the-field.webp",
+      "image_url": "https://cfee.hypotheses.org/files/2014/12/johanson-taieb-Lucy-au-camp-1974.jpg",
+      "source_page": "https://cfee.hypotheses.org/105",
+      "source_title": "Conférences de Maurice Taieb : Lucy, et après / Lectures by Maurice Taieb: Lucy, and then – UN ŒIL SUR LA CORNE / AN EYE ON THE HORN",
+      "width": 1080,
+      "height": 706,
+      "sha256": "0ee116f2016eee9071868d2d82f6e33f32408933d772826cc173d8babdc29b1a"
+    }
+  ]
+}

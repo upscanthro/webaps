@@ -1,0 +1,71 @@
+{
+  "n": 16,
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and posture",
+  "title": "Balancing on one leg",
+  "fossil": false,
+  "recap": "Hip abductors limit pelvic drop. Upright walking frees the hands but concentrates loads on the spine and lower limbs.",
+  "images": [
+    {
+      "slide": 16,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Balancing on one leg",
+      "image_id": "016-01",
+      "visual_label": "Gluteus Medius Strength and Pelvic Alignment",
+      "file": "assets/images/016/01-gluteus-medius-strength-and-pelvic-alignment.webp",
+      "image_url": "https://4.bp.blogspot.com/-pkz5psUgeaM/VvWVsYe3bLI/AAAAAAAAAQg/tykWC2gxYEIkc1cOEjn4ll09w3mmnxQNw/s1600/gluteus-medius.jpg",
+      "source_page": "https://bonnesantephysio.blogspot.com/2016/03/performance-series-frame-skiers-part-1.html",
+      "source_title": "Bonne Sante Physiotherapy & Massage: Performance Series: 'A'- Frame skiers: Part 1",
+      "width": 822,
+      "height": 1000,
+      "sha256": "a130c4b4cbda3d0b55e1c33f68ab4cbf503c1135df213811d02eb2e30c3ed52a"
+    },
+    {
+      "slide": 16,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Balancing on one leg",
+      "image_id": "016-02",
+      "visual_label": "Distal Femur Bicondylar Angle Comparison",
+      "file": "assets/images/016/02-distal-femur-bicondylar-angle-comparison.webp",
+      "image_url": "https://static.wixstatic.com/media/50775f_aa4b9f91584d486b9780f26a4df7be0a~mv2.jpg/v1/fill/w_740%2Ch_746%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/50775f_aa4b9f91584d486b9780f26a4df7be0a~mv2.jpg",
+      "source_page": "https://www.thegrandexperiment.com/lucy",
+      "source_title": "Lucy | The Grand Experiment",
+      "width": 740,
+      "height": 746,
+      "sha256": "ffad9d893fe3ba50d0fc065ab944cba25f3eaed305d32c833207a762923f172e"
+    },
+    {
+      "slide": 16,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Balancing on one leg",
+      "image_id": "016-03",
+      "visual_label": "Walking Center of Mass and Leg Forces",
+      "file": "assets/images/016/03-walking-center-of-mass-and-leg-forces.webp",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1ba5/3922835/3666d384a4e6/JEB091587F1.jpg",
+      "source_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3922835/",
+      "source_title": "Checking your browser - reCAPTCHA",
+      "width": 829,
+      "height": 714,
+      "sha256": "162a09bcd8d1659104d06533148900329ff214df3de2eb808e95f5775c93e112"
+    },
+    {
+      "slide": 16,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Balancing on one leg",
+      "image_id": "016-04",
+      "visual_label": "Gait Cycle Phases and Events",
+      "file": "assets/images/016/04-gait-cycle-phases-and-events.webp",
+      "image_url": "https://www.frontiersin.org/files/Articles/605282/fneur-11-605282-HTML-r2/image_m/fneur-11-605282-g002.jpg",
+      "source_page": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2020.605282/full",
+      "source_title": "Frontiers | Clinical 3-D Gait Assessment of Patients With Polyneuropathy Associated With Hereditary Transthyretin Amyloidosis",
+      "width": 867,
+      "height": 510,
+      "sha256": "19570a3e6e08a2218f7fbdc7bbeb1c04a2b87c1c235d2982eb39959b35cb8307"
+    }
+  ]
+}

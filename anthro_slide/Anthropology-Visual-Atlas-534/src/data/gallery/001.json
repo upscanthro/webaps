@@ -1,0 +1,71 @@
+{
+  "n": 1,
+  "paper": 1,
+  "unit": "1.1",
+  "topic": "Scope and development",
+  "title": "One meal, four branches",
+  "fossil": false,
+  "recap": "Who eats first reveals rank. Compare names, residues and wear before reconstructing a diet.",
+  "images": [
+    {
+      "slide": 1,
+      "paper": 1,
+      "unit": "1.1",
+      "slide_title": "One meal, four branches",
+      "image_id": "001-01",
+      "visual_label": "Serving a family meal",
+      "file": "assets/images/001/01-serving-a-family-meal.webp",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/699232ed51266a237bbec031/1777204727986-LK0QCIN3UPPX2YUUH78P/Gemini_Generated_Image_e54qsue54qsue54q.png?format=750w",
+      "source_page": "https://www.primalist.in/health/science-behind-eating-on-the-floor",
+      "source_title": "Why Do Indians Sit on the Floor to Eat? The Science Behind the Tradition — Primalist",
+      "width": 750,
+      "height": 418,
+      "sha256": "d096135d67b13fd22d476979316bf317580989ca79d8430617aba1fb14f52ced"
+    },
+    {
+      "slide": 1,
+      "paper": 1,
+      "unit": "1.1",
+      "slide_title": "One meal, four branches",
+      "image_id": "001-02",
+      "visual_label": "Charred grains under magnification",
+      "file": "assets/images/001/02-charred-grains-under-magnification.webp",
+      "image_url": "https://p.statickksmg.com/cont/2025/01/01/V3u3tL1e6YmVJhgc_734961e4-0a74-33e4-bc1e-7aad5ed8db54.png",
+      "source_page": "https://www.kankanews.com/detail/Z5wgDaL8D2D",
+      "source_title": "一米地层浓缩一万年 目前考古发现的最早水稻田_中国考古报道_看看新闻网",
+      "width": 1080,
+      "height": 605,
+      "sha256": "d34714966b40cbc7f076e4e0e43b1d680ee333d4cfa420967007df22a136099d"
+    },
+    {
+      "slide": 1,
+      "paper": 1,
+      "unit": "1.1",
+      "slide_title": "One meal, four branches",
+      "image_id": "001-03",
+      "visual_label": "Tooth wear under magnification",
+      "file": "assets/images/001/03-tooth-wear-under-magnification.webp",
+      "image_url": "https://www.atapuerca.org/media/IMAGENES/70BD6D2A-ECCB-3672-E74317D2562DAD3F.JPG",
+      "source_page": "https://www.atapuerca.org/es/ficha/Z9CDE8232-ECC4-06F7-F77D7D490AE5B865/ampliando-horizontes-en-el-estudio-de-la-dieta-prehistorica",
+      "source_title": "Ampliando horizontes en el estudio de la dieta prehistórica",
+      "width": 900,
+      "height": 884,
+      "sha256": "e7ace76ca50f75333ecda351f695cfa193749572b9e3ff0c78e29741d04bb6a1"
+    },
+    {
+      "slide": 1,
+      "paper": 1,
+      "unit": "1.1",
+      "slide_title": "One meal, four branches",
+      "image_id": "001-04",
+      "visual_label": "Serving order at a communal meal",
+      "file": "assets/images/001/04-serving-order-at-a-communal-meal.webp",
+      "image_url": "https://storage.googleapis.com/48877118-7272-4a4d-b302-0465d8aa4548/52ffa40f-c7cc-4059-9dcd-f256583c9b43/5fd0fb28-73af-4243-960a-2150e4cf896e.jpg",
+      "source_page": "https://top10sense.com/famous-temples-in-chennai-discover-the-citys-sacred-heritage/",
+      "source_title": "Famous Temples in Chennai: Discover the City's Sacred Heritage - Top10Sense",
+      "width": 1080,
+      "height": 617,
+      "sha256": "6beb63e517e2e32dd952d8ab96bbc3b700dfd1d104701b87d40e7ad7997b2670"
+    }
+  ]
+}

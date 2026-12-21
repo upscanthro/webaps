@@ -1,0 +1,71 @@
+{
+  "n": 51,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Homo erectus · Dmanisi",
+  "fossil": true,
+  "recap": "Early dispersal beyond Africa occurred with simple core-and-flake technologies. Large brains and handaxes were not prerequisites.",
+  "images": [
+    {
+      "slide": 51,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo erectus · Dmanisi",
+      "image_id": "051-01",
+      "visual_label": "Dmanisi Skull 5 Fossils",
+      "file": "assets/images/051/01-dmanisi-skull-5-fossils.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Dmanisi_fossils_D4500_%2B_D2600.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3ADmanisi_fossils_D4500_%2B_D2600.jpg",
+      "source_title": "File:Dmanisi fossils D4500 + D2600.jpg - Wikimedia Commons",
+      "width": 1080,
+      "height": 810,
+      "sha256": "481d69449c37917ce90abce1f23072706a65ad31ecb9675c8cbbe6af0f7bb9a9"
+    },
+    {
+      "slide": 51,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo erectus · Dmanisi",
+      "image_id": "051-02",
+      "visual_label": "Homo erectus Dmanisi Skull",
+      "file": "assets/images/051/02-homo-erectus-dmanisi-skull.webp",
+      "image_url": "https://www.dlt.ncssm.edu/tiger/360views/Hominid_Skull-Homo_erectus_Dmanisi_1200x900/images/Hominid_Skull-Homo_erectus_%28ergaster%29_Dmanisi_024.JPG",
+      "source_page": "https://www.dlt.ncssm.edu/tiger/360views/Hominid_Skull-Homo_erectus_Dmanisi_1200x900/index.html",
+      "source_title": "360° View Hominid Skull - Homo erectus \"Dmanisi\"",
+      "width": 1080,
+      "height": 720,
+      "sha256": "ffcb9914f1404e5fbebce930745bb347dcf9976957fad64e8d7136de884b5348"
+    },
+    {
+      "slide": 51,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo erectus · Dmanisi",
+      "image_id": "051-03",
+      "visual_label": "D3444 Cranium and D3900 Mandible from Dmanisi",
+      "file": "assets/images/051/03-d3444-cranium-and-d3900-mandible-from-dmanisi.webp",
+      "image_url": "https://marckissel.netlify.app/img/D3444.JPG",
+      "source_page": "https://marckissel.netlify.app/post/advent-of-hominins-day-sixteen-d3444/",
+      "source_title": "advent-of-hominins-day-sixteen-D3444 | Marc Kissel's Website",
+      "width": 529,
+      "height": 799,
+      "sha256": "6b1647f08913021eaa3e1f4ded07a84699ec91f2f1c2f00a09f3151e7951c92f"
+    },
+    {
+      "slide": 51,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo erectus · Dmanisi",
+      "image_id": "051-04",
+      "visual_label": "Dmanisi Oldowan Stone Tools",
+      "file": "assets/images/051/04-dmanisi-oldowan-stone-tools.webp",
+      "image_url": "https://antropogenez.ru/uploads/pics/dmanisi3.jpg",
+      "source_page": "https://antropogenez.ru/single-news/article/103/",
+      "source_title": "Так в Африке или в Евразии возник Homo erectus? - Антропогенез.РУ",
+      "width": 636,
+      "height": 396,
+      "sha256": "5312ccacef620d7c8dc3d4f581e2ae95417c7656564d5419a769703838d9d166"
+    }
+  ]
+}

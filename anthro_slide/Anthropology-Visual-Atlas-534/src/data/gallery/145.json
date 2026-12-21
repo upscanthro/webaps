@@ -1,0 +1,71 @@
+{
+  "n": 145,
+  "paper": 1,
+  "unit": "8b",
+  "topic": "Method logic",
+  "title": "Designing a migration study",
+  "fossil": false,
+  "recap": "A life-course approach guides interviews. A residence calendar dates moves. Compare the sequence with transport records.",
+  "images": [
+    {
+      "slide": 145,
+      "paper": 1,
+      "unit": "8b",
+      "slide_title": "Designing a migration study",
+      "image_id": "145-01",
+      "visual_label": "Inter-state Migration Patterns in India (2011)",
+      "file": "assets/images/145/01-inter-state-migration-patterns-in-india-2011.webp",
+      "image_url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41558-021-01105-7/MediaObjects/41558_2021_1105_Fig1_HTML.png",
+      "source_page": "https://www.nature.com/articles/s41558-021-01105-7",
+      "source_title": "Climate hazards are threatening vulnerable migrants in Indian megacities | Nature Climate Change",
+      "width": 675,
+      "height": 685,
+      "sha256": "06243f613fdfd7d4812628be81eef2d7854daaacc8c616c4c2ba4d40071b3c78"
+    },
+    {
+      "slide": 145,
+      "paper": 1,
+      "unit": "8b",
+      "slide_title": "Designing a migration study",
+      "image_id": "145-02",
+      "visual_label": "Door-to-Door Census Survey in Bhatkal",
+      "file": "assets/images/145/02-door-to-door-census-survey-in-bhatkal.webp",
+      "image_url": "https://sahilonline.org/storage/2026/mar26/img-20260324-wa0002.jpg",
+      "source_page": "https://sahilonline.org/bhatkal-first-phase-of-census-from-april-1-door-to-door-survey-from-april-16",
+      "source_title": "Bhatkal: First phase of Census from April 1; door-to-door survey from April 16",
+      "width": 1024,
+      "height": 572,
+      "sha256": "191cf24de51416e72ae7ca1b1bb86ee8a1906f9d1b494792d0a9fd10ed0cb0d0"
+    },
+    {
+      "slide": 145,
+      "paper": 1,
+      "unit": "8b",
+      "slide_title": "Designing a migration study",
+      "image_id": "145-03",
+      "visual_label": "Migrant Family at Bengaluru Bus Station",
+      "file": "assets/images/145/03-migrant-family-at-bengaluru-bus-station.webp",
+      "image_url": "https://media.assettype.com/deccanherald%2Fimport%2Fsites%2Fdh%2Ffiles%2Farticleimages%2F2021%2F08%2F17%2Ffile7bfd5ymtmsm19892d2b7-928532-1629184004.jpg?auto=format%2Ccompress&fit=max&w=undefined",
+      "source_page": "https://www.deccanherald.com/india/karnataka/bengaluru/what-brings-so-many-migrants-to-bengaluru-928532.html",
+      "source_title": "What brings so many migrants to Bengaluru?",
+      "width": 1080,
+      "height": 666,
+      "sha256": "c9a6e4b13de88412d3dbde02568979d8b2d6b595c6f946818b57cc9096a863e7"
+    },
+    {
+      "slide": 145,
+      "paper": 1,
+      "unit": "8b",
+      "slide_title": "Designing a migration study",
+      "image_id": "145-04",
+      "visual_label": "Sampling Hierarchy Diagram",
+      "file": "assets/images/145/04-sampling-hierarchy-diagram.webp",
+      "image_url": "https://www.nlm.nih.gov/oet/ed/stats/img/Sampling.png",
+      "source_page": "https://www.nlm.nih.gov/oet/ed/stats/02-100.html",
+      "source_title": "Finding and Using Health Statistics",
+      "width": 1080,
+      "height": 755,
+      "sha256": "3bc07f93a2796437e9370347e839379c600d8fd2c9bdd8e2ddcc9ab90b550a6c"
+    }
+  ]
+}

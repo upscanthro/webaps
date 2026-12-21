@@ -1,0 +1,71 @@
+{
+  "n": 232,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Regionalisation and ancestry",
+  "fossil": false,
+  "recap": "The Rakhigarhi genome records one individual. Settlement change, ancestry and spoken language require different evidence.",
+  "images": [
+    {
+      "slide": 232,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Regionalisation and ancestry",
+      "image_id": "232-01",
+      "visual_label": "Late Harappan and Contemporary Cultures Map",
+      "file": "assets/images/232/01-late-harappan-and-contemporary-cultures-map.webp",
+      "image_url": "https://time.graphics/uploadedFiles/500/d8/fc/d8fc630346d466f778375e97d3d932f1.png",
+      "source_page": "https://time.graphics/period/2688457",
+      "source_title": "Jhukar and Jhangar culture (jan 1, 1900 BC – jan 1, 1500 BC) (Timeline)",
+      "width": 500,
+      "height": 500,
+      "sha256": "6f72782b873813130a072468b2b8ccafa3b4d6b764065a53df982a6e9e9a3e7e"
+    },
+    {
+      "slide": 232,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Regionalisation and ancestry",
+      "image_id": "232-02",
+      "visual_label": "Harappan ‘Mystery Couple’ Joint Burial",
+      "file": "assets/images/232/02-harappan-mystery-couple-joint-burial.webp",
+      "image_url": "https://ichef.bbci.co.uk/news/976/cpsprodpb/18197/production/_105111789_mediaitem82324483.jpg",
+      "source_page": "https://www.bbc.co.uk/news/world-asia-india-46806084",
+      "source_title": "Harappa grave of ancient 'couple' reveals secrets - BBC News",
+      "width": 976,
+      "height": 549,
+      "sha256": "ba7ce554c599cf90b0ef6873a539a1ee23450371cf30ccfa84ddf44d60e4cd9b"
+    },
+    {
+      "slide": 232,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Regionalisation and ancestry",
+      "image_id": "232-03",
+      "visual_label": "Harappan Cemetery H Pottery Urns",
+      "file": "assets/images/232/03-harappan-cemetery-h-pottery-urns.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Cemetery_H_Pottery.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3ACemetery_H_Pottery.png",
+      "source_title": "File:Cemetery H Pottery.png - Wikimedia Commons",
+      "width": 1080,
+      "height": 662,
+      "sha256": "1387780626287a648548b389de7941f9255668a236c5834f369de589e07bd76c"
+    },
+    {
+      "slide": 232,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Regionalisation and ancestry",
+      "image_id": "232-04",
+      "visual_label": "Genetic Structure of West Maharashtra Populations",
+      "file": "assets/images/232/04-genetic-structure-of-west-maharashtra-populations.webp",
+      "image_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-020-66953-3/MediaObjects/41598_2020_66953_Fig2_HTML.png",
+      "source_page": "https://www.nature.com/articles/s41598-020-66953-3",
+      "source_title": "Novel insights on demographic history of tribal and caste groups from West Maharashtra (India) using genome-wide data | Scientific Reports",
+      "width": 685,
+      "height": 501,
+      "sha256": "ec32903eee0b2e5106c9a03ea81d43af2091f17995828988cdc39134470da695"
+    }
+  ]
+}

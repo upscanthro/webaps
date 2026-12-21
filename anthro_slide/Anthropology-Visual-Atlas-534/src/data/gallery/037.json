@@ -1,0 +1,71 @@
+{
+  "n": 37,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Ardipithecus ramidus",
+  "fossil": true,
+  "recap": "Wooded habitat and mixed locomotion challenge an exclusively open-savanna origin for walking.",
+  "images": [
+    {
+      "slide": 37,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Ardipithecus ramidus",
+      "image_id": "037-01",
+      "visual_label": "Ardi Fossilized Skeleton Fragments",
+      "file": "assets/images/037/01-ardi-fossilized-skeleton-fragments.webp",
+      "image_url": "https://www.age-of-the-sage.org/evolution/ardi_bones.jpg",
+      "source_page": "https://www.age-of-the-sage.org/evolution/ardi_fossilized_skeleton.html",
+      "source_title": "Ardi human evolution Ardipithecus ramidus hominid fossil skeleton find",
+      "width": 600,
+      "height": 400,
+      "sha256": "6a1907b2182d6b13002a7b090776b80f57443930f9e8a702ec4afacaba995aef"
+    },
+    {
+      "slide": 37,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Ardipithecus ramidus",
+      "image_id": "037-02",
+      "visual_label": "Ardipithecus ramidus Foot Reconstruction",
+      "file": "assets/images/037/02-ardipithecus-ramidus-foot-reconstruction.webp",
+      "image_url": "https://science20.com/files/images/Ardipithecus%20ramidus%20digitally%20rendered%20composite%20foot.jpg",
+      "source_page": "https://www.science20.com/news_articles/meet_ardipithecus_ramidus_early_hominid_common_ancestor_was_neither_chimp_nor_human_says_study",
+      "source_title": "Meet Ardipithecus Ramidus - Early Hominid Common Ancestor Was Neither Chimp Nor Human, Says Study | Science 2.0",
+      "width": 783,
+      "height": 1000,
+      "sha256": "127a713b097d153f6c67113dde0d377caf1dcba0e0e44e57884af6333411cafc"
+    },
+    {
+      "slide": 37,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Ardipithecus ramidus",
+      "image_id": "037-03",
+      "visual_label": "Ardipithecus ramidus Pelvis Reconstruction",
+      "file": "assets/images/037/03-ardipithecus-ramidus-pelvis-reconstruction.webp",
+      "image_url": "https://earimediaprodweb.azurewebsites.net/Api/v1/Multimedia/8009d87a-5073-45d8-80d0-2f37a9a49a4f/Rendition/low-res/Content/Public",
+      "source_page": "https://www.eurekalert.org/multimedia/710171",
+      "source_title": "Before 'Lucy,' There Was 'Ardi:' First Major Analysis of One of Earliest Known Hominids (2 of 5) [IMAGE] | EurekAlert! Science News Releases",
+      "width": 400,
+      "height": 495,
+      "sha256": "023d07566ed0ecaa72c390fc194014e738fc63c4e9256ea22483649d2bf5c97e"
+    },
+    {
+      "slide": 37,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Ardipithecus ramidus",
+      "image_id": "037-04",
+      "visual_label": "Ardipithecus ramidus in Prehistoric Forest",
+      "file": "assets/images/037/04-ardipithecus-ramidus-in-prehistoric-forest.webp",
+      "image_url": "https://cdn.sci.news/images/enlarge/image_1675e-Ardipithecus-ramidus.jpg",
+      "source_page": "https://www.sci.news/archaeology/ardipithecus-ramidus-hand-09397.html",
+      "source_title": "4.4-Million-Year-Old Ardipithecus Hand Reveals ‘Big Evolutionary Jump’ | Sci.News",
+      "width": 1080,
+      "height": 720,
+      "sha256": "81dfc39a47f00b2223f9139b2694983ddb062a502511d927c1d429fd229ab968"
+    }
+  ]
+}

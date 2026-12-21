@@ -1,0 +1,71 @@
+{
+  "n": 217,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Mesolithic composite tools",
+  "fossil": false,
+  "recap": "A microlith may be one component in a longer tool. Resin and wear can connect isolated stone pieces to use.",
+  "images": [
+    {
+      "slide": 217,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Mesolithic composite tools",
+      "image_id": "217-01",
+      "visual_label": "Geometric Microlithic Armatures in the Mesolithic",
+      "file": "assets/images/217/01-geometric-microlithic-armatures-in-the-mesolithic.webp",
+      "image_url": "https://www.costalissoio.it/sitovech/mesol2.jpg",
+      "source_page": "https://www.costalissoio.it/sitovech/mestesto.htm",
+      "source_title": "Introduzione",
+      "width": 600,
+      "height": 448,
+      "sha256": "dcb0c79b79e23525bb763fdebc67806f49b90a69dd4caf8a4dd2b20158805405"
+    },
+    {
+      "slide": 217,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Mesolithic composite tools",
+      "image_id": "217-02",
+      "visual_label": "Rönneholm Arrow with Microlith Barbs",
+      "file": "assets/images/217/02-ronneholm-arrow-with-microlith-barbs.webp",
+      "image_url": "https://www.sciencelearn.org.nz/_next/image?q=70&url=https%3A%2F%2Fwww.datocms-assets.com%2F117510%2F1781647095-biozone_art_02_stone-tool-technology_mesolithic-arrow.png&w=3840",
+      "source_page": "https://www.sciencelearn.org.nz/",
+      "source_title": "Science Learning Hub",
+      "width": 1080,
+      "height": 806,
+      "sha256": "4ef172f4b525d1e1438c0996fd71c438237ec0fc77869bb8f5205f36f5c88966"
+    },
+    {
+      "slide": 217,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Mesolithic composite tools",
+      "image_id": "217-03",
+      "visual_label": "Mesolithic Microlith Collection",
+      "file": "assets/images/217/03-mesolithic-microlith-collection.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Mesolithic_and_Microliths.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3AMesolithic_and_Microliths.jpg",
+      "source_title": "File:Mesolithic and Microliths.jpg - Wikimedia Commons",
+      "width": 1024,
+      "height": 768,
+      "sha256": "594719917ca569e9cd4ec76ea1cfa96a84432dd8fac014ea20d08ed7d893ec67"
+    },
+    {
+      "slide": 217,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Mesolithic composite tools",
+      "image_id": "217-04",
+      "visual_label": "Mesolithic Portland Chert Bladelets and Core",
+      "file": "assets/images/217/04-mesolithic-portland-chert-bladelets-and-core.webp",
+      "image_url": "https://files.ekmcdn.com/kcl45/images/a-lot-of-12-x-mesolithic-portland-flaked-chert-bladelets-core-portland-bill-dorset-n118-4467-p.jpg",
+      "source_page": "https://kcl-antiquities.co.uk/a-lot-of-12-x-mesolithic-portland-flaked-chert-bladelets--core-portland-bill-dorset-n118-4467-p.asp",
+      "source_title": "A lot of 12 x Mesolithic Portland flaked Chert Bladelets & Core Portland Bill Dorset N118",
+      "width": 1000,
+      "height": 596,
+      "sha256": "a51392b0569bb797c5864bb204f6e0380f7c08bbf7a0a631e0b942328920116b"
+    }
+  ]
+}

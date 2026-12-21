@@ -1,0 +1,71 @@
+{
+  "n": 186,
+  "paper": 1,
+  "unit": "10",
+  "topic": "Growth and ageing",
+  "title": "Prenatal development",
+  "fossil": false,
+  "recap": "After fertilisation, major organ formation concentrates in weeks 3–8. The fetal period begins in week 9.",
+  "images": [
+    {
+      "slide": 186,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Prenatal development",
+      "image_id": "186-01",
+      "visual_label": "Early Embryonic Cleavage and Blastocyst Formation",
+      "file": "assets/images/186/01-early-embryonic-cleavage-and-blastocyst-formation.webp",
+      "image_url": "https://w1.med.cmu.ac.th/obgyn/files/2023/10/the-image-shows-a-diagram-depicting-zygote-cleavag.png",
+      "source_page": "https://w1.med.cmu.ac.th/obgyn/lecturestopics/51146/",
+      "source_title": "Conception: Fertilization and early embryogenesis - Department of Obstetrics and Gynecology Faculty of Medicine Chiang Mai University",
+      "width": 528,
+      "height": 486,
+      "sha256": "cb577d9448ff89227acd4b7641ab555fb2a689cc05b41a359f0b88a43f66b90a"
+    },
+    {
+      "slide": 186,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Prenatal development",
+      "image_id": "186-02",
+      "visual_label": "Blastocyst Implantation Stages",
+      "file": "assets/images/186/02-blastocyst-implantation-stages.webp",
+      "image_url": "https://www.frontiersin.org/files/Articles/1061766/xml-images/fendo-13-1061766-g001.webp",
+      "source_page": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2022.1061766/full",
+      "source_title": "Frontiers | Recurrent implantation failure: A comprehensive summary from etiology to treatment",
+      "width": 1080,
+      "height": 755,
+      "sha256": "955690692e6041347e10326579be2a6b2f1fe3c134fb2ab1a52e756cf7ab0703"
+    },
+    {
+      "slide": 186,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Prenatal development",
+      "image_id": "186-03",
+      "visual_label": "Embryological Milestones During the Prenatal Period",
+      "file": "assets/images/186/03-embryological-milestones-during-the-prenatal-period.webp",
+      "image_url": "https://cdn.lecturio.com/assets/Embryological-milestones-during-the-prenatal-period-2048x1035.png",
+      "source_page": "https://www.lecturio.com/blog/how-to-study-embryology-in-medical-school-tips-and-tricks/",
+      "source_title": "How to Study Embryology in Medical School: Tips and Tricks | Lecturio",
+      "width": 1080,
+      "height": 546,
+      "sha256": "1ef2d5f16c12b5cd6b85862eb94ef1856fad3e6f722ea53e1e50e58991b5f991"
+    },
+    {
+      "slide": 186,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Prenatal development",
+      "image_id": "186-04",
+      "visual_label": "Neonatal period • weighing at birth",
+      "file": "assets/images/186/04-neonatal-period-weighing-at-birth.webp",
+      "image_url": "https://cdn.eva.vn/upload/4-2024/images/phuongld/nguoi-phu-nu-u60-o-phu-tho-sinh-be-trai-nang-36kg-pt2-1734412469-479-width780height521.jpg",
+      "source_page": "https://eva.vn/suc-khoe/nguoi-phu-nu-u60-o-phu-tho-sinh-be-trai-nang-36kg-c131a618790.html",
+      "source_title": "Người phụ nữ U60 ở Phú Thọ sinh bé trai nặng 3,6kg",
+      "width": 780,
+      "height": 521,
+      "sha256": "5e230654ac78e0c6b8242c982ba9c72c841ea1cb786cb4bd31734f409b452e89"
+    }
+  ]
+}

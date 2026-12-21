@@ -1,0 +1,71 @@
+{
+  "n": 110,
+  "paper": 1,
+  "unit": "4",
+  "topic": "Politics",
+  "title": "Why obey a successor?",
+  "fossil": false,
+  "recap": "Weber’s types describe claims to legitimacy. A hereditary title and a bureaucratic appointment can reinforce one another.",
+  "images": [
+    {
+      "slide": 110,
+      "paper": 1,
+      "unit": "4",
+      "slide_title": "Why obey a successor?",
+      "image_id": "110-01",
+      "visual_label": "Coronation of Tooro Kingdom’s New Monarch",
+      "file": "assets/images/110/01-coronation-of-tooro-kingdoms-new-monarch.webp",
+      "image_url": "https://bc.gmg.io/image/upload/q_auto%2Cc_lfill%2Cw_4128%2Ch_2752%2Cf_webp/media/gmg/EPN6WATLYZEALKTJURM6GIPBN4.jpg?api_key=clickondetroit_06f87fefb2123598",
+      "source_page": "https://www.clickondetroit.com/entertainment/2026/09/29/a-tv-journalist-is-set-to-be-crowned-as-king-of-a-traditional-monarchy-in-uganda/",
+      "source_title": "A TV journalist is set to be crowned as king of a traditional monarchy in Uganda",
+      "width": 1080,
+      "height": 720,
+      "sha256": "39e121073e68b96da50678e48520dd3342fbac73be24d746f1dcc20557ef21e2"
+    },
+    {
+      "slide": 110,
+      "paper": 1,
+      "unit": "4",
+      "slide_title": "Why obey a successor?",
+      "image_id": "110-02",
+      "visual_label": "Gandhi’s Salt March",
+      "file": "assets/images/110/02-gandhis-salt-march.webp",
+      "image_url": "https://app.ebellai.org/img/en/VFt0Zh4tJZDPuGrcnYNi.jpg",
+      "source_page": "https://app.ebellai.org/content/VFt0Zh4tJZDPuGrcnYNi?lang=en",
+      "source_title": "How did Mahatma Gandhi use nonviolence to defeat an empire? | eBell",
+      "width": 1080,
+      "height": 589,
+      "sha256": "c3d41451e050c4056a596028ded98bc9eb8e7c2209ddbc0009b71c3ea7f6ed93"
+    },
+    {
+      "slide": 110,
+      "paper": 1,
+      "unit": "4",
+      "slide_title": "Why obey a successor?",
+      "image_id": "110-03",
+      "visual_label": "MLA Jassi Petwar’s Swearing-In Ceremony",
+      "file": "assets/images/110/03-mla-jassi-petwars-swearing-in-ceremony.webp",
+      "image_url": "https://pbs.twimg.com/media/GavLAklaYAAlagH.jpg",
+      "source_page": "https://x.com/Jassipetwar_inc",
+      "source_title": "Jassi Petwar MLA (@Jassipetwar_inc) on X",
+      "width": 1080,
+      "height": 720,
+      "sha256": "76ca72bf70dcfc56589d501ae9df8d28c6acef14fe27b6bc2f367a2a2609aa73"
+    },
+    {
+      "slide": 110,
+      "paper": 1,
+      "unit": "4",
+      "slide_title": "Why obey a successor?",
+      "image_id": "110-04",
+      "visual_label": "Weber’s Three Types of Authority",
+      "file": "assets/images/110/04-webers-three-types-of-authority.webp",
+      "image_url": "https://www.sociologyguide.com/assets/images/s3.jpg",
+      "source_page": "https://www.sociologyguide.com/max-weber/index.php",
+      "source_title": "Max Weber,Thinkers Of Sociology",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "eb4ffa33c535a232ce10a01f8e6b0e3f87022de60ffdbe6db2c600b1f17eb27c"
+    }
+  ]
+}

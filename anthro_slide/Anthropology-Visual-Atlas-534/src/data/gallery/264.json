@@ -1,0 +1,71 @@
+{
+  "n": 264,
+  "paper": 2,
+  "unit": "4",
+  "topic": "Indian anthropology",
+  "title": "Colonial anthropology",
+  "fossil": false,
+  "recap": "What administrators selected for description reflected revenue, policing and governance priorities as well as scholarly interest.",
+  "images": [
+    {
+      "slide": 264,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Colonial anthropology",
+      "image_id": "264-01",
+      "visual_label": "Portrait of Sir William Jones",
+      "file": "assets/images/264/01-portrait-of-sir-william-jones.webp",
+      "image_url": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/OU/UNIC/OU_UNIC_28-001.jpg",
+      "source_page": "https://artuk.org/discover/artworks/sir-william-jones-17461794-fellow-1776-chief-justice-of-calcutta-223878",
+      "source_title": "Sir William Jones (1746–1794), Fellow (1776), Chief Justice of Calcutta | Art UK",
+      "width": 858,
+      "height": 1000,
+      "sha256": "028ce8d085e97bdce6faca81e6203d383d04762799a2dc4ba62ab41b25fa283b"
+    },
+    {
+      "slide": 264,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Colonial anthropology",
+      "image_id": "264-02",
+      "visual_label": "The Imperial Gazetteer of India Map",
+      "file": "assets/images/264/02-the-imperial-gazetteer-of-india-map.webp",
+      "image_url": "https://content-historia.nationalgeographic.com.es/medio/2016/05/03/the-imperial-gazetteer-of-india_5b222fb7.png",
+      "source_page": "https://historia.nationalgeographic.com.es/a/cartografiando-siglo-xix_10334",
+      "source_title": "Mapas del siglo XIX: el mundo entre los años 1800 y 1900",
+      "width": 833,
+      "height": 845,
+      "sha256": "2365baa7f28967b3485732c4e5b00ca4d984066e0dcc9a738834d4218a9d0d8b"
+    },
+    {
+      "slide": 264,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Colonial anthropology",
+      "image_id": "264-03",
+      "visual_label": "Mask Gallery Display at Indian Museum Kolkata",
+      "file": "assets/images/264/03-mask-gallery-display-at-indian-museum-kolkata.webp",
+      "image_url": "https://indianmuseumkolkata.org/im_cont/uploads/2022/04/mgsmall2.jpg",
+      "source_page": "https://indianmuseumkolkata.org/gallery/mask-gallery/",
+      "source_title": "Mask Gallery – Indian Museum Kolkata",
+      "width": 864,
+      "height": 574,
+      "sha256": "bb2facd4c44bc6a5c53479ee8b1952d6af7d35e2d507cf458ef63e9c1c8f5063"
+    },
+    {
+      "slide": 264,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Colonial anthropology",
+      "image_id": "264-04",
+      "visual_label": "Tribal Council Meeting",
+      "file": "assets/images/264/04-tribal-council-meeting.webp",
+      "image_url": "https://miro.medium.com/v2/resize%3Afit%3A1400/1%2AEwVVsn2D0pP6J3XyV542WQ.png",
+      "source_page": "https://medium.com/%40aadilbrar/review-savaging-the-civilized-by-ramachandra-guha-a-list-of-verrier-elwins-published-works-e9fdf6db82dd",
+      "source_title": "Review: Savaging the Civilized by Ramachandra Guha (A list of Verrier Elwin’s published works) | by Aadil Brar | Medium",
+      "width": 1075,
+      "height": 1000,
+      "sha256": "ebc1879bec480d5cb612a2391517bb8edeea033b733dfe7695e9b76b885abab7"
+    }
+  ]
+}

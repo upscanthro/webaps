@@ -1,0 +1,71 @@
+{
+  "n": 122,
+  "paper": 1,
+  "unit": "6c",
+  "topic": "Functionalism",
+  "title": "Structural functionalism",
+  "fossil": false,
+  "recap": "Radcliffe-Brown asks how relations persist as individuals change. Merton adds dysfunctions and alternatives.",
+  "images": [
+    {
+      "slide": 122,
+      "paper": 1,
+      "unit": "6c",
+      "slide_title": "Structural functionalism",
+      "image_id": "122-01",
+      "visual_label": "A.R. Radcliffe-Brown Portrait",
+      "file": "assets/images/122/01-a-r-radcliffe-brown-portrait.webp",
+      "image_url": "https://3.bp.blogspot.com/-BEHYtdj1sV4/T7t6ZCekaoI/AAAAAAAAAAM/eJDIyoVxiqM/s1600/6.jpg",
+      "source_page": "https://viagemfuncionalista.blogspot.com/2012/05/biografia-de-radcliffe-brown.html",
+      "source_title": "Viagemfuncionalista",
+      "width": 450,
+      "height": 668,
+      "sha256": "bc15cf36a59a8faca91a0ff424fa667decb7cb1cbf39aec43c4f8b0a2a365617"
+    },
+    {
+      "slide": 122,
+      "paper": 1,
+      "unit": "6c",
+      "slide_title": "Structural functionalism",
+      "image_id": "122-02",
+      "visual_label": "Traditional Andamanese Fishing",
+      "file": "assets/images/122/02-traditional-andamanese-fishing.webp",
+      "image_url": "https://galeri14.uludagsozluk.com/790/andamanese-kabilesi_1876028.jpg",
+      "source_page": "https://www.uludagsozluk.com/k/andamanese-kabilesi/",
+      "source_title": "andamanese kabilesi - uludağ sözlük",
+      "width": 900,
+      "height": 578,
+      "sha256": "fff606d6068ec3988a2772992cf2feecfbb2db93496b43cde4900dd8646beebb"
+    },
+    {
+      "slide": 122,
+      "paper": 1,
+      "unit": "6c",
+      "slide_title": "Structural functionalism",
+      "image_id": "122-03",
+      "visual_label": "Generational Kinship Chart",
+      "file": "assets/images/122/03-generational-kinship-chart.webp",
+      "image_url": "https://openstax.org/apps/image-cdn/v1/f%3Dwebp/apps/archive/20260407.195030/resources/262024def61951e233a0a02d43ac60138a9cba06",
+      "source_page": "https://openstax.org/books/introduction-anthropology/pages/11-3-reckoning-kinship-across-cultures",
+      "source_title": "11.3 Reckoning Kinship across Cultures - Introduction to Anthropology | OpenStax",
+      "width": 1080,
+      "height": 608,
+      "sha256": "a7d9395505725540ae86b5c0fb5f18ab3c6508149e10229f42ef0b05fe44e96c"
+    },
+    {
+      "slide": 122,
+      "paper": 1,
+      "unit": "6c",
+      "slide_title": "Structural functionalism",
+      "image_id": "122-04",
+      "visual_label": "Luo Nyombo Cattle Ceremony",
+      "file": "assets/images/122/04-luo-nyombo-cattle-ceremony.webp",
+      "image_url": "https://blog.harusihub.com/images/luo-nyombo-bride-price.webp",
+      "source_page": "https://blog.harusihub.com/post/luo-nyombo-bride-price/",
+      "source_title": "Luo Nyombo (Bride Price): How Much & What's Involved | Harusi Hub Blog",
+      "width": 1080,
+      "height": 589,
+      "sha256": "a41f4768a7b86279287d51355cc2206ce720047b63b073ec1ab018b29e392a2b"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 284,
+  "paper": 2,
+  "unit": "6.1",
+  "topic": "Tribal distribution and diversity",
+  "title": "Austroasiatic languages in India",
+  "fossil": false,
+  "recap": "Santali, Mundari and Ho are Munda. Khasi and Nicobarese belong to other branches of the wider Austroasiatic family.",
+  "images": [
+    {
+      "slide": 284,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Austroasiatic languages in India",
+      "image_id": "284-01",
+      "visual_label": "Distribution of Austroasiatic Languages and Munda Maritime Migration",
+      "file": "assets/images/284/01-distribution-of-austroasiatic-languages-and-munda-mari.webp",
+      "image_url": "https://substackcdn.com/image/fetch/%24s_%218NY7%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep/https%3A/substack-post-media.s3.amazonaws.com/public/images/7e8fd3b4-e586-421c-8f35-47b1c3c24f29_1600x1182.png",
+      "source_page": "https://www.razibkhan.com/p/the-waiting-game-past-present-and",
+      "source_title": "The Waiting Game: Past, Present and Future of Indian Genomics",
+      "width": 1080,
+      "height": 798,
+      "sha256": "8932c5976d245510ca1e673149b3bde4e2c5200168adfd7c2be44949b3e1a944"
+    },
+    {
+      "slide": 284,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Austroasiatic languages in India",
+      "image_id": "284-02",
+      "visual_label": "Ol Chiki Unicode Block U+1C50",
+      "file": "assets/images/284/02-ol-chiki-unicode-block-u-1c50.webp",
+      "image_url": "https://www.herongyang.com/Unicode-Blocks/Block_1C50_Ol_Chiki.png",
+      "source_page": "https://www.herongyang.com/Unicode-Blocks/Block-U1C50-Ol-Chiki.html",
+      "source_title": "1C50: Ol Chiki",
+      "width": 1080,
+      "height": 414,
+      "sha256": "c26fd33141221aed1afae52cfe61809d6ffe8ba9c868659e8c01d8509417bbae"
+    },
+    {
+      "slide": 284,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Austroasiatic languages in India",
+      "image_id": "284-03",
+      "visual_label": "Warning Sign at Living Roots Bridge",
+      "file": "assets/images/284/03-warning-sign-at-living-roots-bridge.webp",
+      "image_url": "https://static2.tripoto.com/media/filter/tst/img/682122/SpotDocument/1530455093_img_1065.jpg.webp",
+      "source_page": "https://www.tripoto.com/mawlynnong/trips/the-magnificent-living-roots-bridge-of-shillong-5b38da8955c89",
+      "source_title": "The Magnificent Living Roots Bridge Of Shillong - Tripoto",
+      "width": 750,
+      "height": 1000,
+      "sha256": "08f728cc11992309d947f2a47b57ba9af05603cf6ccad4ee894c0c7c3a95e3ef"
+    },
+    {
+      "slide": 284,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Austroasiatic languages in India",
+      "image_id": "284-04",
+      "visual_label": "Map of the Nicobar Islands",
+      "file": "assets/images/284/04-map-of-the-nicobar-islands.webp",
+      "image_url": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWM3ZjFkNWMwLTk3NTMtMTFmMC04ZWJlLWYzMjRlZjRkM2RjZS5qcGc%3D",
+      "source_page": "https://www.tribuneindia.com/news/explainers/explainer-nicobar-island-project-row/",
+      "source_title": "Explainer: Nicobar Island project row - The Tribune",
+      "width": 800,
+      "height": 747,
+      "sha256": "1e6860e4617d2e80aba651519446916a01fa8333f1742c223e253200773e0dc6"
+    }
+  ]
+}

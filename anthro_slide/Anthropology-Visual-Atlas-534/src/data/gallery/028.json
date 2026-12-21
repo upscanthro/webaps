@@ -1,0 +1,71 @@
+{
+  "n": 28,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Gracile and robust chewing systems",
+  "fossil": false,
+  "recap": "A high crest offers muscle attachment. Broad cheek arches and large molars signal heavy chewing capacity.",
+  "images": [
+    {
+      "slide": 28,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Gracile and robust chewing systems",
+      "image_id": "028-01",
+      "visual_label": "Gorilla Skull Anatomy Diagram",
+      "file": "assets/images/028/01-gorilla-skull-anatomy-diagram.webp",
+      "image_url": "https://wordwallscreens.azureedge.net/800/799e24ec8deb437eb390663dfb6a7016_0",
+      "source_page": "https://wordwall.net/resource/71272367/13-bio-label-the-gorilla-skull",
+      "source_title": "13 Bio - Label the Gorilla Skull - Labelled diagram",
+      "width": 800,
+      "height": 600,
+      "sha256": "fec727662fb2728f9745c8373d8c6730912c62c15107c796a40d6d6d5bb8ccd1"
+    },
+    {
+      "slide": 28,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Gracile and robust chewing systems",
+      "image_id": "028-02",
+      "visual_label": "Paranthropus robustus SK-48 Hominid Skull",
+      "file": "assets/images/028/02-paranthropus-robustus-sk-48-hominid-skull.webp",
+      "image_url": "https://www.dlt.ncssm.edu/tiger/360views/Hominid_Skull-Australopithecus_robustus_SK-48_800x600/images/Hominid_Skull-Australopithecus_robustus_SK-48_009.JPG",
+      "source_page": "https://www.dlt.ncssm.edu/tiger/360views/Hominid_Skull-Australopithecus_robustus_SK-48_800x600/index.html",
+      "source_title": "360° View Hominid Skull - Paranthropus robustus SK-48",
+      "width": 900,
+      "height": 600,
+      "sha256": "1bf4dae59ad290456c6041d535c1a9d872a4e60c2179d0a203c0b0f9737efc7f"
+    },
+    {
+      "slide": 28,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Gracile and robust chewing systems",
+      "image_id": "028-03",
+      "visual_label": "Paranthropus boisei Lower Jaw Cast",
+      "file": "assets/images/028/03-paranthropus-boisei-lower-jaw-cast.webp",
+      "image_url": "https://media.australian.museum/media/dd/images/Some_image.width-1600.5e08ae2.jpg",
+      "source_page": "https://australian.museum/learn/science/human-evolution/paranthropus-species/",
+      "source_title": "Paranthropus genus - The Australian Museum",
+      "width": 1080,
+      "height": 720,
+      "sha256": "71f0ba171e78d8e903dbaec1b209ee9a789da9d57d3933303ae990108c4f3b92"
+    },
+    {
+      "slide": 28,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Gracile and robust chewing systems",
+      "image_id": "028-04",
+      "visual_label": "Comparison of Gracile and Robust Australopithecine Skulls",
+      "file": "assets/images/028/04-comparison-of-gracile-and-robust-australopithecine-sku.webp",
+      "image_url": "https://media.cheggcdn.com/media/175/1756820f-5c32-40a6-bdd2-9de54792b7ed/php3NsFB9",
+      "source_page": "https://www.chegg.com/homework-help/questions-and-answers/compare-gracile-robust-australopithecines-q117898278",
+      "source_title": "Solved Compare the gracile and robust Australopithecines. | Chegg.com",
+      "width": 700,
+      "height": 525,
+      "sha256": "a126cb4fa80d9e8ea474269fcf5177bcd729eb61a5b25a3141e02d461878d04d"
+    }
+  ]
+}

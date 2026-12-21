@@ -1,0 +1,71 @@
+{
+  "n": 81,
+  "paper": 1,
+  "unit": "1.8b",
+  "topic": "World prehistory",
+  "title": "Neolithic households",
+  "fossil": false,
+  "recap": "Storage changes the household calendar. Surplus, disease exposure and unequal control can all rise together.",
+  "images": [
+    {
+      "slide": 81,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Neolithic households",
+      "image_id": "081-01",
+      "visual_label": "Neolithic House Interior at Çatalhöyük",
+      "file": "assets/images/081/01-neolithic-house-interior-at-catalhoyuk.webp",
+      "image_url": "https://global-geography.org/attach/Geography/Asia/Turkey/Pictures/Konya/House_in_Catalhoeyuek_1/B049_Haus_Catal_H%C3%BCy%C3%BCk_Haus_Catal_Hueyuek.jpg",
+      "source_page": "https://global-geography.org/af/Geography/Asia/Turkey/Pictures/Konya/House_in_Catalhoeyuek_1",
+      "source_title": "House in Catalhöyük (1) | Konya | Pictures | Turkey in Global-Geography",
+      "width": 1080,
+      "height": 719,
+      "sha256": "267920ece619b8b8f13cfece5b9fd720fdff529697d347dbf3f91fbad2d6ac0a"
+    },
+    {
+      "slide": 81,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Neolithic households",
+      "image_id": "081-02",
+      "visual_label": "Neolithic Grain Storage at Çatalhöyük",
+      "file": "assets/images/081/02-neolithic-grain-storage-at-catalhoyuk.webp",
+      "image_url": "https://www.archaeology.wiki/wp-content/uploads/2014/01/polish-catalhoyuk.jpg",
+      "source_page": "https://www.archaeology.wiki/blog/2014/01/24/large-grain-storage-revealed-at-catalhoyuk/",
+      "source_title": "Grain Storage Revealed at Çatalhöyük - Archaeology Wiki",
+      "width": 1023,
+      "height": 762,
+      "sha256": "3832d520eeeba9e66fa33a1d8402f333a2ca5ab24bb1a159c2fdf653330888e1"
+    },
+    {
+      "slide": 81,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Neolithic households",
+      "image_id": "081-03",
+      "visual_label": "Neolithic Farming Village Reconstruction",
+      "file": "assets/images/081/03-neolithic-farming-village-reconstruction.webp",
+      "image_url": "https://kgm.dk/img/kunstogkultur/neolithic-village.jpg",
+      "source_page": "https://kgm.dk/artikel/kunst-og-kultur/historie/verdenshistorie/stenalderen-forklaret",
+      "source_title": "Stenalderen forklaret - Fra simple redskaber til de første samfund",
+      "width": 960,
+      "height": 540,
+      "sha256": "b8e942c92c843d5cd89ebe30b6626ef2f52883a83932558cd5e01760b5278a90"
+    },
+    {
+      "slide": 81,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Neolithic households",
+      "image_id": "081-04",
+      "visual_label": "Neolithic Grain Grinding",
+      "file": "assets/images/081/04-neolithic-grain-grinding.webp",
+      "image_url": "https://www.zum.de/Faecher/G/BW/Landeskunde/themen/news/23/bilder/gr/wuerzb_mahlstein.jpg",
+      "source_page": "https://www.zum.de/Faecher/G/BW/Landeskunde/themen/news/23/wuerzburg_bandkeramik.html",
+      "source_title": "Nachrichten aus dem Kulturerbe: Ur- und Frühgeschichte",
+      "width": 1080,
+      "height": 694,
+      "sha256": "84a8d65760be0cd0acaed5abbefc2cc6de918572dbf13fadab2e27ef000f707c"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 237,
+  "paper": 2,
+  "unit": "1.2",
+  "topic": "Siwaliks and Narmada",
+  "title": "The Hathnora dating problem",
+  "fossil": false,
+  "recap": "Reworking separates the age of a vault from its enclosing gravel. Associated tools may have a different depositional history.",
+  "images": [
+    {
+      "slide": 237,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "The Hathnora dating problem",
+      "image_id": "237-01",
+      "visual_label": "Faunal material from the deposits",
+      "file": "assets/images/237/01-faunal-material-from-the-deposits.webp",
+      "image_url": "https://antiquity.ac.uk/sites/default/files/projgall/chauhan317/images/figure2big.jpg",
+      "source_page": "https://www.antiquity.ac.uk/projgall/chauhan317",
+      "source_title": "The Narmada Basin Palaeoanthropology Project in central India | Antiquity Journal",
+      "width": 600,
+      "height": 458,
+      "sha256": "9baae169e752d05d8e0855d1f48214f0fb80c0eefe9d1eb5057478bb91057da3"
+    },
+    {
+      "slide": 237,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "The Hathnora dating problem",
+      "image_id": "237-02",
+      "visual_label": "Read the sediment sequence",
+      "file": "assets/images/237/02-read-the-sediment-sequence.webp",
+      "image_url": "https://html.scirp.org/file/3-1590762x6.png",
+      "source_page": "https://www.scirp.org/journal/paperinformation?paperid=102546",
+      "source_title": "Evolutionary Perspective on Narmada Hominin Fossils",
+      "width": 746,
+      "height": 492,
+      "sha256": "12f2ddcb807f63a3ae8c29f2616634169a4ce4ab0838431062e6be726a71e265"
+    },
+    {
+      "slide": 237,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "The Hathnora dating problem",
+      "image_id": "237-03",
+      "visual_label": "Fieldwork in the Narmada basin",
+      "file": "assets/images/237/03-fieldwork-in-the-narmada-basin.webp",
+      "image_url": "https://html.scirp.org/file/3-1590762x5.png",
+      "source_page": "https://www.scirp.org/journal/paperinformation?paperid=102546",
+      "source_title": "Evolutionary Perspective on Narmada Hominin Fossils",
+      "width": 604,
+      "height": 566,
+      "sha256": "72f8a798a6fd7cefda7ea2b9a3c633022c8daab95d8359357bbda3e2cd4601b6"
+    },
+    {
+      "slide": 237,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "The Hathnora dating problem",
+      "image_id": "237-04",
+      "visual_label": "Comparison • terraces along the Belan River",
+      "file": "assets/images/237/04-comparison-terraces-along-the-belan-river.webp",
+      "image_url": "https://figures.academia-assets.com/42229079/figure_006.jpg",
+      "source_page": "https://www.academia.edu/17793541/Quaternary_fluvial_and_eolian_deposits_on_the_Belan_river_India_paleoclimatic_setting_of_Paleolithic_to_Neolithic_archeological_sites_over_the_past_85_000_years",
+      "source_title": "(PDF) Quaternary fluvial and eolian deposits on the Belan river, India: paleoclimatic setting of Paleolithic to Neolithic archeological sites over the past 85,000 years",
+      "width": 1080,
+      "height": 820,
+      "sha256": "d3b7c6bcf892678b91fb6a1bf89aabaee199d81fce04b197dbc1532480b37eb9"
+    }
+  ]
+}

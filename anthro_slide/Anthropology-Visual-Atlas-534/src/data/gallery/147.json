@@ -1,0 +1,71 @@
+{
+  "n": 147,
+  "paper": 1,
+  "unit": "8c",
+  "topic": "Data collection",
+  "title": "Watching and asking",
+  "fossil": false,
+  "recap": "Joining a harvest reveals work rhythms. Private interviews can uncover informal wages or obligations hidden from observation.",
+  "images": [
+    {
+      "slide": 147,
+      "paper": 1,
+      "unit": "8c",
+      "slide_title": "Watching and asking",
+      "image_id": "147-01",
+      "visual_label": "Village Cooking Gathering",
+      "file": "assets/images/147/01-village-cooking-gathering.webp",
+      "image_url": "https://images.wildernessdestinations.com/resources/wilderness-safaris/uploads/medium/file/13031/original_dimensions_Nancy_Poem__1_.jpg",
+      "source_page": "https://www.wildernessdestinations.com/journal/cultures-and-communities/supporting-community-empowerment-initiatives-in-zimbabwe",
+      "source_title": "New Community Empowerment Projects in Zimbabwe | Wilderness",
+      "width": 1080,
+      "height": 720,
+      "sha256": "bfe51e6bed461125fc35accd1e90170e8963f362f0fb49fe097fef222819b400"
+    },
+    {
+      "slide": 147,
+      "paper": 1,
+      "unit": "8c",
+      "slide_title": "Watching and asking",
+      "image_id": "147-02",
+      "visual_label": "Filmed Walking Interview on Lyon’s Rhône Bridge",
+      "file": "assets/images/147/02-filmed-walking-interview-on-lyons-rhone-bridge.webp",
+      "image_url": "https://rfmv.u-bordeaux-montaigne.fr/images/rfmv05/09/Image4d_Capture_4d_Extrait_Les_Berges_19112019_ICAR.png",
+      "source_page": "https://rfmv.u-bordeaux-montaigne.fr/numeros/5/articles/09-documenter-les-entretiens-deambules/",
+      "source_title": "RFMV Documenter les entretiens déambulés - Interactions filmées et interactivité filmique",
+      "width": 1080,
+      "height": 626,
+      "sha256": "a75e5ff81f14d660d0353004ccd32a2eae2f430f70dd205efc3814d5294046ef"
+    },
+    {
+      "slide": 147,
+      "paper": 1,
+      "unit": "8c",
+      "slide_title": "Watching and asking",
+      "image_id": "147-03",
+      "visual_label": "Community Interview in Rural Nepal",
+      "file": "assets/images/147/03-community-interview-in-rural-nepal.webp",
+      "image_url": "https://icomosnepal.org.np/storage/news/2025/01/creating-a-foundation-for-future-generations_1738118250.jpg",
+      "source_page": "https://icomosnepal.org.np/news",
+      "source_title": "Events | ICOMOS Nepal",
+      "width": 1080,
+      "height": 810,
+      "sha256": "f8a26d743cb99af8d3020b96ac228341cb099ee2f2d4ddec8663f9266a58bf5f"
+    },
+    {
+      "slide": 147,
+      "paper": 1,
+      "unit": "8c",
+      "slide_title": "Watching and asking",
+      "image_id": "147-04",
+      "visual_label": "Strange Situation Time Sampling Sheet",
+      "file": "assets/images/147/04-strange-situation-time-sampling-sheet.webp",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/5ec123257140f55bfe6a99ef/85706e8b-d0ca-487e-a3cb-79bf46427440/e33d84ba-7980-43c5-b713-8b0b8dae324f.png",
+      "source_page": "https://www.psychstory.co.uk/research-methods/observations",
+      "source_title": "OBSERVATIONS — RESEARCH METHODS | Enhance Your Research Skills Today — PSYCHSTORY",
+      "width": 1080,
+      "height": 720,
+      "sha256": "32ff9fc98ca41198d96f5b214c79370264edb9741fe3606c4ea1c4c604fc784d"
+    }
+  ]
+}

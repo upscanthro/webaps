@@ -1,0 +1,71 @@
+{
+  "n": 257,
+  "paper": 2,
+  "unit": "3.2",
+  "topic": "Caste",
+  "title": "How caste becomes political",
+  "fossil": false,
+  "recap": "Collective mobility can change public standing while endogamy persists. Compare ritual emulation with organised political action.",
+  "images": [
+    {
+      "slide": 257,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "How caste becomes political",
+      "image_id": "257-01",
+      "visual_label": "Bhima Koregaon Rally Gathering",
+      "file": "assets/images/257/01-bhima-koregaon-rally-gathering.webp",
+      "image_url": "https://images.indianexpress.com/2019/04/bima-koregaon.jpg",
+      "source_page": "https://indianexpress.com/elections/maharashtra-bhima-koregaon-missing-each-party-reads-own-message-lok-sbaha-elections-5689224/",
+      "source_title": "Maharashtra: Bhima Koregaon missing, each party reads own message | Elections News - The Indian Express",
+      "width": 759,
+      "height": 422,
+      "sha256": "3c0746fc3f556c68dbbb3d20ba60b68bca5b7aa51bd4b3bcb705f6c83a4d6b9b"
+    },
+    {
+      "slide": 257,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "How caste becomes political",
+      "image_id": "257-02",
+      "visual_label": "First Batch of Boys at Ramakrishna Mission Hostel",
+      "file": "assets/images/257/02-first-batch-of-boys-at-ramakrishna-mission-hostel.webp",
+      "image_url": "https://narottamnagar.rkmm.org/1972%20The%20First%20Batch%20boys.jpg",
+      "source_page": "https://narottamnagar.rkmm.org/students-home",
+      "source_title": "Students home | Ramakrishna Mission Narottam Nagar",
+      "width": 998,
+      "height": 700,
+      "sha256": "3756156cf702953c4b548c969938b6d6114af5d8f4ed24ca0c3d12e78808d4f2"
+    },
+    {
+      "slide": 257,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "How caste becomes political",
+      "image_id": "257-03",
+      "visual_label": "Maharashtra Assembly Debate on Kalyan Law and Illegal Constructions",
+      "file": "assets/images/257/03-maharashtra-assembly-debate-on-kalyan-law-and-illegal.webp",
+      "image_url": "https://media.assettype.com/freepressjournal/2026-06-27/xzhfizwi/ChatGPT-Image-Jun-27-2026-081444-PM.png",
+      "source_page": "https://www.freepressjournal.in/mumbai/maharashtra-assembly-heated-debate-over-kalyan-law-order-and-titwala-illegal-constructions",
+      "source_title": "Maharashtra Assembly Heated Debate Over Kalyan Law Order And Titwala Illegal Constructions",
+      "width": 1080,
+      "height": 608,
+      "sha256": "e0722cd222614631c3a33bf94c2c6eed8a9efca4032ee2ac81af94f87f0bec2e"
+    },
+    {
+      "slide": 257,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "How caste becomes political",
+      "image_id": "257-04",
+      "visual_label": "INDIA Alliance Rally in West Singhbhum",
+      "file": "assets/images/257/04-india-alliance-rally-in-west-singhbhum.webp",
+      "image_url": "https://files.prokerala.com/news/photos/imgs/1024/west-singhbhum-congress-leader-rahul-gandhi-with-1731471.jpg",
+      "source_page": "https://www.prokerala.com/news/photos/west-singhbhum-congress-leader-rahul-gandhi-with-jharkhand-cm-champai-3683845.html",
+      "source_title": "West Singhbhum: Congress leader Rahul Gandhi with Jharkhand CM Champai Soren, JMM leader Kalpana ...",
+      "width": 1024,
+      "height": 685,
+      "sha256": "3dee7bb922e837d91cbd8659092c5b523d065f2cd4dd03bc87a968815b4f48d7"
+    }
+  ]
+}

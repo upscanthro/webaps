@@ -1,0 +1,71 @@
+{
+  "n": 69,
+  "paper": 1,
+  "unit": "1.7",
+  "topic": "Cell and gene",
+  "title": "Mitosis and meiosis",
+  "fossil": false,
+  "recap": "Meiosis I separates homologues and meiosis II separates sister chromatids. Mitosis usually preserves chromosome number.",
+  "images": [
+    {
+      "slide": 69,
+      "paper": 1,
+      "unit": "1.7",
+      "slide_title": "Mitosis and meiosis",
+      "image_id": "069-01",
+      "visual_label": "Onion Root Tip Mitosis Stages",
+      "file": "assets/images/069/01-onion-root-tip-mitosis-stages.webp",
+      "image_url": "https://media.cheggcdn.com/study/931/931f0d66-c21d-45c1-be12-c736d40af49a/image",
+      "source_page": "https://www.chegg.com/homework-help/questions-and-answers/57-activity-4-observe-mitosis-allium-onion-root-tip-obtain-prepared-onion-root-tip-slide-e-q86585628",
+      "source_title": "Solved 57 Activity 4: Observe mitosis in Allium (onion) root | Chegg.com",
+      "width": 700,
+      "height": 527,
+      "sha256": "23bf41bb90f81261f2a3c210941c89f0c3fa8072c8b8b8ac9c818247f79c066a"
+    },
+    {
+      "slide": 69,
+      "paper": 1,
+      "unit": "1.7",
+      "slide_title": "Mitosis and meiosis",
+      "image_id": "069-02",
+      "visual_label": "Meiosis I Prophase: Chromosome Pairing and Recombination",
+      "file": "assets/images/069/02-meiosis-i-prophase-chromosome-pairing-and-recombinatio.webp",
+      "image_url": "https://www.easynotecards.com/uploads/65/47/_2e33387f_18a6721b0b0__8000_00004577.png",
+      "source_page": "https://www.easynotecards.com/notecard_set/140649",
+      "source_title": "Ch. 13 Meiosis and the Sexual Life Cycles Dynamic Study Module Flashcards - Easy Notecards",
+      "width": 1000,
+      "height": 528,
+      "sha256": "6496f2eef81800024f0f911d63633468a3ec0282b9c13c94d2534a0c71c6b48d"
+    },
+    {
+      "slide": 69,
+      "paper": 1,
+      "unit": "1.7",
+      "slide_title": "Mitosis and meiosis",
+      "image_id": "069-03",
+      "visual_label": "Anaphase I of Meiosis",
+      "file": "assets/images/069/03-anaphase-i-of-meiosis.webp",
+      "image_url": "https://slidetodoc.com/presentation_image_h2/193fc4cc8a84b539b19fd73b9ce4ceb9/image-7.jpg",
+      "source_page": "https://slidetodoc.com/lesson-5-5-meiosis-purpose-meiosis-is-a/",
+      "source_title": "Lesson 5 5 Meiosis Purpose Meiosis is a",
+      "width": 720,
+      "height": 540,
+      "sha256": "101938c21f78496f10d740964a08209fec52e0324da6a24c881edb0ce99070cc"
+    },
+    {
+      "slide": 69,
+      "paper": 1,
+      "unit": "1.7",
+      "slide_title": "Mitosis and meiosis",
+      "image_id": "069-04",
+      "visual_label": "Anaphase II of Meiosis",
+      "file": "assets/images/069/04-anaphase-ii-of-meiosis.webp",
+      "image_url": "https://image3.slideserve.com/6382221/anaphase-ii-l.jpg",
+      "source_page": "https://www.slideserve.com/wyoming-potts/the-birds-and-bees-lesson",
+      "source_title": "PPT - THE BIRDS and BEES LESSON PowerPoint Presentation, free download - ID:6382221",
+      "width": 1024,
+      "height": 768,
+      "sha256": "03bb4351a9979e746a8cec6471ad27177f84cb08c2e5e3959e88ac97ed3b84a5"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 322,
+  "paper": 2,
+  "unit": "8.2",
+  "topic": "Nation-state",
+  "title": "International standards and participation",
+  "fossil": false,
+  "recap": "Distinguish a ratified convention from a declaration. India ratified Convention 107 and has not ratified Convention 169.",
+  "images": [
+    {
+      "slide": 322,
+      "paper": 2,
+      "unit": "8.2",
+      "slide_title": "International standards and participation",
+      "image_id": "322-01",
+      "visual_label": "114th International Labour Conference in Geneva",
+      "file": "assets/images/322/01-114th-international-labour-conference-in-geneva.webp",
+      "image_url": "https://anpt.org.br/images/2026/WhatsApp_Image_2026-06-12_at_14.48.25.jpeg",
+      "source_page": "https://anpt.org.br/comunicacao/noticias/anpt-acompanha-debates-historicos-na-114a-conferencia-internacional-do-trabalho-e-celebra-avanco-na-regulamentacao-do-trabalho-em-plataformas-digitais",
+      "source_title": "ANPT - ANPT acompanha debates históricos na 114ª Conferência Internacional do Trabalho e celebra avanço na regulamentação do trabalho em plataformas digitais",
+      "width": 811,
+      "height": 540,
+      "sha256": "d9baa935511800e952e65e63838a7931474825daae0d39e2673cc44cf41bc1a8"
+    },
+    {
+      "slide": 322,
+      "paper": 2,
+      "unit": "8.2",
+      "slide_title": "International standards and participation",
+      "image_id": "322-02",
+      "visual_label": "Timeline of the UN Declaration on the Rights of Indigenous Peoples",
+      "file": "assets/images/322/02-timeline-of-the-un-declaration-on-the-rights-of-indige.webp",
+      "image_url": "https://www.culturalsurvival.org/sites/default/files/inline-images/undrip%20timeline.jpg",
+      "source_page": "https://www.culturalsurvival.org/news/celebrating-13-years-un-declaration-rights-indigenous-peoples",
+      "source_title": "Celebrating 13 Years of the UN Declaration on the Rights of Indigenous Peoples | Cultural Survival",
+      "width": 1017,
+      "height": 1000,
+      "sha256": "7eee5d8055a15094c8ece3ce8fa1e41189c951f26d702e89457041775164fc39"
+    },
+    {
+      "slide": 322,
+      "paper": 2,
+      "unit": "8.2",
+      "slide_title": "International standards and participation",
+      "image_id": "322-03",
+      "visual_label": "Opening of 17th UN Permanent Forum on Indigenous Issues",
+      "file": "assets/images/322/03-opening-of-17th-un-permanent-forum-on-indigenous-issue.webp",
+      "image_url": "https://dam.media.un.org/AssetLink/1qk88j32ekna4m30par5487jor841hhj",
+      "source_page": "https://media.un.org/photo/en/asset/oun7/oun778291",
+      "source_title": "Opening of 17th Session of UN Permanent Forum on Indigenous Issues | UN Photo",
+      "width": 1080,
+      "height": 720,
+      "sha256": "2536392d1e4d7ef82eee6ce51a123d17a24dbac61237863fe48d16754f1db553"
+    },
+    {
+      "slide": 322,
+      "paper": 2,
+      "unit": "8.2",
+      "slide_title": "International standards and participation",
+      "image_id": "322-04",
+      "visual_label": "Community-Led Planning Session",
+      "file": "assets/images/322/04-community-led-planning-session.webp",
+      "image_url": "https://assets.worldwildlife.org/www-prd/images/wwfcmsprodimagesDiscu.2e16d0ba.format-webp.fill-660x660.webp",
+      "source_page": "https://www.worldwildlife.org/our-work/locally-led-conservation/community-development-and-indigenous-rights/indigenous-peoples-in-nepal-now-hold-the-reins-to-decisions-about-their-lands-and-resources/",
+      "source_title": "Indigenous Peoples in Nepal now Hold the Reins to Decisions | WWF",
+      "width": 660,
+      "height": 660,
+      "sha256": "98804bc460e4f491176ba2c21f412b4eddb5f166ac74fcef5237c9d41307ef5e"
+    }
+  ]
+}

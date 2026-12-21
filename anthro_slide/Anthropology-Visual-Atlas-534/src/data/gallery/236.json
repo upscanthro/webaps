@@ -1,0 +1,71 @@
+{
+  "n": 236,
+  "paper": 2,
+  "unit": "1.2",
+  "topic": "Siwaliks and Narmada",
+  "title": "How a jaw changed families",
+  "fossil": false,
+  "recap": "A short reconstructed arcade encouraged a hominin reading. More complete faces shifted the comparison towards orangutans.",
+  "images": [
+    {
+      "slide": 236,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "How a jaw changed families",
+      "image_id": "236-01",
+      "visual_label": "Compare the dental arcades",
+      "file": "assets/images/236/01-compare-the-dental-arcades.webp",
+      "image_url": "https://www.annabac.com/modules-assets/images/9782401030398_images/svtT_1704_12_01C_06.png",
+      "source_page": "https://www.annabac.com/annales-bac/une-nouvelle-espece-d-hominide-l-homo-naledi",
+      "source_title": "Une nouvelle espèce d'hominidé : l'Homo naledi - Annale corrigée, ancien programme | Annabac",
+      "width": 563,
+      "height": 415,
+      "sha256": "99f5baba7154fa0913787f9cc115a6f154eef9024e71aaf13f2769b3c55f38d6"
+    },
+    {
+      "slide": 236,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "How a jaw changed families",
+      "image_id": "236-02",
+      "visual_label": "GSP 15000 • reconstructed face",
+      "file": "assets/images/236/02-gsp-15000-reconstructed-face.webp",
+      "image_url": "https://cdn11.bigcommerce.com/s-v5lcc6/images/stencil/1280x1280/products/389/7697/BH-024__03829.1707270145.jpg?c=2",
+      "source_page": "https://www.southernbiological.com/anatomy-models/human-skull-models/bh024-sivapithecus-indicus-gsp-15000/",
+      "source_title": "Sivapithecus indicus, GSP 15000",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "d53533e79b6feb157e9009b4aa9689cd64210213e3a5c2b461db6b43fc6b0df1"
+    },
+    {
+      "slide": 236,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "How a jaw changed families",
+      "image_id": "236-03",
+      "visual_label": "Sivapithecus • facial anatomy",
+      "file": "assets/images/236/03-sivapithecus-facial-anatomy.webp",
+      "image_url": "https://www.quia.com/files/quia/users/liviaarnold/silvapithecus.jpg",
+      "source_page": "https://www.quia.com/jg/2675781list.html",
+      "source_title": "Quia - Final Review",
+      "width": 446,
+      "height": 550,
+      "sha256": "7b2089e6f97e999de31b26091c7306670b372933043e34cfd72987dd68221767"
+    },
+    {
+      "slide": 236,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "How a jaw changed families",
+      "image_id": "236-04",
+      "visual_label": "Revisit the family tree",
+      "file": "assets/images/236/04-revisit-the-family-tree.webp",
+      "image_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42003-023-05210-5/MediaObjects/42003_2023_5210_Fig5_HTML.png",
+      "source_page": "https://www.nature.com/articles/s42003-023-05210-5",
+      "source_title": "A new ape from Türkiye and the radiation of late Miocene hominines | Communications Biology",
+      "width": 1080,
+      "height": 585,
+      "sha256": "a92598a07e85e81192a617c065dab1dc5d9a5d493d002c4d42267f099a8940a6"
+    }
+  ]
+}

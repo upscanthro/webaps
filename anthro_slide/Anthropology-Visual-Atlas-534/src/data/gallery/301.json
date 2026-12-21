@@ -1,0 +1,71 @@
+{
+  "n": 301,
+  "paper": 2,
+  "unit": "6.3",
+  "topic": "Development and forests",
+  "title": "Forest rights and claims",
+  "fossil": false,
+  "recap": "Distinguish occupation, community use and community forest resource rights. Eligibility rules differ for Scheduled Tribes and other traditional forest dwellers.",
+  "images": [
+    {
+      "slide": 301,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Forest rights and claims",
+      "image_id": "301-01",
+      "visual_label": "Village Assembly in Mendha-Lekha",
+      "file": "assets/images/301/01-village-assembly-in-mendha-lekha.webp",
+      "image_url": "https://www.iccaconsortium.org/2018/03/26/village-mendha-lekha-icca-in-maharashtra-india/img_2439/",
+      "source_page": "https://www.iccaconsortium.org/2018/03/26/village-mendha-lekha-icca-in-maharashtra-india/",
+      "source_title": "The forest of Mendha-Lekha - ICCA in Maharashtra, India - ICCA Consortium",
+      "width": 1080,
+      "height": 810,
+      "sha256": "06f5243967b885a95f6dff92f09c2721ccfd042f6ccb011e9a5b78fe00b4e5eb"
+    },
+    {
+      "slide": 301,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Forest rights and claims",
+      "image_id": "301-02",
+      "visual_label": "GPS Training for Forest Communities",
+      "file": "assets/images/301/02-gps-training-for-forest-communities.webp",
+      "image_url": "https://www.oxfam.org.hk/f/blog/31452/71163/0p0/resized%20jarandih.jpg",
+      "source_page": "https://www.oxfam.org.hk/en/blog/Chhattisgarh-Jarandih",
+      "source_title": "No Longer Trespassers of Their Own Land",
+      "width": 1080,
+      "height": 720,
+      "sha256": "6b08d2f046e0fca0cfdc8e5ce5fb212f859b0c5e1544b3c5d615fef2a690ba13"
+    },
+    {
+      "slide": 301,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Forest rights and claims",
+      "image_id": "301-03",
+      "visual_label": "Habitat Rights Certificate for Mankidia Tribe",
+      "file": "assets/images/301/03-habitat-rights-certificate-for-mankidia-tribe.webp",
+      "image_url": "https://www.indiaspend.com/h-upload/2024/11/04/1395393-the-mankidia-tribe-habitat-rights-certificate-1200.webp",
+      "source_page": "https://www.indiaspend.com/forest-rights/habitat-rights-promise-to-secure-ecology-tribal-heritage-in-odisha-930051",
+      "source_title": "Habitat Rights Promise To Secure Ecology, Tribal Heritage In Odisha",
+      "width": 1080,
+      "height": 741,
+      "sha256": "f4472c98a6797e5dd7e315e53c289f45a6ba4e2099d80bc5868bb397b121be1e"
+    },
+    {
+      "slide": 301,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Forest rights and claims",
+      "image_id": "301-04",
+      "visual_label": "Baiga Tribeswomen Assert Community Forest Rights",
+      "file": "assets/images/301/04-baiga-tribeswomen-assert-community-forest-rights.webp",
+      "image_url": "https://pulitzercenter.org/sites/default/files/styles/height_500/public/phulwaripara_baigawomen-1528x926.jpg.webp?itok=iaHXTAb-",
+      "source_page": "https://pulitzercenter.org/stories/56000-crore-rupee-afforestation-fund-threatens-indias-indigenous-communities",
+      "source_title": "A 56,000-Crore Rupee 'Afforestation' Fund Threatens India’s Indigenous Communities | Pulitzer Center",
+      "width": 825,
+      "height": 500,
+      "sha256": "d7a62b78b212e3690e330937ea2f6dadd4e41ceb87bfa4d7b4846f9a296772ed"
+    }
+  ]
+}

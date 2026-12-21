@@ -1,0 +1,71 @@
+{
+  "n": 219,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Ganga graves and Belan camps",
+  "fossil": false,
+  "recap": "Ganga burials reveal treatment of bodies. Belan occupation layers trace changing shelter and subsistence.",
+  "images": [
+    {
+      "slide": 219,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Ganga graves and Belan camps",
+      "image_id": "219-01",
+      "visual_label": "Mesolithic Site Distribution in Northern India",
+      "file": "assets/images/219/01-mesolithic-site-distribution-in-northern-india.webp",
+      "image_url": "https://erenow.org/common/india-an-archaeological-history/india-an-archaeological-history.files/image015.jpg",
+      "source_page": "https://erenow.org/common/india-an-archaeological-history/14.php",
+      "source_title": "CULTURAL EVIDENCE - India: An Archaeological History: Palaeolithic Beginnings to Early Historic Foundations",
+      "width": 628,
+      "height": 900,
+      "sha256": "3575339b5f14a9f67b968dfb98f4b325d19ad490d91c1f06388fd745dd2df08f"
+    },
+    {
+      "slide": 219,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Ganga graves and Belan camps",
+      "image_id": "219-02",
+      "visual_label": "Mesolithic Indian Skeletal Stature Comparison",
+      "file": "assets/images/219/02-mesolithic-indian-skeletal-stature-comparison.webp",
+      "image_url": "https://i.imgur.com/kNmipPv.png",
+      "source_page": "https://www.eupedia.com/forum/threads/new-map-of-average-male-body-height-in-europe-the-middle-east-and-north-africa.35988/page-3",
+      "source_title": "Society - New map of average male body height in Europe, the Middle East and North Africa | Page 3 | Eupedia Forum",
+      "width": 631,
+      "height": 491,
+      "sha256": "e4f9b395868277be16442f6ab282d0963f7404363970e93cbc453cc1b11733c1"
+    },
+    {
+      "slide": 219,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Ganga graves and Belan camps",
+      "image_id": "219-03",
+      "visual_label": "Map of the Mesolithic Site of Damdama",
+      "file": "assets/images/219/03-map-of-the-mesolithic-site-of-damdama.webp",
+      "image_url": "https://www.researchgate.net/profile/Gwen-Robbins-Schug/publication/223957558/figure/fig1/AS%3A668241282211842%401536332545510/Map-of-the-Mesolithic-site-of-Damdama-on-the-Gangetic-Plain-India_Q640.jpg",
+      "source_page": "https://www.researchgate.net/figure/Map-of-the-Mesolithic-site-of-Damdama-on-the-Gangetic-Plain-India_fig1_223957558",
+      "source_title": "Map of the Mesolithic site of Damdama on the Gangetic Plain, India. | Download Scientific Diagram",
+      "width": 640,
+      "height": 640,
+      "sha256": "0469027385b9010c0927b0d23d2d17e633b4c027ccb034cce126880203cf54df"
+    },
+    {
+      "slide": 219,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Ganga graves and Belan camps",
+      "image_id": "219-04",
+      "visual_label": "Belan River Archaeological Map and Mesolithic Tools",
+      "file": "assets/images/219/04-belan-river-archaeological-map-and-mesolithic-tools.webp",
+      "image_url": "https://figures.academia-assets.com/42229079/figure_009.jpg",
+      "source_page": "https://www.academia.edu/figures/38589609/figure-9-map-of-belan-river-and-archeological-sites-the",
+      "source_title": "Figure 9 - from Quaternary fluvial and eolian deposits on",
+      "width": 645,
+      "height": 1000,
+      "sha256": "f865f45d918d99ff10d5c7ccababcdeedcef5fc0240e59ace674ce79a06da9d6"
+    }
+  ]
+}

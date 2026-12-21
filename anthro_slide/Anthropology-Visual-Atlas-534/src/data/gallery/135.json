@@ -1,0 +1,71 @@
+{
+  "n": 135,
+  "paper": 1,
+  "unit": "6i",
+  "topic": "Cognitive anthropology",
+  "title": "Componential analysis",
+  "fossil": false,
+  "recap": "Father and father’s brother share generation and sex. Lineality distinguishes them where local terms make that contrast.",
+  "images": [
+    {
+      "slide": 135,
+      "paper": 1,
+      "unit": "6i",
+      "slide_title": "Componential analysis",
+      "image_id": "135-01",
+      "visual_label": "Kinship Notation System",
+      "file": "assets/images/135/01-kinship-notation-system.webp",
+      "image_url": "https://image.slideserve.com/671391/we-can-build-all-genealogical-relationships-with-just-these-elements-l.jpg",
+      "source_page": "https://www.slideserve.com/shiro/we-can-build-all-genealogical-relationships-with-just-these-elements-powerpoint-ppt-presentation",
+      "source_title": "PPT - We can build all genealogical relationships with just these elements: PowerPoint Presentation - ID:671391",
+      "width": 1024,
+      "height": 768,
+      "sha256": "6aeb888c7b7bc23b91885e32562a827762fa912138d861503687831416d1ce9f"
+    },
+    {
+      "slide": 135,
+      "paper": 1,
+      "unit": "6i",
+      "slide_title": "Componential analysis",
+      "image_id": "135-02",
+      "visual_label": "Componential Matrix of Kinship Terms",
+      "file": "assets/images/135/02-componential-matrix-of-kinship-terms.webp",
+      "image_url": "https://figures.academia-assets.com/51532771/table_001.jpg",
+      "source_page": "https://www.academia.edu/31097799/COMPONENTIAL_ANALYSIS_OF_MEANING_THEORY_AND_APPLICATIONS",
+      "source_title": "(PDF) COMPONENTIAL ANALYSIS OF MEANING: THEORY AND APPLICATIONS",
+      "width": 1080,
+      "height": 482,
+      "sha256": "f86f46b38f9ca4d57158fffbdc7e745548bc5b874f0181d5caa0ec597fbe3ec2"
+    },
+    {
+      "slide": 135,
+      "paper": 1,
+      "unit": "6i",
+      "slide_title": "Componential analysis",
+      "image_id": "135-03",
+      "visual_label": "Kinship Chart Overview",
+      "file": "assets/images/135/03-kinship-chart-overview.webp",
+      "image_url": "https://image.slidesharecdn.com/kinshipforclass-221227080254-b1c1d9d3/75/KINSHIPforclass-pdf-2-2048.jpg",
+      "source_page": "https://www.slideshare.net/slideshow/kinshipforclasspdf/255051860",
+      "source_title": "KINSHIPforclass.pdf",
+      "width": 1080,
+      "height": 608,
+      "sha256": "2aae340a45582585435556aa0235a683f6cd48c34ca20b8b57b7107fcb201dfb"
+    },
+    {
+      "slide": 135,
+      "paper": 1,
+      "unit": "6i",
+      "slide_title": "Componential analysis",
+      "image_id": "135-04",
+      "visual_label": "Hawaiian Kinship Terminology",
+      "file": "assets/images/135/04-hawaiian-kinship-terminology.webp",
+      "image_url": "https://image1.slideserve.com/1957846/hawaiian-kinship-terminology-l.jpg",
+      "source_page": "https://www.slideserve.com/rafe/kinship",
+      "source_title": "PPT - Kinship PowerPoint Presentation, free download - ID:1957846",
+      "width": 1024,
+      "height": 768,
+      "sha256": "efd47299b193fbce6003c30f4013dff395a11fca98d847a03b00c01fea8d6db1"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 230,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Seals, workshops and maritime trade",
+  "fossil": false,
+  "recap": "Weights and sealings support regulated transactions. The undeciphered script limits claims about rulers or spoken language.",
+  "images": [
+    {
+      "slide": 230,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Seals, workshops and maritime trade",
+      "image_id": "230-01",
+      "visual_label": "Seal with Unicorn and Inscription",
+      "file": "assets/images/230/01-seal-with-unicorn-and-inscription.webp",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1973.161/1973.161_print.jpg",
+      "source_page": "https://www.clevelandart.org/art/1973.161",
+      "source_title": "Seal with Unicorn and Inscription | Cleveland Museum of Art",
+      "width": 1080,
+      "height": 942,
+      "sha256": "fe8dae7989c25072a1e539bd995a581e257fe09ac57b0e60dd319a8222cd533d"
+    },
+    {
+      "slide": 230,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Seals, workshops and maritime trade",
+      "image_id": "230-02",
+      "visual_label": "Chanhudaro Carnelian Beads",
+      "file": "assets/images/230/02-chanhudaro-carnelian-beads.webp",
+      "image_url": "https://cdn.sanity.io/images/nlpqts3z/production/6bef3f1faf6690bf2e406a3daec683ce4f2da00e-800x418.jpg",
+      "source_page": "https://www.livehistoryindia.com/story/lost-cities/chanhudaro",
+      "source_title": "Chanhudaro: Bead-Makers of the Indus Valley",
+      "width": 800,
+      "height": 418,
+      "sha256": "c4c209b0b62a9b7b0ebe71f8bcaed93feb3b00a71e18622298a8d27134289928"
+    },
+    {
+      "slide": 230,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Seals, workshops and maritime trade",
+      "image_id": "230-03",
+      "visual_label": "Harappan Ornaments from Bagasra and Shikarpur",
+      "file": "assets/images/230/03-harappan-ornaments-from-bagasra-and-shikarpur.webp",
+      "image_url": "https://figures.academia-assets.com/33829844/figure_005.jpg",
+      "source_page": "https://www.academia.edu/7205053/Materializing_Harappan_identities_unity_and_diversity_in_the_borderlands_of_the_Indus_Civilization",
+      "source_title": "(PDF) Materializing Harappan identities: unity and diversity in the borderlands of the Indus Civilization",
+      "width": 1080,
+      "height": 709,
+      "sha256": "05ffc93317643c3a8f3320fd5ed4c735d57b8037e57cdfdbe8845984dbcfb421"
+    },
+    {
+      "slide": 230,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Seals, workshops and maritime trade",
+      "image_id": "230-04",
+      "visual_label": "Ancient Dilmun Trade Network",
+      "file": "assets/images/230/04-ancient-dilmun-trade-network.webp",
+      "image_url": "https://jehat.net/media/lib/pics/1698074744.jpg",
+      "source_page": "https://jehat.net/?act=artc&id=104713",
+      "source_title": "����� ����� ���������� ��� ������� - ���� ���������",
+      "width": 963,
+      "height": 615,
+      "sha256": "377c146e28e392bc33243b5ed7ab841c93db9cc1ef81a72b801254771cabc9fc"
+    }
+  ]
+}

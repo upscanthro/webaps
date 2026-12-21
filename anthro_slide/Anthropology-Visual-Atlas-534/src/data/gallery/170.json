@@ -1,0 +1,71 @@
+{
+  "n": 170,
+  "paper": 1,
+  "unit": "9.5",
+  "topic": "Human variation",
+  "title": "Clines and discordant traits",
+  "fossil": false,
+  "recap": "Traits vary along different gradients. A boundary drawn from skin colour fails to partition other traits consistently.",
+  "images": [
+    {
+      "slide": 170,
+      "paper": 1,
+      "unit": "9.5",
+      "slide_title": "Clines and discordant traits",
+      "image_id": "170-01",
+      "visual_label": "Evolution of Skin Pigmentation and UV Radiation Distribution",
+      "file": "assets/images/170/01-evolution-of-skin-pigmentation-and-uv-radiation-distri.webp",
+      "image_url": "https://sites.psu.edu/ninajablonski/files/2021/07/Skin.UVR_.maps_.jpg",
+      "source_page": "https://sites.psu.edu/ninajablonski/evolution-of-human-skin-pigmentation/",
+      "source_title": "Evolution of Human Skin and Skin Pigmentation | Nina Jablonski",
+      "width": 961,
+      "height": 1000,
+      "sha256": "800945983d01dacbe2c960fb058d4aa24341610ce8a121b37a1a13ca0c3c1faa"
+    },
+    {
+      "slide": 170,
+      "paper": 1,
+      "unit": "9.5",
+      "slide_title": "Clines and discordant traits",
+      "image_id": "170-02",
+      "visual_label": "Allen’s Rule in Thermoregulatory Adaptations",
+      "file": "assets/images/170/02-allens-rule-in-thermoregulatory-adaptations.webp",
+      "image_url": "https://image1.slideserve.com/2971226/slide6-l.jpg",
+      "source_page": "https://www.slideserve.com/ghita/les-adaptations",
+      "source_title": "PPT - LES ADAPTATIONS PowerPoint Presentation, free download - ID:2971226",
+      "width": 1024,
+      "height": 768,
+      "sha256": "fa617b32de4c7de26bf5d87f27e63bca2634ec131534ca358fbc600c0a64df68"
+    },
+    {
+      "slide": 170,
+      "paper": 1,
+      "unit": "9.5",
+      "slide_title": "Clines and discordant traits",
+      "image_id": "170-03",
+      "visual_label": "Global Clinal Distribution of ABO Alleles and Blood Type",
+      "file": "assets/images/170/03-global-clinal-distribution-of-abo-alleles-and-blood-ty.webp",
+      "image_url": "https://stars.library.ucf.edu/oer-images/1086/fullsize.jpg",
+      "source_page": "https://pressbooks.online.ucf.edu/ant2000/chapter/chapter-3/",
+      "source_title": "Chapter 3 – Exploring Our World: Biological and Archaeological Principles of General Anthropology",
+      "width": 598,
+      "height": 1000,
+      "sha256": "e6f02c7177a37585bbbb9ddf44bea1718012fa2e0d90dd5981d3dd915483c3b0"
+    },
+    {
+      "slide": 170,
+      "paper": 1,
+      "unit": "9.5",
+      "slide_title": "Clines and discordant traits",
+      "image_id": "170-04",
+      "visual_label": "Step Cline Formation in Parapatric Speciation",
+      "file": "assets/images/170/04-step-cline-formation-in-parapatric-speciation.webp",
+      "image_url": "https://image.slideserve.com/761519/formation-of-a-step-cline-in-allele-frequency-along-an-environmental-gradient-with-gene-flow-l.jpg",
+      "source_page": "https://www.slideserve.com/kizzy/species-and-speciation-pt-2",
+      "source_title": "PPT - Species and Speciation, Pt. 2 PowerPoint Presentation, free download - ID:761519",
+      "width": 1024,
+      "height": 768,
+      "sha256": "6947dc3c343a9df75dc59d754035f8d254e8a63731c66887cedff97549062b58"
+    }
+  ]
+}

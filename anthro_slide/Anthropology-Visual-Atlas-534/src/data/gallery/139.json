@@ -1,0 +1,71 @@
+{
+  "n": 139,
+  "paper": 1,
+  "unit": "7",
+  "topic": "Language",
+  "title": "From sound to meaning",
+  "fossil": false,
+  "recap": "A phoneme distinguishes words. A morpheme carries meaning. Syntax combines units and pragmatics interprets use.",
+  "images": [
+    {
+      "slide": 139,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "From sound to meaning",
+      "image_id": "139-01",
+      "visual_label": "Minimal Pairs Illustration",
+      "file": "assets/images/139/01-minimal-pairs-illustration.webp",
+      "image_url": "https://img.haikudeck.com/mi/63faf9741f79394e4f9a2abd1c7bc3f9.png",
+      "source_page": "https://www.haikudeck.com/minimal-pairs-uncategorized-presentation-B6iho7yoGj",
+      "source_title": "Minimal Pairs by egt09a",
+      "width": 808,
+      "height": 590,
+      "sha256": "46b3f048eab06095be4872faa6a543939f879f8fd93b62854acd73a3c5d711af"
+    },
+    {
+      "slide": 139,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "From sound to meaning",
+      "image_id": "139-02",
+      "visual_label": "Prefixes, Root Words, and Suffixes Challenge!",
+      "file": "assets/images/139/02-prefixes-root-words-and-suffixes-challenge.webp",
+      "image_url": "https://quizizz.com/_media/quizzes/f0b1b246-fc0d-440a-a11f-d9acb742575e",
+      "source_page": "https://wayground.com/admin/quiz/5e38fa33b56a1f001b288335/root-words",
+      "source_title": "Root words Quiz",
+      "width": 670,
+      "height": 503,
+      "sha256": "8b7c2585754bf82b4d26182b5f2efee66098eb31a86715eab848cdb19304e5b2"
+    },
+    {
+      "slide": 139,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "From sound to meaning",
+      "image_id": "139-03",
+      "visual_label": "Parse Tree for \"the dog saw the man in the park\"",
+      "file": "assets/images/139/03-parse-tree-for-the-dog-saw-the-man-in-the-park.webp",
+      "image_url": "https://arminli.com/static/422a49a21640a2684d0be889e7871ee1/f058b/196_parse_tree.png",
+      "source_page": "https://arminli.com/io-algorithm/",
+      "source_title": "The Inside-Outside Algorithm | Armin's Blog",
+      "width": 630,
+      "height": 529,
+      "sha256": "d10ee79792cc446b445981b9f93733477c480ad1bd2869f764c82bacdf5fe9d3"
+    },
+    {
+      "slide": 139,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "From sound to meaning",
+      "image_id": "139-04",
+      "visual_label": "Multilingual Road Sign on Baba Kharak Singh Marg",
+      "file": "assets/images/139/04-multilingual-road-sign-on-baba-kharak-singh-marg.webp",
+      "image_url": "https://p.potaufeu.asahi.com/df66-p/picture/26235389/4ce4ce47158a8a1c1e5dc58021ee78b4.jpg",
+      "source_page": "https://globe.asahi.com/article/14393158",
+      "source_title": "「インド英語」を堂々と 生きることはしゃべること、のインド人に学ぶ英語上達の極意：朝日新聞GLOBE＋",
+      "width": 750,
+      "height": 562,
+      "sha256": "0866b7d5b91b8d3a25960ef9957af5ece66712203910c299d1d5acdbf8833d27"
+    }
+  ]
+}

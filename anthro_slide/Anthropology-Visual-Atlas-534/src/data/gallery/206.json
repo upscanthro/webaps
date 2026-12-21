@@ -1,0 +1,71 @@
+{
+  "n": 206,
+  "paper": 1,
+  "unit": "12",
+  "topic": "Applications",
+  "title": "Paternity before DNA profiling",
+  "fossil": false,
+  "recap": "An ordinary O × O pairing predicts O offspring. Compatibility cannot identify a particular father and rare phenotypes require caution.",
+  "images": [
+    {
+      "slide": 206,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Paternity before DNA profiling",
+      "image_id": "206-01",
+      "visual_label": "Blood Type Inheritance Table",
+      "file": "assets/images/206/01-blood-type-inheritance-table.webp",
+      "image_url": "https://ourbloodinstitute.org/site/assets/files/11945/blood_type_inheritance_table_1.jpg",
+      "source_page": "https://ourbloodinstitute.org/blood-matters/siblings-blood-type/",
+      "source_title": "Do Siblings Have the Same Blood Type? | Our Blood Institute",
+      "width": 875,
+      "height": 492,
+      "sha256": "7637796f5aa1e18fae80a10b2f9de9c5d99a24cb79fcc6494024a4ed79e1e176"
+    },
+    {
+      "slide": 206,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Paternity before DNA profiling",
+      "image_id": "206-02",
+      "visual_label": "Rh Factor Inheritance Punnett Square",
+      "file": "assets/images/206/02-rh-factor-inheritance-punnett-square.webp",
+      "image_url": "https://static.zpe.gov.pl/portal/f/res-minimized/R1AGKp234UodY/1713269248/2CMvDwTVta3QiT7NZhA0mzECDqok8HzO.png",
+      "source_page": "https://zpe.gov.pl/a/dziedziczenie-wybranych-cech-u-czlowieka/D12GJxnZT",
+      "source_title": "Dziedziczenie wybranych cech u człowieka - zpe.gov.pl",
+      "width": 1050,
+      "height": 1000,
+      "sha256": "0954c4de0f62d3c1a627673b243eebd87b089738edf16dc1652b46e7d56ffa46"
+    },
+    {
+      "slide": 206,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Paternity before DNA profiling",
+      "image_id": "206-03",
+      "visual_label": "Inheritance of HLA Haplotypes in a Human Family",
+      "file": "assets/images/206/03-inheritance-of-hla-haplotypes-in-a-human-family.webp",
+      "image_url": "https://www.sbs.utexas.edu/sanders/Bio347/Lectures/2004/figure-07-02c.jpg",
+      "source_page": "https://www.sbs.utexas.edu/sanders/Bio347/Lectures/2006/Lecture%209%202006.htm",
+      "source_title": "MHC in Humans",
+      "width": 1080,
+      "height": 744,
+      "sha256": "0f084a2af9e41b6a770a7aeef2fe051d592d733f8b9e74bffd2736ad294b273e"
+    },
+    {
+      "slide": 206,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Paternity before DNA profiling",
+      "image_id": "206-04",
+      "visual_label": "Isoelectric Focusing of Apolipoprotein E Phenotypes",
+      "file": "assets/images/206/04-isoelectric-focusing-of-apolipoprotein-e-phenotypes.webp",
+      "image_url": "https://globetechcdn.com/mobile_labmedica/images/stories/articles/article_images/2020-01-30/RLJ-040A.jpg",
+      "source_page": "https://www.labmedica.com/clinical-chemistry/articles/294780712/semi-automatic-isoelectric-focusing-evaluated-for-apolipoprotein-e-phenotyping.html",
+      "source_title": "Semi-Automatic Isoelectric Focusing Evaluated for Apolipoprotein E Phenotyping - Clinical Chemistry - Labmedica.com",
+      "width": 1024,
+      "height": 668,
+      "sha256": "cbcf751e30c532c870c26645251fd347a1201ac68aa3b22bd4f6eed852e611e7"
+    }
+  ]
+}

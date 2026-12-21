@@ -1,0 +1,71 @@
+{
+  "n": 133,
+  "paper": 1,
+  "unit": "6h",
+  "topic": "Interpretation and symbols",
+  "title": "Schneider’s critique of kinship",
+  "fossil": false,
+  "recap": "American Kinship treats blood and law as cultural symbols. An adoption separates shared substance from durable care.",
+  "images": [
+    {
+      "slide": 133,
+      "paper": 1,
+      "unit": "6h",
+      "slide_title": "Schneider’s critique of kinship",
+      "image_id": "133-01",
+      "visual_label": "American Kinship: A Cultural Account (Second Edition)",
+      "file": "assets/images/133/01-american-kinship-a-cultural-account-second-edition.webp",
+      "image_url": "https://imgv2-2-f.scribdassets.com/img/document/224221230/original/2aec01923c/1?v=1",
+      "source_page": "https://www.scribd.com/document/224221230/SCHNEIDER-American-Kinship-a-Cultural-Account",
+      "source_title": "SCHNEIDER American Kinship A Cultural Account | PDF | Semantics | Word",
+      "width": 750,
+      "height": 1000,
+      "sha256": "92a508aca31234efbc3f85c02aaf601b5e4eef79a661f157d6c3b4bb30a513f3"
+    },
+    {
+      "slide": 133,
+      "paper": 1,
+      "unit": "6h",
+      "slide_title": "Schneider’s critique of kinship",
+      "image_id": "133-02",
+      "visual_label": "Genogram Symbols for Non-biological Relationships",
+      "file": "assets/images/133/02-genogram-symbols-for-non-biological-relationships.webp",
+      "image_url": "https://cms-b-assets.familysearch.org/dims4/default/34ac290/2147483647/strip/true/crop/3333x1667%2B0%2B0/resize/2400x1200%21/format/jpg/quality/90/?url=https%3A%2F%2Ffamilysearch-brightspot.s3.amazonaws.com%2F78%2F65%2F469994e04011a7b270dc4c21dfc8%2Fpd80033923-fs-genogram-charts-horiz-2.jpg",
+      "source_page": "https://www.familysearch.org/en/blog/what-is-a-genogram",
+      "source_title": "What Is a Genogram? Genogram Symbols and Examples",
+      "width": 1080,
+      "height": 540,
+      "sha256": "56f9ea3930e57e1c35900d86892f880d5d53ba8610bfb37ff409473b2093573b"
+    },
+    {
+      "slide": 133,
+      "paper": 1,
+      "unit": "6h",
+      "slide_title": "Schneider’s critique of kinship",
+      "image_id": "133-03",
+      "visual_label": "Kinship Degrees Chart",
+      "file": "assets/images/133/03-kinship-degrees-chart.webp",
+      "image_url": "https://static.cambridge.org/binary/version/id/urn%3Acambridge.org%3Aid%3Abinary%3A20240429022025349-0124%3AS0145553224000063%3AS0145553224000063_fig1.png?pub-status=live",
+      "source_page": "https://www.cambridge.org/core/journals/social-science-history/article/swiss-patrician-families-between-decline-and-persistence-power-positions-and-kinship-ties-18901957/A6A72760EBF9D599A924025E3AADD100",
+      "source_title": "The Swiss Patrician Families between Decline and Persistence: Power Positions and Kinship Ties (1890–1957) | Social Science History | Cambridge Core",
+      "width": 920,
+      "height": 1000,
+      "sha256": "358b4332d83a75813ebafaaa9179a219ba8c5886dcb9c58f971691e26eeedbce"
+    },
+    {
+      "slide": 133,
+      "paper": 1,
+      "unit": "6h",
+      "slide_title": "Schneider’s critique of kinship",
+      "image_id": "133-04",
+      "visual_label": "Traditional Wood-Fired Kitchen Gathering",
+      "file": "assets/images/133/04-traditional-wood-fired-kitchen-gathering.webp",
+      "image_url": "https://apicms.mstar.com.my/uploads/images/2022/02/19/1478492.jpeg",
+      "source_page": "https://www.mstar.com.my/lokal/viral/2022/02/19/zaman-dah-maju-tak-sangka-lelaki-ini-masih-setia-di-pondok-masak-guna-dapur-kayu",
+      "source_title": "Zaman dah maju, tak sangka lelaki ini masih setia di pondok... masak guna dapur kayu! - Viral | mStar",
+      "width": 1080,
+      "height": 607,
+      "sha256": "3ecdf9c240935857ffa8f377f53668d6c073d2645cfb5fa275dc2ecbb5374c40"
+    }
+  ]
+}

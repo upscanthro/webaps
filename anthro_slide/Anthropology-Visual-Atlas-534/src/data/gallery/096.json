@@ -1,0 +1,71 @@
+{
+  "n": 96,
+  "paper": 1,
+  "unit": "2.5",
+  "topic": "Kinship",
+  "title": "Tallensi and complementary ties",
+  "fossil": false,
+  "recap": "Fortes separated membership in one descent group from claims created through the other parent.",
+  "images": [
+    {
+      "slide": 96,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Tallensi and complementary ties",
+      "image_id": "096-01",
+      "visual_label": "Plan of Awauni’s Compound, Tongo",
+      "file": "assets/images/096/01-plan-of-awaunis-compound-tongo.webp",
+      "image_url": "https://architexturez.net/data/styles/large/public/media/gabrilopoulos2002-2.jpg?itok=qHixEQly",
+      "source_page": "https://architexturez.net/doc/10-3366/afr-2002-72-2-221",
+      "source_title": "Lineage Organisation of the Tallensi Compound: The Social Logic of Domestic Space in Northern Ghana | Aζ South Asia",
+      "width": 960,
+      "height": 960,
+      "sha256": "d939678522d9758146bc606e0fdc2d8ccbd6903df3b06884cd65d8aac5b19284"
+    },
+    {
+      "slide": 96,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Tallensi and complementary ties",
+      "image_id": "096-02",
+      "visual_label": "Traditional Tallensi Mud Compounds",
+      "file": "assets/images/096/02-traditional-tallensi-mud-compounds.webp",
+      "image_url": "https://maison-monde.com/wp-content/uploads/2018/01/maisons-traditionnelles-Tallensi-5.jpg",
+      "source_page": "https://maison-monde.com/maisons-traditionnelles-peuple-tallensi/",
+      "source_title": "Les maisons traditionnelles du peuple Tallensi",
+      "width": 1024,
+      "height": 683,
+      "sha256": "47bcc2e4c7b15f40e3f8307d11f067e94a5784a020d3a5bdaf59528439ddb760"
+    },
+    {
+      "slide": 96,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Tallensi and complementary ties",
+      "image_id": "096-03",
+      "visual_label": "Tallensi Funeral Preparation",
+      "file": "assets/images/096/03-tallensi-funeral-preparation.webp",
+      "image_url": "https://collections.maa.cam.ac.uk/media/library_images/web/696273_N.102155.MF.png",
+      "source_page": "https://collections.maa.cam.ac.uk/photographs/395425/",
+      "source_title": "Photograph",
+      "width": 1080,
+      "height": 835,
+      "sha256": "03b46ddabe15420fe7e13f4b535d43423a1f33f0eb318556a79f52dcd3963883"
+    },
+    {
+      "slide": 96,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Tallensi and complementary ties",
+      "image_id": "096-04",
+      "visual_label": "Patrilineal Descent Kinship Diagram",
+      "file": "assets/images/096/04-patrilineal-descent-kinship-diagram.webp",
+      "image_url": "https://www.researchgate.net/profile/Md-Hossain-91/publication/338684137/figure/fig3/AS%3A849031462940673%401579436283310/Fig-4-Diagram-of-Patrilineal-Descent-system-NB-Fa-Father-MoMother-Si-Sister.jpg",
+      "source_page": "https://www.researchgate.net/figure/Fig-4-Diagram-of-Patrilineal-Descent-system-NB-Fa-Father-MoMother-Si-Sister_fig3_338684137",
+      "source_title": "Diagram of Patrilineal Descent system [NB: Fa = Father, Mo=Mother, Si=... | Download Scientific Diagram",
+      "width": 745,
+      "height": 405,
+      "sha256": "7b58c3b0ffadcd9ee3aeff4d51b23a965351d59eb9fd9a8eb43fb7df384e8a4c"
+    }
+  ]
+}

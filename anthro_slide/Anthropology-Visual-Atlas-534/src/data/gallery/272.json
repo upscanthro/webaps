@@ -1,0 +1,71 @@
+{
+  "n": 272,
+  "paper": 2,
+  "unit": "5.1",
+  "topic": "Village studies",
+  "title": "Three village studies",
+  "fossil": false,
+  "recap": "Dube examined integration, Srinivas local dominance and Béteille the separation of caste, class and power.",
+  "images": [
+    {
+      "slide": 272,
+      "paper": 2,
+      "unit": "5.1",
+      "slide_title": "Three village studies",
+      "image_id": "272-01",
+      "visual_label": "Shamirpet Lake Sign",
+      "file": "assets/images/272/01-shamirpet-lake-sign.webp",
+      "image_url": "https://images.beyondyatra.com/dest/rangareddy/places/shamirpet-lake-telangana-india-telangana-india_img_3.jpg",
+      "source_page": "https://www.beyondyatra.com/destinations/india/telangana/rangareddy/places-to-visit/shamirpet-lake",
+      "source_title": "Shamirpet Lake | Timings, History & Visitor Guide",
+      "width": 1080,
+      "height": 720,
+      "sha256": "bb7d7f93579bcfa8036db8135eb41eadc34e5c4d15e33a7738feb1cc5151a9e4"
+    },
+    {
+      "slide": 272,
+      "paper": 2,
+      "unit": "5.1",
+      "slide_title": "Three village studies",
+      "image_id": "272-02",
+      "visual_label": "Remembering M.N. Srinivas",
+      "file": "assets/images/272/02-remembering-m-n-srinivas.webp",
+      "image_url": "https://static.toiimg.com/thumb/msid-52064068%2Cwidth-1070%2Cheight-580%2Cimgsize-163677%2Cresizemode-75%2Coverlay-toi_sw%2Cpt-32%2Cy_pad-40/photo.jpg",
+      "source_page": "https://timesofindia.indiatimes.com/india/remembering-srinivas/articleshow/52063296.cms",
+      "source_title": "Remembering Srinivas | India News - Times of India",
+      "width": 1068,
+      "height": 580,
+      "sha256": "6f9048f45c69360c250314dcef53f68b9c698802251ff06794af50b80724bb47"
+    },
+    {
+      "slide": 272,
+      "paper": 2,
+      "unit": "5.1",
+      "slide_title": "Three village studies",
+      "image_id": "272-03",
+      "visual_label": "Kaveri Delta Rice Fields",
+      "file": "assets/images/272/03-kaveri-delta-rice-fields.webp",
+      "image_url": "https://pbs.twimg.com/media/FpYAe6caUAAqP-P.jpg",
+      "source_page": "https://x.com/photomithra/status/1627488858920337410",
+      "source_title": "Srinivasa S (@photomithra) on X",
+      "width": 1080,
+      "height": 719,
+      "sha256": "de1451bb7a9221a86c289a1360f2bfc7d6204234f078d88fbfdcf25477c28f4c"
+    },
+    {
+      "slide": 272,
+      "paper": 2,
+      "unit": "5.1",
+      "slide_title": "Three village studies",
+      "image_id": "272-04",
+      "visual_label": "Caste, Class, and Power",
+      "file": "assets/images/272/04-caste-class-and-power.webp",
+      "image_url": "https://webfiles.ucpress.edu/coverimage/isbn13/9780520317857.jpg",
+      "source_page": "https://www.ucpress.edu/flyer/books/caste-class-and-power/paper",
+      "source_title": "Caste, Class, and Power by Andre Beteille - Paper",
+      "width": 663,
+      "height": 1000,
+      "sha256": "e5573260fb6f53140144ed25b44acf2b6d063b7252c6a5b1055f37289f317b7c"
+    }
+  ]
+}

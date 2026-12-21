@@ -1,0 +1,71 @@
+{
+  "n": 166,
+  "paper": 1,
+  "unit": "9.4",
+  "topic": "Chromosomes and genomics",
+  "title": "Trisomies and a deletion",
+  "fossil": false,
+  "recap": "The first three involve extra chromosome material. Cri-du-chat involves loss from the short arm of chromosome 5.",
+  "images": [
+    {
+      "slide": 166,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Trisomies and a deletion",
+      "image_id": "166-01",
+      "visual_label": "Patau’s Syndrome Karyotype",
+      "file": "assets/images/166/01-pataus-syndrome-karyotype.webp",
+      "image_url": "https://iiif.wellcomecollection.org/image/B0000251/full/800%2C/0/default.jpg",
+      "source_page": "https://wellcomecollection.org/works/vcum4sv6",
+      "source_title": "Patau's syndrome karyotype 47,XY,+13 | Wellcome Collection",
+      "width": 800,
+      "height": 767,
+      "sha256": "abb224fdc3710839778d3bbe60fedd9f2d39e16c9d918f620b40f42aadfaa32a"
+    },
+    {
+      "slide": 166,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Trisomies and a deletion",
+      "image_id": "166-02",
+      "visual_label": "Edward’s Syndrome Karyotype",
+      "file": "assets/images/166/02-edwards-syndrome-karyotype.webp",
+      "image_url": "https://iiif.wellcomecollection.org/image/B0000250.jpg/full/full/0/default.jpg",
+      "source_page": "https://wellcomecollection.org/works/eaahzt2u",
+      "source_title": "Edward's syndrome karyotype, 47,XY,+18 | Wellcome Collection",
+      "width": 1080,
+      "height": 997,
+      "sha256": "a477974a195a9825b4829f4df07cd890ddc86811bd63186571a26264a32aa182"
+    },
+    {
+      "slide": 166,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Trisomies and a deletion",
+      "image_id": "166-03",
+      "visual_label": "Trisomy 21 Karyotype",
+      "file": "assets/images/166/03-trisomy-21-karyotype.webp",
+      "image_url": "https://iiif.wellcomecollection.org/image/B0000249/full/1338%2C/0/default.jpg",
+      "source_page": "https://wellcomecollection.org/works/wmcdanw6/images?id=ngu5s6vr",
+      "source_title": "Down syndrome human karyotype 47,XY,+21 | Wellcome Collection",
+      "width": 1016,
+      "height": 1000,
+      "sha256": "d5045ffe49386d740b0944bcb13d0315c91586146c38b4901089d9e2197f6710"
+    },
+    {
+      "slide": 166,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Trisomies and a deletion",
+      "image_id": "166-04",
+      "visual_label": "Partial Deletion of Short Arms of 5 (Cri‑du‑chat)",
+      "file": "assets/images/166/04-partial-deletion-of-short-arms-of-5-criduchat.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Partial_Deletion_of_Short_Arms_of_5.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3APartial_Deletion_of_Short_Arms_of_5.jpg",
+      "source_title": "File:Partial Deletion of Short Arms of 5.jpg - Wikimedia Commons",
+      "width": 1080,
+      "height": 870,
+      "sha256": "1b1a5b3c5feb70486fce419ba162ed1a031da8e36c0866492de6714b9b0c4d70"
+    }
+  ]
+}

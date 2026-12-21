@@ -1,0 +1,71 @@
+{
+  "n": 239,
+  "paper": 2,
+  "unit": "1.2",
+  "topic": "Siwaliks and Narmada",
+  "title": "Ramapithecus",
+  "fossil": true,
+  "recap": "More complete jaws and faces changed the inference. Usually subsumed within Sivapithecus. Sexual dimorphism is one explanation for the size contrast.",
+  "images": [
+    {
+      "slide": 239,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Ramapithecus",
+      "image_id": "239-01",
+      "visual_label": "Reclassification • Sivapithecus",
+      "file": "assets/images/239/01-reclassification-sivapithecus.webp",
+      "image_url": "https://substackcdn.com/image/fetch/%24s_%21bccp%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F70131431-9bf5-4b1e-92b4-376cfb2b4dcb_2000x1333.jpeg",
+      "source_page": "https://www.johnhawks.net/p/gathering-the-ancestors",
+      "source_title": "Gathering the Ancestors - John Hawks",
+      "width": 1080,
+      "height": 720,
+      "sha256": "214090a8b2062298fe3d3c4e573943c02ea48d878d04fd846358c0beefabc6b0"
+    },
+    {
+      "slide": 239,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Ramapithecus",
+      "image_id": "239-02",
+      "visual_label": "Jaw shape and the dental arcade",
+      "file": "assets/images/239/02-jaw-shape-and-the-dental-arcade.webp",
+      "image_url": "https://slidetodoc.com/presentation_image/af88f7c93a81776417d774a050a25a9d/image-18.jpg",
+      "source_page": "https://slidetodoc.com/how-we-study-hominid-evolution-review-of-taxonomy/",
+      "source_title": "How We Study Hominid Evolution Review of Taxonomy",
+      "width": 720,
+      "height": 540,
+      "sha256": "7eed32c0ba3782e4e95b726e5132c1001e0acbab8010039be9cfae90bd2bd3b2"
+    },
+    {
+      "slide": 239,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Ramapithecus",
+      "image_id": "239-03",
+      "visual_label": "Siwaliks • where fossils occur",
+      "file": "assets/images/239/03-siwaliks-where-fossils-occur.webp",
+      "image_url": "https://figures.academia-assets.com/7376552/figure_002.jpg",
+      "source_page": "https://www.academia.edu/figures/32170761/figure-2-map-of-portion-of-the-haritalyangarbhapral-area",
+      "source_title": "Figure 2 - from Late occurrence of Sivapithecus in Indian",
+      "width": 1080,
+      "height": 769,
+      "sha256": "09a2924b7008a3ac006b7d5bac5d30c7524e9f33d1387b9905316e240ce921cf"
+    },
+    {
+      "slide": 239,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Ramapithecus",
+      "image_id": "239-04",
+      "visual_label": "Compare primate skulls",
+      "file": "assets/images/239/04-compare-primate-skulls.webp",
+      "image_url": "https://image3.slideserve.com/6884153/slide45-l.jpg",
+      "source_page": "https://www.slideserve.com/idola-carr/miocene-hominoids",
+      "source_title": "PPT - Miocene Hominoids PowerPoint Presentation, free download - ID:6884153",
+      "width": 1024,
+      "height": 768,
+      "sha256": "22cdd96dc6a388b0201ab0af3e309945738274c304b574a3dcfe963783e22595"
+    }
+  ]
+}

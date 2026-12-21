@@ -1,0 +1,71 @@
+{
+  "n": 247,
+  "paper": 2,
+  "unit": "2",
+  "topic": "Indian population",
+  "title": "Why populations change",
+  "fossil": false,
+  "recap": "Change equals births minus deaths plus net migration. Selective migration changes both sex ratios and the age pyramid.",
+  "images": [
+    {
+      "slide": 247,
+      "paper": 2,
+      "unit": "2",
+      "slide_title": "Why populations change",
+      "image_id": "247-01",
+      "visual_label": "Population Change Diagram",
+      "file": "assets/images/247/01-population-change-diagram.webp",
+      "image_url": "https://slidetodoc.com/presentation_image_h/c050d7c15ac6fe9872d6e18972b1ec4b/image-4.jpg",
+      "source_page": "https://slidetodoc.com/population-change-1-what-is-demographic-change-1/",
+      "source_title": "Population change 1 What is demographic change 1",
+      "width": 720,
+      "height": 540,
+      "sha256": "3a04a557f2543e790bcd8ca2ed077ddeca4a5ac99dd592a1698f0618eced4df7"
+    },
+    {
+      "slide": 247,
+      "paper": 2,
+      "unit": "2",
+      "slide_title": "Why populations change",
+      "image_id": "247-02",
+      "visual_label": "Migration Flows from the Indian Bengal Delta",
+      "file": "assets/images/247/02-migration-flows-from-the-indian-bengal-delta.webp",
+      "image_url": "https://media.springernature.com/lw685/springer-static/image/chp%3A10.1007%2F978-3-030-23517-8_7/MediaObjects/476043_1_En_7_Fig3_HTML.png",
+      "source_page": "https://link.springer.com/chapter/10.1007/978-3-030-23517-8_7",
+      "source_title": "Where People Live and Move in Deltas | Springer Nature Link",
+      "width": 685,
+      "height": 712,
+      "sha256": "a54a0c04857032b2eb7b82b70f6b02c76969b3500b9d33efe6372d40fab2892e"
+    },
+    {
+      "slide": 247,
+      "paper": 2,
+      "unit": "2",
+      "slide_title": "Why populations change",
+      "image_id": "247-03",
+      "visual_label": "Demographic Transition of India, 1901–2011",
+      "file": "assets/images/247/03-demographic-transition-of-india-19012011.webp",
+      "image_url": "https://pbs.twimg.com/media/FFB7DVWUUAMFFZX.png",
+      "source_page": "https://x.com/ChinmayTumbe/status/1463806955726667776",
+      "source_title": "Chinmay Tumbe (@ChinmayTumbe) on X",
+      "width": 673,
+      "height": 461,
+      "sha256": "7d7162f62c9207e998eedce43088d929ad025386b16ac47675c8ac093346f219"
+    },
+    {
+      "slide": 247,
+      "paper": 2,
+      "unit": "2",
+      "slide_title": "Why populations change",
+      "image_id": "247-04",
+      "visual_label": "Migrant Laborers at Prayagraj Station",
+      "file": "assets/images/247/04-migrant-laborers-at-prayagraj-station.webp",
+      "image_url": "https://gdb.voanews.com/82364bd0-5882-45ab-9e6b-adace3e281ff_w1080_h608.jpg",
+      "source_page": "https://www.voanews.com/amp/south-central-asia_stranded-city-indias-migrant-laborers-fight-get-home/6188806.html",
+      "source_title": "Stranded in the City, India's Migrant Laborers Fight to Get Home",
+      "width": 1080,
+      "height": 608,
+      "sha256": "35dc32865feea10c7a708e1d4a66c975007ebeaf500ed9a46e8926116a9c9886"
+    }
+  ]
+}

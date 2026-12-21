@@ -1,0 +1,71 @@
+{
+  "n": 319,
+  "paper": 2,
+  "unit": "8.1",
+  "topic": "Religion and tribes",
+  "title": "Church, school and local language",
+  "fossil": false,
+  "recap": "In Naga and Mizo settings, literacy and congregational networks reshaped identities while local music and customs entered worship.",
+  "images": [
+    {
+      "slide": 319,
+      "paper": 2,
+      "unit": "8.1",
+      "slide_title": "Church, school and local language",
+      "image_id": "319-01",
+      "visual_label": "Mrs. Lorrain and an Orphan Boy in Mizoram",
+      "file": "assets/images/319/01-mrs-lorrain-and-an-orphan-boy-in-mizoram.webp",
+      "image_url": "https://bmsworldmission.org/img/asset/YXNzZXRzL2hlcml0YWdlL21ycy1sb3JyYWluLWFuZC1vcnBoYW4tYm95LW1pem9yYW0uanBn/mrs-lorrain-and-orphan-boy-mizoram.jpg?s=e67afebab47c75f64478e3b2981d0693&w=460",
+      "source_page": "https://bmsworldmission.org/asia",
+      "source_title": "Asia",
+      "width": 460,
+      "height": 511,
+      "sha256": "b16b23014bc5b64ff05906ddb20fa35f61ae937ffa26f1d74ee2ab4e0b85c989"
+    },
+    {
+      "slide": 319,
+      "paper": 2,
+      "unit": "8.1",
+      "slide_title": "Church, school and local language",
+      "image_id": "319-02",
+      "visual_label": "A Grammar and Dictionary of the Lushai Language",
+      "file": "assets/images/319/02-a-grammar-and-dictionary-of-the-lushai-language.webp",
+      "image_url": "https://rekhtabooks.com/cdn/shop/products/1111000277153-_1.jpg?v=1680160076",
+      "source_page": "https://rekhtabooks.com/products/a-grammar-and-dictionary-of-the-lushai-language-dulien-dialect",
+      "source_title": "A Grammar and Dictionary of The Lushai Language: (Dulien Dialect) Book Online available at rekhtabooks.com",
+      "width": 600,
+      "height": 919,
+      "sha256": "6c1bc7734d74fbdc4ace18c13930b8420034f3308e1e8b051b7c2d42eeabb396"
+    },
+    {
+      "slide": 319,
+      "paper": 2,
+      "unit": "8.1",
+      "slide_title": "Church, school and local language",
+      "image_id": "319-03",
+      "visual_label": "First Khasi Bible Translation Title Page",
+      "file": "assets/images/319/03-first-khasi-bible-translation-title-page.webp",
+      "image_url": "https://static.wixstatic.com/media/5ac455_0b92a70133bb41c2bc39f7c30eb8f6c2~mv2.png/v1/fill/w_980%2Ch_1386%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/5ac455_0b92a70133bb41c2bc39f7c30eb8f6c2~mv2.png",
+      "source_page": "https://www.speakyourroots.com/post/khasi-language-accepted-in-calcutta-university",
+      "source_title": "Khasi language accepted in Calcutta University",
+      "width": 707,
+      "height": 1000,
+      "sha256": "1fbc175ebc10ad45e0db8cea99b7af43523bd8856620015eeb0e4f27b5d1a3f4"
+    },
+    {
+      "slide": 319,
+      "paper": 2,
+      "unit": "8.1",
+      "slide_title": "Church, school and local language",
+      "image_id": "319-04",
+      "visual_label": "Tuophema Village Hillside Church",
+      "file": "assets/images/319/04-tuophema-village-hillside-church.webp",
+      "image_url": "https://s7ap1.scene7.com/is/image/incredibleindia/tuophema-village-kohima-nagaland-3-attr-hero?qlt=82&ts=1727012408051",
+      "source_page": "https://www.incredibleindia.gov.in/en/nagaland/kohima/tuophema-village",
+      "source_title": "Tuophema Village | Incredible India",
+      "width": 1080,
+      "height": 608,
+      "sha256": "6471084c18b893fb4380d46862c2e193579ab4e902e10143400b9af644c97c49"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 281,
+  "paper": 2,
+  "unit": "6.1",
+  "topic": "Tribal distribution and diversity",
+  "title": "Tribal population and share",
+  "fossil": false,
+  "recap": "Census 2011 counted about 104.3 million Scheduled Tribe persons. Absolute numbers and state population percentages rank places differently.",
+  "images": [
+    {
+      "slide": 281,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Tribal population and share",
+      "image_id": "281-01",
+      "visual_label": "Scheduled Tribes Population Distribution in India",
+      "file": "assets/images/281/01-scheduled-tribes-population-distribution-in-india.webp",
+      "image_url": "https://timesofindia.indiatimes.com/img/80978166/Master.jpg",
+      "source_page": "https://timesofindia.indiatimes.com/india/where-and-how-tribals-migrate/articleshow/80970320.cms",
+      "source_title": "Where and how tribals migrate | India News - Times of India",
+      "width": 635,
+      "height": 692,
+      "sha256": "e14394ef213112ae41791abf0c749704f6a9e1267a2b8869dd6c0bec4e07e922"
+    },
+    {
+      "slide": 281,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Tribal population and share",
+      "image_id": "281-02",
+      "visual_label": "Tribal-Dominated Districts of Madhya Pradesh",
+      "file": "assets/images/281/02-tribal-dominated-districts-of-madhya-pradesh.webp",
+      "image_url": "https://images.indianexpress.com/2024/04/madhya-pradesh-tribal-districts.jpg",
+      "source_page": "https://indianexpress.com/article/political-pulse/madhya-pradesh-tribal-belt-bjp-ayushman-bharat-9266674/",
+      "source_title": "In Madhya Pradesh’s tribal belt, BJP tries to plug health infra gaps with Ayushman Bharat | Political Pulse News - The Indian Express",
+      "width": 1080,
+      "height": 944,
+      "sha256": "25eb20225c0798564f5016069d7861144ae0f6fde243ecb96129fc388bd55e4e"
+    },
+    {
+      "slide": 281,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Tribal population and share",
+      "image_id": "281-03",
+      "visual_label": "Scheduled Castes and Scheduled Tribes Distribution in India (2011)",
+      "file": "assets/images/281/03-scheduled-castes-and-scheduled-tribes-distribution-in.webp",
+      "image_url": "https://image3.slideserve.com/5741432/slide9-l.jpg",
+      "source_page": "https://www.slideserve.com/prue/census-of-india-2011-primary-census-abstract-scheduled-castes-scheduled-tribes",
+      "source_title": "PPT - Census of India 2011 Primary Census Abstract Scheduled Castes & Scheduled Tribes PowerPoint Presentation - ID:5741432",
+      "width": 1024,
+      "height": 768,
+      "sha256": "f4926eb46e32718a52a6399edf865d13ce934348e68a33a1cea102d76a3128d3"
+    },
+    {
+      "slide": 281,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Tribal population and share",
+      "image_id": "281-04",
+      "visual_label": "Growth of India’s Scheduled Tribe Population (1961–2011)",
+      "file": "assets/images/281/04-growth-of-indias-scheduled-tribe-population-19612011.webp",
+      "image_url": "https://static.pib.gov.in/WriteReadData/userfiles/image/Screenshot2024-10-03102108ZO91.png",
+      "source_page": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=153230",
+      "source_title": "Press Note Details: Press Information Bureau",
+      "width": 864,
+      "height": 458,
+      "sha256": "00f737c61727e7518593a4d57f8ce9626cc3403eafe18fd911985a0c2e31b9f3"
+    }
+  ]
+}

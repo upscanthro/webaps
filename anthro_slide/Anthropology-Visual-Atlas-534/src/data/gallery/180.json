@@ -1,0 +1,71 @@
+{
+  "n": 180,
+  "paper": 1,
+  "unit": "9.7",
+  "topic": "Ecological anthropology",
+  "title": "Three highland populations",
+  "fossil": false,
+  "recap": "Compare oxygen saturation, ventilation and haemoglobin at matched elevations. Different populations need not use the same response.",
+  "images": [
+    {
+      "slide": 180,
+      "paper": 1,
+      "unit": "9.7",
+      "slide_title": "Three highland populations",
+      "image_id": "180-01",
+      "visual_label": "Tibetan Highland Herding",
+      "file": "assets/images/180/01-tibetan-highland-herding.webp",
+      "image_url": "https://www.colorado.edu/asmagazine/sites/default/files/styles/focal_image_square/public/article-thumbnail/tibet_pastoralist.jpg?h=9c288598&itok=vLI_jZNW",
+      "source_page": "https://www.colorado.edu/asmagazine/tibet-himalaya-initiative",
+      "source_title": "Tibet Himalaya Initiative | Colorado Arts and Sciences Magazine | University of Colorado Boulder",
+      "width": 600,
+      "height": 600,
+      "sha256": "3e4ab83e4bdd50034064f9e91307dae711d5f68e7705b28f22675390009c3eab"
+    },
+    {
+      "slide": 180,
+      "paper": 1,
+      "unit": "9.7",
+      "slide_title": "Three highland populations",
+      "image_id": "180-02",
+      "visual_label": "Quechua Shepherding in the Andes",
+      "file": "assets/images/180/02-quechua-shepherding-in-the-andes.webp",
+      "image_url": "https://ultimatetrekking.com/sites/default/files/styles/is_tipo_contenido_pagina_blog_ckeditor/public/2025-06/Where%20do%20the%20Quechua%20live%20today.jpg.webp?itok=q5eSOyuD",
+      "source_page": "https://ultimatetrekking.com/travel-blog/quechua-people-peru",
+      "source_title": "The Quechua people and their living cultural heritage",
+      "width": 960,
+      "height": 640,
+      "sha256": "8d7ca64bff26d5f14d70101c7bc7883c4c303b0aac8db0c49d5c5f522d7a0573"
+    },
+    {
+      "slide": 180,
+      "paper": 1,
+      "unit": "9.7",
+      "slide_title": "Three highland populations",
+      "image_id": "180-03",
+      "visual_label": "Ethiopian Hillside Village",
+      "file": "assets/images/180/03-ethiopian-hillside-village.webp",
+      "image_url": "https://img.rtve.es/imagenes/evacuados-turistas-espanoles-atrapados-etiopia-por-levantamiento-armado/1691756660605.jpg",
+      "source_page": "https://www.rtve.es/noticias/20230811/evacuados-turistas-espanoles-atrapados-etiopia-por-levantamiento-armado/2453846.shtml",
+      "source_title": "Los turistas españoles atrapados en Etiopía son evacuados a una base militar",
+      "width": 1080,
+      "height": 607,
+      "sha256": "188caa4167b242a2ee02668f1549cbb26f3b676554d4def71310b35a29112b93"
+    },
+    {
+      "slide": 180,
+      "paper": 1,
+      "unit": "9.7",
+      "slide_title": "Three highland populations",
+      "image_id": "180-04",
+      "visual_label": "Comparative High-Altitude Physiology",
+      "file": "assets/images/180/04-comparative-high-altitude-physiology.webp",
+      "image_url": "https://www.frontiersin.org/files/Articles/1510932/xml-images/fgene-15-1510932-g002.webp",
+      "source_page": "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2024.1510932/full",
+      "source_title": "Frontiers | Genomic and physiological mechanisms of high-altitude adaptation in Ethiopian highlanders: a comparative perspective",
+      "width": 1080,
+      "height": 685,
+      "sha256": "fdcbf9020d3745cf59fb0ebc90f9c8f9d9db2c4391db3bce79172f7c51394782"
+    }
+  ]
+}

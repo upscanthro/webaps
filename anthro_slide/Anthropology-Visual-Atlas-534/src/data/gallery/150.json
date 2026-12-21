@@ -1,0 +1,71 @@
+{
+  "n": 150,
+  "paper": 1,
+  "unit": "8c",
+  "topic": "Data collection",
+  "title": "Participatory rural appraisal",
+  "fossil": false,
+  "recap": "Chambers shifted analysis towards participants. Compare who drew the map with who actually gathers fuel and water.",
+  "images": [
+    {
+      "slide": 150,
+      "paper": 1,
+      "unit": "8c",
+      "slide_title": "Participatory rural appraisal",
+      "image_id": "150-01",
+      "visual_label": "Community Mapping Workshop",
+      "file": "assets/images/150/01-community-mapping-workshop.webp",
+      "image_url": "https://fes.org.in/resources/images/slider-2.jpg",
+      "source_page": "https://fes.org.in/",
+      "source_title": "FES | Foundation for Ecological Security",
+      "width": 1080,
+      "height": 720,
+      "sha256": "56454968a61e3cb5d4313b21b872a81cad68fa870fac0021bbc87d21dd8ceb41"
+    },
+    {
+      "slide": 150,
+      "paper": 1,
+      "unit": "8c",
+      "slide_title": "Participatory rural appraisal",
+      "image_id": "150-02",
+      "visual_label": "Transect Walk of Marsinam Village",
+      "file": "assets/images/150/02-transect-walk-of-marsinam-village.webp",
+      "image_url": "https://figures.academia-assets.com/34344406/figure_010.jpg",
+      "source_page": "https://www.academia.edu/figures/2137208/figure-2-transect-walk-of-marsinam-village-of-west-papua",
+      "source_title": "Figure 10 - from Community Based Disaster Risk Management",
+      "width": 1080,
+      "height": 849,
+      "sha256": "0ac38dee2513aef36244054a1b1455d48260796d9cd438f5bd773f09506a5af3"
+    },
+    {
+      "slide": 150,
+      "paper": 1,
+      "unit": "8c",
+      "slide_title": "Participatory rural appraisal",
+      "image_id": "150-03",
+      "visual_label": "Seasonal Calendar Training for Zambian Lead Farmers",
+      "file": "assets/images/150/03-seasonal-calendar-training-for-zambian-lead-farmers.webp",
+      "image_url": "https://alliancebioversityciat.org/sites/default/files/styles/1920_scale/public/images/bridging-the-last-mile-delivering-climate-services-for-agriculture-to-senior-lead-farmers-in-four-districts-of-zambia-image-7.png?itok=WnA9JoHD",
+      "source_page": "https://alliancebioversityciat.org/stories/bridging-last-mile-delivering-climate-services-agriculture-senior-lead-farmers-zambia",
+      "source_title": "Delivering climate services for agriculture",
+      "width": 1080,
+      "height": 608,
+      "sha256": "6a744ac7d2756792db0ecacf9c2e400d395695ac87bf945f9064db0e070eec35"
+    },
+    {
+      "slide": 150,
+      "paper": 1,
+      "unit": "8c",
+      "slide_title": "Participatory rural appraisal",
+      "image_id": "150-04",
+      "visual_label": "Resource Use Matrix in Participatory Rural Appraisal",
+      "file": "assets/images/150/04-resource-use-matrix-in-participatory-rural-appraisal.webp",
+      "image_url": "https://www.fao.org/4/w7483e/w7483e0o.jpg",
+      "source_page": "https://www.fao.org/4/w7483e/w7483e0a.htm",
+      "source_title": "Appendixes",
+      "width": 591,
+      "height": 429,
+      "sha256": "3e2a624a983283d765e881f09d6391a65ff16f4a89ebcb3d875301336f3bfebf"
+    }
+  ]
+}

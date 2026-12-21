@@ -1,0 +1,71 @@
+{
+  "n": 275,
+  "paper": 2,
+  "unit": "5.1",
+  "topic": "Village studies",
+  "title": "Changing rural dependencies",
+  "fossil": false,
+  "recap": "Market access can expand alongside dependence on a single buyer. Check grading, risk allocation and payment delays.",
+  "images": [
+    {
+      "slide": 275,
+      "paper": 2,
+      "unit": "5.1",
+      "slide_title": "Changing rural dependencies",
+      "image_id": "275-01",
+      "visual_label": "Onion Mandi Auction in Sholapur",
+      "file": "assets/images/275/01-onion-mandi-auction-in-sholapur.webp",
+      "image_url": "https://miro.medium.com/v2/resize%3Afit%3A8064/1%2AD2UFPdeIf9DJhJ07CQp0Zg%402x.jpeg",
+      "source_page": "https://medium.com/%40snehadhandhania/a-mandi-visit-ed7c662c354c",
+      "source_title": "A mandi visit. 3 months back, I started to explore the… | by Sneha Dhandhania | Medium",
+      "width": 1080,
+      "height": 810,
+      "sha256": "96be0b50d3b81ec77fe2d038183b177856c06016c8d0f587024ad77381899c6c"
+    },
+    {
+      "slide": 275,
+      "paper": 2,
+      "unit": "5.1",
+      "slide_title": "Changing rural dependencies",
+      "image_id": "275-02",
+      "visual_label": "Organic Produce Sorting at Collection Centre",
+      "file": "assets/images/275/02-organic-produce-sorting-at-collection-centre.webp",
+      "image_url": "https://gumlet.assettype.com/down-to-earth/import/library/large/2022-12-22/0.57002500_1671704150_p50at-cc-sorting-and-weighment-.jpg?auto=format%2Ccompress&enlarge=true&fit=max&h=900&w=1200",
+      "source_page": "https://www.downtoearth.org.in/agriculture/organic-reinforcement-here-s-how-chemical-free-perishables-can-be-promoted-86724",
+      "source_title": "Organic reinforcement: Here’s how chemical-free perishables can be promoted",
+      "width": 1080,
+      "height": 783,
+      "sha256": "15e301171c0aee7708f52a98a3cb160ac9995d2102d68a94112c613eeb4b56a5"
+    },
+    {
+      "slide": 275,
+      "paper": 2,
+      "unit": "5.1",
+      "slide_title": "Changing rural dependencies",
+      "image_id": "275-03",
+      "visual_label": "eNAM Process Flow Infographic",
+      "file": "assets/images/275/03-enam-process-flow-infographic.webp",
+      "image_url": "https://pbs.twimg.com/media/GOUiTNdbkAAucc-.jpg",
+      "source_page": "https://mobile.x.com/AgriGoI/status/1793877743354179671",
+      "source_title": "Agriculture INDIA (@AgriGoI) on X",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "2ce1a26c11bde664a7bd925ee815b7eccb867e10888b5c21b06ffcd284fafec4"
+    },
+    {
+      "slide": 275,
+      "paper": 2,
+      "unit": "5.1",
+      "slide_title": "Changing rural dependencies",
+      "image_id": "275-04",
+      "visual_label": "Village Self-Help Group Meeting",
+      "file": "assets/images/275/04-village-self-help-group-meeting.webp",
+      "image_url": "https://www.akrspindia.org.in/akrsp/akrsp_new/assets/custom/images/final_images/What_We_Do/Rural_Governance/Financial_Inclusion/1.JPG",
+      "source_page": "https://www.akrspindia.org.in/web/whatwedo/ruralgovernance",
+      "source_title": "Aga Khan Rural Support Programme (India) - Community Institutions",
+      "width": 1080,
+      "height": 627,
+      "sha256": "7eadba06d444dc5955e42d4883f233243b652c9840e5a4189bbad27bb915d51d"
+    }
+  ]
+}

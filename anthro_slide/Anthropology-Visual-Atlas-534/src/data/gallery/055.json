@@ -1,0 +1,71 @@
+{
+  "n": 55,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Kabwe 1 · Rhodesian Man",
+  "fossil": true,
+  "recap": "Grün and colleagues’ 2020 date overlaps early H. sapiens. African Middle Pleistocene Homo classifications remain contested.",
+  "images": [
+    {
+      "slide": 55,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Kabwe 1 · Rhodesian Man",
+      "image_id": "055-01",
+      "visual_label": "Broken Hill Skull: A Younger Homo heidelbergensis",
+      "file": "assets/images/055/01-broken-hill-skull-a-younger-homo-heidelbergensis.webp",
+      "image_url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/broken-hill-skull/broken-hill-skull-full-width.jpg.thumb.960.960.png",
+      "source_page": "https://www.nhm.ac.uk/discover/news/2020/april/dating-the-broken-hill-skull--homo-heidelbergensis.html",
+      "source_title": "Dating the Broken Hill skull: Homo heidelbergensis was younger than we thought | Natural History Museum",
+      "width": 960,
+      "height": 496,
+      "sha256": "f752e4213619cca8479cdbb9993bef0fc91995bd5a613404c16b682d27e609b3"
+    },
+    {
+      "slide": 55,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Kabwe 1 · Rhodesian Man",
+      "image_id": "055-02",
+      "visual_label": "Kabwe 1 Frontal Sinus Biomechanics",
+      "file": "assets/images/055/02-kabwe-1-frontal-sinus-biomechanics.webp",
+      "image_url": "https://www.ucl.ac.uk/human-evolution/sites/human_evolution/files/15465230585_b3faa41204_b.jpg",
+      "source_page": "https://www.ucl.ac.uk/human-evolution/news/2018/jan/finite-element-modelling-kabwe-1-homo-heidelbergensis-sheds-light-frontal-sinus",
+      "source_title": "Finite Element Modelling of Kabwe 1 (Homo heidelbergensis) sheds light on the Frontal Sinus | Human Evolution @ UCL - UCL – University College London",
+      "width": 849,
+      "height": 1000,
+      "sha256": "aac4c94b01628b9e07fda777b833dfeb7808ec16c07ba9fb59f08fcebdcbdd39"
+    },
+    {
+      "slide": 55,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Kabwe 1 · Rhodesian Man",
+      "image_id": "055-03",
+      "visual_label": "Kabwe Bone Cave Stratigraphy and Skull Findspot",
+      "file": "assets/images/055/03-kabwe-bone-cave-stratigraphy-and-skull-findspot.webp",
+      "image_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs10437-025-09642-8/MediaObjects/10437_2025_9642_Fig2_HTML.jpg",
+      "source_page": "https://link.springer.com/article/10.1007/s10437-025-09642-8",
+      "source_title": "Homo heidelbergensis and The Origins of The Middle Stone Age: The Kabwe (Broken Hill) Lithic Assemblage | African Archaeological Review | Springer Nature Link",
+      "width": 685,
+      "height": 450,
+      "sha256": "faac690c364537f0c01b5452573cfeed58315e193e7dba830cf9ec73357f56fd"
+    },
+    {
+      "slide": 55,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Kabwe 1 · Rhodesian Man",
+      "image_id": "055-04",
+      "visual_label": "Broken Hill Skull (Kabwe Man)",
+      "file": "assets/images/055/04-broken-hill-skull-kabwe-man.webp",
+      "image_url": "https://prod.cdn-medias.theafricareport.com/cdn-cgi/image/q%3Dauto%2Cf%3Dauto%2Cmetadata%3Dnone%2Cwidth%3D680%2Cfit%3Dcover/https%3A/prod.cdn-medias.theafricareport.com/medias/2025/04/25/broken-hill-skull-full-widthjpgthumb_12801280.jpg",
+      "source_page": "https://www.theafricareport.com/381679/colonial-loot-cultural-loss-why-africa-wants-its-artefacts-back/",
+      "source_title": "10 items of colonial loot Africa wants back - The Africa Report.com",
+      "width": 680,
+      "height": 453,
+      "sha256": "eee5b492beedf6a50d6f3ec5cd8e946fdb87e0e6204d0d6d6195385997e33194"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 113,
+  "paper": 1,
+  "unit": "5",
+  "topic": "Religion",
+  "title": "What receives sacred power?",
+  "fossil": false,
+  "recap": "Tylor’s animism differs from Marett’s impersonal power. A totem also identifies relations among social groups.",
+  "images": [
+    {
+      "slide": 113,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "What receives sacred power?",
+      "image_id": "113-01",
+      "visual_label": "Sacred Shimenawa Tree at Hitachi Province Shrine",
+      "file": "assets/images/113/01-sacred-shimenawa-tree-at-hitachi-province-shrine.webp",
+      "image_url": "https://svcstrg.cld.navitime.jp/imgfile/02301_12600156_05.jpg",
+      "source_page": "https://japantravel.navitime.com/zh-tw/area/jp/spot/02301-12600156/",
+      "source_title": "常陸國總社宮, 茨城縣石岡市 詳細、交通及地圖| Japan Travel by NAVITIME - 指南、交通搜尋及行程規劃",
+      "width": 600,
+      "height": 400,
+      "sha256": "c0db404a93ed4b69ca7c38f9e9b7f60d7072e3f2367a43fb0e742a5a851e5b45"
+    },
+    {
+      "slide": 113,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "What receives sacred power?",
+      "image_id": "113-02",
+      "visual_label": "Polynesian Maro ‘ura Belt Fragment",
+      "file": "assets/images/113/02-polynesian-maro-ura-belt-fragment.webp",
+      "image_url": "https://www.fondationmartineaublet.fr/img/5fb/mar-com-costumedeuil-philip-bernard.jpg",
+      "source_page": "https://www.fondationmartineaublet.fr/maro-ura-un-trasor-polynasien?context=5a1c154",
+      "source_title": "MARO ‘URA. UN TRÉSOR POLYNÉSIEN - fondation_martine_aublet",
+      "width": 610,
+      "height": 1000,
+      "sha256": "bdec410914c5299e23e020e2f63757ff1d3e80b157b68c13a0d0f9e15e09dfa6"
+    },
+    {
+      "slide": 113,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "What receives sacred power?",
+      "image_id": "113-03",
+      "visual_label": "Chhath Puja River Ritual",
+      "file": "assets/images/113/03-chhath-puja-river-ritual.webp",
+      "image_url": "https://media.assettype.com/outlookindia/2024-10-28/lql60lvu/19.jpg?auto=format%2Ccompress&dpr=1.0&fit=max&format=webp&w=801",
+      "source_page": "https://www.outlookindia.com/brand-studio/chhath-puja-2024-how-different-states-in-india-celebrate-this-sacred-festival",
+      "source_title": "Chhath Puja 2024: How Different States In India Celebrate This Sacred Festival | Outlook India",
+      "width": 801,
+      "height": 450,
+      "sha256": "94a27b769dbed17e767d1550b71d083f57355607815e59aa743ab436588e99e2"
+    },
+    {
+      "slide": 113,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "What receives sacred power?",
+      "image_id": "113-04",
+      "visual_label": "Tlingit Three-Figure Totem Pole",
+      "file": "assets/images/113/04-tlingit-three-figure-totem-pole.webp",
+      "image_url": "https://ciscosgallery.com/cdn/shop/files/AF0194A-1_1024x1024.jpg?v=1771535507",
+      "source_page": "https://ciscosgallery.com/products/tlingit-totem-af0194a",
+      "source_title": "Tlingit Totem — Cisco's Gallery",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "c7360140292d7931c227d850fb8ee3967412b5966f853f842255f8a7116377ae"
+    }
+  ]
+}

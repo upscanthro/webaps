@@ -1,0 +1,71 @@
+{
+  "n": 187,
+  "paper": 1,
+  "unit": "10",
+  "topic": "Growth and ageing",
+  "title": "Growth velocity",
+  "fossil": false,
+  "recap": "Velocity equals change in height divided by elapsed time. Peak height velocity precedes the final adult height.",
+  "images": [
+    {
+      "slide": 187,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Growth velocity",
+      "image_id": "187-01",
+      "visual_label": "Pubertal Height and Velocity Curves",
+      "file": "assets/images/187/01-pubertal-height-and-velocity-curves.webp",
+      "image_url": "https://www.frontiersin.org/files/Articles/882840/xml-images/fendo-13-882840-g001.webp",
+      "source_page": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2022.882840/full",
+      "source_title": "Frontiers | Association between height growth patterns in puberty and stature in late adolescence: A longitudinal analysis in chinese children and adolescents from 2006 to 2016",
+      "width": 1080,
+      "height": 980,
+      "sha256": "dc0254b31d86afd0aa0955e88a9f2e6081e2daf68c28c377d633ea44e4b17325"
+    },
+    {
+      "slide": 187,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Growth velocity",
+      "image_id": "187-02",
+      "visual_label": "SITAR Model Height Velocity Curves in Korean Adolescents",
+      "file": "assets/images/187/02-sitar-model-height-velocity-curves-in-korean-adolescen.webp",
+      "image_url": "https://www.frontiersin.org/files/Articles/1372013/xml-images/fped-12-1372013-g002.webp",
+      "source_page": "https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2024.1372013/full",
+      "source_title": "Frontiers | The estimation of pubertal growth spurt parameters using the superimposition by translation and rotation model in Korean children and adolescents: a longitudinal cohort study",
+      "width": 1080,
+      "height": 446,
+      "sha256": "5cea6680db898539b3761a47950bad3c4e665efcdb5d17659ecbc071fe986f54"
+    },
+    {
+      "slide": 187,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Growth velocity",
+      "image_id": "187-03",
+      "visual_label": "Pediatric Height Assessment",
+      "file": "assets/images/187/03-pediatric-height-assessment.webp",
+      "image_url": "https://storage.googleapis.com/tets_for_n8n/generated-images/bee13468-3176-4b64-8e95-652a293b7762.png",
+      "source_page": "https://www.patpat.com/blogs/parenting/factors-that-influence-child-growth-height-potential",
+      "source_title": "Factors That Influence Child Growth & Height Potential - PatPat",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "db1807b003f92e347beb477ab5e7b06a2270af4f8426ca2ff516d570e7ed54d7"
+    },
+    {
+      "slide": 187,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Growth velocity",
+      "image_id": "187-04",
+      "visual_label": "Epiphyseal Plate Zones in Longitudinal Bone Growth",
+      "file": "assets/images/187/04-epiphyseal-plate-zones-in-longitudinal-bone-growth.webp",
+      "image_url": "https://slidetodoc.com/presentation_image/490d36cdfa0707efe9f94ccb6f23fe99/image-81.jpg",
+      "source_page": "https://slidetodoc.com/human-anatomy-physiology-second-edition-chapter-06-bones/",
+      "source_title": "HUMAN ANATOMY PHYSIOLOGY Second Edition Chapter 06 Bones",
+      "width": 720,
+      "height": 540,
+      "sha256": "5cff1361bffea2a89d31a4037293cecd96c11fa18f4543b3a0dfdb8989bfc45b"
+    }
+  ]
+}

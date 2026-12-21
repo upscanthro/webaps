@@ -1,0 +1,71 @@
+{
+  "n": 212,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "The Indian Lower Palaeolithic",
+  "fossil": false,
+  "recap": "Foote’s 1863 handaxe marks discovery history. Attirampakkam dates ancient occupation. Isampur reveals quarrying and shaping.",
+  "images": [
+    {
+      "slide": 212,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "The Indian Lower Palaeolithic",
+      "image_id": "212-01",
+      "visual_label": "Paleolithic Stone Tools from South India",
+      "file": "assets/images/212/01-paleolithic-stone-tools-from-south-india.webp",
+      "image_url": "https://th-i.thgim.com/public/migration_catalog/article12805036.ece/alternates/FREE_1200/TH12_STONE_TOOLS",
+      "source_page": "https://www.thehindu.com/features/friday-review/history-and-culture/stone-tools-that-revolutionised-study-of-indias-prehistory/article3516451.ece",
+      "source_title": "Stone tools that revolutionised study of India's pre-history - The Hindu",
+      "width": 1080,
+      "height": 573,
+      "sha256": "03178c72bd640e23f6550cd3f3233b18c59b4cbcbfae8d1ed118b1ba2d94226a"
+    },
+    {
+      "slide": 212,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "The Indian Lower Palaeolithic",
+      "image_id": "212-02",
+      "visual_label": "Attirampakkam Middle Palaeolithic Excavation",
+      "file": "assets/images/212/02-attirampakkam-middle-palaeolithic-excavation.webp",
+      "image_url": "https://fl-i.thgim.com/public/migration_catalog/article23028241.ece/alternates/FREE_1200/fl02%20science%20site",
+      "source_page": "https://frontline.thehindu.com/science-and-technology/stone-age-tools-raise-questions-on-migration/article10075304.ece",
+      "source_title": "Stone age tools raise questions on migration - Frontline",
+      "width": 1080,
+      "height": 435,
+      "sha256": "1024c9797c36c290180cf4f421c9892dd6efb6f290ecd5e270257ca4f6631b7c"
+    },
+    {
+      "slide": 212,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "The Indian Lower Palaeolithic",
+      "image_id": "212-03",
+      "visual_label": "Acheulian Workshop Stratigraphy and Artifact Distribution",
+      "file": "assets/images/212/03-acheulian-workshop-stratigraphy-and-artifact-distribut.webp",
+      "image_url": "https://figures.academia-assets.com/34971049/figure_013.jpg",
+      "source_page": "https://www.academia.edu/8605050/Acheulian_workshop_at_Isampur_Hunsgi_Valley_Karnataka_A_preliminary_report",
+      "source_title": "(PDF) Acheulian workshop at Isampur, Hunsgi Valley, Karnataka: A preliminary report",
+      "width": 1080,
+      "height": 627,
+      "sha256": "8b0c36c6f745ffb19515e30c7d02901cf5698e9a4253cdf8c38c0091c6315fa6"
+    },
+    {
+      "slide": 212,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "The Indian Lower Palaeolithic",
+      "image_id": "212-04",
+      "visual_label": "Northwestern Hunsgi Valley Archaeological Map",
+      "file": "assets/images/212/04-northwestern-hunsgi-valley-archaeological-map.webp",
+      "image_url": "https://figures.academia-assets.com/2163620/figure_002.jpg",
+      "source_page": "https://www.academia.edu/figures/26899733/figure-14-limestone-block-core-from-trench",
+      "source_title": "Figure 14 - from The first Acheulian quarry in India: stone",
+      "width": 829,
+      "height": 1000,
+      "sha256": "d7a778669a4c4991f86c15389ff5962061994dbb4dbe056e054cc853eba7d40f"
+    }
+  ]
+}

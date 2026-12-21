@@ -1,0 +1,71 @@
+{
+  "n": 60,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Homo naledi",
+  "fossil": true,
+  "recap": "Anatomy can mislead estimates of antiquity. Claims about intentional burial and engravings remain disputed.",
+  "images": [
+    {
+      "slide": 60,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo naledi",
+      "image_id": "060-01",
+      "visual_label": "Homo naledi Fossil Display",
+      "file": "assets/images/060/01-homo-naledi-fossil-display.webp",
+      "image_url": "https://wa-uploads.profitroom.com/maropengboutiquehotel/960x960/1759919791081_deliberatedisposal1024x1024.jpg",
+      "source_page": "https://www.maropeng.co.za/science-education/homo-naledi-exhibition",
+      "source_title": "Homo Naledi Exhibition | Maropeng Boutique Hotel",
+      "width": 960,
+      "height": 960,
+      "sha256": "f9438f9b14c017758f435977f7addd36df5e203dc2869fbc025fe97a237c43dc"
+    },
+    {
+      "slide": 60,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo naledi",
+      "image_id": "060-02",
+      "visual_label": "Rising Star Cave System Map",
+      "file": "assets/images/060/02-rising-star-cave-system-map.webp",
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2025/new-homo-naledi-eviden.jpg",
+      "source_page": "https://phys.org/news/2025-09-homo-naledi-evidence-intentional-burial.html",
+      "source_title": "New Homo naledi evidence supports intentional burial practices",
+      "width": 800,
+      "height": 530,
+      "sha256": "f7fcc0db1a86e63cb98a6a550b249b5ba44775704f260cc75e66c2e2a3c25bf7"
+    },
+    {
+      "slide": 60,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo naledi",
+      "image_id": "060-03",
+      "visual_label": "Homo naledi Hand and Foot Fossils",
+      "file": "assets/images/060/03-homo-naledi-hand-and-foot-fossils.webp",
+      "image_url": "https://scx2.b-cdn.net/gfx/news/hires/2015/thehandandfo.jpg",
+      "source_page": "https://phys.org/news/2015-10-foot-homo-naledi.html",
+      "source_title": "The hand and foot of Homo naledi",
+      "width": 1080,
+      "height": 960,
+      "sha256": "01f422696908451da86b5c953af789f09f6261e62905566b56f19817d7ec8ace"
+    },
+    {
+      "slide": 60,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo naledi",
+      "image_id": "060-04",
+      "visual_label": "Homo naledi Holotype Specimen (DH1)",
+      "file": "assets/images/060/04-homo-naledi-holotype-specimen-dh1.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Homo_naledi_holotype_specimen_%28DH1%29.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3AHomo_naledi_holotype_specimen_%28DH1%29.jpg",
+      "source_title": "File:Homo naledi holotype specimen (DH1).jpg - Wikimedia Commons",
+      "width": 1080,
+      "height": 823,
+      "sha256": "cd20d6c85dee03ede4e6145ecf89cb72ff701df0332b09d000ddb155e450166d"
+    }
+  ]
+}

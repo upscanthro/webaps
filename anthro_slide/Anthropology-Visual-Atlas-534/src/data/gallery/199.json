@@ -1,0 +1,71 @@
+{
+  "n": 199,
+  "paper": 1,
+  "unit": "12",
+  "topic": "Applications",
+  "title": "Anthropometry in sport",
+  "fossil": false,
+  "recap": "Long limbs can improve reach yet increase rotational inertia. Match a measurement to a movement before predicting performance.",
+  "images": [
+    {
+      "slide": 199,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Anthropometry in sport",
+      "image_id": "199-01",
+      "visual_label": "Anthropometric Testing in Athletics",
+      "file": "assets/images/199/01-anthropometric-testing-in-athletics.webp",
+      "image_url": "https://www.sacindonesia.com/uploads/post/2023/09/16/Energen%20Champion%20SAC%20Indonesia%20Hadirkan%20Tes%20Antropometri%2C%20Ini%20Fungsinya%21_SAC%20Indonesia-2.jpg",
+      "source_page": "https://www.sacindonesia.com/r/1479/kenali-tes-antropometri-dan-kegunaannya-dalam-industri-olahraga?amp=1",
+      "source_title": "| DBL.ID",
+      "width": 1080,
+      "height": 720,
+      "sha256": "ca4914a3f4a702cbb18d857557606e0428b4e99e0bed8df8c69028d3d8529e0f"
+    },
+    {
+      "slide": 199,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Anthropometry in sport",
+      "image_id": "199-02",
+      "visual_label": "Treadmill Gait Analysis",
+      "file": "assets/images/199/02-treadmill-gait-analysis.webp",
+      "image_url": "https://storage.e.jimdo.com/cdn-cgi/image/quality%3D85%2Cfit%3Dscale-down%2Cformat%3Dauto%2Ctrim%3D0%3B0%3B0%3B0%2Cwidth%3D1440%2Cheight%3D1440/image/532422898/cf0dcc2b-4c79-4738-9975-4a5f1404cb45.jpg",
+      "source_page": "https://www.myvelocoaching.de/laufanalyse/",
+      "source_title": "Laufanalyse | My Velo - Coaching",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "8b6e056ddb6c4a4d5fe00c3d245f8dc642959e46508d77913f011ff5f073d6f7"
+    },
+    {
+      "slide": 199,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Anthropometry in sport",
+      "image_id": "199-03",
+      "visual_label": "Lever Mechanics in a Biceps Curl",
+      "file": "assets/images/199/03-lever-mechanics-in-a-biceps-curl.webp",
+      "image_url": "https://ik.imagekit.io/02fmeo4exvw/May2019/BicepsCurl.jpg",
+      "source_page": "https://www.acefitness.org/continuing-education/certified/may-2019/7273/the-forgotten-benefits-of-machine-training/",
+      "source_title": "ACE - Certified™: May 2019 - The Forgotten Benefits of Machine Training",
+      "width": 530,
+      "height": 444,
+      "sha256": "6604d180e2e80f2fa5ac4483d025b9358dbdbb2a8d5fcaae26c7c05b134c3d9d"
+    },
+    {
+      "slide": 199,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Anthropometry in sport",
+      "image_id": "199-04",
+      "visual_label": "Athlete Body Comparison",
+      "file": "assets/images/199/04-athlete-body-comparison.webp",
+      "image_url": "https://quo.eldiario.es/imagenes_quo/es.h-cdn.co/quoes/images/ser-humano/comparacion-de-cuerpos-de-atletas-olimpicos/3-20/1194133-1-esl-ES/3-20.jpg?resize=480%3A%2A",
+      "source_page": "https://quo.eldiario.es/ser-humano/g51502/comparacion-de-cuerpos-de-atletas-olimpicos",
+      "source_title": "Comparación de cuerpos de atletas olímpicos - Quo",
+      "width": 990,
+      "height": 649,
+      "sha256": "1da29bc6eb5065c0541210bc287c7d9615bad1084821095b9c48c2e7d2f5da2f"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 13,
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and posture",
+  "title": "Primate locomotion",
+  "fossil": false,
+  "recap": "Read the joint under load. A leaper launches with long hindlimbs, a gibbon swings beneath the support.",
+  "images": [
+    {
+      "slide": 13,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Primate locomotion",
+      "image_id": "013-01",
+      "visual_label": "Sifaka Lemur in Mid-Leap",
+      "file": "assets/images/013/01-sifaka-lemur-in-mid-leap.webp",
+      "image_url": "https://cdn.kienthuc.net.vn/images/b389f3f65beca4f3ecce520cd60dc14c79cec7a5ebfd04e674bdd97b67debbf9ef7768db6aa256a5d2c65cca1a9e09a914334cc07b25c83adbe7bb347b264dd603c1545ce6db210b81ba6577a5709df41cd8258ba89453983df0672948fb853b0a57b480831f9725b65451f5b579d8e8/kinh-ngac-voi-su-ky-la-cua-cac-loai-vuon-cao-o-madagascar-2-Hinh-2.jpg",
+      "source_page": "https://kienthuc.net.vn/kinh-ngac-voi-su-ky-la-cua-cac-loai-vuon-cao-o-madagascar-2-post750301.html",
+      "source_title": "Kinh ngạc với sự kỳ lạ của các loài vượn cáo ở Madagascar (2) | Báo Tri thức và Cuộc sống - TIN TỨC PHỔ BIẾN KIẾN THỨC 24H",
+      "width": 1000,
+      "height": 667,
+      "sha256": "71dc1e2746a420ea3c0a30e3ad139c66e3e7d4fb99f1c2b3fa915a4c2e473f91"
+    },
+    {
+      "slide": 13,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Primate locomotion",
+      "image_id": "013-02",
+      "visual_label": "Young Barbary Macaque on a Log",
+      "file": "assets/images/013/02-young-barbary-macaque-on-a-log.webp",
+      "image_url": "https://s.yimg.com/ny/api/res/1.2/ldc.Mf6J6zVCcMs9TgHMzA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTI0MDA7aD0xNjAw/https%3A/media.zenfs.com/en/a_z_animals_articles_974/2dc4a83979b9d6272d7c60b3976523a2",
+      "source_page": "https://www.aol.com/ambitious-younger-male-challenges-alpha-083200308.html",
+      "source_title": "Ambitious Younger Male Challenges the Alpha in the Wildest Monkey Battle You’ll Ever See - AOL",
+      "width": 1080,
+      "height": 720,
+      "sha256": "e767c8a765dc4f5ec0ee6a5a7368ac252c9a9f72869c3c51f82ef352af3fe995"
+    },
+    {
+      "slide": 13,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Primate locomotion",
+      "image_id": "013-03",
+      "visual_label": "Bodies in Motion Illustration",
+      "file": "assets/images/013/03-bodies-in-motion-illustration.webp",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/5b45598bf8370aedb035fcbf/5c6b507a-e5ca-4fb7-9579-fa1554e6473a/Animal%2BLocomotion-1.png",
+      "source_page": "https://www.jasontreat.com/animal-locomotion-1",
+      "source_title": "Animal Locomotion — Jason Treat",
+      "width": 1080,
+      "height": 800,
+      "sha256": "c79a0c45b854cb5e762f405fe2eeb305fd570e60a9fa6d6181ea0cf581bc8ba9"
+    },
+    {
+      "slide": 13,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Primate locomotion",
+      "image_id": "013-04",
+      "visual_label": "Mountain Gorilla Knuckle-Walking",
+      "file": "assets/images/013/04-mountain-gorilla-knuckle-walking.webp",
+      "image_url": "https://age-of-mammals.ucoz.ru/_si/11/59284744.jpg",
+      "source_page": "https://age-of-mammals.ucoz.ru/index/gorilly_4/0-2387",
+      "source_title": "ВЕК МЛЕКОПИТАЮЩИХ - Гориллы 4",
+      "width": 766,
+      "height": 612,
+      "sha256": "d4b2866460adfea7a4fd655066af5c201f401f533441d9987704e687950ae779"
+    }
+  ]
+}

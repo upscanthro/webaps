@@ -1,0 +1,71 @@
+{
+  "n": 295,
+  "paper": 2,
+  "unit": "6.2",
+  "topic": "Deprivation",
+  "title": "Sickle-cell variation and screening",
+  "fossil": false,
+  "recap": "Separate sickle-cell trait from disease. The proportion positive among those tested depends on whom screening reached.",
+  "images": [
+    {
+      "slide": 295,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "Sickle-cell variation and screening",
+      "image_id": "295-01",
+      "visual_label": "Estimated Sickle-Cell Anaemia Births in India (2020)",
+      "file": "assets/images/295/01-estimated-sickle-cell-anaemia-births-in-india-2020.webp",
+      "image_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-018-36077-w/MediaObjects/41598_2018_36077_Fig3_HTML.png",
+      "source_page": "https://www.nature.com/articles/s41598-018-36077-w",
+      "source_title": "The spatial epidemiology of sickle-cell anaemia in India | Scientific Reports",
+      "width": 589,
+      "height": 1000,
+      "sha256": "66c53eee4c7bc34433ca639586d40e7e38f2c1ea613c6c5948c4339531417f86"
+    },
+    {
+      "slide": 295,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "Sickle-cell variation and screening",
+      "image_id": "295-02",
+      "visual_label": "Sickle Cell Screening Camp in Khargone",
+      "file": "assets/images/295/02-sickle-cell-screening-camp-in-khargone.webp",
+      "image_url": "https://img.theweek.in/content/dam/week/magazine/health/more/images/2023/2/25/24-Children-get-tested-for-sickle-cell-anaemia.jpg",
+      "source_page": "https://www.theweek.in/health/more/2023/02/25/sickle-cell-anaemia-causes-history-prevention-treatment-in-india.html",
+      "source_title": "Union Budget's greater focus on sickle cell anaemia gives hope to tribals- The Week",
+      "width": 760,
+      "height": 443,
+      "sha256": "c0f20f67b7c4640fdc68fe42a02f87b5f87274dc489faea44c3610b66e5f98ca"
+    },
+    {
+      "slide": 295,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "Sickle-cell variation and screening",
+      "image_id": "295-03",
+      "visual_label": "Sickle Cell Inheritance Diagram",
+      "file": "assets/images/295/03-sickle-cell-inheritance-diagram.webp",
+      "image_url": "https://www.nhlbi.nih.gov/sites/default/files/inline-images/scd_inheritance_0_0_0.jpg",
+      "source_page": "https://www.nhlbi.nih.gov/health/sickle-cell-disease/causes",
+      "source_title": "Sickle Cell Disease - Causes and Risk Factors | NHLBI, NIH",
+      "width": 1074,
+      "height": 1000,
+      "sha256": "6210e6f80669613536224ff36254f45897a1214105abf0491d8e678c45f41b7c"
+    },
+    {
+      "slide": 295,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "Sickle-cell variation and screening",
+      "image_id": "295-04",
+      "visual_label": "Components of India’s National Sickle Cell Anaemia Elimination Mission",
+      "file": "assets/images/295/04-components-of-indias-national-sickle-cell-anaemia-elim.webp",
+      "image_url": "https://www.frontiersin.org/files/Articles/1457158/frhem-03-1457158-HTML/image_m/frhem-03-1457158-g001.jpg",
+      "source_page": "https://www.frontiersin.org/journals/hematology/articles/10.3389/frhem.2024.1457158/full",
+      "source_title": "Frontiers | Sickle cell disease: a comparative perspective on global and national initiatives",
+      "width": 1080,
+      "height": 546,
+      "sha256": "72a06194889ac93a0568e44b14e849d29abc38765c435f153d8c0356996b1fbf"
+    }
+  ]
+}

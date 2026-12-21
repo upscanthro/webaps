@@ -1,0 +1,71 @@
+{
+  "n": 70,
+  "paper": 1,
+  "unit": "1.7",
+  "topic": "Cell and gene",
+  "title": "How mutations change a message",
+  "fossil": false,
+  "recap": "One changed RNA base may preserve an amino acid, replace it or introduce an early stop. Reading frame matters.",
+  "images": [
+    {
+      "slide": 70,
+      "paper": 1,
+      "unit": "1.7",
+      "slide_title": "How mutations change a message",
+      "image_id": "070-01",
+      "visual_label": "Genetic Code Wheel",
+      "file": "assets/images/070/01-genetic-code-wheel.webp",
+      "image_url": "https://old-ib.bioninja.com.au/_Media/genetic-code-wheel_med.jpeg",
+      "source_page": "https://old-ib.bioninja.com.au/standard-level/topic-2-molecular-biology/27-dna-replication-transcri/genetic-code.html",
+      "source_title": "Genetic Code | BioNinja",
+      "width": 561,
+      "height": 532,
+      "sha256": "6fa23aeea9ba24f26033ba559127683cc4c36cbe4a5f43ed5b142fec7ede4b11"
+    },
+    {
+      "slide": 70,
+      "paper": 1,
+      "unit": "1.7",
+      "slide_title": "How mutations change a message",
+      "image_id": "070-02",
+      "visual_label": "Silent Mutation Example Slide",
+      "file": "assets/images/070/02-silent-mutation-example-slide.webp",
+      "image_url": "https://image3.slideserve.com/5717768/silent-mutations-example-l.jpg",
+      "source_page": "https://www.slideserve.com/takoda/mutations-and-gel-electrophoresis",
+      "source_title": "PPT - Mutations and Gel Electrophoresis PowerPoint Presentation, free download - ID:5717768",
+      "width": 1024,
+      "height": 768,
+      "sha256": "d1e74858e9cfe975115a3d3eeb7a7ffd9ba13422c41b64a3b57eff14a38d37e4"
+    },
+    {
+      "slide": 70,
+      "paper": 1,
+      "unit": "1.7",
+      "slide_title": "How mutations change a message",
+      "image_id": "070-03",
+      "visual_label": "Point Mutation in Sickle Cell Anemia",
+      "file": "assets/images/070/03-point-mutation-in-sickle-cell-anemia.webp",
+      "image_url": "https://i.pinimg.com/originals/82/e1/6a/82e16af1103b1a2abb1efd1a47b8414c.jpg",
+      "source_page": "https://gpatindia.com/sickle-cell-anemia-definition-pathogenesis-symptoms-treatment-and-mcqs-for-neet-gpat-csir-net-jrf/",
+      "source_title": "Sickle Cell Anemia : Definition, Pathogenesis, Symptoms, Treatment And MCQs for NEET, GPAT, CSIR NET JRF - Gpatindia: Pharmacy Jobs, Admissions, Scholarships, Conference,Grants, Exam Alerts",
+      "width": 1080,
+      "height": 889,
+      "sha256": "ea9192ff8b9181f9150afe3cdb35304a6a6c8268c5ba0ce8453540afa3e4ca2e"
+    },
+    {
+      "slide": 70,
+      "paper": 1,
+      "unit": "1.7",
+      "slide_title": "How mutations change a message",
+      "image_id": "070-04",
+      "visual_label": "Nonsense Mutations",
+      "file": "assets/images/070/04-nonsense-mutations.webp",
+      "image_url": "https://image2.slideserve.com/4775871/nonsense-mutations-l.jpg",
+      "source_page": "https://www.slideserve.com/pomona/4775871",
+      "source_title": "PPT - השלב האחרון בתהליך התבטאות הגנים – סינטזת החלבונים PowerPoint Presentation - ID:4775871",
+      "width": 1024,
+      "height": 768,
+      "sha256": "cc5229491a44f9812830253084d3b882e5db1a2e510547fc24301375ced4a776"
+    }
+  ]
+}

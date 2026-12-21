@@ -1,0 +1,71 @@
+{
+  "n": 14,
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and posture",
+  "title": "Primate signals and social life",
+  "fossil": false,
+  "recap": "At Gombe, termite fishing linked observation to tool use. Scent and grooming can reveal relationships beyond group size.",
+  "images": [
+    {
+      "slide": 14,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Primate signals and social life",
+      "image_id": "014-01",
+      "visual_label": "Ring-tailed Lemur Scent-Marking",
+      "file": "assets/images/014/01-ring-tailed-lemur-scent-marking.webp",
+      "image_url": "https://lemur.duke.edu/wordpress/wp-content/uploads/2018/10/DSC1594EDSHPjpg.jpg",
+      "source_page": "https://lemur.duke.edu/ring-tailed-lemur-scent-marking-and-breeding-season/",
+      "source_title": "Ring-tailed lemur scent-marking — and breeding season! - Duke Lemur Center",
+      "width": 800,
+      "height": 1000,
+      "sha256": "7f4c694f5b195fc5a3960324efaad879d3b81f1210374e930dfe2e41403a0e10"
+    },
+    {
+      "slide": 14,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Primate signals and social life",
+      "image_id": "014-02",
+      "visual_label": "Forest Grooming Ritual",
+      "file": "assets/images/014/02-forest-grooming-ritual.webp",
+      "image_url": "https://balivisits.com/images/tour1/Bali%20Monkeys.jpg",
+      "source_page": "https://www.balivisits.com/tour/unesco-world-heritage-sites-of-bali.html",
+      "source_title": "Unesco World Heritage Sites of Bali",
+      "width": 800,
+      "height": 600,
+      "sha256": "08492999eab11be59f407f9be76c5156e426c80dab043e9f701534f2d019b136"
+    },
+    {
+      "slide": 14,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Primate signals and social life",
+      "image_id": "014-03",
+      "visual_label": "Chimpanzee Coalition Display",
+      "file": "assets/images/014/03-chimpanzee-coalition-display.webp",
+      "image_url": "https://bio3520.nicerweb.com/Locked/media/ch09/9_26-coalitions_chimps.jpg",
+      "source_page": "https://bio3520.nicerweb.com/Locked/media/ch09/coalitions_chimps.html",
+      "source_title": "coalitions_chimps.html 9_26-coalitions_chimps.jpg",
+      "width": 540,
+      "height": 500,
+      "sha256": "ff3e9eae9c4c9279dc897ffd9085ce1c1b36322a7dec4e235f1b8feef56fb364"
+    },
+    {
+      "slide": 14,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Primate signals and social life",
+      "image_id": "014-04",
+      "visual_label": "Chimpanzee Termite Fishing",
+      "file": "assets/images/014/04-chimpanzee-termite-fishing.webp",
+      "image_url": "https://resizer.mail.ru/p/8c7bb24b-5dc2-5034-a671-d2274b53abe3/AQA4aqxF4vboUE7NbhUNxBAwlRp2TpKOyw2owd4haHQtZFMRCwPFO9rOF9y_pC57mvvH_ftIN0LMVp3iA-O7Hn6S0gQ.jpg",
+      "source_page": "https://science.mail.ru/articles/52818-dzheyn-gudoll-issledovanie-shimpanze/",
+      "source_title": "Всемирный день шимпанзе: история открытий Джейн Гудолл, орудия труда, охота и социальная жизнь",
+      "width": 943,
+      "height": 531,
+      "sha256": "43e7af2297cb727dd83e0dde0239476b731fc9b0bd57376d9564f3ffed8101dc"
+    }
+  ]
+}

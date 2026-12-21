@@ -1,0 +1,71 @@
+{
+  "n": 119,
+  "paper": 1,
+  "unit": "6b",
+  "topic": "Particularism and diffusion",
+  "title": "Boas and historical particularism",
+  "fossil": false,
+  "recap": "A shared design may arise through diffusion or independent invention. Reconstruct local histories before comparing origins.",
+  "images": [
+    {
+      "slide": 119,
+      "paper": 1,
+      "unit": "6b",
+      "slide_title": "Boas and historical particularism",
+      "image_id": "119-01",
+      "visual_label": "Franz Boas’s Kwakiutl Dance Reenactment",
+      "file": "assets/images/119/01-franz-boass-kwakiutl-dance-reenactment.webp",
+      "image_url": "https://magazine.columbia.edu/sites/default/files/styles/facebook_sharing_1200x630/public/2019-11/Feat_boas_social.jpg?itok=oef-k5rd",
+      "source_page": "https://magazine.columbia.edu/article/genius-work-how-franz-boas-created-field-cultural-anthropology",
+      "source_title": "Genius at Work: How Franz Boas Created the Field of Cultural Anthropology | Columbia Magazine",
+      "width": 1080,
+      "height": 567,
+      "sha256": "f1fc0778a65e9e4982a5771f4cbe39a911ce225c21af32fa4433b1c73460f601"
+    },
+    {
+      "slide": 119,
+      "paper": 1,
+      "unit": "6b",
+      "slide_title": "Boas and historical particularism",
+      "image_id": "119-02",
+      "visual_label": "Kwakiutl Ethnographic Photographs",
+      "file": "assets/images/119/02-kwakiutl-ethnographic-photographs.webp",
+      "image_url": "https://www.bgc.bard.edu/images/boassymposium.jpg%2C2000x2000",
+      "source_page": "https://www.bgc.bard.edu/events/925/15-feb-2019-symposium-field",
+      "source_title": "Symposium—Field/Fair/Museum - Bard Graduate Center",
+      "width": 1080,
+      "height": 771,
+      "sha256": "ad71fd8262dee42438526c365102c60fba879c4ce16354e2b18d44e75bb27972"
+    },
+    {
+      "slide": 119,
+      "paper": 1,
+      "unit": "6b",
+      "slide_title": "Boas and historical particularism",
+      "image_id": "119-03",
+      "visual_label": "Kwakwaka’wakw Whale Transformation Mask",
+      "file": "assets/images/119/03-kwakwakawakw-whale-transformation-mask.webp",
+      "image_url": "https://smarthistory.org/wp-content/uploads/2024/04/6739906963_3b48c5fd28_o-copy.png",
+      "source_page": "https://smarthistory.org/transformation-masks/",
+      "source_title": "Smarthistory – Transformation masks",
+      "width": 1080,
+      "height": 531,
+      "sha256": "baedfe23d36a6c63441259614f9387cff70d4a38076da04ae879ee3d944c81db"
+    },
+    {
+      "slide": 119,
+      "paper": 1,
+      "unit": "6b",
+      "slide_title": "Boas and historical particularism",
+      "image_id": "119-04",
+      "visual_label": "Indigenous Language Territories of the Pacific Northwest",
+      "file": "assets/images/119/04-indigenous-language-territories-of-the-pacific-northwe.webp",
+      "image_url": "https://journals.openedition.org/paleo/docannexe/image/6537/img-1-small580.jpg",
+      "source_page": "https://journals.openedition.org/paleo/6537",
+      "source_title": "Oh noes!",
+      "width": 580,
+      "height": 466,
+      "sha256": "2f0aedb4f59207b533d8008154175e4c236786cd54185b2f2e7856e36dabda64"
+    }
+  ]
+}

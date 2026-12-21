@@ -1,0 +1,71 @@
+{
+  "n": 117,
+  "paper": 1,
+  "unit": "6a",
+  "topic": "Classical evolutionism",
+  "title": "Classical evolutionism",
+  "fossil": false,
+  "recap": "Survivals, social stages and magic–religion–science are different arguments. Test each against independent histories.",
+  "images": [
+    {
+      "slide": 117,
+      "paper": 1,
+      "unit": "6a",
+      "slide_title": "Classical evolutionism",
+      "image_id": "117-01",
+      "visual_label": "Edward Burnett Tylor Portrait",
+      "file": "assets/images/117/01-edward-burnett-tylor-portrait.webp",
+      "image_url": "https://storage.lib.uchicago.edu/ucpa/series1/derivatives_series1/apf1-08414r.jpg",
+      "source_page": "https://photoarchive.lib.uchicago.edu/db.xqy?one=apf1-08414.xml",
+      "source_title": "Tylor, Edward Burnett : Photographic Archive : The University of Chicago",
+      "width": 656,
+      "height": 1000,
+      "sha256": "70878ee0a2a586ce05d7f85683428cb7944b750bcc16f52ea91098fe4b660386"
+    },
+    {
+      "slide": 117,
+      "paper": 1,
+      "unit": "6a",
+      "slide_title": "Classical evolutionism",
+      "image_id": "117-02",
+      "visual_label": "Lewis Henry Morgan Bicentennial Portrait",
+      "file": "assets/images/117/02-lewis-henry-morgan-bicentennial-portrait.webp",
+      "image_url": "https://www.rochester.edu/newscenter/wp-content/uploads/2018/12/Lewis-Henry-Morgan.jpg",
+      "source_page": "https://www.rochester.edu/newscenter/lewis-henry-morgan-at-200-reintroduces-a-landmark-scholar-355942/",
+      "source_title": "'Lewis Henry Morgan at 200' reintroduces a landmark scholar",
+      "width": 400,
+      "height": 626,
+      "sha256": "817be755d0eff721d7a231898185c44322fb6916108a3ccc259dc0d4de611eb1"
+    },
+    {
+      "slide": 117,
+      "paper": 1,
+      "unit": "6a",
+      "slide_title": "Classical evolutionism",
+      "image_id": "117-03",
+      "visual_label": "James G. Frazer Portrait",
+      "file": "assets/images/117/03-james-g-frazer-portrait.webp",
+      "image_url": "https://www.creationmyths.org/images/James-G-Frazer.webp",
+      "source_page": "https://www.creationmyths.org/mythology-meanings/mythology-meanings-12-james-g-frazer.htm",
+      "source_title": "The Meanings of Mythology According to James G. Frazer",
+      "width": 400,
+      "height": 500,
+      "sha256": "7779c8230aca00a271c030665c1510c79921fb0faf164bca2469ee43d1d54469"
+    },
+    {
+      "slide": 117,
+      "paper": 1,
+      "unit": "6a",
+      "slide_title": "Classical evolutionism",
+      "image_id": "117-04",
+      "visual_label": "Morgan’s Unilineal Evolution Model",
+      "file": "assets/images/117/04-morgans-unilineal-evolution-model.webp",
+      "image_url": "https://image4.slideserve.com/9203508/morgan-s-model-l.jpg",
+      "source_page": "https://www.slideserve.com/hernandezdennis/the-anthropology-of-magic-witchcraft-and-religion-powerpoint-ppt-presentation",
+      "source_title": "PPT - Discovering Human Cultures Through Ethnography and History PowerPoint Presentation - ID:9203508",
+      "width": 1080,
+      "height": 810,
+      "sha256": "3d12f8a638cac949b6bb716c10155275949d3def3870f456d3d874d2127609c0"
+    }
+  ]
+}

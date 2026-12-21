@@ -1,0 +1,71 @@
+{
+  "n": 3,
+  "paper": 1,
+  "unit": "1.2",
+  "topic": "Neighbouring disciplines",
+  "title": "Who gets water from the well?",
+  "fossil": false,
+  "recap": "A safe well can still exclude a hamlet. Compare water quality with queues, testimony and caste sanctions.",
+  "images": [
+    {
+      "slide": 3,
+      "paper": 1,
+      "unit": "1.2",
+      "slide_title": "Who gets water from the well?",
+      "image_id": "003-01",
+      "visual_label": "Women Fetching Water in Rural India",
+      "file": "assets/images/003/01-women-fetching-water-in-rural-india.webp",
+      "image_url": "https://i0.wp.com/images.theconversation.com/files/240803/original/file-20181016-165894-bx66v8.jpg?ssl=1&w=780",
+      "source_page": "https://asiatimes.com/2018/10/women-collecting-water-a-distressing-harbinger-of-drought/",
+      "source_title": "Women collecting water: a distressing harbinger of drought - Asia Times",
+      "width": 780,
+      "height": 516,
+      "sha256": "41885f50ed965534d6cf364e6d6446ff0a11b8c009bc48db3ed94d82a1b7d661"
+    },
+    {
+      "slide": 3,
+      "paper": 1,
+      "unit": "1.2",
+      "slide_title": "Who gets water from the well?",
+      "image_id": "003-02",
+      "visual_label": "Groundwater Well and Aquifer Layers",
+      "file": "assets/images/003/02-groundwater-well-and-aquifer-layers.webp",
+      "image_url": "https://www.lawa.org.nz/media/5259226/infographic-2-with-layers.png",
+      "source_page": "https://www.narodnatribuna.info/lists/pictures/groundwater-well-diagram/",
+      "source_title": "Groundwater Well Diagram 612x408",
+      "width": 1080,
+      "height": 608,
+      "sha256": "76bfe8056b858f19303be371b9d137beb121ad312276d8ba1bee2938bc801899"
+    },
+    {
+      "slide": 3,
+      "paper": 1,
+      "unit": "1.2",
+      "slide_title": "Who gets water from the well?",
+      "image_id": "003-03",
+      "visual_label": "Protest Over Water Discrimination in Malligere Village",
+      "file": "assets/images/003/03-protest-over-water-discrimination-in-malligere-village.webp",
+      "image_url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202403/dalit-villagers-in-karnataka-village-claim-discrimination-in-water-supply-301007315-16x9_0.png?VersionId=p4EwWWoYCoJ.khzbxzKlGP6AGI7iSyA4",
+      "source_page": "https://www.indiatoday.in/india/karnataka/story/dalit-villagers-in-karnataka-village-malligere-tumkur-claim-discrimination-no-water-supply-colony-2521182-2024-03-30",
+      "source_title": "Dalits in Karnataka village claim caste-based discrimination in water supply - Karnataka News | India Today",
+      "width": 1080,
+      "height": 608,
+      "sha256": "2e7e60269051d3a3a7e8438982501b4040369e3e0e136b0da06779c8781432b2"
+    },
+    {
+      "slide": 3,
+      "paper": 1,
+      "unit": "1.2",
+      "slide_title": "Who gets water from the well?",
+      "image_id": "003-04",
+      "visual_label": "E. coli Bacteria Micrograph",
+      "file": "assets/images/003/04-e-coli-bacteria-micrograph.webp",
+      "image_url": "https://sykepleien.no/sites/default/files/styles/twitter/public/e._coli.jpg?h=6a86501b&itok=RYu9EPCe",
+      "source_page": "https://sykepleien.no/2018/07/e-coli-bakterier-funnet-i-drikkevannet-i-bergen",
+      "source_title": "E. coli-bakterier funnet i drikkevannet i Bergen",
+      "width": 1080,
+      "height": 608,
+      "sha256": "6cdd94808a2cedd114b03e755ff99883e1cbb4d3d3e5bc46b83d92f7b6ca7080"
+    }
+  ]
+}

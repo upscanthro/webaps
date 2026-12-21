@@ -1,0 +1,71 @@
+{
+  "n": 245,
+  "paper": 2,
+  "unit": "1.3",
+  "topic": "Ethnoarchaeology",
+  "title": "From workshop to deposit",
+  "fossil": false,
+  "recap": "At Khambhat, failed beads reveal stages hidden by a finished ornament. Pottery discard can likewise move waste away from production.",
+  "images": [
+    {
+      "slide": 245,
+      "paper": 2,
+      "unit": "1.3",
+      "slide_title": "From workshop to deposit",
+      "image_id": "245-01",
+      "visual_label": "Agate Stone Chiseling",
+      "file": "assets/images/245/01-agate-stone-chiseling.webp",
+      "image_url": "https://media.nature.com/lw1200/magazine-assets/d44151-024-00098-4/d44151-024-00098-4_27263148.jpg",
+      "source_page": "https://www.nature.com/articles/d44151-024-00098-4",
+      "source_title": "Agate workers face very high latent TB risk from silica dust",
+      "width": 1080,
+      "height": 813,
+      "sha256": "9b437f29353be32949ba039d426e78a66601a918f0f85c532805aa633a1429de"
+    },
+    {
+      "slide": 245,
+      "paper": 2,
+      "unit": "1.3",
+      "slide_title": "From workshop to deposit",
+      "image_id": "245-02",
+      "visual_label": "Rough Brazilian Carnelian Nodules",
+      "file": "assets/images/245/02-rough-brazilian-carnelian-nodules.webp",
+      "image_url": "https://www.roughstone.rocks/cdn/shop/files/Rough_Carnelian_Nodules_from_Brazil_1_pound_Roughstone.Rocks_LLC_2_1200x1200.jpg?v=1726082828",
+      "source_page": "https://www.roughstone.rocks/products/carnelian-nodules-1-pound",
+      "source_title": "– RoughStone.Rocks LLC",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "13a3a2892b0bedefac066436a1be77df1dfa0ad4ab63c902bd97e18523204c7a"
+    },
+    {
+      "slide": 245,
+      "paper": 2,
+      "unit": "1.3",
+      "slide_title": "From workshop to deposit",
+      "image_id": "245-03",
+      "visual_label": "Ernestite Stones and Drill Bits from Harappan Gujarat",
+      "file": "assets/images/245/03-ernestite-stones-and-drill-bits-from-harappan-gujarat.webp",
+      "image_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs40494-025-02147-2/MediaObjects/40494_2025_2147_Fig2_HTML.png",
+      "source_page": "https://www.nature.com/articles/s40494-025-02147-2",
+      "source_title": "Origin of the Harappan Ernestites: Geochemical Insights into Provenance and Fabrication | npj Heritage Science",
+      "width": 1080,
+      "height": 675,
+      "sha256": "58ecb3d69ea21cf0170bc96432f6fd9543d6e8b54abcb3c31e3eb3012ab72423"
+    },
+    {
+      "slide": 245,
+      "paper": 2,
+      "unit": "1.3",
+      "slide_title": "From workshop to deposit",
+      "image_id": "245-04",
+      "visual_label": "Carnelian Bead Roughout from Kantarodai Excavations",
+      "file": "assets/images/245/04-carnelian-bead-roughout-from-kantarodai-excavations.webp",
+      "image_url": "https://www.dainst.org/_assets/9/7/csm_Carnelian_A_deSaxce_DAI_KAN_01_be6ee40bd0.jpg",
+      "source_page": "https://www.dainst.org/forschung/projekte/kantarodai-jaffna-die-ehemalige-hauptstadt-des-nordens-von-sri-lanka/5649",
+      "source_title": "DAI - Kantarodai (Jaffna), die ehemalige Hauptstadt des Nordens von Sri Lanka",
+      "width": 800,
+      "height": 515,
+      "sha256": "1472da40067cfe0d341fee0e922bff589bb9eb09bbe4c615dac7b32a5bb7c742"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 62,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Homo luzonensis",
+  "fossil": true,
+  "recap": "Island Southeast Asia held several late-surviving Homo populations. Sparse remains constrain conclusions about body size and ancestry.",
+  "images": [
+    {
+      "slide": 62,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo luzonensis",
+      "image_id": "062-01",
+      "visual_label": "Discovery of Homo luzonensis Fossils",
+      "file": "assets/images/062/01-discovery-of-homo-luzonensis-fossils.webp",
+      "image_url": "https://www.inquirer.com/resizer/v2/Q65DAHLRRJB3TL5KHQUH5LI3DU.jpg?auth=0b0d05b748a141eb81826a8d86d7e9cfc270324b8a834bdb8599202810f0a492&height=507&smart=true&width=760",
+      "source_page": "https://www.inquirer.com/science/bones-from-philippines-cave-reveal-a-new-human-cousin-20190411.html",
+      "source_title": "Bones from Philippines cave reveal a new human cousin",
+      "width": 760,
+      "height": 507,
+      "sha256": "cdfd58767976aa118ef896afb41f1bb4918cb0e926390994fc239d4221cdbfe0"
+    },
+    {
+      "slide": 62,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo luzonensis",
+      "image_id": "062-02",
+      "visual_label": "Homo luzonensis Foot Bone Fossil",
+      "file": "assets/images/062/02-homo-luzonensis-foot-bone-fossil.webp",
+      "image_url": "https://ilbolive.unipd.it/sites/default/files/2019-04/homo.jpg",
+      "source_page": "https://ilbolive.unipd.it/it/news/scienza-ricerca/scoperta-nuova-specie-ominina",
+      "source_title": "Scoperta una nuova specie ominina | Il Bo Live",
+      "width": 1080,
+      "height": 567,
+      "sha256": "b3fe222c2cf52b31adc9e39c030bda1ada848fef640e37a75b2487cd7c7c6161"
+    },
+    {
+      "slide": 62,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo luzonensis",
+      "image_id": "062-03",
+      "visual_label": "Callao Cave Excavation for Homo luzonensis",
+      "file": "assets/images/062/03-callao-cave-excavation-for-homo-luzonensis.webp",
+      "image_url": "https://i.natgeofe.com/n/2e4d8d48-162e-430b-b8d0-86bc762a1e35/new-human-species-dsc_0071.jpg",
+      "source_page": "https://www.nationalgeographic.com/science/article/new-species-ancient-human-discovered-luzon-philippines-homo-luzonensis",
+      "source_title": "New species of ancient human discovered in the Philippines: Homo luzonensis | National Geographic",
+      "width": 1080,
+      "height": 724,
+      "sha256": "221d909d502acf10a24b55ac43efa2536d3b9f85ec58666f351e2dc0d79bf97a"
+    },
+    {
+      "slide": 62,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo luzonensis",
+      "image_id": "062-04",
+      "visual_label": "Pleistocene Land Exposure and Hominin Dispersal Routes",
+      "file": "assets/images/062/04-pleistocene-land-exposure-and-hominin-dispersal-routes.webp",
+      "image_url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-019-1067-9/MediaObjects/41586_2019_1067_Fig1_HTML.png",
+      "source_page": "https://www.nature.com/articles/s41586-019-1067-9",
+      "source_title": "A new species of Homo from the Late Pleistocene of the Philippines | Nature",
+      "width": 685,
+      "height": 448,
+      "sha256": "5cffb183396fcb864cf0cc9ecf8c0940c90d80967262b45ec38cfd9f28baa8e3"
+    }
+  ]
+}

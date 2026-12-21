@@ -1,0 +1,71 @@
+{
+  "n": 140,
+  "paper": 1,
+  "unit": "7",
+  "topic": "Language",
+  "title": "Glottochronology",
+  "fossil": false,
+  "recap": "Swadesh’s clock assumes comparable rates. Borrowing and unequal replacement can distort a calculated split date.",
+  "images": [
+    {
+      "slide": 140,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "Glottochronology",
+      "image_id": "140-01",
+      "visual_label": "Cognates in Indo-European Languages",
+      "file": "assets/images/140/01-cognates-in-indo-european-languages.webp",
+      "image_url": "https://image.slideserve.com/1478410/cognates-l.jpg",
+      "source_page": "https://www.slideserve.com/JasminFlorian/language-change",
+      "source_title": "PPT - Language Change PowerPoint Presentation, free download - ID:1478410",
+      "width": 1024,
+      "height": 768,
+      "sha256": "d0ecfca73edb62a375ab0bae04f0c3d80bd0435cfb9e6b8a832a14681f8a42c0"
+    },
+    {
+      "slide": 140,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "Glottochronology",
+      "image_id": "140-02",
+      "visual_label": "Schleicher’s 1863 Indo-European Language Tree",
+      "file": "assets/images/140/02-schleichers-1863-indo-european-language-tree.webp",
+      "image_url": "https://journals.openedition.org/bmsap/docannexe/image/5363/img-1-small580.png",
+      "source_page": "https://journals.openedition.org/bmsap/5363?lang=en",
+      "source_title": "Gènes et Langues : une longue histoire commune ?",
+      "width": 580,
+      "height": 497,
+      "sha256": "30e4403fdbf29f09e9ae116f91cd83caaa4e0edc36f99325859bbb3df76e50ca"
+    },
+    {
+      "slide": 140,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "Glottochronology",
+      "image_id": "140-03",
+      "visual_label": "Indo-European Language Family Tree",
+      "file": "assets/images/140/03-indo-european-language-family-tree.webp",
+      "image_url": "https://www.frontiersin.org/files/Articles/308642/frym-06-00046-HTML/image_m/figure-1.jpg",
+      "source_page": "https://kids.frontiersin.org/articles/10.3389/frym.2018.00046",
+      "source_title": "How People Spoke in Prehistory · Frontiers for Young Minds",
+      "width": 896,
+      "height": 945,
+      "sha256": "96e1c61aabbd0bff6deb4ad314c1a12e70e350b32d600f89fc3f4b237b114f7a"
+    },
+    {
+      "slide": 140,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "Glottochronology",
+      "image_id": "140-04",
+      "visual_label": "English Loanwords by Origin",
+      "file": "assets/images/140/04-english-loanwords-by-origin.webp",
+      "image_url": "https://static.wixstatic.com/media/aa067b_6709d335bda541079fe54e7806d7c486~mv2.png/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/aa067b_6709d335bda541079fe54e7806d7c486~mv2.png",
+      "source_page": "https://www.accent-on-training.com/post/english-is-a-thief",
+      "source_title": "English is a Thief!",
+      "width": 980,
+      "height": 980,
+      "sha256": "9ac44925ac317109ce48ced7c4bca6bb2148aef6fe07136f93f47531e5d25152"
+    }
+  ]
+}

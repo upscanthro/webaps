@@ -1,0 +1,71 @@
+{
+  "n": 317,
+  "paper": 2,
+  "unit": "8.1",
+  "topic": "Religion and tribes",
+  "title": "Religious reform and continuity",
+  "fossil": false,
+  "recap": "Abstinence or ritual change can coexist with claims to a distinct indigenous religion. Ask how practitioners describe the change.",
+  "images": [
+    {
+      "slide": 317,
+      "paper": 2,
+      "unit": "8.1",
+      "slide_title": "Religious reform and continuity",
+      "image_id": "317-01",
+      "visual_label": "Govind Guru Statue at Mangarh Dham",
+      "file": "assets/images/317/01-govind-guru-statue-at-mangarh-dham.webp",
+      "image_url": "https://cf-images.assettype.com/themooknayak-en%2F2023-04%2F6e2fa249-e69b-4540-8be4-b7bf4f8f987f%2FIMG_20230403_WA0162.jpg",
+      "source_page": "https://en.themooknayak.com/tribal-news/the-blood-washed-mangarh-hills-a-haunting-reminder-of-the-oppression-faced-by-marginalized-communities",
+      "source_title": "The Blood-Washed Mangarh Hills: A Haunting Reminder of the Oppression Faced by Marginalized Communities",
+      "width": 469,
+      "height": 625,
+      "sha256": "0cb23786c05719815ef8b126b7a62ece36ff6106bbafa070e4a77c8165856fd9"
+    },
+    {
+      "slide": 317,
+      "paper": 2,
+      "unit": "8.1",
+      "slide_title": "Religious reform and continuity",
+      "image_id": "317-02",
+      "visual_label": "Tribal Rally at Mangarh Dham",
+      "file": "assets/images/317/02-tribal-rally-at-mangarh-dham.webp",
+      "image_url": "https://media.assettype.com/themooknayak-en%2F2024-07%2F0d7644ce-7c46-4aa3-a157-8c0d0ff985f9%2Fmangarh.jpeg",
+      "source_page": "https://en.themooknayak.com/tribal-news/adivasis-are-not-hindus-we-need-a-separate-state-indigenous-communities-from-four-states-rally-at-rajasthans-mangarh-dham",
+      "source_title": "Adivasis Are Not Hindus; We Need a Separate State – Indigenous Communities from Four States Rally at Rajasthan's Mangarh Dham",
+      "width": 1080,
+      "height": 810,
+      "sha256": "43250bfdb58a2266b4d9ef7f9ed24dc6693c378fd01f832f896afb7903dceb37"
+    },
+    {
+      "slide": 317,
+      "paper": 2,
+      "unit": "8.1",
+      "slide_title": "Religious reform and continuity",
+      "image_id": "317-03",
+      "visual_label": "Sacred Sal Grove in Jharkhand",
+      "file": "assets/images/317/03-sacred-sal-grove-in-jharkhand.webp",
+      "image_url": "https://gumlet.assettype.com/down-to-earth%2Fimport%2Flibrary%2Flarge%2F2018-01-05%2F0.48615800_1515146784_34-20180115-english.jpg",
+      "source_page": "https://www.downtoearth.org.in/forests/inherent-faith-runs-deep-59412",
+      "source_title": "Inherent faith runs deep",
+      "width": 1024,
+      "height": 683,
+      "sha256": "8d9fdbcd363217b2a1009cb222037caffa5797daf124e9d8bcbec2c51f4973ea"
+    },
+    {
+      "slide": 317,
+      "paper": 2,
+      "unit": "8.1",
+      "slide_title": "Religious reform and continuity",
+      "image_id": "317-04",
+      "visual_label": "Tribal Rally for Sarna Code Recognition",
+      "file": "assets/images/317/04-tribal-rally-for-sarna-code-recognition.webp",
+      "image_url": "https://i.ucanews.com/ucanews/uploads/2020/09/check-indian-bishops-urge-chief-minister-to-recognize-tribal-religion-5f697d85e459f_600.jpeg",
+      "source_page": "https://www.ucanews.com/news/indian-bishops-urge-jharkhand-to-recognize-tribal-religion/89609",
+      "source_title": "Indian bishops urge Jharkhand to recognize tribal religion - UCA News",
+      "width": 610,
+      "height": 407,
+      "sha256": "e078161ade5f83efbf739d649b6e568d455e29b48bd056319d16d980cd158e24"
+    }
+  ]
+}

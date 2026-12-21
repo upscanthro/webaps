@@ -1,0 +1,71 @@
+{
+  "n": 72,
+  "paper": 1,
+  "unit": "1.8a",
+  "topic": "Archaeological inference",
+  "title": "Seriation and relative time",
+  "fossil": false,
+  "recap": "Order comparable assemblages by changing style frequencies. Trade and function can imitate a chronological pattern.",
+  "images": [
+    {
+      "slide": 72,
+      "paper": 1,
+      "unit": "1.8a",
+      "slide_title": "Seriation and relative time",
+      "image_id": "072-01",
+      "visual_label": "Seriation of Pottery Types",
+      "file": "assets/images/072/01-seriation-of-pottery-types.webp",
+      "image_url": "https://www.isko.org/cyclo/archaeology1.jpg",
+      "source_page": "https://www.isko.org/cyclo/archaeology",
+      "source_title": "Archaeology and KO (IEKO)",
+      "width": 960,
+      "height": 600,
+      "sha256": "761f35e1959394ccfd749314ab02ff60bcc032f2936a4e040bd46d59a7a322cf"
+    },
+    {
+      "slide": 72,
+      "paper": 1,
+      "unit": "1.8a",
+      "slide_title": "Seriation and relative time",
+      "image_id": "072-02",
+      "visual_label": "Petrie’s Predynastic Pottery Sequence Chart",
+      "file": "assets/images/072/02-petries-predynastic-pottery-sequence-chart.webp",
+      "image_url": "https://i0.wp.com/the-past.com/wp-content/uploads/2023/08/AE138-Milestones-Main-1.jpg?fit=51977007&ssl=1",
+      "source_page": "https://the-past.com/shorts/the-picture-desk/flinders-petries-sequence-dating-chart/",
+      "source_title": "Flinders Petrie’s sequence dating chart – The Past",
+      "width": 742,
+      "height": 1000,
+      "sha256": "3b8c663eb36769ec6847bafa41906f26a086a82abb6ca7b7255cccfbc91ed1d0"
+    },
+    {
+      "slide": 72,
+      "paper": 1,
+      "unit": "1.8a",
+      "slide_title": "Seriation and relative time",
+      "image_id": "072-03",
+      "visual_label": "Site FC Ceramic Assemblage",
+      "file": "assets/images/072/03-site-fc-ceramic-assemblage.webp",
+      "image_url": "https://sites.brown.edu/urap/files/2023/03/FC-ceramics-1024x720-1.jpeg",
+      "source_page": "https://sites.brown.edu/urap/site-fc/",
+      "source_title": "Site FC – Uronarti Regional Archaeological Project",
+      "width": 1024,
+      "height": 720,
+      "sha256": "091438dd4dbb36d9834d66b86c00b97650b06d3b4875b5a150156fced2595f2c"
+    },
+    {
+      "slide": 72,
+      "paper": 1,
+      "unit": "1.8a",
+      "slide_title": "Seriation and relative time",
+      "image_id": "072-04",
+      "visual_label": "La Zanja Unit 1 Stratigraphy and Chronology",
+      "file": "assets/images/072/04-la-zanja-unit-1-stratigraphy-and-chronology.webp",
+      "image_url": "https://static.cambridge.org/binary/version/id/urn%3Acambridge.org%3Aid%3Abinary%3A20210826010357304-0602%3AS1045663521000146%3AS1045663521000146_fig7.png?pub-status=live",
+      "source_page": "https://www.cambridge.org/core/journals/latin-american-antiquity/article/reconsidering-the-age-and-typological-character-of-pox-pottery-from-guerrero-mexico/CC99881892966B1586BF28D6C214E8D6",
+      "source_title": "Reconsidering the Age and Typological Character of “Pox Pottery” from Guerrero, Mexico | Latin American Antiquity | Cambridge Core",
+      "width": 1080,
+      "height": 636,
+      "sha256": "39349aeab86f0333c8cb4769abca39b93d0836c2b4b50e282edcfb1331affa69"
+    }
+  ]
+}

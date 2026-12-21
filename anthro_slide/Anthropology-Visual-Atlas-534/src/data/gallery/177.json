@@ -1,0 +1,71 @@
+{
+  "n": 177,
+  "paper": 1,
+  "unit": "9.7",
+  "topic": "Ecological anthropology",
+  "title": "Ecosystem feedback",
+  "fossil": false,
+  "recap": "A crop increase today can raise salinity later. Follow water, labour and control of the resource through time.",
+  "images": [
+    {
+      "slide": 177,
+      "paper": 1,
+      "unit": "9.7",
+      "slide_title": "Ecosystem feedback",
+      "image_id": "177-01",
+      "visual_label": "Flooded Crop Field",
+      "file": "assets/images/177/01-flooded-crop-field.webp",
+      "image_url": "https://cdn.wikifarmer.com/images/detailed/2024/12/%D9%85%D8%A7%D8%B0%D8%A7%20%D9%8A%D9%82%D8%B5%D8%AF%20%D8%A8%D8%A7%D9%84%D8%BA%D8%AF%D9%82%D8%9F.jpg",
+      "source_page": "https://wikifarmer.com/library/ar/article/%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D9%82%D8%B5%D8%AF-%D8%A8%D8%A7%D9%84%D8%BA%D8%AF%D9%82%D8%9F",
+      "source_title": "ماذا يقصد بالغدق؟ | Wikifarmer",
+      "width": 1080,
+      "height": 711,
+      "sha256": "e89b98253fd935d2e52e2753672fa3c3d2da25712463f5ed2a661cd9eb208692"
+    },
+    {
+      "slide": 177,
+      "paper": 1,
+      "unit": "9.7",
+      "slide_title": "Ecosystem feedback",
+      "image_id": "177-02",
+      "visual_label": "Salt-Encrusted Farmland",
+      "file": "assets/images/177/02-salt-encrusted-farmland.webp",
+      "image_url": "https://soilsensor.com/wp-content/uploads/salinity-bkgrd.jpg",
+      "source_page": "https://soilsensor.com/articles/salinity-electrical-conductivity-ec/",
+      "source_title": "Salinity / Electrical Conductivity (EC) | SoilSensor.com",
+      "width": 1080,
+      "height": 810,
+      "sha256": "5326a0c7aa84646cda8a34fa1c8ecdf7efac7758c696ff256d98fac44a172271"
+    },
+    {
+      "slide": 177,
+      "paper": 1,
+      "unit": "9.7",
+      "slide_title": "Ecosystem feedback",
+      "image_id": "177-03",
+      "visual_label": "Soil Salinization from Irrigation and Evaporation",
+      "file": "assets/images/177/03-soil-salinization-from-irrigation-and-evaporation.webp",
+      "image_url": "https://userscontent2.emaze.com/images/d0e2fa69-2c22-4cc2-a009-7e9a7a091b09/3a386570-8733-461d-b42d-8926165e462d.jpg",
+      "source_page": "https://www.emaze.com/%40AIZFFLWW/Salinity",
+      "source_title": "Salinity at emaze Presentation",
+      "width": 630,
+      "height": 543,
+      "sha256": "84735f91e47ad568730fc2e10ba09c472c89e805bc79da1e9e5642c77aad1883"
+    },
+    {
+      "slide": 177,
+      "paper": 1,
+      "unit": "9.7",
+      "slide_title": "Ecosystem feedback",
+      "image_id": "177-04",
+      "visual_label": "Agricultural Drainage Diagram",
+      "file": "assets/images/177/04-agricultural-drainage-diagram.webp",
+      "image_url": "https://d55v7rs15ikf5.cloudfront.net/original/3X/2/6/2665ca21a8177de2303fb17006df8d3f3b1f3574.jpeg",
+      "source_page": "https://growingfruit.org/t/field-tile-for-drainage/41082",
+      "source_title": "Field Tile for drainage - General Fruit Growing - Growing Fruit",
+      "width": 925,
+      "height": 1000,
+      "sha256": "623b72a2e337d0763ebface73f068ecbc045af575c7eec5e7c3424b51a17c381"
+    }
+  ]
+}

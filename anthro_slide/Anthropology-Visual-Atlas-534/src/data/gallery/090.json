@@ -1,0 +1,71 @@
+{
+  "n": 90,
+  "paper": 1,
+  "unit": "2.3",
+  "topic": "Marriage",
+  "title": "Which cousin can Ego marry?",
+  "fossil": false,
+  "recap": "A cross-cousin may be permitted, preferred, prescribed or prohibited. Check the rule and actual marriages.",
+  "images": [
+    {
+      "slide": 90,
+      "paper": 1,
+      "unit": "2.3",
+      "slide_title": "Which cousin can Ego marry?",
+      "image_id": "090-01",
+      "visual_label": "Kinship Marriage Classifications",
+      "file": "assets/images/090/01-kinship-marriage-classifications.webp",
+      "image_url": "https://www.sciepublish.com/uploads/articles/816/Figure_2_1.webp",
+      "source_page": "https://www.sciepublish.com/article/pii/816",
+      "source_title": "Forward - Nature & Anthropology - Full-Text HTML - SCIEPublish",
+      "width": 628,
+      "height": 449,
+      "sha256": "9a432a372cfe01609a2237469ac82ae6cfbbcca4b47e4a81a49a8758cfdad42e"
+    },
+    {
+      "slide": 90,
+      "paper": 1,
+      "unit": "2.3",
+      "slide_title": "Which cousin can Ego marry?",
+      "image_id": "090-02",
+      "visual_label": "Matrilateral Cross-Cousin Marriage",
+      "file": "assets/images/090/02-matrilateral-cross-cousin-marriage.webp",
+      "image_url": "https://image.slidesharecdn.com/marriage-as-alliance-1200463811428995-4/75/Marriage-As-Alliance-9-2048.jpg",
+      "source_page": "https://www.slideshare.net/slideshow/marriage-as-alliance/229610",
+      "source_title": "Marriage As Alliance | PPT",
+      "width": 1080,
+      "height": 810,
+      "sha256": "85bc023f1e75b39826195a7bc49dfaa58d99915d916475db162a1c8c11e26a8e"
+    },
+    {
+      "slide": 90,
+      "paper": 1,
+      "unit": "2.3",
+      "slide_title": "Which cousin can Ego marry?",
+      "image_id": "090-03",
+      "visual_label": "Bilateral Cross-Cousin Marriage Diagram",
+      "file": "assets/images/090/03-bilateral-cross-cousin-marriage-diagram.webp",
+      "image_url": "https://pressbooks.pub/app/uploads/sites/4470/2019/09/political_anth_figure_3.jpg",
+      "source_page": "https://pressbooks.pub/perspectives/chapter/political-anthropology-a-cross-cultural-comparison/",
+      "source_title": "Political Anthropology: A Cross-Cultural Comparison – Perspectives: An Open Introduction to Cultural Anthropology, 2nd Edition",
+      "width": 683,
+      "height": 715,
+      "sha256": "cb6e671463e96095c977c89ede12d7985bd3ad2fe3efdc1c82cbe2144c86088b"
+    },
+    {
+      "slide": 90,
+      "paper": 1,
+      "unit": "2.3",
+      "slide_title": "Which cousin can Ego marry?",
+      "image_id": "090-04",
+      "visual_label": "Dravidian to Matrilateral Marriage Transformation",
+      "file": "assets/images/090/04-dravidian-to-matrilateral-marriage-transformation.webp",
+      "image_url": "https://image.slideserve.com/1246317/dravidian-to-matrilateral-kariera-to-karadjeri-l.jpg",
+      "source_page": "https://www.slideserve.com/Thomas/change-in-kinship-and-marriage-systems-and-its-reflection-in",
+      "source_title": "PPT - Change in kinship and marriage systems and its reflection in languages and genes PowerPoint Presentation - ID:1246317",
+      "width": 1024,
+      "height": 768,
+      "sha256": "3d9ecf66496efa69643304ec8d633f9e6e3d11ccee4e90b3d5d495861773b200"
+    }
+  ]
+}

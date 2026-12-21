@@ -1,0 +1,71 @@
+{
+  "n": 136,
+  "paper": 1,
+  "unit": "6j",
+  "topic": "Postmodernism",
+  "title": "Ethnographic authority",
+  "fossil": false,
+  "recap": "Writing Culture examined authorship. Restore the speaker’s words and show where the ethnographer selected a meaning.",
+  "images": [
+    {
+      "slide": 136,
+      "paper": 1,
+      "unit": "6j",
+      "slide_title": "Ethnographic authority",
+      "image_id": "136-01",
+      "visual_label": "Lévi-Strauss’s 1938 Nambikwara Animal Sketches",
+      "file": "assets/images/136/01-levi-strausss-1938-nambikwara-animal-sketches.webp",
+      "image_url": "https://journals.openedition.org/jsa/docannexe/image/17130/img-1.jpg",
+      "source_page": "https://journals.openedition.org/jsa/17130",
+      "source_title": "Les carnets nambikwara de Lévi-Strauss",
+      "width": 512,
+      "height": 710,
+      "sha256": "e3de6a07996db5d24141fd9063d17c32c03f82a5b2f7367c97cc42c62846ccc7"
+    },
+    {
+      "slide": 136,
+      "paper": 1,
+      "unit": "6j",
+      "slide_title": "Ethnographic authority",
+      "image_id": "136-02",
+      "visual_label": "Youth-Led Indigenous Radio Interview",
+      "file": "assets/images/136/02-youth-led-indigenous-radio-interview.webp",
+      "image_url": "https://www.culturalsurvival.org/sites/default/files/inline-images/foto%20para%20el%20programa%2013_0.JPG",
+      "source_page": "https://www.culturalsurvival.org/news/important-role-youth-indigenous-community-radio-stations",
+      "source_title": "The Important Role of Youth at Indigenous Community Radio Stations | Cultural Survival",
+      "width": 1080,
+      "height": 720,
+      "sha256": "1f9dbaf54ef54537883ae6a9162db5ad2807b5051fa89f89f50194ad3362f48e"
+    },
+    {
+      "slide": 136,
+      "paper": 1,
+      "unit": "6j",
+      "slide_title": "Ethnographic authority",
+      "image_id": "136-03",
+      "visual_label": "Community-Led Filmmaking in Yirrkala",
+      "file": "assets/images/136/03-community-led-filmmaking-in-yirrkala.webp",
+      "image_url": "https://www.documentary.org/sites/default/files/img1.jpg",
+      "source_page": "https://www.documentary.org/australias-mulka-project-and-karrabing-film-collective-making-films-and-first-nations-communities",
+      "source_title": "Australia's Mulka Project and Karrabing Film Collective: Making Films for and with First Nations Communities | International Documentary Association",
+      "width": 1080,
+      "height": 810,
+      "sha256": "69179eb11091df279110f555598444bf610f0dee2626fb84b9b1c6f1227273a8"
+    },
+    {
+      "slide": 136,
+      "paper": 1,
+      "unit": "6j",
+      "slide_title": "Ethnographic authority",
+      "image_id": "136-04",
+      "visual_label": "Colonial-Era African Ethnographic Display",
+      "file": "assets/images/136/04-colonial-era-african-ethnographic-display.webp",
+      "image_url": "https://ssu.elearning.unipd.it/pluginfile.php/1274243/course/overviewfiles/Tervuven%202.jpg",
+      "source_page": "https://ssu.elearning.unipd.it/course/search.php?perpage=all&search=sa",
+      "source_title": "Search results | Moodle Scienze umane",
+      "width": 1080,
+      "height": 864,
+      "sha256": "f2bea76f7762f5a649209868a72b3fddfe79e278c42893ef2e8047162bf3f558"
+    }
+  ]
+}

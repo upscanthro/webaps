@@ -1,0 +1,71 @@
+{
+  "n": 270,
+  "paper": 2,
+  "unit": "4",
+  "topic": "Indian anthropology",
+  "title": "Field sites that generated concepts",
+  "fossil": false,
+  "recap": "Bose studied incorporation, Vidyarthi ecological and ritual relations, Dube the village and Srinivas local power.",
+  "images": [
+    {
+      "slide": 270,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Field sites that generated concepts",
+      "image_id": "270-01",
+      "visual_label": "Tribute to Nirmal Kumar Bose",
+      "file": "assets/images/270/01-tribute-to-nirmal-kumar-bose.webp",
+      "image_url": "https://pbs.twimg.com/media/EsQa3kjXUAEQUBL.jpg",
+      "source_page": "https://x.com/INCIndia/status/1352448398914445312",
+      "source_title": "Congress (@INCIndia) on X",
+      "width": 1080,
+      "height": 601,
+      "sha256": "c5ccae78fab1a77a6fae855ff970e7b177ab70f8e128b6e688a79fd2da791bf9"
+    },
+    {
+      "slide": 270,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Field sites that generated concepts",
+      "image_id": "270-02",
+      "visual_label": "Gaya • offerings at the Phalgu",
+      "file": "assets/images/270/02-gaya-offerings-at-the-phalgu.webp",
+      "image_url": "https://media.prayagpandits.com/media/2022/07/10170557/Tarpan-in-Gaya-2-600x600.webp",
+      "source_page": "https://prayagpandits.com/product/tarpan-in-gaya/",
+      "source_title": "Tarpan in Gaya | Book Pitru Tarpan at Vishnupad",
+      "width": 600,
+      "height": 600,
+      "sha256": "f3c4d8b668bc751893c21ccd0e03cc6fe4d1fe6d1e24d7dce774a5be2058532b"
+    },
+    {
+      "slide": 270,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Field sites that generated concepts",
+      "image_id": "270-03",
+      "visual_label": "Shamirpet • agricultural landscape",
+      "file": "assets/images/270/03-shamirpet-agricultural-landscape.webp",
+      "image_url": "https://dyimg1.realestateindia.com/prop_images/400525/1126945_3.jpeg",
+      "source_page": "https://www.realestateindia.com/property-detail/agricultural-farm-land-for-sale-in-shamirpet-hyderabad-4840-sq-yards-1-30-cr-1126945.htm",
+      "source_title": "4840 Sq. Yards Agricultural/Farm Land for Sale in Shamirpet, Hyderabad (REI1126945)",
+      "width": 800,
+      "height": 600,
+      "sha256": "5e65d5b5325d81866e4d4985c50e1cfce71027fc9318462e1e27b6dba461b427"
+    },
+    {
+      "slide": 270,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Field sites that generated concepts",
+      "image_id": "270-04",
+      "visual_label": "Comparison • Karnataka rice fields",
+      "file": "assets/images/270/04-comparison-karnataka-rice-fields.webp",
+      "image_url": "https://fl-i.thgim.com/public/migration_catalog/article23022894.ece/alternates/LANDSCAPE_1200/FL25RAMPURAPADDYFIELDS",
+      "source_page": "https://frontline.thehindu.com/social-issues/remembered-village/article9319688.ece",
+      "source_title": "Remembered village - Frontline",
+      "width": 1080,
+      "height": 608,
+      "sha256": "40600e055c698532c36cbf3b5513ff032bd0c690429f781c104124284e81c50f"
+    }
+  ]
+}

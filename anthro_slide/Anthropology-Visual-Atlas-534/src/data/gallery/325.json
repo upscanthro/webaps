@@ -1,0 +1,71 @@
+{
+  "n": 325,
+  "paper": 2,
+  "unit": "9.1",
+  "topic": "Administration and planning",
+  "title": "Following the tribal development budget",
+  "fossil": false,
+  "recap": "ITDP and MADA identify planning areas. DAPST tracks earmarked allocations. Follow releases and expenditure to households.",
+  "images": [
+    {
+      "slide": 325,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "Following the tribal development budget",
+      "image_id": "325-01",
+      "visual_label": "Maharashtra Tribal Sub-Plan Budget Allocation",
+      "file": "assets/images/325/01-maharashtra-tribal-sub-plan-budget-allocation.webp",
+      "image_url": "https://tribal.maharashtra.gov.in/Site/Upload/Images/TribalSubplan280520251.jpg",
+      "source_page": "https://tribal.maharashtra.gov.in/1087/Overview?format=print",
+      "source_title": "आदिवासी उपयोजना -आदिवासी विकास विभाग, महाराष्ट्र शासन, भारत",
+      "width": 892,
+      "height": 526,
+      "sha256": "4f887e0336f0a83c8e5b77ac99c74f10473a41c7f10c794b2672a64f29d6dcb9"
+    },
+    {
+      "slide": 325,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "Following the tribal development budget",
+      "image_id": "325-02",
+      "visual_label": "Kandhamal District OTELP Project Map",
+      "file": "assets/images/325/02-kandhamal-district-otelp-project-map.webp",
+      "image_url": "https://otelp.org/Baliguda/image/KANDHAMAL.jpg",
+      "source_page": "https://otelp.org/Baliguda/",
+      "source_title": "Development Department, Government Of Odisha",
+      "width": 650,
+      "height": 456,
+      "sha256": "51e9d08dbdf1f42c79fbb85818e4a957e8d7399b6173cccd1685e3c400dc74c4"
+    },
+    {
+      "slide": 325,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "Following the tribal development budget",
+      "image_id": "325-03",
+      "visual_label": "Ministry of Tribal Affairs Budget Growth (2014–2026)",
+      "file": "assets/images/325/03-ministry-of-tribal-affairs-budget-growth-20142026.webp",
+      "image_url": "https://static.pib.gov.in/WriteReadData/userfiles/image/image001Q05M.jpg",
+      "source_page": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2108385",
+      "source_title": "Press Release:Press Information Bureau",
+      "width": 427,
+      "height": 461,
+      "sha256": "18daacffb60e47ec5e3dac37d61e24e2293a1b88dfd256b561f285aedd3ff577"
+    },
+    {
+      "slide": 325,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "Following the tribal development budget",
+      "image_id": "325-04",
+      "visual_label": "Tribal Irrigation Project in Sakhri Village",
+      "file": "assets/images/325/04-tribal-irrigation-project-in-sakhri-village.webp",
+      "image_url": "https://hi-media.thebetterindia.com/uploads/2024/01/Kavita-dev--1705476372-1024x580.jpg",
+      "source_page": "https://hindi.thebetterindia.com/farmers-success-stories/millet-maa-kavita-dev-housewife-turned-farmer/",
+      "source_title": "मिलेट माँ के नाम से जानी जाती हैं रायपुर की कविता देव",
+      "width": 1024,
+      "height": 580,
+      "sha256": "20678de899703908c0827b445c12a5a7fc6b829a483b4e4cd4e100c3445bf098"
+    }
+  ]
+}

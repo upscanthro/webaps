@@ -1,0 +1,71 @@
+{
+  "n": 53,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Peking Man · Zhoukoudian",
+  "fossil": true,
+  "recap": "Asian H. erectus. Cave accumulation and the extent of controlled fire require layer-specific evidence.",
+  "images": [
+    {
+      "slide": 53,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Peking Man · Zhoukoudian",
+      "image_id": "053-01",
+      "visual_label": "Homo erectus ‘Peking Man’ Skull",
+      "file": "assets/images/053/01-homo-erectus-peking-man-skull.webp",
+      "image_url": "https://media.australian.museum/media/dd/images/Some_image.width-600.ec45171.jpg",
+      "source_page": "https://australian.museum/learn/science/human-evolution/homo-erectus/",
+      "source_title": "Homo erectus - The Australian Museum",
+      "width": 600,
+      "height": 399,
+      "sha256": "4a69d19d2eaa8096b5c47ff7804f88f86caf7684ab69b233c4171e48ab760f4b"
+    },
+    {
+      "slide": 53,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Peking Man · Zhoukoudian",
+      "image_id": "053-02",
+      "visual_label": "Peking Man Skull Discovery",
+      "file": "assets/images/053/02-peking-man-skull-discovery.webp",
+      "image_url": "https://wenhui.whb.cn/u/cms/www/201912/030835531ky1.jpg",
+      "source_page": "https://wenhui.whb.cn/third/baidu/201912/03/306465.html",
+      "source_title": "90年前，震惊世界的北京人头盖骨出土，后来却消失在抗日战争硝烟里",
+      "width": 648,
+      "height": 964,
+      "sha256": "a9b1f73b05194e939dab3fb27ddb678178da511b0856a6eb2490985a7f8ac335"
+    },
+    {
+      "slide": 53,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Peking Man · Zhoukoudian",
+      "image_id": "053-03",
+      "visual_label": "Zhoukoudian Stratigraphy and Chronology",
+      "file": "assets/images/053/03-zhoukoudian-stratigraphy-and-chronology.webp",
+      "image_url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fnature07741/MediaObjects/41586_2009_Article_BFnature07741_Fig1_HTML.jpg",
+      "source_page": "https://www.nature.com/articles/nature07741",
+      "source_title": "Age of Zhoukoudian Homo erectus determined with 26Al/10Be burial dating | Nature",
+      "width": 685,
+      "height": 652,
+      "sha256": "d5df87ebce0be34d9e5a249cf535551cfdd9f2dfcb83be0d785396da1ea5966f"
+    },
+    {
+      "slide": 53,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Peking Man · Zhoukoudian",
+      "image_id": "053-04",
+      "visual_label": "Zhoukoudian Peking Man Artifacts Display",
+      "file": "assets/images/053/04-zhoukoudian-peking-man-artifacts-display.webp",
+      "image_url": "https://pic9.jiangzi.com/20191212/557dc77176f6b0058431cef534e1cd46.jpg",
+      "source_page": "https://www.jiangzi.com/shipai/lishi/61525.html",
+      "source_title": "周口店北京人遗址位于北京市什么区 - 匠子生活",
+      "width": 800,
+      "height": 450,
+      "sha256": "335a21ec0362a36053f10221b147544e9ac478f0806db91dc8fc570ed63cca87"
+    }
+  ]
+}

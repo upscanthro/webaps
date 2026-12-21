@@ -1,0 +1,71 @@
+{
+  "n": 101,
+  "paper": 1,
+  "unit": "3",
+  "topic": "Economy",
+  "title": "Two readings of a market",
+  "fossil": false,
+  "recap": "A trader accepts a relative’s lower offer. Compare maximising long-term benefit with observing a social obligation.",
+  "images": [
+    {
+      "slide": 101,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Two readings of a market",
+      "image_id": "101-01",
+      "visual_label": "A Woman Selling Yam Tubers",
+      "file": "assets/images/101/01-a-woman-selling-yam-tubers.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/A_woman_selling_Yam_tubers.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3AA_woman_selling_Yam_tubers.jpg",
+      "source_title": "File:A woman selling Yam tubers.jpg - Wikimedia Commons",
+      "width": 1080,
+      "height": 718,
+      "sha256": "4a16de250af920de967045d54eb370fb52d611ad135ee04d6a5ef3c5c6855031"
+    },
+    {
+      "slide": 101,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Two readings of a market",
+      "image_id": "101-02",
+      "visual_label": "Karl Polanyi at Work",
+      "file": "assets/images/101/02-karl-polanyi-at-work.webp",
+      "image_url": "https://d3knx7v8i1y46b.cloudfront.net/2017/12/polanyi.png",
+      "source_page": "https://merce.hu/2026/02/26/elesen-biralta-a-piacot-s-ezert-szinte-kiirtak-a-tortenelembol-most-ujra-kiadjak-magyarul-fomuvet/",
+      "source_title": "Élesen bírálta a piacot, s ezért szinte kiírták a történelemből, most újra kiadják magyarul főművét « Mérce",
+      "width": 800,
+      "height": 546,
+      "sha256": "13ec0ee51e078c8b69627b67a72361f0588550c1b1abc60f3e9b23d481dfec64"
+    },
+    {
+      "slide": 101,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Two readings of a market",
+      "image_id": "101-03",
+      "visual_label": "Barter Market in Togoville",
+      "file": "assets/images/101/03-barter-market-in-togoville.webp",
+      "image_url": "https://cdn.getyourguide.com/img/tour/cf36c7f25b6cae9cf5b32420d95a1532cc6f8923a7edfbeec969cc9eb544b86f.jpg/155.jpg",
+      "source_page": "https://www.getyourguide.com/en-au/akodessewa-fetish-market-l234179/visit-the-barter-village-in-togoville-togo-t1025701/",
+      "source_title": "Visit the barter village in Togoville, Togo | GetYourGuide",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "163af3fc396b3867bcb4cec9f291a02f6d2d66684a47dc16b877452259f003ee"
+    },
+    {
+      "slide": 101,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Two readings of a market",
+      "image_id": "101-04",
+      "visual_label": "Calabar Bar Currency",
+      "file": "assets/images/101/04-calabar-bar-currency.webp",
+      "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2019q138907&max=600",
+      "source_page": "https://americanhistory.si.edu/collections/object/nmah_910795",
+      "source_title": "Brass wire, Nigeria | National Museum of American History",
+      "width": 600,
+      "height": 400,
+      "sha256": "2ded1c260a48b396fcd5a789adf672ea5441d58401e75e2604171c91fe5c7656"
+    }
+  ]
+}

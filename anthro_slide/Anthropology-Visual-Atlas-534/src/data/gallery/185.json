@@ -1,0 +1,71 @@
+{
+  "n": 185,
+  "paper": 1,
+  "unit": "9.8",
+  "topic": "Health",
+  "title": "The double burden of malnutrition",
+  "fossil": false,
+  "recap": "Stunting tracks low height for age. Wasting tracks low weight for height. Energy excess can coexist with nutrient deficiencies.",
+  "images": [
+    {
+      "slide": 185,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "The double burden of malnutrition",
+      "image_id": "185-01",
+      "visual_label": "Child Growth and Undernutrition Categories",
+      "file": "assets/images/185/01-child-growth-and-undernutrition-categories.webp",
+      "image_url": "https://image.slidesharecdn.com/malnutritionandmicronutrients-191008023213/75/Malnutrition-and-Micronutrients-Deficiency-14-2048.jpg",
+      "source_page": "https://www.slideshare.net/slideshow/malnutrition-and-micronutrients-deficiency/179898414",
+      "source_title": "Malnutrition and Micronutrients Deficiency | PPTX",
+      "width": 1080,
+      "height": 810,
+      "sha256": "f35d8d6cb637df66c60cfde93567602d70110ed7744465c50c7c37c757eaaf55"
+    },
+    {
+      "slide": 185,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "The double burden of malnutrition",
+      "image_id": "185-02",
+      "visual_label": "Community-Based Nutrition Screening",
+      "file": "assets/images/185/02-community-based-nutrition-screening.webp",
+      "image_url": "https://www.actionagainsthunger.org/app/uploads/2024/11/IN_NUT_2019_LysArango_Baran_CM-24-scaled-1-aspect-ratio-1920-800.jpg",
+      "source_page": "https://www.actionagainsthunger.org/story/45-years-of-impact-and-innovation/",
+      "source_title": "45 Years of Impact and Innovation | Action Against Hunger",
+      "width": 1080,
+      "height": 450,
+      "sha256": "327111491b07bae308f8bc247ada8efba5ee6807e724d7aad52786d72bbf7da1"
+    },
+    {
+      "slide": 185,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "The double burden of malnutrition",
+      "image_id": "185-03",
+      "visual_label": "Double Burden of Malnutrition in LMICs",
+      "file": "assets/images/185/03-double-burden-of-malnutrition-in-lmics.webp",
+      "image_url": "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS1368980026101840/resource/name/optimisedImage-png-S1368980026101840_figAb.jpg?pub-status=live",
+      "source_page": "https://www.cambridge.org/core/journals/public-health-nutrition/article/double-burden-of-malnutrition-rethinking-clinical-and-policy-responses-in-the-era-of-rising-obesity-in-low-and-middleincome-countries/64E5B37575D0D7AB7F6D5B0D339CFD06",
+      "source_title": "The double burden of malnutrition: rethinking clinical and policy responses in the era of rising obesity in low- and middle-income countries | Public Health Nutrition | Cambridge Core",
+      "width": 1080,
+      "height": 637,
+      "sha256": "9e6d7727dec6242bb3789b70c2d4843bbacf817a646a3b21aa00fd31b5af5fc1"
+    },
+    {
+      "slide": 185,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "The double burden of malnutrition",
+      "image_id": "185-04",
+      "visual_label": "Hidden Hunger Infographic",
+      "file": "assets/images/185/04-hidden-hunger-infographic.webp",
+      "image_url": "https://www.fao.org/fileadmin/user_upload/GSP/GSOIL4N/GSOIL4N-Cards/EN/GSP_007_Hidden_hunger_EN.jpg",
+      "source_page": "https://www.fao.org/global-soil-partnership/global-soil-partnershipinsoilferen/en/",
+      "source_title": "INSOILFER | Global Soil Partnership | Food and Agriculture Organization of the United Nations",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "eb711e5810602e9ceecc1ea665efaa53ddf835ccc0b00fd0ed93bdff435f05d0"
+    }
+  ]
+}

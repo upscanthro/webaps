@@ -1,0 +1,71 @@
+{
+  "n": 318,
+  "paper": 2,
+  "unit": "8.1",
+  "topic": "Religion and tribes",
+  "title": "Monasteries and pastoral networks",
+  "fossil": false,
+  "recap": "Compare Buddhist monastic ties in Arunachal Pradesh with Muslim pastoral networks in the western Himalaya.",
+  "images": [
+    {
+      "slide": 318,
+      "paper": 2,
+      "unit": "8.1",
+      "slide_title": "Monasteries and pastoral networks",
+      "image_id": "318-01",
+      "visual_label": "Tawang Monastery on the Himalayan Ridge",
+      "file": "assets/images/318/01-tawang-monastery-on-the-himalayan-ridge.webp",
+      "image_url": "https://www.buddhisttourism.online/assets/images/tawang-banner2.webp",
+      "source_page": "https://www.buddhisttourism.online/tawang-monastery.html",
+      "source_title": "Tawang Monastery Arunchal Pradesh | Buddhist Tourism",
+      "width": 888,
+      "height": 654,
+      "sha256": "2d4e51b1b621fe9ce9e9303fd98cb1b949ec4df808a8ba31fa264378817c4af4"
+    },
+    {
+      "slide": 318,
+      "paper": 2,
+      "unit": "8.1",
+      "slide_title": "Monasteries and pastoral networks",
+      "image_id": "318-02",
+      "visual_label": "Monpa Musicians at Tawang Festival",
+      "file": "assets/images/318/02-monpa-musicians-at-tawang-festival.webp",
+      "image_url": "https://firstpeople.in/wp-content/uploads/2023/11/FB_IMG_1699929922520.jpg",
+      "source_page": "https://firstpeople.in/tawang-festival-why-is-this-festival-celebrated-in-arunachal-pradesh/",
+      "source_title": "तवांग फेस्टिवल: अरुणाचल प्रदेश में यह त्यौहार क्यों मनाया जाता है - First People",
+      "width": 960,
+      "height": 640,
+      "sha256": "416399a0f9eed5ab68e867a101909e6b6f8a0859c68709e4d7eca47b2b6bfc6e"
+    },
+    {
+      "slide": 318,
+      "paper": 2,
+      "unit": "8.1",
+      "slide_title": "Monasteries and pastoral networks",
+      "image_id": "318-03",
+      "visual_label": "Himalayan Shepherds’ Winter Migration",
+      "file": "assets/images/318/03-himalayan-shepherds-winter-migration.webp",
+      "image_url": "https://cdn.myportfolio.com/83300453-3f66-4b70-8802-ddd9485fa6ce/d948e895-9857-4a13-adbf-598b62a505d9_rw_1920.jpg?h=f498ae942171297157b11c3988ced540",
+      "source_page": "https://indiainmotion.com/shepherds-of-the-himalaya",
+      "source_title": "India in Motion - Shepherds of the Himalaya",
+      "width": 794,
+      "height": 1000,
+      "sha256": "0e2ec25ff8c215ef3ebc23d4a77321ce687834d628982f323c67f16193566999"
+    },
+    {
+      "slide": 318,
+      "paper": 2,
+      "unit": "8.1",
+      "slide_title": "Monasteries and pastoral networks",
+      "image_id": "318-04",
+      "visual_label": "Changpa Goat Herding in Ladakh",
+      "file": "assets/images/318/04-changpa-goat-herding-in-ladakh.webp",
+      "image_url": "https://static.wixstatic.com/media/38bd8f_431272283f984e5e8ddf2ac591667183~mv2.jpg/v1/fill/w_980%2Ch_654%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/38bd8f_431272283f984e5e8ddf2ac591667183~mv2.jpg",
+      "source_page": "https://www.michelezousmer.com/post/the-changpas-nomadic-life-in-ladakh",
+      "source_title": "The Changpas – Nomadic Life in Ladakh",
+      "width": 980,
+      "height": 654,
+      "sha256": "417ee67ff5f71bd9e6f9786612df78b496791e18591712a4915fe21cbe091202"
+    }
+  ]
+}

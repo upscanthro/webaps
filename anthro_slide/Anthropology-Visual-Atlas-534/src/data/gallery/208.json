@@ -1,0 +1,71 @@
+{
+  "n": 208,
+  "paper": 1,
+  "unit": "12",
+  "topic": "Applications",
+  "title": "How strong is the paternity evidence?",
+  "fossil": false,
+  "recap": "A close relative as alternative father changes the likelihood ratio. A mismatch warrants checking mutation and sample identity.",
+  "images": [
+    {
+      "slide": 208,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "How strong is the paternity evidence?",
+      "image_id": "208-01",
+      "visual_label": "DNA Kinship Matching Decision Table",
+      "file": "assets/images/208/01-dna-kinship-matching-decision-table.webp",
+      "image_url": "https://assets.foleon.com/eu-central-1/de-uploads-7e3kk3/28090/interpol_figure_3.94ba26398473.png",
+      "source_page": "https://promega.foleon.com/theishireport/the-ishi-report-november-2021/i-familia-identifying-missing-persons-globally-through-international-dna-kinship-matching/",
+      "source_title": "I-Familia: Identifying Missing Persons - The ISHI Report November 2021",
+      "width": 484,
+      "height": 433,
+      "sha256": "d51ff9529deae461e2adfe8a792ecb5586f3b29f8d1e4e25b715629c4408c25a"
+    },
+    {
+      "slide": 208,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "How strong is the paternity evidence?",
+      "image_id": "208-02",
+      "visual_label": "DNA Fingerprint Inheritance",
+      "file": "assets/images/208/02-dna-fingerprint-inheritance.webp",
+      "image_url": "https://media.labxchange.org/xblocks/lb-LabXchange-5d9df04c-html-1/dna_profile_paternity_yourgenome-139c381ab45c8786f274052e8a9a7593.png",
+      "source_page": "https://www.labxchange.org/library/items/lb%3ALabXchange%3A5d9df04c%3Ahtml%3A1",
+      "source_title": "What Is a DNA Fingerprint?",
+      "width": 1080,
+      "height": 913,
+      "sha256": "0219969e1bd337122f8578000e36df24551b2ec899ac558f178deb2209f58e8c"
+    },
+    {
+      "slide": 208,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "How strong is the paternity evidence?",
+      "image_id": "208-03",
+      "visual_label": "Paternity Index Calculation Table",
+      "file": "assets/images/208/03-paternity-index-calculation-table.webp",
+      "image_url": "https://www.ehu.eus/~ggppegaj/antropogenetica/Paternidad/imagen0.jpg",
+      "source_page": "https://www.ehu.eus/~ggppegaj/antropogenetica/Paternidad/UnCasoDePaternidad.html",
+      "source_title": "Anthropogenetics. The University of the Basque Country",
+      "width": 390,
+      "height": 417,
+      "sha256": "79ed58116ccfa4b22b5b46468bf32f819b4510526c253d4851c0583d233b8b54"
+    },
+    {
+      "slide": 208,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "How strong is the paternity evidence?",
+      "image_id": "208-04",
+      "visual_label": "STR Locus Allele Frequencies and Random Match Probabilities",
+      "file": "assets/images/208/04-str-locus-allele-frequencies-and-random-match-probabil.webp",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/bbdf/9014189/826c4ca8a174/rstb20200422f02.jpg",
+      "source_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9014189/",
+      "source_title": "Checking your browser - reCAPTCHA",
+      "width": 670,
+      "height": 477,
+      "sha256": "39f4f196378aa19a72da9d9274e2b6ed8052ddb4f690c5e67758148356efb08e"
+    }
+  ]
+}

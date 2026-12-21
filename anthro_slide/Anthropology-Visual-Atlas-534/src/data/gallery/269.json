@@ -1,0 +1,71 @@
+{
+  "n": 269,
+  "paper": 2,
+  "unit": "4",
+  "topic": "Indian anthropology",
+  "title": "Three approaches to tribal policy",
+  "fossil": false,
+  "recap": "Compare incorporation, protective space and field-based administration. Elwin’s position changed across his career.",
+  "images": [
+    {
+      "slide": 269,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Three approaches to tribal policy",
+      "image_id": "269-01",
+      "visual_label": "G. S. Ghurye",
+      "file": "assets/images/269/01-g-s-ghurye.webp",
+      "image_url": "https://rajras.in/wp-content/uploads/2025/03/image3.png",
+      "source_page": "https://rajras.in/ras/mains/paper-1/sociology/development-of-sociological-thought-in-india/",
+      "source_title": "Chapter 1: Development of Sociological Thought in India - Connect Civils",
+      "width": 520,
+      "height": 492,
+      "sha256": "74ee539e03da6465d63feac3b505d8e20ef2b00423ef0eed2cac813d166010d5"
+    },
+    {
+      "slide": 269,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Three approaches to tribal policy",
+      "image_id": "269-02",
+      "visual_label": "The Art of the North-East Frontier of India",
+      "file": "assets/images/269/02-the-art-of-the-north-east-frontier-of-india.webp",
+      "image_url": "https://mediacloud.saffronart.com/sourcingcen/prod/productimages/20230615/2bebbdac-871a-4357-ae2d-187418f42342_22_big.jpg",
+      "source_page": "https://www.storyltd.com/auction/item.aspx?eid=4708&lotno=48",
+      "source_title": "Verrier Elwin - The Art of the North-East Frontier of India @ | StoryLTD",
+      "width": 388,
+      "height": 388,
+      "sha256": "81b425a7bd061458b91317e2291504c8198f96110dc60d3f736c848fccde9d25"
+    },
+    {
+      "slide": 269,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Three approaches to tribal policy",
+      "image_id": "269-03",
+      "visual_label": "Marlawai Fieldwork Photograph",
+      "file": "assets/images/269/03-marlawai-fieldwork-photograph.webp",
+      "image_url": "https://media.newindianexpress.com/TNIE%2Fimport%2F2024%2F1%2F14%2Foriginal%2FHaimendorfs.jpg",
+      "source_page": "https://www.newindianexpress.com/good-news/2024/Jan/14/living-history-marlawais-tribute-to-haimendorfs-legacy-2650834.html",
+      "source_title": "Living history: Marlawai’s tribute to Haimendorfs’ legacy",
+      "width": 1080,
+      "height": 581,
+      "sha256": "0497e4f70f9b1b3c59459c61ff6b0419ae2d03618ad546f4dbcafd4276aac88b"
+    },
+    {
+      "slide": 269,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Three approaches to tribal policy",
+      "image_id": "269-04",
+      "visual_label": "Bada Dev Pooja Ritual in Adilabad",
+      "file": "assets/images/269/04-bada-dev-pooja-ritual-in-adilabad.webp",
+      "image_url": "https://floatstheboat.wordpress.com/wp-content/uploads/2017/05/2-2-hs.jpg?w=723",
+      "source_page": "https://floatstheboat.wordpress.com/2017/05/18/adilabad-gond-villages-bada-dev-pooja/",
+      "source_title": "Adilabad :: Gond Villages – Bada Dev Pooja – Travelogues",
+      "width": 723,
+      "height": 479,
+      "sha256": "1f9d6f2745035f3145b9564bcafcc845534893b63437f349c3f6b19a695e94d4"
+    }
+  ]
+}

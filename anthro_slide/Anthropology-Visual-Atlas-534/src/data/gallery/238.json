@@ -1,0 +1,71 @@
+{
+  "n": 238,
+  "paper": 2,
+  "unit": "1.2",
+  "topic": "Siwaliks and Narmada",
+  "title": "Jaw, face or skullcap?",
+  "fossil": false,
+  "recap": "Siwalik apes belong to the Miocene. The Hathnora specimen belongs to Pleistocene Homo. Keep the anatomical evidence separate.",
+  "images": [
+    {
+      "slide": 238,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Jaw, face or skullcap?",
+      "image_id": "238-01",
+      "visual_label": "Comparison • a Miocene maxilla from Kutch",
+      "file": "assets/images/238/01-comparison-a-miocene-maxilla-from-kutch.webp",
+      "image_url": "https://scx2.b-cdn.net/gfx/news/2018/latemiocenea.jpg",
+      "source_page": "https://phys.org/news/2018-11-late-miocene-ape-maxilla-upper.amp",
+      "source_title": "Late Miocene ape maxilla (upper jaw) discovered in western India",
+      "width": 1080,
+      "height": 786,
+      "sha256": "14cc8425d218d9102304aaaa9f0b698f225bb970aa0774b999a976407292dc9b"
+    },
+    {
+      "slide": 238,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Jaw, face or skullcap?",
+      "image_id": "238-02",
+      "visual_label": "Sivapithecus • facial anatomy",
+      "file": "assets/images/238/02-sivapithecus-facial-anatomy.webp",
+      "image_url": "https://antropogenez.ru/uploads/pics/sivapithecus1.jpg",
+      "source_page": "https://antropogenez.ru/single-news/article/445/",
+      "source_title": "Сивапитек скакал по ветвям, как мартышка - Антропогенез.РУ",
+      "width": 640,
+      "height": 425,
+      "sha256": "097e3f53b9cb961d879d7413d3d25fe01f1a8734d4641defd40ce81683e9e92d"
+    },
+    {
+      "slide": 238,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Jaw, face or skullcap?",
+      "image_id": "238-03",
+      "visual_label": "Comparison • Dmanisi D3444",
+      "file": "assets/images/238/03-comparison-dmanisi-d3444.webp",
+      "image_url": "https://humanorigins.si.edu/sites/default/files/styles/full_width/public/images/landscape/erectus_D3444_skull_jddh_s2_l.jpg.webp?itok=FUqBxmMF",
+      "source_page": "https://humanorigins.si.edu/evidence/human-fossils/fossils/d3444",
+      "source_title": "D3444 | The Smithsonian Institution's Human Origins Program",
+      "width": 835,
+      "height": 557,
+      "sha256": "c119d2ef8d9aeea131ad8d9eb01eb81892da7cb93a77911c7354a0d1a963d709"
+    },
+    {
+      "slide": 238,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Jaw, face or skullcap?",
+      "image_id": "238-04",
+      "visual_label": "Locate the Narmada find",
+      "file": "assets/images/238/04-locate-the-narmada-find.webp",
+      "image_url": "https://www.researchgate.net/profile/Sheela-Athreya/publication/226581889/figure/fig2/AS%3A554051159773184%401509107498054/Location-of-Narmada-fossil-discovery_Q640.jpg",
+      "source_page": "https://www.researchgate.net/figure/Location-of-Narmada-fossil-discovery_fig2_226581889",
+      "source_title": "2 Location of Narmada fossil discovery | Download Scientific Diagram",
+      "width": 640,
+      "height": 640,
+      "sha256": "d5c82434d569396c5b58454ee3a08743d9559f321498261cc7c36b92cee938c4"
+    }
+  ]
+}

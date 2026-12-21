@@ -1,0 +1,71 @@
+{
+  "n": 286,
+  "paper": 2,
+  "unit": "6.1",
+  "topic": "Tribal distribution and diversity",
+  "title": "Endogamy and population history",
+  "fossil": false,
+  "recap": "A founder effect can raise a variant’s local frequency. Genetic clustering cannot establish fixed tribal or racial types.",
+  "images": [
+    {
+      "slide": 286,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Endogamy and population history",
+      "image_id": "286-01",
+      "visual_label": "South Asian Founder Event Map",
+      "file": "assets/images/286/01-south-asian-founder-event-map.webp",
+      "image_url": "https://www.broadinstitute.org/files/news/images/2017/Figure1.png",
+      "source_page": "https://www.broadinstitute.org/news/south-asian-genomes-could-be-boon-disease-research-scientists-say",
+      "source_title": "South Asian genomes could be boon for disease research, scientists say | Broad Institute",
+      "width": 940,
+      "height": 1000,
+      "sha256": "7f27932da737717e40c48f9bc95ae1f17b837dd07ffaef3edb5d8c6d4c005ddf"
+    },
+    {
+      "slide": 286,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Endogamy and population history",
+      "image_id": "286-02",
+      "visual_label": "Founder Effect Illustration",
+      "file": "assets/images/286/02-founder-effect-illustration.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Founder_effect_Illustration.jpg/1280px-Founder_effect_Illustration.jpg",
+      "source_page": "https://wikiland.org/fr/Founder_effect",
+      "source_title": "Effet fondateur",
+      "width": 1080,
+      "height": 861,
+      "sha256": "ad4057f9d1f8a22de7ceaf9d7ebcd7578d2d47c6b09fc6d9c273d9af4cf9fa69"
+    },
+    {
+      "slide": 286,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Endogamy and population history",
+      "image_id": "286-03",
+      "visual_label": "Genetic Drift: The Bottleneck Effect",
+      "file": "assets/images/286/03-genetic-drift-the-bottleneck-effect.webp",
+      "image_url": "https://present5.com/customparser/226320678_437380903%20---%2023_lecture_presentation_0.ppt/slide_21.jpg",
+      "source_page": "https://present5.com/chapter-23-the-evolution-of-populations-overview-the/",
+      "source_title": "Chapter 23 The Evolution of Populations. Overview: The",
+      "width": 1024,
+      "height": 768,
+      "sha256": "96f11cea6253d126b140d4105d6f8c511e337594c1d28409504ffb5af0d93cba"
+    },
+    {
+      "slide": 286,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Endogamy and population history",
+      "image_id": "286-04",
+      "visual_label": "Genetic Structure of South Asian Populations",
+      "file": "assets/images/286/04-genetic-structure-of-south-asian-populations.webp",
+      "image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fng.3917/MediaObjects/41588_2017_Article_BFng3917_Fig1_HTML.jpg",
+      "source_page": "https://www.nature.com/articles/ng.3917",
+      "source_title": "The promise of discovering population-specific disease-associated genes in South Asia | Nature Genetics",
+      "width": 666,
+      "height": 1000,
+      "sha256": "ae80a83d837e113f39f15ddb65cd7897c4c109f21999e2ad258a69abcb816dc3"
+    }
+  ]
+}

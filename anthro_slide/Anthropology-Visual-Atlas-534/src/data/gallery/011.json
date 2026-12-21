@@ -1,0 +1,71 @@
+{
+  "n": 11,
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and posture",
+  "title": "Reading the primate tree",
+  "fossil": false,
+  "recap": "A moist nose marks strepsirrhines. Tarsiers group with anthropoids among haplorhines despite their nocturnal habits.",
+  "images": [
+    {
+      "slide": 11,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Reading the primate tree",
+      "image_id": "011-01",
+      "visual_label": "Curious Ruffed Lemur Encounter",
+      "file": "assets/images/011/01-curious-ruffed-lemur-encounter.webp",
+      "image_url": "https://thumb.tidesquare.com/tour/public/product/PRV3006455682/PRD3009879749/origin/7-145.jpg?type=wide",
+      "source_page": "https://tourvis.com/activity/product/PRD3009879749",
+      "source_title": "뉴질랜드 크라이스트처치 윌로우뱅크 | 투어비스 투어&티켓",
+      "width": 750,
+      "height": 500,
+      "sha256": "a79de7e18a67cce59fb0d742ab83e49d3a4fa1e7ade95db75f3580424ec5f657"
+    },
+    {
+      "slide": 11,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Reading the primate tree",
+      "image_id": "011-02",
+      "visual_label": "Tarsier Nocturnal Marvel",
+      "file": "assets/images/011/02-tarsier-nocturnal-marvel.webp",
+      "image_url": "https://miro.medium.com/v2/resize%3Afit%3A996/0%2AUlWcT-xMXLIdDfxd",
+      "source_page": "https://medium.com/%40animallearns/15-animal-with-small-eyes-natures-unique-wonders-c973baecb5da",
+      "source_title": "15 Animal With Small Eyes: Nature’s Unique Wonders | by Animal Learns | Medium",
+      "width": 498,
+      "height": 452,
+      "sha256": "6d81c4be8fb20178132aa33988290f1ee3ff5b088ddc18f02217fd03947ded1d"
+    },
+    {
+      "slide": 11,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Reading the primate tree",
+      "image_id": "011-03",
+      "visual_label": "Primate Nasal Anatomy Comparison",
+      "file": "assets/images/011/03-primate-nasal-anatomy-comparison.webp",
+      "image_url": "https://evrimagaci.org/public/content_media/1e42dada7acb4d14578e53f7bc8faca7.jpg",
+      "source_page": "https://evrimagaci.org/asagi-burunlu-maymunlar-catarrhini-8176",
+      "source_title": "Aşağı Burunlu Maymunlar (Catarrhini) - Evrim Ağacı",
+      "width": 915,
+      "height": 514,
+      "sha256": "c27dcf1ca9e42def409f3a6d880be8577f71651b199dc5282872bc8d4adeda17"
+    },
+    {
+      "slide": 11,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Reading the primate tree",
+      "image_id": "011-04",
+      "visual_label": "Catarrhine Primate Cladogram",
+      "file": "assets/images/011/04-catarrhine-primate-cladogram.webp",
+      "image_url": "https://figures.academia-assets.com/38425317/figure_073.jpg",
+      "source_page": "https://www.academia.edu/14785949/human_evolution",
+      "source_title": "(PDF) human evolution",
+      "width": 1034,
+      "height": 920,
+      "sha256": "eb2c103dbffea09983141b39c159b6912ddffdf01127b303958b9dc20a82889d"
+    }
+  ]
+}

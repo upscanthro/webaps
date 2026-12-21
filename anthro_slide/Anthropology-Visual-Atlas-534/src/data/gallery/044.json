@@ -1,0 +1,71 @@
+{
+  "n": 44,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Australopithecus sediba",
+  "fossil": true,
+  "recap": "Mosaic anatomy helps compare Australopithecus and Homo. Earlier Homo finds complicate direct-ancestor claims.",
+  "images": [
+    {
+      "slide": 44,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Australopithecus sediba",
+      "image_id": "044-01",
+      "visual_label": "Australopithecus sediba Holotype MH1",
+      "file": "assets/images/044/01-australopithecus-sediba-holotype-mh1.webp",
+      "image_url": "https://www.donsmaps.com/images36/sedibaskull1.jpg",
+      "source_page": "https://www.donsmaps.com/sediba.html",
+      "source_title": "Australopithecus sediba",
+      "width": 1080,
+      "height": 954,
+      "sha256": "345fcea06075237a3bcb03774ea9e3972a0eb71e445c48757c0d35c0e0421063"
+    },
+    {
+      "slide": 44,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Australopithecus sediba",
+      "image_id": "044-02",
+      "visual_label": "Australopithecus sediba Hand Morphology",
+      "file": "assets/images/044/02-australopithecus-sediba-hand-morphology.webp",
+      "image_url": "https://cdn.futura-sciences.com/sources/images/actu/rte/33353_australopithecus%20sediba_main_kivell%20et%20al%202011%20science.jpg",
+      "source_page": "https://www.futura-sciences.com/planete/actualites/paleontologie-australopitheque-malapa-nouvel-ancetre-homo-erectus-33353/",
+      "source_title": "L'australopithèque de Malapa, un nouvel ancêtre pour Homo erectus ?",
+      "width": 1080,
+      "height": 652,
+      "sha256": "345ec361ba0ff72488da712506604c31a26dfeee449a65b13cb85a7ff8f5c864"
+    },
+    {
+      "slide": 44,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Australopithecus sediba",
+      "image_id": "044-03",
+      "visual_label": "Australopithecus sediba Associated Skeletons",
+      "file": "assets/images/044/03-australopithecus-sediba-associated-skeletons.webp",
+      "image_url": "https://figures.academia-assets.com/46169786/figure_002.jpg",
+      "source_page": "https://www.academia.edu/25805657/Australopithecus_sediba_A_New_Species_of_Homo_Like_Australopith_from_South_Africa",
+      "source_title": "(PDF) Australopithecus sediba: A New Species of Homo-Like Australopith from South Africa",
+      "width": 1003,
+      "height": 1000,
+      "sha256": "1524c8bc1b4837237858e83f9d092da4090b22c8d7019d4ac05ccd96d887f7c2"
+    },
+    {
+      "slide": 44,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Australopithecus sediba",
+      "image_id": "044-04",
+      "visual_label": "Malapa Fossil Excavation",
+      "file": "assets/images/044/04-malapa-fossil-excavation.webp",
+      "image_url": "https://i.natgeofe.com/n/20f60fe7-0bdc-47ad-867c-df16ef62481e/02-malapa-excavation-staff.jpg",
+      "source_page": "https://www.nationalgeographic.com/magazine/article/malapa-fossils",
+      "source_title": "Part Ape, Part Human | National Geographic",
+      "width": 1080,
+      "height": 720,
+      "sha256": "51625c2234859faf98aaf9f129a8b392b3fac2fa25d2da06a0028ce0670fc0ca"
+    }
+  ]
+}

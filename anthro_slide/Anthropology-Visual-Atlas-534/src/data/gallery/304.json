@@ -1,0 +1,71 @@
+{
+  "n": 304,
+  "paper": 2,
+  "unit": "7.1",
+  "topic": "Safeguards and implementation",
+  "title": "Lists and commissions",
+  "fossil": false,
+  "recap": "Pair NCSC with Article 338, NCST with 338A and NCBC with 338B. Listing and oversight are separate functions.",
+  "images": [
+    {
+      "slide": 304,
+      "paper": 2,
+      "unit": "7.1",
+      "slide_title": "Lists and commissions",
+      "image_id": "304-01",
+      "visual_label": "Commission Hearing in Lucknow",
+      "file": "assets/images/304/01-commission-hearing-in-lucknow.webp",
+      "image_url": "https://pbs.twimg.com/media/GwDvENgXcAAKcJH.jpg",
+      "source_page": "https://x.com/NCSC_GoI/status/1945818263981818330",
+      "source_title": "National Commission for Scheduled Castes (@NCSC_GoI) on X",
+      "width": 972,
+      "height": 524,
+      "sha256": "3938995075b3b37349ba4e806a1c89bf022a836c2f682ed337f444cc70ea4e73"
+    },
+    {
+      "slide": 304,
+      "paper": 2,
+      "unit": "7.1",
+      "slide_title": "Lists and commissions",
+      "image_id": "304-02",
+      "visual_label": "NCST and MoPR Joint Review Meeting",
+      "file": "assets/images/304/02-ncst-and-mopr-joint-review-meeting.webp",
+      "image_url": "https://static.pib.gov.in/WriteReadData/userfiles/image/image001Q2Q3.jpg",
+      "source_page": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2136810",
+      "source_title": "Press Release: Press Information Bureau",
+      "width": 601,
+      "height": 450,
+      "sha256": "5952c33dc3f816240870d5ae7a647ba3c60b77a43af137b1792915c97032a6c7"
+    },
+    {
+      "slide": 304,
+      "paper": 2,
+      "unit": "7.1",
+      "slide_title": "Lists and commissions",
+      "image_id": "304-03",
+      "visual_label": "NCBC Public Hearing on OBC Inclusion",
+      "file": "assets/images/304/03-ncbc-public-hearing-on-obc-inclusion.webp",
+      "image_url": "https://pbs.twimg.com/media/G62ZhOIb0AAaTUG.jpg",
+      "source_page": "https://x.com/NCBC_INDIA/status/1994425414626984110",
+      "source_title": "National Commission for Backward Classes (NCBC) (@NCBC_INDIA) on X",
+      "width": 1080,
+      "height": 720,
+      "sha256": "b9ed308325bf8b92594a49c80264879216a05edf6dcabe66399af943208e9849"
+    },
+    {
+      "slide": 304,
+      "paper": 2,
+      "unit": "7.1",
+      "slide_title": "Lists and commissions",
+      "image_id": "304-04",
+      "visual_label": "Signing the Constitution of India",
+      "file": "assets/images/304/04-signing-the-constitution-of-india.webp",
+      "image_url": "https://cdn.sanity.io/images/nlpqts3z/production/ad7aadcaae91f7f484c2e97ab775b5c5ec17e6e0-635x429.jpg?auto=format",
+      "source_page": "https://www.livehistoryindia.com/story/eras/indian-constitution",
+      "source_title": "Indian Constitution: A Hand-Crafted Work of Art",
+      "width": 635,
+      "height": 429,
+      "sha256": "3ca19df702ac64311586a9f1ef5b3168060035649623f4fca3902e832626575b"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 98,
+  "paper": 1,
+  "unit": "2.5",
+  "topic": "Kinship",
+  "title": "Six systems of kin terms",
+  "fossil": false,
+  "recap": "Iroquois terminology merges parallel cousins with siblings. Crow and Omaha skew generations in different directions.",
+  "images": [
+    {
+      "slide": 98,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Six systems of kin terms",
+      "image_id": "098-01",
+      "visual_label": "Iroquois Kinship Terminology",
+      "file": "assets/images/098/01-iroquois-kinship-terminology.webp",
+      "image_url": "https://image.slidesharecdn.com/familyandkinship-130123133334-phpapp02/85/Family-and-kinship-34-638.jpg",
+      "source_page": "https://www.slideshare.net/slideshow/family-and-kinship/16142877",
+      "source_title": "Family and kinship | PPTX",
+      "width": 638,
+      "height": 478,
+      "sha256": "a565e62c7930d0b81e73a090f6053420c4bbe2be96153a7b3330b1a363864070"
+    },
+    {
+      "slide": 98,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Six systems of kin terms",
+      "image_id": "098-02",
+      "visual_label": "Crow and Omaha Kinship Diagram",
+      "file": "assets/images/098/02-crow-and-omaha-kinship-diagram.webp",
+      "image_url": "https://www.amnh.org/var/ezflow_site/storage/images/amnh2/our-research/anthropology/research/north-american-ethnology/uto-aztecan-research/crow-omaha-kinship-systems/945831-1-eng-US/crow-omaha-kinship-systems_full_610.jpg",
+      "source_page": "https://www.amnh.org/research/anthropology/curatorial-research/north-american-ethnology/crow-omaha-kinship-systems",
+      "source_title": "Crow-Omaha Kinship Systems | AMNH",
+      "width": 572,
+      "height": 501,
+      "sha256": "910d1d6c5c02d3a471eb0c5bd36201a3a9562f36b692670186d98c4f815e8448"
+    },
+    {
+      "slide": 98,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Six systems of kin terms",
+      "image_id": "098-03",
+      "visual_label": "Comparison of Inuit and Hawaiian Kinship Terminology",
+      "file": "assets/images/098/03-comparison-of-inuit-and-hawaiian-kinship-terminology.webp",
+      "image_url": "https://s3.amazonaws.com/hraf.yale.edu/ehc/imgs/residence-and-kinship/image2-opt.png",
+      "source_page": "https://hraf.yale.edu/ehc/summaries/residence-and-kinship",
+      "source_title": "Residence and Kinship",
+      "width": 1080,
+      "height": 978,
+      "sha256": "bfd690c034e30996302a01d656e930b44e8da2373c8508eaa9be5b38ea2b1c93"
+    },
+    {
+      "slide": 98,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Six systems of kin terms",
+      "image_id": "098-04",
+      "visual_label": "Kinship System Comparison",
+      "file": "assets/images/098/04-kinship-system-comparison.webp",
+      "image_url": "https://asset.kompas.com/crops/8hbKMf3_Po92XpLQg7oJ-IVU9RU%3D/0x11%3A952x645/750x500/data/photo/2023/02/27/63fc454e53d6f.png",
+      "source_page": "https://www.kompas.com/stori/read/2023/02/28/160000179/apa-yang-dimaksud-dengan-sistem-kekerabatan",
+      "source_title": "Apa yang Dimaksud dengan Sistem Kekerabatan",
+      "width": 750,
+      "height": 500,
+      "sha256": "da54b7927bfc667d1c8f35c37f15b52e67b8b7be2d580532e951677beb852f00"
+    }
+  ]
+}

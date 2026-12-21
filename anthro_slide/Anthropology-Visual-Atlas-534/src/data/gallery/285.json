@@ -1,0 +1,71 @@
+{
+  "n": 285,
+  "paper": 2,
+  "unit": "6.1",
+  "topic": "Tribal distribution and diversity",
+  "title": "Northern and northeastern languages",
+  "fossil": false,
+  "recap": "Family affiliation and current language use can diverge. Track the languages used at home, in school and at work.",
+  "images": [
+    {
+      "slide": 285,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Northern and northeastern languages",
+      "image_id": "285-01",
+      "visual_label": "All Bodo Students Union Head Office",
+      "file": "assets/images/285/01-all-bodo-students-union-head-office.webp",
+      "image_url": "https://assamtribune.com/h-upload/2025/01/06/1679963-all-bodo-students-union-2.webp",
+      "source_page": "https://assamtribune.com/assam/absu-plans-statewide-protest-on-jan-8-over-unmet-educational-demands-1563538",
+      "source_title": "ABSU plans statewide protest on Jan 8 over unmet educational demands",
+      "width": 923,
+      "height": 555,
+      "sha256": "0ef6226b91c5202555e1ce18811a5f5873429f92e6f4179af02afebc4e1d6dbb"
+    },
+    {
+      "slide": 285,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Northern and northeastern languages",
+      "image_id": "285-02",
+      "visual_label": "Achik Golporang Book Cover",
+      "file": "assets/images/285/02-achik-golporang-book-cover.webp",
+      "image_url": "https://digital.library.unt.edu/ark%3A/67531/metadc2124469/m1/1/med_res/",
+      "source_page": "https://digital.library.unt.edu/ark%3A/67531/metadc2124469/",
+      "source_title": "Achik Golporang - UNT Digital Library",
+      "width": 676,
+      "height": 1000,
+      "sha256": "88b5fcfff64af99af336adcb767258725edca84f83d27655d02f1b9745834a4d"
+    },
+    {
+      "slide": 285,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Northern and northeastern languages",
+      "image_id": "285-03",
+      "visual_label": "Sanggai Yumpham Signboard",
+      "file": "assets/images/285/03-sanggai-yumpham-signboard.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Bilingual_signboard_in_Classical_Meitei_language_%28in_traditional_Meetei_Mayek_script%29_%26_English_language%2C_writing_%E2%80%9CSanggai_Yumpham%E2%80%9D%2C_inside_the_ancient_historical_%26_archaeological_site_of_Kangla_Fort_in_Imphal%2C_Kangleipak.jpg/1280px-thumbnail.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3ABilingual_signboard_in_Classical_Meitei_language_%28in_traditional_Meetei_Mayek_script%29_%26_English_language%2C_writing_%E2%80%9CSanggai_Yumpham%E2%80%9D%2C_inside_the_ancient_historical_%26_archaeological_site_of_Kangla_Fort_in_Imphal%2C_Kangleipak.jpg",
+      "source_title": "assical Meitei language (in traditional Meetei Mayek script) & English language, writing “Sanggai Yumpham”, inside the ancient historical & archaeological site of Kangla Fort in Imphal, Kangleipak.jpg - Wikimedia Commons",
+      "width": 1080,
+      "height": 807,
+      "sha256": "c15e06ee6e1dff7a4035c42199c9d8689cc6ab5d1367b60ee15964a7f9ba800d"
+    },
+    {
+      "slide": 285,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Northern and northeastern languages",
+      "image_id": "285-04",
+      "visual_label": "Northeast India Language Families Map",
+      "file": "assets/images/285/04-northeast-india-language-families-map.webp",
+      "image_url": "https://missioninfobank.org/mib/images/gmms2007/NEIndia.gmms07.jpg",
+      "source_page": "https://www.missioninfobank.org/mib/index.php?products_id=3523",
+      "source_title": "North East India: Language Families : MissionInfobank, Research resources from and for missional Christian Leaders",
+      "width": 1080,
+      "height": 835,
+      "sha256": "971f70fecbb96e69b6cfe9631f47e2062b2853ef03e1b65ac5f919894419c641"
+    }
+  ]
+}

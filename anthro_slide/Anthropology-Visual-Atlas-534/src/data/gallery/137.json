@@ -1,0 +1,71 @@
+{
+  "n": 137,
+  "paper": 1,
+  "unit": "6j",
+  "topic": "Postmodernism",
+  "title": "Reading silence in the field",
+  "fossil": false,
+  "recap": "A quiet meeting can mean assent, deference or fear. Ask privately and compare later conduct.",
+  "images": [
+    {
+      "slide": 137,
+      "paper": 1,
+      "unit": "6j",
+      "slide_title": "Reading silence in the field",
+      "image_id": "137-01",
+      "visual_label": "Independence Day Gram Sabha in Arundathipuram",
+      "file": "assets/images/137/01-independence-day-gram-sabha-in-arundathipuram.webp",
+      "image_url": "https://static.wixstatic.com/media/9bd622_fed98423f1d0406cb61e88af03a916ed~mv2.jpg/v1/fill/w_1000%2Ch_563%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/9bd622_fed98423f1d0406cb61e88af03a916ed~mv2.jpg",
+      "source_page": "https://www.sredarakkonam.org/post/tamil-nadu-dalit-women-s-movement-submits-petition-in-gram-sabha",
+      "source_title": "Tamil Nadu Dalit Women’s Movement Submits Petition in Gram Sabha",
+      "width": 1000,
+      "height": 563,
+      "sha256": "46f58fb24678fb87c3907add85e2045064ff685d1249f8da184793eec8747a5c"
+    },
+    {
+      "slide": 137,
+      "paper": 1,
+      "unit": "6j",
+      "slide_title": "Reading silence in the field",
+      "image_id": "137-02",
+      "visual_label": "Women’s Group Meeting",
+      "file": "assets/images/137/02-womens-group-meeting.webp",
+      "image_url": "https://ranafoundation.in/assets/images/women-empowerment.jpg",
+      "source_page": "https://ranafoundation.in/what-we-do.php",
+      "source_title": "What we do? - Rana Foundation, Munger",
+      "width": 1080,
+      "height": 720,
+      "sha256": "6e64a2f64b3a92d381860d357de692344e59ebf9a2bb27611de4b4ffc850632a"
+    },
+    {
+      "slide": 137,
+      "paper": 1,
+      "unit": "6j",
+      "slide_title": "Reading silence in the field",
+      "image_id": "137-03",
+      "visual_label": "Dalit Women’s Justice Protest",
+      "file": "assets/images/137/03-dalit-womens-justice-protest.webp",
+      "image_url": "https://images.indianexpress.com/2020/10/hathras-22.jpg",
+      "source_page": "https://indianexpress.com/article/india/delhi-dalit-rights-body-stages-protest-demands-strict-action-against-hathras-accused-6720281/",
+      "source_title": "Delhi: Dalit rights body stages protest, demands strict action against Hathras accused | India News - The Indian Express",
+      "width": 1080,
+      "height": 600,
+      "sha256": "9a43c0db9fab874ce85c30c84ecfeb41075829766492d2cde9cde1141ae804f5"
+    },
+    {
+      "slide": 137,
+      "paper": 1,
+      "unit": "6j",
+      "slide_title": "Reading silence in the field",
+      "image_id": "137-04",
+      "visual_label": "Community Outreach Speech",
+      "file": "assets/images/137/04-community-outreach-speech.webp",
+      "image_url": "https://dcsr.mpg.gov.za/MEC%20Keynote.jpeg",
+      "source_page": "https://dcsr.mpg.gov.za/feature_article247.html",
+      "source_title": "Mpumalanga Department of Culture, Sport and Recreation",
+      "width": 750,
+      "height": 1000,
+      "sha256": "8dc1d15f6aff1d842c4d1bec936cf4505dbe80d65f29b92b6d315cc210fc1bd7"
+    }
+  ]
+}

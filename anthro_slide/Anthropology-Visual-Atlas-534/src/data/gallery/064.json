@@ -1,0 +1,71 @@
+{
+  "n": 64,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Cro-Magnon 1",
+  "fossil": true,
+  "recap": "European Upper Palaeolithic Homo sapiens. Cro-Magnon is a locality-based historical name within our species.",
+  "images": [
+    {
+      "slide": 64,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Cro-Magnon 1",
+      "image_id": "064-01",
+      "visual_label": "Cro-Magnon 1 Skull",
+      "file": "assets/images/064/01-cro-magnon-1-skull.webp",
+      "image_url": "https://donsmaps.com/images12/cromagnonshelteskullwiki.jpg",
+      "source_page": "https://donsmaps.com/cromagnon.html",
+      "source_title": "The Cro-Magnon Shelter",
+      "width": 805,
+      "height": 1000,
+      "sha256": "e04530418477fc83b268032d2d95884c0b96536f9d81350fcbfef3a4adbc14d1"
+    },
+    {
+      "slide": 64,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Cro-Magnon 1",
+      "image_id": "064-02",
+      "visual_label": "The Cro-Magnon Rock Shelter",
+      "file": "assets/images/064/02-the-cro-magnon-rock-shelter.webp",
+      "image_url": "https://assets-us-01.kc-usercontent.com/9dd25524-761a-000d-d79f-86a5086d4774/dc7435c0-dda2-4e2c-9f84-f7261815d41c/cromagnon.jpg?auto=format&fit=crop&h=2258&q=75&w=3000",
+      "source_page": "https://www.lindahall.org/experience/digital-exhibitions/blade-and-bone/additional-resources/wall-panels-bb/",
+      "source_title": "Wall Panels BB - The Linda Hall",
+      "width": 1080,
+      "height": 813,
+      "sha256": "c293d1c8c3055a65a16dc7f6098bc0757a2cf8b0a7549b2d29faacf961aa1941"
+    },
+    {
+      "slide": 64,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Cro-Magnon 1",
+      "image_id": "064-03",
+      "visual_label": "Cro-Magnon Shell Bead Strands",
+      "file": "assets/images/064/03-cro-magnon-shell-bead-strands.webp",
+      "image_url": "https://journals.openedition.org/paleo/docannexe/image/7180/img-10-small580.jpg",
+      "source_page": "https://journals.openedition.org/paleo/7180",
+      "source_title": "Cro-Magnon personal ornaments revisited",
+      "width": 580,
+      "height": 396,
+      "sha256": "1c490627c164a46f729a05ad83a1c8de4e91386975eeb9f1d6df51ae710d095d"
+    },
+    {
+      "slide": 64,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Cro-Magnon 1",
+      "image_id": "064-04",
+      "visual_label": "Facial Reconstruction of Cro-Magnon 1",
+      "file": "assets/images/064/04-facial-reconstruction-of-cro-magnon-1.webp",
+      "image_url": "https://images.techinsider.ru/upload/img_cache/86e/86ebaa3ffa575630797c4e4681c5c4b7_ce_1080x720x0x0.jpg",
+      "source_page": "https://www.techinsider.ru/science/417062-vossozdano-lico-kromanonca-cro-magnon-1-zhivshego-28-000-let-nazad/",
+      "source_title": "Как выглядел кроманьонец, живший 28 000 лет назад",
+      "width": 1080,
+      "height": 720,
+      "sha256": "cc22c9060d2d210fa57103241cbb3c402f6e97ef454a0b8307747c0114719ec8"
+    }
+  ]
+}

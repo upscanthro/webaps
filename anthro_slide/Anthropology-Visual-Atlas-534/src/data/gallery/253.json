@@ -1,0 +1,71 @@
+{
+  "n": 253,
+  "paper": 2,
+  "unit": "3.2",
+  "topic": "Caste",
+  "title": "How caste boundaries persist",
+  "fossil": false,
+  "recap": "Ambedkar’s Castes in India foregrounded endogamy. An account of closure still needs evidence about resources and sanctions.",
+  "images": [
+    {
+      "slide": 253,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "How caste boundaries persist",
+      "image_id": "253-01",
+      "visual_label": "Mahad Satyagraha Water Protest",
+      "file": "assets/images/253/01-mahad-satyagraha-water-protest.webp",
+      "image_url": "https://cdn.countercurrents.org/2026/03/mahad-satyagraha.jpg",
+      "source_page": "https://countercurrents.org/subtopics/mahad-satyagraha/",
+      "source_title": "Mahad Satyagraha | Countercurrents",
+      "width": 800,
+      "height": 450,
+      "sha256": "2ad4ffbaafc06b9a5419f6779717fe5b4d0d3e3b6f2e01e6ee86f3383e9d8843"
+    },
+    {
+      "slide": 253,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "How caste boundaries persist",
+      "image_id": "253-02",
+      "visual_label": "Young B.R. Ambedkar in New York",
+      "file": "assets/images/253/02-young-b-r-ambedkar-in-new-york.webp",
+      "image_url": "https://indianhistorycollective.com/wp-content/uploads/2023/05/Ambedkar-big.png",
+      "source_page": "https://indianhistorycollective.com/a-young-ambedkar-in-new-york/",
+      "source_title": "INDIAN HISTORY COLLECTIVE",
+      "width": 850,
+      "height": 500,
+      "sha256": "9575bc2e9259bb8db46e961b098d9a1013ac8eb052d980d795d11d701daf2028"
+    },
+    {
+      "slide": 253,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "How caste boundaries persist",
+      "image_id": "253-03",
+      "visual_label": "Dalit Groom’s Baraat Breaks Caste Barrier",
+      "file": "assets/images/253/03-dalit-grooms-baraat-breaks-caste-barrier.webp",
+      "image_url": "https://images.hindustantimes.com/rf/image_size_960x540/HT/p2/2018/08/11/Pictures/dalit-marriage-day-two_55f890fc-9d42-11e8-8838-278d266b5e3b.jpg",
+      "source_page": "https://www.hindustantimes.com/india-news/won-t-back-off-new-turn-to-india-s-caste-conflicts/story-FWVvXbj9PFhnTaN4xmUTpK.html",
+      "source_title": "Won’t back off: New turn to India’s caste conflicts | India News",
+      "width": 960,
+      "height": 540,
+      "sha256": "ad615a08788f3f66fd82c0372c38fb60ec4b0c98a5ffd24b83f46982e45c38e9"
+    },
+    {
+      "slide": 253,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "How caste boundaries persist",
+      "image_id": "253-04",
+      "visual_label": "Caste-Based Water Segregation",
+      "file": "assets/images/253/04-caste-based-water-segregation.webp",
+      "image_url": "https://assets.telegraphindia.com/telegraph/2024/Aug/1723421377_dalit-water.jpg",
+      "source_page": "https://www.telegraphindia.com/india/dalits-in-bihar-face-low-literacy-poor-jobs-land-access-nacdor-report-ahead-of-2025-bihar-polls-prnt/cid/2126829",
+      "source_title": "Dalits in Bihar | Dalits in Bihar face low literacy, poor jobs, land access: NACDOR report ahead of 2025 Bihar polls - Telegraph India",
+      "width": 900,
+      "height": 600,
+      "sha256": "0893bbea4c47a69fc425dfbbd721eca19bf791efd199bb9659b076daf07ae883"
+    }
+  ]
+}

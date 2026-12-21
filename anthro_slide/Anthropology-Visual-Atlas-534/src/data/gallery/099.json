@@ -1,0 +1,71 @@
+{
+  "n": 99,
+  "paper": 1,
+  "unit": "2.5",
+  "topic": "Kinship",
+  "title": "Purum marriage alliances",
+  "fossil": false,
+  "recap": "A three-group cycle models generalised exchange. Compare the model with actual unions and exceptions.",
+  "images": [
+    {
+      "slide": 99,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Purum marriage alliances",
+      "image_id": "099-01",
+      "visual_label": "Traditional Tribal Dance in Purum Likli Village",
+      "file": "assets/images/099/01-traditional-tribal-dance-in-purum-likli-village.webp",
+      "image_url": "https://www.e-pao.org/galleries/images/Community/2014/IMOM_10/1024_1/IMOM_Cultural_20141024_1_3.jpg",
+      "source_page": "https://www.e-pao.net/epGallery.asp?id=3&src=Community_Org%2FPurumCulturals20141024_1",
+      "source_title": "Cultural Exchange Programme of Purum Likli area at Purum Likli village, Senapati :: Oct 24 2014 ~ Pictures from Manipur",
+      "width": 850,
+      "height": 564,
+      "sha256": "8436af589d45b4c70ebd6894fb0b3351127709a2a7208c80069e54914b5b7624"
+    },
+    {
+      "slide": 99,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Purum marriage alliances",
+      "image_id": "099-02",
+      "visual_label": "Generalized Social Exchange Cycle",
+      "file": "assets/images/099/02-generalized-social-exchange-cycle.webp",
+      "image_url": "https://image.slideserve.com/1151493/slide35-l.jpg",
+      "source_page": "https://www.slideserve.com/jacoba/social-exchange-powerpoint-ppt-presentation",
+      "source_title": "PPT - Social Exchange Theory in Anthropology and Sociology PowerPoint Presentation - ID:1151493",
+      "width": 1024,
+      "height": 768,
+      "sha256": "27b9bfed441d35a731665f4e7f76fb57c427b170dcbd9169853a51088ce0a09d"
+    },
+    {
+      "slide": 99,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Purum marriage alliances",
+      "image_id": "099-03",
+      "visual_label": "Kinship Systems Classification",
+      "file": "assets/images/099/03-kinship-systems-classification.webp",
+      "image_url": "https://static.cambridge.org/binary/version/id/urn%3Acambridge.org%3Aid%3Abinary%3A20211109170001670-0419%3A9781108936620%3A83795fig9_2.png?pub-status=live",
+      "source_page": "https://www.cambridge.org/core/books/history-and-theory-in-anthropology/structuralism-from-linguistics-to-anthropology/A5DF6806B4A29C5B3A3A9E8FF8BEC963",
+      "source_title": "Structuralism, from Linguistics to Anthropology (Chapter 9) - History and Theory in Anthropology",
+      "width": 1080,
+      "height": 583,
+      "sha256": "22ad72ca9be25511574813d0ce951cad705c4cb3cac26690d7a1dc5060e55af7"
+    },
+    {
+      "slide": 99,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Purum marriage alliances",
+      "image_id": "099-04",
+      "visual_label": "Shabu Hong Rein Festival Ritual",
+      "file": "assets/images/099/04-shabu-hong-rein-festival-ritual.webp",
+      "image_url": "https://www.e-pao.org/galleries/images/Community/2017/Chothe_1030/Chothe_20171030_23.jpg",
+      "source_page": "https://www.e-pao.net/epGallery.asp?id=23&src=Community_Org%2FChothe720171030",
+      "source_title": "Chothe community festival : 'Shabu Hong Rein' at Purum Khullen community hall, Chandel :: 30 October 2017 ~ Pictures from Manipur",
+      "width": 1000,
+      "height": 667,
+      "sha256": "c8b1162a680d010bc20cfe9177e511198c30234de5df400b18ab799173a60c07"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 221,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Mud-brick rooms and pit dwellings",
+  "fossil": false,
+  "recap": "Compare construction, storage and seasonality. Kashmir pit features need separate evidence for roofs, use and later infilling.",
+  "images": [
+    {
+      "slide": 221,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Mud-brick rooms and pit dwellings",
+      "image_id": "221-01",
+      "visual_label": "Mehrgarh Neolithic Excavation",
+      "file": "assets/images/221/01-mehrgarh-neolithic-excavation.webp",
+      "image_url": "https://architexturez.net/data/styles/large/public/media/thediplomat-mehrgarh-site-during-excavation-1970s-french-archaeological-mission-790x395.jpg?itok=NP8Hx7mZ",
+      "source_page": "https://portal.divinafeminina.org/mehrgarh-sitio-arqueologico-neolitico/",
+      "source_title": "Mehrgarh - sitio arqueológico neolítico (datado de 7000 aC a 2500/2000 aC - Paquistão) -",
+      "width": 790,
+      "height": 395,
+      "sha256": "7629ffc0834cf69d0fae5dbc864cf0e9c40ab7f2f8869b42b55c751a6adc6204"
+    },
+    {
+      "slide": 221,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Mud-brick rooms and pit dwellings",
+      "image_id": "221-02",
+      "visual_label": "Single-Edged Spearhead Typologies",
+      "file": "assets/images/221/02-single-edged-spearhead-typologies.webp",
+      "image_url": "https://cdn.exoticindia.com/images/products/original/books-2019-022/uat916u.jpg",
+      "source_page": "https://www.exoticindiaart.com/book/details/excavations-at-burzahom-1960-1971-uat916/",
+      "source_title": "Excavations at Burzahom (1960- 1971) | Exotic India Art",
+      "width": 600,
+      "height": 796,
+      "sha256": "94f264077fb1e146596873b861d093e21ec1505381bcd54998b524134226b5fe"
+    },
+    {
+      "slide": 221,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Mud-brick rooms and pit dwellings",
+      "image_id": "221-03",
+      "visual_label": "Burzahom Neolithic Pit Houses",
+      "file": "assets/images/221/03-burzahom-neolithic-pit-houses.webp",
+      "image_url": "https://www.texasbeyondhistory.net/adaes/images/LA-pit-in-house-1982.jpg",
+      "source_page": "https://srkezzjjhmzweq.blogspot.com/2021/06/burzahom-pit-houses-earliest-setlers-of.html",
+      "source_title": "Burzahom Pit Houses - Earliest Setlers of Kashmir / It is known for its the early neolithic people of burzahom made pots in different shapes and sizes, and polished tools. - Srkezzjjhmzwe",
+      "width": 1000,
+      "height": 639,
+      "sha256": "782ea13edd0fb00f85049b6fef8380fac7b65b6278e3903b149db298be18f8f9"
+    },
+    {
+      "slide": 221,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Mud-brick rooms and pit dwellings",
+      "image_id": "221-04",
+      "visual_label": "Burzahom Archaeological Site and Burials",
+      "file": "assets/images/221/04-burzahom-archaeological-site-and-burials.webp",
+      "image_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-025-00568-4/MediaObjects/41598_2025_568_Fig1_HTML.png",
+      "source_page": "https://www.nature.com/articles/s41598-025-00568-4",
+      "source_title": "Ancient mitogenomes from Neolithic, megalithic and medieval burials suggest complex genetic history of Kashmir valley, India | Scientific Reports",
+      "width": 1080,
+      "height": 929,
+      "sha256": "90e460cafe66f783fd42c2020d574b2581dc7191d819fbcd0e981d588011fb0e"
+    }
+  ]
+}

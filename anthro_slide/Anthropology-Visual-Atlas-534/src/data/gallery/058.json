@@ -1,0 +1,71 @@
+{
+  "n": 58,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Mount Carmel · Skhul V",
+  "fossil": true,
+  "recap": "Early Homo sapiens outside Africa. Separate the identity of this individual from Neanderthal Tabun C1 nearby.",
+  "images": [
+    {
+      "slide": 58,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Mount Carmel · Skhul V",
+      "image_id": "058-01",
+      "visual_label": "Skhul Archaic Homo sapiens Skull",
+      "file": "assets/images/058/01-skhul-archaic-homo-sapiens-skull.webp",
+      "image_url": "https://images.aeonmedia.co/user_image_upload/4138/insert-3d-scan-smithsonian-skhul-scan.jpg?format=auto&quality=75&width=2048",
+      "source_page": "https://aeon.co/essays/why-one-branch-on-the-human-family-tree-replaced-all-the-others",
+      "source_title": "Why one branch on the human family tree replaced all the others | Aeon Essays",
+      "width": 948,
+      "height": 1000,
+      "sha256": "c217c3b6018917f757ba797659e5132c9db4b4bd6176ca7ab9864f0eba477ac8"
+    },
+    {
+      "slide": 58,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Mount Carmel · Skhul V",
+      "image_id": "058-02",
+      "visual_label": "Skhul V Fossil Excavation",
+      "file": "assets/images/058/02-skhul-v-fossil-excavation.webp",
+      "image_url": "https://pbs.twimg.com/media/DoOMuwJVAAAEQAl?format=jpg&name=large",
+      "source_page": "https://twitter.com/Qafzeh/status/1046056303821492225",
+      "source_title": "PaleoAnthropology+ (@Qafzeh) on X",
+      "width": 1080,
+      "height": 770,
+      "sha256": "002923a751f2d981cc28ccb437797e2d19afa6cdcec990368936eab6fc293360"
+    },
+    {
+      "slide": 58,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Mount Carmel · Skhul V",
+      "image_id": "058-03",
+      "visual_label": "Skhul Cave Entrance",
+      "file": "assets/images/058/03-skhul-cave-entrance.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Skhul_Cave_2018_%284%29.jpg",
+      "source_page": "https://en.wikipedia.org/wiki/History_of_Palestine",
+      "source_title": "",
+      "width": 1080,
+      "height": 810,
+      "sha256": "eeba56ee476d73f81ed528c35d00b805134259e636d865e81fcd303355b2cbd9"
+    },
+    {
+      "slide": 58,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Mount Carmel · Skhul V",
+      "image_id": "058-04",
+      "visual_label": "Skhul Shell Beads",
+      "file": "assets/images/058/04-skhul-shell-beads.webp",
+      "image_url": "https://humanorigins.si.edu/sites/default/files/styles/full_width/public/images/landscape/3.7.3-10_beads_skhul_jd_l_0.jpg.webp?itok=81RSnxEq",
+      "source_page": "https://humanorigins.si.edu/evidence/behavior/art-music/jewelry/oldest-known-shell-beads",
+      "source_title": "Oldest Known Shell Beads | The Smithsonian Institution's Human Origins Program",
+      "width": 835,
+      "height": 626,
+      "sha256": "67207b2d727b8b3e92e7d5c2b9aa7a449cf2f08c63e536982488bdafe06b485d"
+    }
+  ]
+}

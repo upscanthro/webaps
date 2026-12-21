@@ -1,0 +1,71 @@
+{
+  "n": 307,
+  "paper": 2,
+  "unit": "7.1",
+  "topic": "Safeguards and implementation",
+  "title": "Denotification and persistent stigma",
+  "fossil": false,
+  "recap": "Repealing collective criminalisation did not erase police suspicion. A fixed-address requirement can still exclude mobile families.",
+  "images": [
+    {
+      "slide": 307,
+      "paper": 2,
+      "unit": "7.1",
+      "slide_title": "Denotification and persistent stigma",
+      "image_id": "307-01",
+      "visual_label": "Colonial-Era Inspection of Denotified Tribes",
+      "file": "assets/images/307/01-colonial-era-inspection-of-denotified-tribes.webp",
+      "image_url": "https://attachments.academia-assets.com/markdown/41078323/img-0.jpeg",
+      "source_page": "https://www.academia.edu/20221391/Criminal_neglect_Has_the_status_of_denotified_tribes_in_India_changed_significantly_post_independence",
+      "source_title": "(PDF) Criminal neglect: Has the status of denotified tribes in India changed significantly post-independence?",
+      "width": 1080,
+      "height": 879,
+      "sha256": "b55852ca5092ef8ec672687619bbb956610860895ba850ce06023ab0caa09160"
+    },
+    {
+      "slide": 307,
+      "paper": 2,
+      "unit": "7.1",
+      "slide_title": "Denotification and persistent stigma",
+      "image_id": "307-02",
+      "visual_label": "Tribal Protest at Jantar Mantar",
+      "file": "assets/images/307/02-tribal-protest-at-jantar-mantar.webp",
+      "image_url": "https://sabrangindia.in/sites/default/files/tribals.png",
+      "source_page": "https://sabrangindia.in/why-indias-persecuted-tribes-are-marking-their-alternative-independence-day/",
+      "source_title": "Why India’s persecuted tribes are marking their alternative independence day | SabrangIndia",
+      "width": 1080,
+      "height": 532,
+      "sha256": "bbdcc8f2eae6dc46eacb2362f3d03e80c3d7e88454ebe91a41601fff71ba8313"
+    },
+    {
+      "slide": 307,
+      "paper": 2,
+      "unit": "7.1",
+      "slide_title": "Denotification and persistent stigma",
+      "image_id": "307-03",
+      "visual_label": "Traditional Gadia Lohar Cart",
+      "file": "assets/images/307/03-traditional-gadia-lohar-cart.webp",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/653f733bdc9e247d28bcbcee/1720341155745-42XRSK0JWJVTN289XU9G/21.png",
+      "source_page": "https://thekindnessmeal.com/recipes-stories/baaityo-amp-the-forgotten-foods-of-nomadic-gadia-lohar",
+      "source_title": "Baaityo and the Forgotten Foods of Nomadic Gadia Lohar — The Kindness Meal — The Kindness Meal",
+      "width": 800,
+      "height": 1000,
+      "sha256": "0d9bcc2e84fdfa14e2c6b4d0577e14e223ac66c7239e4d0e1666a5bd0df331e9"
+    },
+    {
+      "slide": 307,
+      "paper": 2,
+      "unit": "7.1",
+      "slide_title": "Denotification and persistent stigma",
+      "image_id": "307-04",
+      "visual_label": "Nomadic Tribe Welfare Camp Registration",
+      "file": "assets/images/307/04-nomadic-tribe-welfare-camp-registration.webp",
+      "image_url": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2024/12/14/1000084739_1734184669.jpg",
+      "source_page": "https://www.bhaskar.com/local/rajasthan/sikar/news/the-city-council-set-up-a-nomadic-tribe-camp-134121187.html",
+      "source_title": "The city council set up a nomadic tribe camp | नगर परिषद ने लगाया घुमंतू जनजाति शिविर: जाति प्रमाण-पत्र बनाने के कार्य किए, आयुक्त बोले- मकान देने के लिए चिन्हित कर रहे - Sikar News | Dainik Bhaskar",
+      "width": 730,
+      "height": 548,
+      "sha256": "4a2f5c4da2b459d4373e64bb4b945aa3c1ff1038cd5ed4eb62ec0c84b4c028ed"
+    }
+  ]
+}

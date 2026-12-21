@@ -1,0 +1,71 @@
+{
+  "n": 160,
+  "paper": 1,
+  "unit": "9.3",
+  "topic": "Population genetics",
+  "title": "The Wahlund effect",
+  "fossil": false,
+  "recap": "Equal groups each have 32% expected heterozygotes. Pooling predicts 50% under random mating across the combined group.",
+  "images": [
+    {
+      "slide": 160,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "The Wahlund effect",
+      "image_id": "160-01",
+      "visual_label": "Wahlund Effect Illustration",
+      "file": "assets/images/160/01-wahlund-effect-illustration.webp",
+      "image_url": "https://www.frozenevolution.com/sites/default/files/imce/formulae/snimek4_2.jpg",
+      "source_page": "https://www.frozenevolution.com/v21-number-homozygotes-increases-after-large-population-splits-number-smaller-ones",
+      "source_title": "V.2.1 The number of homozygotes increases after a large population splits into a number of smaller ones. | Frozen Evolution. Or, that’s not the way it is, Mr. Darwin. A Farewell to Selfish Gene.",
+      "width": 784,
+      "height": 600,
+      "sha256": "6bbeb175471c38539dc74531041ad78e8568722991076f2ecfc7b4f1cbc9b133"
+    },
+    {
+      "slide": 160,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "The Wahlund effect",
+      "image_id": "160-02",
+      "visual_label": "Heterozygote Deficit Across Multiple Subpopulations",
+      "file": "assets/images/160/02-heterozygote-deficit-across-multiple-subpopulations.webp",
+      "image_url": "https://image.slideserve.com/889734/slide18-l.jpg",
+      "source_page": "https://www.slideserve.com/kaiyo/break",
+      "source_title": "PPT - break PowerPoint Presentation, free download - ID:889734",
+      "width": 1024,
+      "height": 768,
+      "sha256": "3955d6aa694255c6101572b3d76b0faab4f3fe5e041c9a28b5feb4f8461d6182"
+    },
+    {
+      "slide": 160,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "The Wahlund effect",
+      "image_id": "160-03",
+      "visual_label": "Founder Effect and Allele Frequency Changes",
+      "file": "assets/images/160/03-founder-effect-and-allele-frequency-changes.webp",
+      "image_url": "https://slidetodoc.com/presentation_image_h/e64e3718b7f3787b28decefb5311238f/image-5.jpg",
+      "source_page": "https://slidetodoc.com/standard-1-3-evolutionary-change-is-also-driven/",
+      "source_title": "Standard 1 3 Evolutionary change is also driven",
+      "width": 720,
+      "height": 540,
+      "sha256": "9cd9978f9afe87f37b6b5248c24a17b432b36d9a2ce3fa604081094d2cb7e5bd"
+    },
+    {
+      "slide": 160,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "The Wahlund effect",
+      "image_id": "160-04",
+      "visual_label": "Decline in Heterozygosity Due to Inbreeding",
+      "file": "assets/images/160/04-decline-in-heterozygosity-due-to-inbreeding.webp",
+      "image_url": "https://image3.slideserve.com/5497229/slide5-l.jpg",
+      "source_page": "https://www.slideserve.com/dagan/non-random-mating",
+      "source_title": "PPT - NON-RANDOM MATING PowerPoint Presentation, free download - ID:5497229",
+      "width": 1024,
+      "height": 768,
+      "sha256": "828444892984f8858a366f1f50c35dd01d19187740f7ec5462d00ee9670cee05"
+    }
+  ]
+}

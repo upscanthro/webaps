@@ -1,0 +1,71 @@
+{
+  "n": 88,
+  "paper": 1,
+  "unit": "2.3",
+  "topic": "Marriage",
+  "title": "Marriage forms and partners",
+  "fossil": false,
+  "recap": "Count simultaneous spouses before classifying a union. Fraternal polyandry may keep a Tibetan estate intact.",
+  "images": [
+    {
+      "slide": 88,
+      "paper": 1,
+      "unit": "2.3",
+      "slide_title": "Marriage forms and partners",
+      "image_id": "088-01",
+      "visual_label": "Marriage Types Flowchart",
+      "file": "assets/images/088/01-marriage-types-flowchart.webp",
+      "image_url": "https://storage.ghost.io/c/92/07/9207d054-5e99-4b26-b8c8-424994497a07/content/images/2023/07/data-src-image-df83568c-eae3-472f-885c-8c0c39827876.png",
+      "source_page": "https://www.upscprep.com/sociology-kinship-systems/",
+      "source_title": "UPSCprep.com",
+      "width": 914,
+      "height": 441,
+      "sha256": "71b2927caff9394e0c91bbe7d6de9dc881dca8a90066381787ee916bd5c89efc"
+    },
+    {
+      "slide": 88,
+      "paper": 1,
+      "unit": "2.3",
+      "slide_title": "Marriage forms and partners",
+      "image_id": "088-02",
+      "visual_label": "Tibetan Polyandrous Family",
+      "file": "assets/images/088/02-tibetan-polyandrous-family.webp",
+      "image_url": "https://ciekawe.org/wp-content/uploads/2017/02/polyandry-tibet-11-940x587.jpg",
+      "source_page": "https://ciekawe.org/2017/03/09/zona-trzech-mezow-czyli-malzenstwo-po-tybetansku/",
+      "source_title": "Żona trzech mężów, czyli małżeństwo po tybetańsku - ciekawe.org",
+      "width": 728,
+      "height": 455,
+      "sha256": "020e07121a813050e12c264c63ed377825521cab31d51139b88dc79a9c33a2e1"
+    },
+    {
+      "slide": 88,
+      "paper": 1,
+      "unit": "2.3",
+      "slide_title": "Marriage forms and partners",
+      "image_id": "088-03",
+      "visual_label": "Structure of a Polygamous Luo Homestead",
+      "file": "assets/images/088/03-structure-of-a-polygamous-luo-homestead.webp",
+      "image_url": "https://figures.academia-assets.com/108134299/figure_012.jpg",
+      "source_page": "https://www.academia.edu/figures/28400279/figure-10-structure-of-polygamous-luo-homestead-known-as",
+      "source_title": "Figure 12 - from Changing capitals, shifting livelihoods :",
+      "width": 896,
+      "height": 1000,
+      "sha256": "63ae06ed9d73bc638ddf3026fc6cab633dae9f2b59b80e3594be65bc72af523f"
+    },
+    {
+      "slide": 88,
+      "paper": 1,
+      "unit": "2.3",
+      "slide_title": "Marriage forms and partners",
+      "image_id": "088-04",
+      "visual_label": "Binuclear Family Model",
+      "file": "assets/images/088/04-binuclear-family-model.webp",
+      "image_url": "https://image3.slideserve.com/6083159/sample-model-of-binuclear-family-l.jpg",
+      "source_page": "https://www.slideserve.com/xavier-caldwell/divorce-single-parent-families-and-stepfamilies",
+      "source_title": "PPT - Divorce, Single-Parent Families, and Stepfamilies PowerPoint Presentation - ID:6083159",
+      "width": 1024,
+      "height": 768,
+      "sha256": "1d73dd5056c200603d403d87c94cd5d08e19c55be62dacb3acfe61c904d1fe52"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 256,
+  "paper": 2,
+  "unit": "3.2",
+  "topic": "Caste",
+  "title": "Jajmani and service ties",
+  "fossil": false,
+  "recap": "Hereditary exchange can secure work while restricting exit. Compare Wiser’s Karimpur account with unequal bargaining power.",
+  "images": [
+    {
+      "slide": 256,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "Jajmani and service ties",
+      "image_id": "256-01",
+      "visual_label": "Traditional Village System",
+      "file": "assets/images/256/01-traditional-village-system.webp",
+      "image_url": "https://slidetodoc.com/presentation_image_h/c346242bd704caf68e9a0b8327d4d44c/image-8.jpg",
+      "source_page": "https://slidetodoc.com/the-hindu-caste-system-social-structure-in-india-2/",
+      "source_title": "The Hindu Caste System Social Structure in India",
+      "width": 720,
+      "height": 540,
+      "sha256": "6332753e2f0181ecc611123041edc1ad06f1ae231a756d76d5963db38876ffb3"
+    },
+    {
+      "slide": 256,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "Jajmani and service ties",
+      "image_id": "256-02",
+      "visual_label": "Traditional Pottery in Rural Bihar",
+      "file": "assets/images/256/02-traditional-pottery-in-rural-bihar.webp",
+      "image_url": "https://production.ruralindiaonline.org/uploads/01_Coverphoto3_Edited_IMG_20180304_105333_SS_Firing_the_last_of_the_pots_i_cfaf5b11a3.jpg",
+      "source_page": "https://ruralindiaonline.org/article/firing-the-last-of-the-pots-in-rasulpur-sohawan",
+      "source_title": "Firing the last of the pots in Rasulpur Sohawan - PARI - PARI",
+      "width": 1080,
+      "height": 608,
+      "sha256": "aa4050a17c1aaae1cb4be91c615248224c22526420e1e3b3f0be2cf20dabb9e3"
+    },
+    {
+      "slide": 256,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "Jajmani and service ties",
+      "image_id": "256-03",
+      "visual_label": "Vasai’s Blacksmith at Work",
+      "file": "assets/images/256/03-vasais-blacksmith-at-work.webp",
+      "image_url": "https://production.ruralindiaonline.org/uploads/08a_In_Shot_20231011_220733210_RS_and_JJR_Vasais_blacksmith_solders_on_bbf2bd953b.jpg",
+      "source_page": "https://ruralindiaonline.org/article/vasais-blacksmith-solders-on",
+      "source_title": "Vasai’s blacksmith solders on - PARI - PARI",
+      "width": 1080,
+      "height": 810,
+      "sha256": "86d7553d6ac85003a3a787d93d5ffa087cb81e47eaa929f683f7cc4881e9ac9c"
+    },
+    {
+      "slide": 256,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "Jajmani and service ties",
+      "image_id": "256-04",
+      "visual_label": "Grain Distribution at a Rural Fair Price Shop",
+      "file": "assets/images/256/04-grain-distribution-at-a-rural-fair-price-shop.webp",
+      "image_url": "https://www.livemint.com/rf/Image-621x414/LiveMint/Period1/2013/05/08/Photos/PDS--621x414.jpg",
+      "source_page": "https://www.livemint.com/Opinion/zqb9fcVLlXvFoH2przpYiJ/Role-of-informal-networks-in-public-service-delivery.html",
+      "source_title": "Role of informal networks in public service delivery",
+      "width": 621,
+      "height": 414,
+      "sha256": "f31d879905fbe8c14ba1e6448331ed124d8714b6acfd76abde5c98569273f2c9"
+    }
+  ]
+}

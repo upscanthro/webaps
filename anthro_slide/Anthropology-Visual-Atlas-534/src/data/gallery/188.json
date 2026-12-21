@@ -1,0 +1,71 @@
+{
+  "n": 188,
+  "paper": 1,
+  "unit": "10",
+  "topic": "Growth and ageing",
+  "title": "Catch-up and secular change",
+  "fossil": false,
+  "recap": "Catch-up happens within one life. A secular trend compares successive cohorts at the same age.",
+  "images": [
+    {
+      "slide": 188,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Catch-up and secular change",
+      "image_id": "188-01",
+      "visual_label": "Pediatric Catch-Up Growth Chart",
+      "file": "assets/images/188/01-pediatric-catch-up-growth-chart.webp",
+      "image_url": "https://taiwan.wyethnutritionsc.org/sites/default/files/2023-03/child_growth6.jpg",
+      "source_page": "https://taiwan.wyethnutritionsc.org/child_growth",
+      "source_title": "關注嬰幼兒的健康成長 | 惠氏營養科學中心",
+      "width": 754,
+      "height": 505,
+      "sha256": "2e6f267d1de4f119f92262de6a9a55294f1b601c26e306f78367aae1bed684b2"
+    },
+    {
+      "slide": 188,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Catch-up and secular change",
+      "image_id": "188-02",
+      "visual_label": "Development of Average Male Height in Sweden",
+      "file": "assets/images/188/02-development-of-average-male-height-in-sweden.webp",
+      "image_url": "https://www.researchgate.net/profile/Stefan-Oeberg/publication/297577889/figure/fig1/AS%3A337678949208064%401457520343073/summarizes-what-is-known-about-the-development-of-the-average-height-of-men-in-Sweden.png",
+      "source_page": "https://www.researchgate.net/figure/summarizes-what-is-known-about-the-development-of-the-average-height-of-men-in-Sweden_fig1_297577889",
+      "source_title": "summarizes what is known about the development of the average height of... | Download Scientific Diagram",
+      "width": 771,
+      "height": 560,
+      "sha256": "1ea0afa2532c6d5080dedb77018992e7ca2012fed3baf47d406652ae5788065d"
+    },
+    {
+      "slide": 188,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Catch-up and secular change",
+      "image_id": "188-03",
+      "visual_label": "WHO Height-for-Age Growth Chart for Boys",
+      "file": "assets/images/188/03-who-height-for-age-growth-chart-for-boys.webp",
+      "image_url": "https://img.drogaraia.com.br/uploads/2023/01/curva-de-crescimento-infantil-3.jpeg",
+      "source_page": "https://www.drogaraia.com.br/blog/alimentacao/alimentacao-infantil/curva-de-crescimento-infantil",
+      "source_title": "Curva de crescimento infantil: para que serve e como funciona - Mais Saúde",
+      "width": 1080,
+      "height": 762,
+      "sha256": "d251778ac1d4f9a9ab1ae43d46b25e47174a4f6f92935261d6258392f7291b33"
+    },
+    {
+      "slide": 188,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Catch-up and secular change",
+      "image_id": "188-04",
+      "visual_label": "HAD vs HAZ Growth Trajectories in Children Under Five",
+      "file": "assets/images/188/04-had-vs-haz-growth-trajectories-in-children-under-five.webp",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/39d0/4595313/781c378549f1/12887_2015_458_Fig4_HTML.jpg",
+      "source_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4595313/",
+      "source_title": "Using height-for-age differences (HAD) instead of height-for-age z-scores (HAZ) for the meaningful measurement of population-level catch-up in linear growth in children less than 5 years of age - PMC",
+      "width": 565,
+      "height": 399,
+      "sha256": "55ee56e6620e975030b4e7bb848bd397d88fa31ee73c427df3d5b46f63eeb4af"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 321,
+  "paper": 2,
+  "unit": "8.2",
+  "topic": "Nation-state",
+  "title": "Indigenous land claims compared",
+  "fossil": false,
+  "recap": "A treaty, constitutional recognition and judicial recognition of native title offer three different routes to land claims.",
+  "images": [
+    {
+      "slide": 321,
+      "paper": 2,
+      "unit": "8.2",
+      "slide_title": "Indigenous land claims compared",
+      "image_id": "321-01",
+      "visual_label": "Signing of the Treaty of Waitangi",
+      "file": "assets/images/321/01-signing-of-the-treaty-of-waitangi.webp",
+      "image_url": "https://www.nma.gov.au/__data/assets/image/0008/779201/MA84535687-Signing-of-Treaty-of-Waitangi-1200w.jpg",
+      "source_page": "https://www.nma.gov.au/defining-moments/defining-moments-timeline",
+      "source_title": "Defining moments timeline | National Museum of Australia",
+      "width": 1080,
+      "height": 709,
+      "sha256": "deca933a63039f5057432098363d8082306d5d48ed27530dc0a5b3bb62dd25f2"
+    },
+    {
+      "slide": 321,
+      "paper": 2,
+      "unit": "8.2",
+      "slide_title": "Indigenous land claims compared",
+      "image_id": "321-02",
+      "visual_label": "Indigenous Rights Drum Protest",
+      "file": "assets/images/321/02-indigenous-rights-drum-protest.webp",
+      "image_url": "https://images.theconversation.com/files/429738/original/file-20211102-27282-9p4b5h.jpg?auto=format&fit=clip&ixlib=rb-1.1.0&q=45&w=754",
+      "source_page": "https://rsc-src.ca/en/voices/canada-inked-landmark-constitutional-accord-40-years-ago-%E2%80%94-and-it%E2%80%99s-still-causing%C2%A0problems",
+      "source_title": "Canada inked a landmark constitutional accord 40 years ago — and it’s still causing problems | The Royal Society of Canada",
+      "width": 754,
+      "height": 509,
+      "sha256": "b70774ee08c19aeea027a74b22b2386fc81fc2760812ca71aac86befdeec90be"
+    },
+    {
+      "slide": 321,
+      "paper": 2,
+      "unit": "8.2",
+      "slide_title": "Indigenous land claims compared",
+      "image_id": "321-03",
+      "visual_label": "Eddie Mabo Portrait",
+      "file": "assets/images/321/03-eddie-mabo-portrait.webp",
+      "image_url": "https://live-production.wcms.abc-cdn.net.au/0cd631791a32c4b2a25e98dc06db82e1?cropH=1200&cropW=1200&height=862&impolicy=wcms_crop_resize&width=862&xPos=0&yPos=257",
+      "source_page": "https://www.abc.net.au/listen/programs/bigideas/the-legacy-of-the-mabo-case/14012312",
+      "source_title": "The Legacy of the Mabo case - ABC listen",
+      "width": 862,
+      "height": 862,
+      "sha256": "c5b801fbeefbffae8e13e10fc5939fcfa513f5ff1f810b4f09b7d9cf70e3072f"
+    },
+    {
+      "slide": 321,
+      "paper": 2,
+      "unit": "8.2",
+      "slide_title": "Indigenous land claims compared",
+      "image_id": "321-04",
+      "visual_label": "Murray Island Aerial View",
+      "file": "assets/images/321/04-murray-island-aerial-view.webp",
+      "image_url": "https://live-production.wcms.abc-cdn.net.au/74bb2a827768de179911fa99d82d9d65?cropH=1920&cropW=2888&height=575&impolicy=wcms_crop_resize&width=862&xPos=60&yPos=77",
+      "source_page": "https://www.abc.net.au/news/2022-06-03/30-years-mabo-terra-nullius-high-court-land-rights-decision/101117162",
+      "source_title": "It's 30 years since the Mabo decision was handed down, overturning terra nullius - ABC News",
+      "width": 862,
+      "height": 575,
+      "sha256": "30e7d2768edca819edfcbc63dae4510fca3f7fe4b6beb32ea746e4ca4a20eef9"
+    }
+  ]
+}

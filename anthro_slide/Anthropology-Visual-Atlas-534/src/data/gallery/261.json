@@ -1,0 +1,71 @@
+{
+  "n": 261,
+  "paper": 2,
+  "unit": "3.4",
+  "topic": "Religious influence",
+  "title": "Buddhist and Jain networks",
+  "fossil": false,
+  "recap": "Rock-cut monasteries near routes record patronage. Compare lay donations and renunciation without assuming a single economic motive.",
+  "images": [
+    {
+      "slide": 261,
+      "paper": 2,
+      "unit": "3.4",
+      "slide_title": "Buddhist and Jain networks",
+      "image_id": "261-01",
+      "visual_label": "Karle Caves Chaitya Hall Interior",
+      "file": "assets/images/261/01-karle-caves-chaitya-hall-interior.webp",
+      "image_url": "https://www.photodharma.net/India/Karle-Caves/images/Karle-Slide-00024.jpg",
+      "source_page": "https://photodharma.net/India/Karle-Caves/Karle-Caves.htm",
+      "source_title": "Karle Caves, India",
+      "width": 1080,
+      "height": 720,
+      "sha256": "8602fc64012fa38aa8543942af250a81825ae105b44a27f059a6ec4506cb9b40"
+    },
+    {
+      "slide": 261,
+      "paper": 2,
+      "unit": "3.4",
+      "slide_title": "Buddhist and Jain networks",
+      "image_id": "261-02",
+      "visual_label": "Karle Caves Inscribed Pillar",
+      "file": "assets/images/261/02-karle-caves-inscribed-pillar.webp",
+      "image_url": "https://photodharma.net/India/Karle-Caves/images/Karle-Slide-00036.jpg",
+      "source_page": "https://photodharma.net/India/Karle-Caves/index.htm",
+      "source_title": "Karle Caves, Lonavala, Maharasthra",
+      "width": 1080,
+      "height": 720,
+      "sha256": "a189f6b901ceb4b8e051f682e7dbea603447d5b97f36b6e3a8b87119690f963a"
+    },
+    {
+      "slide": 261,
+      "paper": 2,
+      "unit": "3.4",
+      "slide_title": "Buddhist and Jain networks",
+      "image_id": "261-03",
+      "visual_label": "Early Historic Urbanization in the Western Deccan",
+      "file": "assets/images/261/03-early-historic-urbanization-in-the-western-deccan.webp",
+      "image_url": "https://figures.academia-assets.com/59389385/figure_001.jpg",
+      "source_page": "https://www.academia.edu/39256546/Early_Historic_Urbanization",
+      "source_title": "(PDF) Early Historic Urbanization",
+      "width": 1080,
+      "height": 777,
+      "sha256": "a3a2a21faccdab6cbfd81fb760370e8fc10b8eae56c66e9a5672a0d8c7d4fb56"
+    },
+    {
+      "slide": 261,
+      "paper": 2,
+      "unit": "3.4",
+      "slide_title": "Buddhist and Jain networks",
+      "image_id": "261-04",
+      "visual_label": "Udayagiri’s Ornate Jain Cave Corridor",
+      "file": "assets/images/261/04-udayagiris-ornate-jain-cave-corridor.webp",
+      "image_url": "https://cdn.sanity.io/images/nlpqts3z/production/c822e7b29ef0bc95f40437c858ab1d98b52cc77a-5066x3377.jpg",
+      "source_page": "https://www.peepultree.world/livehistoryindia/story/people/kalingas-king-kharavela-2nd-bce-1st-bce",
+      "source_title": "Kalinga’s King Kharavela (2nd BCE - 1st BCE)",
+      "width": 1080,
+      "height": 720,
+      "sha256": "e80e6d14dc50f00c68f336a5f70205071d1bdedf58cfac12c700e89e0c6ff77d"
+    }
+  ]
+}

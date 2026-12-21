@@ -1,0 +1,71 @@
+{
+  "n": 308,
+  "paper": 2,
+  "unit": "7.2",
+  "topic": "Democracy and welfare",
+  "title": "Fifth and Sixth Schedules",
+  "fossil": false,
+  "recap": "The Sixth Schedule covers specified tribal areas in Assam, Meghalaya, Tripura and Mizoram. Powers differ across institutions.",
+  "images": [
+    {
+      "slide": 308,
+      "paper": 2,
+      "unit": "7.2",
+      "slide_title": "Fifth and Sixth Schedules",
+      "image_id": "308-01",
+      "visual_label": "Scheduled Area Districts in India",
+      "file": "assets/images/308/01-scheduled-area-districts-in-india.webp",
+      "image_url": "https://drishtiias.com/images/uploads/1697182801_Scheduled%20Area.png",
+      "source_page": "https://www.drishtiias.com/daily-updates/daily-news-analysis/scheduled-areas-in-india",
+      "source_title": "Scheduled Areas in India",
+      "width": 899,
+      "height": 819,
+      "sha256": "f3602de6311ece94a8b78436ea306ac90bf93978ef6b114d0cf75db53b3168a0"
+    },
+    {
+      "slide": 308,
+      "paper": 2,
+      "unit": "7.2",
+      "slide_title": "Fifth and Sixth Schedules",
+      "image_id": "308-02",
+      "visual_label": "Jharkhand Tribal Advisory Council’s 26th Meeting",
+      "file": "assets/images/308/02-jharkhand-tribal-advisory-councils-26th-meeting.webp",
+      "image_url": "https://pbs.twimg.com/media/F_DaLWFaAAA6w8T.jpg",
+      "source_page": "https://www.newsaroma.com/jharkhand-according-to-cnt-act-1950-tribal-land-will-be-bought-and-sold/",
+      "source_title": "CNT एक्ट 1950 के अनुसार झारखंड में आदिवासी जमीन की होगी खरीद-बिक्री",
+      "width": 1024,
+      "height": 682,
+      "sha256": "eb8807c4d4784a2d44ccb61924cdf07524790e58b27c6431ce809e0e4f016eca"
+    },
+    {
+      "slide": 308,
+      "paper": 2,
+      "unit": "7.2",
+      "slide_title": "Fifth and Sixth Schedules",
+      "image_id": "308-03",
+      "visual_label": "Autonomous District Councils in Northeast India",
+      "file": "assets/images/308/03-autonomous-district-councils-in-northeast-india.webp",
+      "image_url": "https://www.shankariasparliament.com/uploads/files/adc.jpg",
+      "source_page": "https://www.shankariasparliament.com/current-affairs/articles/upsc-daily-current-affairs-prelim-bits-23-10-2024",
+      "source_title": "UPSC Daily Current Affairs | Prelim Bits 23-10-2024 | Articles | Current Affairs",
+      "width": 655,
+      "height": 419,
+      "sha256": "2a75550b11928affceab02fe4fe216b687d25d0483df139189bb9e29e443fa3a"
+    },
+    {
+      "slide": 308,
+      "paper": 2,
+      "unit": "7.2",
+      "slide_title": "Fifth and Sixth Schedules",
+      "image_id": "308-04",
+      "visual_label": "Khasi Hills Autonomous District Council Entrance",
+      "file": "assets/images/308/04-khasi-hills-autonomous-district-council-entrance.webp",
+      "image_url": "https://northeastlive.s3.amazonaws.com/media/uploads/2018/10/KHADC.jpg",
+      "source_page": "https://northeastlivetv.com/topnews/khasi-hills-autonomous-district-council-passes-lineage-bill-today/",
+      "source_title": "Khasi Hills Autonomous District Council passes Lineage Bill today | Northeast Live",
+      "width": 872,
+      "height": 605,
+      "sha256": "16d6ed7b72f3c7eaf63e4cc76afef9ec0fe8e9ab1f7ed1ad500a29494f8e0018"
+    }
+  ]
+}

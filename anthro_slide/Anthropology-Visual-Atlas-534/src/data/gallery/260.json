@@ -1,0 +1,71 @@
+{
+  "n": 260,
+  "paper": 2,
+  "unit": "3.3",
+  "topic": "Sacred complexes",
+  "title": "Maler and the Rajmahal Hills",
+  "fossil": false,
+  "recap": "Vidyarthi’s nature–man–spirit complex links ecology and ritual among the Maler. Gaya centres on pilgrimage institutions.",
+  "images": [
+    {
+      "slide": 260,
+      "paper": 2,
+      "unit": "3.3",
+      "slide_title": "Maler and the Rajmahal Hills",
+      "image_id": "260-01",
+      "visual_label": "Rajmahal Hills Landscape",
+      "file": "assets/images/260/01-rajmahal-hills-landscape.webp",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2020/10/01/rajmahal-hills-jharkhand_1601539606.jpeg?w=750",
+      "source_page": "https://www.amarujala.com/bizarre-news/millions-of-years-old-fossils-have-been-found-on-the-rajmahal-hills-in-jharkhand",
+      "source_title": "रहस्यमय राजमहल की पहाड़ियों पर मिले डायनासोर के जमाने के जीवाश्म, 20 करोड़ साल हैं पुराने - Millions Of Years Old Fossils Have Been Found On The Rajmahal Hills In Jharkhand - Amar Ujala Hindi News Live",
+      "width": 750,
+      "height": 506,
+      "sha256": "d2ddaebb9da4a784d806bf2987769deb52968c2f327ee0b448f99f9462762bea"
+    },
+    {
+      "slide": 260,
+      "paper": 2,
+      "unit": "3.3",
+      "slide_title": "Maler and the Rajmahal Hills",
+      "image_id": "260-02",
+      "visual_label": "Village Water Well in Sauria Paharia Community",
+      "file": "assets/images/260/02-village-water-well-in-sauria-paharia-community.webp",
+      "image_url": "https://i0.wp.com/vikalpsangam.org/wp-content/uploads/migrate/Livelihoods/radhika1fetchingwater.jpg?fit=1181%2C886&ssl=1",
+      "source_page": "https://vikalpsangam.org/article/badlao-a-step-towards-transformation/",
+      "source_title": "‘Badlao’- A step towards transformation - Vikalp Sangam",
+      "width": 1080,
+      "height": 810,
+      "sha256": "ea1d3dab0e58c42e4b7812b3acdbb8bca0dc4bb1b86998d32443569e96287d5d"
+    },
+    {
+      "slide": 260,
+      "paper": 2,
+      "unit": "3.3",
+      "slide_title": "Maler and the Rajmahal Hills",
+      "image_id": "260-03",
+      "visual_label": "Sauria Paharia Food Production and Climate Impact",
+      "file": "assets/images/260/03-sauria-paharia-food-production-and-climate-impact.webp",
+      "image_url": "https://www.frontiersin.org/files/Articles/667297/xml-images/fsufs-05-667297-g0005.webp",
+      "source_page": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2021.667297/full",
+      "source_title": "Frontiers | Pathways of Climate Change Impact on Agroforestry, Food Consumption Pattern, and Dietary Diversity Among Indigenous Subsistence Farmers of Sauria Paharia Tribal Community of India: A Mixed Methods Study",
+      "width": 1003,
+      "height": 1000,
+      "sha256": "30447e42d926cff61bc36f12f697b4071de7208726286feb0576c49c82e61cf7"
+    },
+    {
+      "slide": 260,
+      "paper": 2,
+      "unit": "3.3",
+      "slide_title": "Maler and the Rajmahal Hills",
+      "image_id": "260-04",
+      "visual_label": "Traditional Food Mela in Rakha Village",
+      "file": "assets/images/260/04-traditional-food-mela-in-rakha-village.webp",
+      "image_url": "https://i0.wp.com/usingdiversity.keystone-foundation.org/wp-content/uploads/2022/03/Paharia_women_displaying_wild_and_cultivated_Food.jpg?fit=800%2C449&ssl=1",
+      "source_page": "https://usingdiversity.keystone-foundation.org/promoting-forest-conservation-through-a-traditional-food-mela-in-rakha-village-sundar-pahari-godda-district-jharkhand/",
+      "source_title": "Promoting forest conservation through a Traditional Food Mela in Rakha village, Sundar Pahari, Godda District, Jharkhand – Using Diversity",
+      "width": 800,
+      "height": 449,
+      "sha256": "02995f6c3843fd787e5b40d8da3cf2b79c9798f3ad54f1cb42907a23acc1ba2b"
+    }
+  ]
+}

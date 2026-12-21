@@ -1,0 +1,71 @@
+{
+  "n": 29,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "What did the jaws actually process?",
+  "fossil": false,
+  "recap": "Jolly’s seed-eater model used the gelada as an analogy. C4 signals in boisei also fit grasses or sedges.",
+  "images": [
+    {
+      "slide": 29,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "What did the jaws actually process?",
+      "image_id": "029-01",
+      "visual_label": "Photomicrowear Surface Comparisons of African Fossil Bovids and Hominins",
+      "file": "assets/images/029/01-photomicrowear-surface-comparisons-of-african-fossil-b.webp",
+      "image_url": "https://scielo.org.za/img/revistas/sajs/v112n3-4/22f01.jpg",
+      "source_page": "https://scielo.org.za/scielo.php?pid=S0038-23532016000200022&script=sci_arttext",
+      "source_title": "Dental microwear differences between eastern and southern African fossil bovids and hominins",
+      "width": 747,
+      "height": 548,
+      "sha256": "d794efe6b82bad7acdd52fbd70faddae91f9d3d6cfbed214445ba6aa656b7f10"
+    },
+    {
+      "slide": 29,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "What did the jaws actually process?",
+      "image_id": "029-02",
+      "visual_label": "Hominin Dietary Isotope Analysis",
+      "file": "assets/images/029/02-hominin-dietary-isotope-analysis.webp",
+      "image_url": "https://images.zapnito.com/cdn-cgi/image/metadata%3Dcopyright%2Cfit%3Dscale-down%2Cformat%3Dauto%2Cquality%3D95/https%3A/images.zapnito.com/uploads/c3f9deead13e9905f6e66892fd48ad96/d4c42c95-5830-4339-8195-4b08239e358c.jpeg",
+      "source_page": "https://communities.springernature.com/posts/hominin-adaptation-in-diverse-savanna-ecosystems",
+      "source_title": "Hominin adaptation in diverse savanna ecosystems | Research Communities by Springer Nature",
+      "width": 1028,
+      "height": 910,
+      "sha256": "2df7371717532503a324c7a136deffd26b82687c955cd600eee6f2627cdfbb6e"
+    },
+    {
+      "slide": 29,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "What did the jaws actually process?",
+      "image_id": "029-03",
+      "visual_label": "Kafue National Park Wetland Savanna",
+      "file": "assets/images/029/03-kafue-national-park-wetland-savanna.webp",
+      "image_url": "https://www.casopis.ochranaprirody.cz/res/archive/068/008094.jpg?seek=1540125327",
+      "source_page": "https://www.casopis.ochranaprirody.cz/mezinarodni-ochrana-prirody/narodni-park-kafue-nezaslouzene-prehlizena-ukazka-subsaharske-afriky/",
+      "source_title": "Národní park Kafue − nezaslouženě přehlížená ukázka subsaharské Afriky",
+      "width": 1080,
+      "height": 793,
+      "sha256": "4a64e398bc7eff31c9c6aeb4d700a96ebd7e34e3b165e911c02a88c9523b81d1"
+    },
+    {
+      "slide": 29,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "What did the jaws actually process?",
+      "image_id": "029-04",
+      "visual_label": "Paranthropus boisei’s Nutcracker Jaw",
+      "file": "assets/images/029/04-paranthropus-boiseis-nutcracker-jaw.webp",
+      "image_url": "https://scx2.b-cdn.net/gfx/news/hires/2014/4drytfguyj.jpg",
+      "source_page": "https://phys.org/news/2014-01-million-years-human-relative-nutcracker.html",
+      "source_title": "Two million years ago, human relative 'Nutcracker Man' lived on tiger nuts",
+      "width": 827,
+      "height": 987,
+      "sha256": "6f8ad3be913ccccdf1e6c66fcaa178fdd0562196d3f9d9fbd1ffe60d487f81fa"
+    }
+  ]
+}

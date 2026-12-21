@@ -1,0 +1,71 @@
+{
+  "n": 210,
+  "paper": 1,
+  "unit": "12",
+  "topic": "Applications",
+  "title": "Reproductive genetics",
+  "fossil": false,
+  "recap": "RhD concerns an antigen and possible sensitisation. Nondisjunction concerns chromosome segregation. The two need different evidence.",
+  "images": [
+    {
+      "slide": 210,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Reproductive genetics",
+      "image_id": "210-01",
+      "visual_label": "Rh Incompatibility and Hemolytic Disease of the Newborn",
+      "file": "assets/images/210/01-rh-incompatibility-and-hemolytic-disease-of-the-newbor.webp",
+      "image_url": "https://2.bp.blogspot.com/-e87ZGXcV5d8/TaAd_XeXtiI/AAAAAAAAAAw/oc_KnT92YIc/s1600/14_23.jpg",
+      "source_page": "https://red-is-blood.blogspot.com/2011/04/rh-blood-group-system.html",
+      "source_title": "B-L-O-O-D: Rh BLOOD GROUP SYSTEM",
+      "width": 640,
+      "height": 480,
+      "sha256": "10f7ecb21a5ca2019b80d911d0a2b6cf2d6f051005d9826199d07edd86816dc8"
+    },
+    {
+      "slide": 210,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Reproductive genetics",
+      "image_id": "210-02",
+      "visual_label": "Anti-D Ig Administration Flowchart",
+      "file": "assets/images/210/02-anti-d-ig-administration-flowchart.webp",
+      "image_url": "https://rightdecisions.scot.nhs.uk/media/2hlhztta/anti-d-flowchart.png?height=622&rmode=max&width=852",
+      "source_page": "https://rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/adult-therapeutic-guidelines/transfusion/anti-d-prophylaxis-and-administration-during-pregnancy-and-postnatally-guidelines/?searchTerm=brue+alte+guideline",
+      "source_title": "Anti-D prophylaxis and administration during pregnancy and postnatally (Guidelines) | Right Decisions",
+      "width": 958,
+      "height": 700,
+      "sha256": "c62555232c8bd678f0224468d5fa6bca24aafabb6dd9a0931c92aa5cd0a1aeb8"
+    },
+    {
+      "slide": 210,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Reproductive genetics",
+      "image_id": "210-03",
+      "visual_label": "Genetic Counseling Session",
+      "file": "assets/images/210/03-genetic-counseling-session.webp",
+      "image_url": "https://images.alodokter.com/dk0z4ums3/image/upload/v1773373440/attached_image/seputar-trisomi-ini-pengertian-dan-jenis-jenisnya.jpg",
+      "source_page": "https://www.alodokter.com/seputar-trisomi-ini-pengertian-dan-jenis-jenisnya",
+      "source_title": "Seputar Trisomi, Ini Pengertian dan Jenis-Jenisnya - Alodokter",
+      "width": 650,
+      "height": 433,
+      "sha256": "edc8ff5a5865284de9aff352b15bb068510b1b7e19d4b7b741e79ee801074e79"
+    },
+    {
+      "slide": 210,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Reproductive genetics",
+      "image_id": "210-04",
+      "visual_label": "Prenatal Screening and Diagnostic Timeline",
+      "file": "assets/images/210/04-prenatal-screening-and-diagnostic-timeline.webp",
+      "image_url": "https://image.slidesharecdn.com/prenataldiagnosisofdownsyndromefinal-200519215322/75/Prenatal-diagnosis-of-down-syndrome-4-2048.jpg",
+      "source_page": "https://www.slideshare.net/slideshow/prenatal-diagnosis-of-down-syndrome/234295208",
+      "source_title": "Prenatal diagnosis of down syndrome | PPTX",
+      "width": 1080,
+      "height": 810,
+      "sha256": "96363a7c379178963c0138bf6573e2723ab6f37a6aef1ad46376e7b002db68a0"
+    }
+  ]
+}

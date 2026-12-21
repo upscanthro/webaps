@@ -1,0 +1,71 @@
+{
+  "n": 266,
+  "paper": 2,
+  "unit": "4",
+  "topic": "Indian anthropology",
+  "title": "Indian anthropology becomes institutional",
+  "fossil": false,
+  "recap": "University teaching, national surveys and community documentation expanded the scale of inquiry and raised new questions of representation.",
+  "images": [
+    {
+      "slide": 266,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Indian anthropology becomes institutional",
+      "image_id": "266-01",
+      "visual_label": "Asutosh Building Entrance at Calcutta University",
+      "file": "assets/images/266/01-asutosh-building-entrance-at-calcutta-university.webp",
+      "image_url": "https://www.newsclick.in/sites/default/files/2023-05/Untitled%20design%20%288%29.jpg",
+      "source_page": "https://www.newsclick.in/calcutta-university-without-v-c-last-7-months?amp",
+      "source_title": "Calcutta University Without V-C for Last 7 Months | NewsClick",
+      "width": 1080,
+      "height": 608,
+      "sha256": "041ba38440a02bdf79a28f0e516a126f64979729589d30b244c13be81f5052db"
+    },
+    {
+      "slide": 266,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Indian anthropology becomes institutional",
+      "image_id": "266-02",
+      "visual_label": "Anthropological Museum of Indigenous Peoples Interior",
+      "file": "assets/images/266/02-anthropological-museum-of-indigenous-peoples-interior.webp",
+      "image_url": "https://www.hlimg.com/images/things2do/738X538/o_1523260595t.jpg",
+      "source_page": "https://www.hellotravel.com/india/anthropological-museum-of-indigenous-peoples",
+      "source_title": "Anthropological Museum of Indigenous Peoples , dibrugarh, India - Top Attractions, Things to Do & Activities in Anthropological Museum of Indigenous Peoples",
+      "width": 738,
+      "height": 554,
+      "sha256": "1a3d54e1b79ddf8ba16ed0fe04d29f7e28010093deb3ca72c3e03953e5b008df"
+    },
+    {
+      "slide": 266,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Indian anthropology becomes institutional",
+      "image_id": "266-03",
+      "visual_label": "People of India: Uttar Pradesh Book Set",
+      "file": "assets/images/266/03-people-of-india-uttar-pradesh-book-set.webp",
+      "image_url": "https://cdn.exoticindia.com/images/products/original/books-2019-013/nar165.jpg",
+      "source_page": "https://www.exoticindiaart.com/book/details/uttar-pradesh-people-of-india-set-of-3-volumes-nar165/",
+      "source_title": "Uttar Pradesh – People of India (Set of 3 Volumes) | Exotic India Art",
+      "width": 508,
+      "height": 550,
+      "sha256": "c6fcc1d9a969e46755c9a95f9d748312b675f6db2476ded2719f371b3c737f08"
+    },
+    {
+      "slide": 266,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Indian anthropology becomes institutional",
+      "image_id": "266-04",
+      "visual_label": "Ethnologist Else Niggemeyer with Kuttia Kond Villagers",
+      "file": "assets/images/266/04-ethnologist-else-niggemeyer-with-kuttia-kond-villagers.webp",
+      "image_url": "https://www.frobenius-institut.de/images/stories/MIA2/WissenschaftlerInnen/Else_Niggemeyer.jpg",
+      "source_page": "https://www.frobenius-institut.de/index.php/en/mia-researchers",
+      "source_title": "Researchers",
+      "width": 800,
+      "height": 600,
+      "sha256": "c8a1c389556000fc9e810f837e67f8dc5849994812f1b8b878465fbc6cf70388"
+    }
+  ]
+}

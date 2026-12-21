@@ -1,0 +1,71 @@
+{
+  "n": 282,
+  "paper": 2,
+  "unit": "6.1",
+  "topic": "Tribal distribution and diversity",
+  "title": "Tribal regions and environments",
+  "fossil": false,
+  "recap": "Place Khasi, Gond, Bhil, Toda and Onge in different regions. Ecological setting influences livelihoods without fixing identity.",
+  "images": [
+    {
+      "slide": 282,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Tribal regions and environments",
+      "image_id": "282-01",
+      "visual_label": "Living Root Bridge in Meghalaya",
+      "file": "assets/images/282/01-living-root-bridge-in-meghalaya.webp",
+      "image_url": "https://static.nationalgeographicbrasil.com/files/styles/image_3200/public/living-root-bridges-03.webp?h=900&w=1600",
+      "source_page": "https://www.nationalgeographicbrasil.com/historia/2019/11/pontes-de-arvores-vivas-na-india-permanecem-fortes-por-centenas-de-anos",
+      "source_title": "Pontes de árvores vivas na Índia permanecem fortes por centenas de anos | National Geographic | National Geographic",
+      "width": 1080,
+      "height": 608,
+      "sha256": "f37931d6cf76fa7388bb4d22352e6d64a9e60fce6a0ac4f75fbe7f34256af1ab"
+    },
+    {
+      "slide": 282,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Tribal regions and environments",
+      "image_id": "282-02",
+      "visual_label": "Painted Gond Mural on Rural House Porch",
+      "file": "assets/images/282/02-painted-gond-mural-on-rural-house-porch.webp",
+      "image_url": "https://production.ruralindiaonline.org/uploads/ancestral_house_MK_Shyam_f449450faf.jpg",
+      "source_page": "https://ruralindiaonline.org/article/the-visual-storyteller-of-patangarh",
+      "source_title": "The visual storyteller of Patangarh - PARI - PARI",
+      "width": 906,
+      "height": 679,
+      "sha256": "297cc3ad8971f623a69138e781f2ee7309112a6139ce3f7c5abfbc6bbb51f23d"
+    },
+    {
+      "slide": 282,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Tribal regions and environments",
+      "image_id": "282-03",
+      "visual_label": "Hilltop Farmstead in Dungarpur",
+      "file": "assets/images/282/03-hilltop-farmstead-in-dungarpur.webp",
+      "image_url": "https://cdn.thewire.in/wp-content/uploads/2018/05/14161556/dungar-1024x709.jpg",
+      "source_page": "https://m.thewire.in/article/agriculture/after-decades-of-struggle-rajasthans-bhil-adivasis-hope-to-get-land-rights",
+      "source_title": "After Decades of Struggle, Rajasthan's Bhil Adivasis Hope to get Land Rights - The Wire",
+      "width": 1024,
+      "height": 709,
+      "sha256": "978ec7b4f2b14f54d4df6a442b36e52a1071a658459f1a08eba8f87b7dda6f0a"
+    },
+    {
+      "slide": 282,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Tribal regions and environments",
+      "image_id": "282-04",
+      "visual_label": "Traditional Toda Hut in Ooty",
+      "file": "assets/images/282/04-traditional-toda-hut-in-ooty.webp",
+      "image_url": "https://ootytourism.co.in/images/v2/places-to-visit/toda-huts-header-ooty-tourism.jpg",
+      "source_page": "https://ootytourism.co.in/toda-huts-ooty",
+      "source_title": "Toda Huts Ooty, Entry Fee, Timings, Entry Ticket Cost, Price",
+      "width": 960,
+      "height": 640,
+      "sha256": "dad6bd70f966e366b74b42ec4d40b8b2090001c6b608be686e54d312cfc8860d"
+    }
+  ]
+}

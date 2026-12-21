@@ -1,0 +1,71 @@
+{
+  "n": 76,
+  "paper": 1,
+  "unit": "1.8b",
+  "topic": "World prehistory",
+  "title": "Prepared cores and Mousterian tools",
+  "fossil": false,
+  "recap": "Levallois describes preparation. Mousterian names an archaeological complex. Neither automatically identifies the maker.",
+  "images": [
+    {
+      "slide": 76,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Prepared cores and Mousterian tools",
+      "image_id": "076-01",
+      "visual_label": "Levallois Reduction Sequence Diagram",
+      "file": "assets/images/076/01-levallois-reduction-sequence-diagram.webp",
+      "image_url": "https://media.springernature.com/lw685/springer-static/image/chp%3A10.1007%2F978-3-030-95667-7_4/MediaObjects/499172_1_En_4_Fig10_HTML.png",
+      "source_page": "https://link.springer.com/chapter/10.1007/978-3-030-95667-7_4",
+      "source_title": "Studying Stone in the Stone Ages | SpringerLink",
+      "width": 685,
+      "height": 722,
+      "sha256": "ba4888be5d6dfc1d815c23d12d466f8adf0a6650aeaf8fa6bb8bf666c0445b0a"
+    },
+    {
+      "slide": 76,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Prepared cores and Mousterian tools",
+      "image_id": "076-02",
+      "visual_label": "Levallois Cores with Secondary Flake Negatives",
+      "file": "assets/images/076/02-levallois-cores-with-secondary-flake-negatives.webp",
+      "image_url": "https://journals.openedition.org/paleo/docannexe/image/2464/img-14-small480.jpg",
+      "source_page": "https://journals.openedition.org/paleo/2464",
+      "source_title": "New data on the exploitation of flint outcrops during the Middle Palaeolithic: the Mousterian workshop of Chêne Vert at Dirac (Charente, France)",
+      "width": 480,
+      "height": 678,
+      "sha256": "dfa7e06cfdedd9d9f04de851bea28a0ddeb4c48b1324f71ecc1ad1bf95f95131"
+    },
+    {
+      "slide": 76,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Prepared cores and Mousterian tools",
+      "image_id": "076-03",
+      "visual_label": "Neanderthal Mousterian Hafted Side Scraper",
+      "file": "assets/images/076/03-neanderthal-mousterian-hafted-side-scraper.webp",
+      "image_url": "https://cdn11.bigcommerce.com/s-fme25/images/stencil/1280x1280/products/6332/95599/m442hyyhy__09562.1630478913.jpg?c=2",
+      "source_page": "https://timevaultgallery.com/neanderthal-mousterian-hafted-side-scraper-stone-tool-from-caen-france-m442/",
+      "source_title": "BEST OF THE COLLECTION - REMARKABLE NEANDERTHAL MOUSTERIAN HAFTED SIDE SCRAPER STONE TOOL FROM CAEN FRANCE *M442 - TIME VAULT GALLERY",
+      "width": 1014,
+      "height": 1000,
+      "sha256": "7a0f0dc13baa3bf33127764b6118d7b8ca72939dc77ef7643e1d0e2725ef7de6"
+    },
+    {
+      "slide": 76,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Prepared cores and Mousterian tools",
+      "image_id": "076-04",
+      "visual_label": "Mousterian Flint Point from Grotte du Placard",
+      "file": "assets/images/076/04-mousterian-flint-point-from-grotte-du-placard.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Pointe_Moust%C3%A9rienne_MHNT_PRE_2009.0.205.4_De_Maret.jpg",
+      "source_page": "https://en.wikipedia.org/wiki/Mousterian",
+      "source_title": "",
+      "width": 1080,
+      "height": 768,
+      "sha256": "1581523ee2de1bbbd02fdd592b6c2c287b94c9ab66a1b6b6617e70a58d7ddf06"
+    }
+  ]
+}

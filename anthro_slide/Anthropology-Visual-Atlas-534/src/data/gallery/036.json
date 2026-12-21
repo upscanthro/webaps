@@ -1,0 +1,71 @@
+{
+  "n": 36,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Orrorin tugenensis",
+  "fossil": true,
+  "recap": "Evidence for walking near the human–chimpanzee divergence does not establish direct ancestry.",
+  "images": [
+    {
+      "slide": 36,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Orrorin tugenensis",
+      "image_id": "036-01",
+      "visual_label": "Orrorin tugenensis Femur Fossil",
+      "file": "assets/images/036/01-orrorin-tugenensis-femur-fossil.webp",
+      "image_url": "https://media.australian.museum/media/dd/images/tugenensis_Bar1002_femur_CC_sq1.1f23b1c.width-1200.3198b49.jpg",
+      "source_page": "https://australian.museum/learn/science/human-evolution/orrorin-tugenensis/",
+      "source_title": "Orrorin tugenensis - The Australian Museum",
+      "width": 835,
+      "height": 835,
+      "sha256": "7e7d0ac887f09f893a5939d74252e4a605aced2a3f7161aa035b3d686602c20b"
+    },
+    {
+      "slide": 36,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Orrorin tugenensis",
+      "image_id": "036-02",
+      "visual_label": "Hominoid Proximal Femur Shape Variation",
+      "file": "assets/images/036/02-hominoid-proximal-femur-shape-variation.webp",
+      "image_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fncomms3888/MediaObjects/41467_2013_Article_BFncomms3888_Fig3_HTML.jpg",
+      "source_page": "https://www.nature.com/articles/ncomms3888",
+      "source_title": "The femur of Orrorin tugenensis exhibits morphometric affinities with both Miocene apes and later hominins | Nature Communications",
+      "width": 685,
+      "height": 545,
+      "sha256": "5553584eae52d65d184b712d2db93540b187953dfab5f5634a43be84cf1b8d9b"
+    },
+    {
+      "slide": 36,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Orrorin tugenensis",
+      "image_id": "036-03",
+      "visual_label": "Tugen Hills Location Map",
+      "file": "assets/images/036/03-tugen-hills-location-map.webp",
+      "image_url": "https://4.bp.blogspot.com/-YL67Df7N0sk/WGwaSSIFIyI/AAAAAAAAESw/j3EuhtDL_5AHOWDm2YXXw-jhQWbN7G__ACLcB/s640/Fig-1-Location-map-showing-the-position-of-the-Tugen-Hills-northwest-of-Lake-Baringo.png",
+      "source_page": "https://dhistorika.blogspot.com/2011/11/milenium-ancestor-orrorin-tugenensis.html",
+      "source_title": "UNA HUMANA HISTORIA: ORRORIN TUGENENSIS: MILLENNIUM ANCESTOR",
+      "width": 559,
+      "height": 640,
+      "sha256": "d2713887897a9eca9e2512e88bafbfd7a9674cde882233cbd85cc4babca3ca42"
+    },
+    {
+      "slide": 36,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Orrorin tugenensis",
+      "image_id": "036-04",
+      "visual_label": "Comparative Finger Bone Morphology in Primate Evolution",
+      "file": "assets/images/036/04-comparative-finger-bone-morphology-in-primate-evolutio.webp",
+      "image_url": "https://image.idntimes.com/post/20221026/a-1-9b3ad9f379c33a673cb97fe2c1b99836-e1046995d5a724953e547d8905728fc1.png?tr=w-1200",
+      "source_page": "https://www.idntimes.com/science/discovery/5-tahap-evolusi-manusia-sejak-zaman-purba-sampai-saat-ini-01-mfwcp-ncft7h",
+      "source_title": "5 Tahap Evolusi Manusia sejak Zaman Purba sampai Saat Ini | IDN Times",
+      "width": 956,
+      "height": 923,
+      "sha256": "2e1036593b4f70431f6fa6f9dc094f162e91a86224734f6d11b820a72906040d"
+    }
+  ]
+}

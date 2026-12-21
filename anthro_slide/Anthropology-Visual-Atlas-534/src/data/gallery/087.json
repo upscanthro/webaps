@@ -1,0 +1,71 @@
+{
+  "n": 87,
+  "paper": 1,
+  "unit": "2.2",
+  "topic": "Society",
+  "title": "Three theories of stratification",
+  "fossil": false,
+  "recap": "At one loom, ask who owns it, who may enter the workshop and who benefits from the wage scale.",
+  "images": [
+    {
+      "slide": 87,
+      "paper": 1,
+      "unit": "2.2",
+      "slide_title": "Three theories of stratification",
+      "image_id": "087-01",
+      "visual_label": "Industrial Revolution Factory Labor",
+      "file": "assets/images/087/01-industrial-revolution-factory-labor.webp",
+      "image_url": "https://i0.wp.com/otherwords.org/wp-content/uploads/2016/07/industrial-revolution-factory-workers.jpg?fit=919%2C533&ssl=1",
+      "source_page": "https://otherwords.org/theres-no-such-thing-as-a-free-market/",
+      "source_title": "There's No Such Thing as a 'Free Market' - OtherWords",
+      "width": 919,
+      "height": 533,
+      "sha256": "976575c0d9575692867c3d7d72d04e13bb971d303839eeb7673054e8b4c7f4ef"
+    },
+    {
+      "slide": 87,
+      "paper": 1,
+      "unit": "2.2",
+      "slide_title": "Three theories of stratification",
+      "image_id": "087-02",
+      "visual_label": "Weber’s Three-Dimensional Stratification Scheme",
+      "file": "assets/images/087/02-webers-three-dimensional-stratification-scheme.webp",
+      "image_url": "https://image.slideserve.com/1170507/weber-s-stratification-scheme-l.jpg",
+      "source_page": "https://www.slideserve.com/kyrene/chapter-7-social-stratification-united-states-and-global-perspectives-powerpoint-ppt-presentation",
+      "source_title": "PPT - Chapter 7 Social Stratification: United States and Global Perspectives PowerPoint Presentation - ID:1170507",
+      "width": 1024,
+      "height": 768,
+      "sha256": "e547b328ecebae9a30b0ba7aca537d84e1858d2861236a21963946db484447ba"
+    },
+    {
+      "slide": 87,
+      "paper": 1,
+      "unit": "2.2",
+      "slide_title": "Three theories of stratification",
+      "image_id": "087-03",
+      "visual_label": "Davis & Moore Role Allocation Theory",
+      "file": "assets/images/087/03-davis-moore-role-allocation-theory.webp",
+      "image_url": "https://pbs.twimg.com/media/EpI4m8-XcAUa9Pk.jpg",
+      "source_page": "https://x.com/allsociology/status/1338194286341484556",
+      "source_title": "all sociology (@allsociology) on X",
+      "width": 998,
+      "height": 1000,
+      "sha256": "8d1920e757663fc45d6b6d8292acac14de40bafe191db8d22b7055c70131cbb6"
+    },
+    {
+      "slide": 87,
+      "paper": 1,
+      "unit": "2.2",
+      "slide_title": "Three theories of stratification",
+      "image_id": "087-04",
+      "visual_label": "Global Wealth Pyramid Distribution",
+      "file": "assets/images/087/04-global-wealth-pyramid-distribution.webp",
+      "image_url": "https://www.redalyc.org/journal/4576/457662386030/457662386030_gf11.png",
+      "source_page": "https://www.redalyc.org/journal/4576/457662386030/html/",
+      "source_title": "Analysis of inequality via social stratification",
+      "width": 715,
+      "height": 399,
+      "sha256": "764928fd68a55204df21488cf4db9aff8e25dfca80ce4a9aba5a63d9ec373a0d"
+    }
+  ]
+}

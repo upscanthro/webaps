@@ -1,0 +1,71 @@
+{
+  "n": 34,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Care, craft and burial",
+  "fossil": false,
+  "recap": "Survival with impairment may suggest assistance. A body in a depression requires sedimentary checks before inferring ritual.",
+  "images": [
+    {
+      "slide": 34,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Care, craft and burial",
+      "image_id": "034-01",
+      "visual_label": "Shanidar Neanderthal Skeleton Recovery",
+      "file": "assets/images/034/01-shanidar-neanderthal-skeleton-recovery.webp",
+      "image_url": "https://static.cambridge.org/binary/version/id/urn%3Acambridge.org%3Aid%3Abinary-alt%3A20210225185050-42104-optimisedImage-S0003598X19002072_fig10.jpg",
+      "source_page": "https://www.cambridge.org/core/journals/antiquity/article/new-neanderthal-remains-associated-with-the-flower-burial-at-shanidar-cave/E7E94F650FF5488680829048FA72E32A",
+      "source_title": "New Neanderthal remains associated with the ‘flower burial’ at Shanidar Cave | Antiquity | Cambridge Core",
+      "width": 1080,
+      "height": 660,
+      "sha256": "188ec6bb6d4841c006c410a64132b649f45d3972f866e4f5fb7a08fdfa6cbf12"
+    },
+    {
+      "slide": 34,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Care, craft and burial",
+      "image_id": "034-02",
+      "visual_label": "Neanderthal Birch Tar Hafted Tools",
+      "file": "assets/images/034/02-neanderthal-birch-tar-hafted-tools.webp",
+      "image_url": "https://www.universiteitleiden.nl/binaries/content/gallery/ul2/main-images/general/banner-afbeeldingen/unsorted/banner-neanderthaler-lijm-paul-kozowyk-replica-2.jpg/banner-neanderthaler-lijm-paul-kozowyk-replica-2.jpg/d1396x698",
+      "source_page": "https://www.universiteitleiden.nl/en/news/2019/10/neanderthals-knew-what-they-were-doing-when-it-came-to-making-the-oldest-known-glue",
+      "source_title": "Neanderthals knew what they were doing when it came to making the oldest known glue - Leiden University",
+      "width": 1080,
+      "height": 540,
+      "sha256": "ca37b04cceab533b89d072cbca9be234f6917861fdac072bb4e80c883bac4684"
+    },
+    {
+      "slide": 34,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Care, craft and burial",
+      "image_id": "034-03",
+      "visual_label": "La Chapelle‑aux‑Saints Burial Section",
+      "file": "assets/images/034/03-la-chapelleauxsaints-burial-section.webp",
+      "image_url": "https://figures.academia-assets.com/6322256/figure_012.jpg",
+      "source_page": "https://www.academia.edu/1027804/Grave_Shortcomings_The_Evidence_for_Neandertal_Burial_and_Comments_and_Reply_",
+      "source_title": "(PDF) Grave Shortcomings: The Evidence for Neandertal Burial [and Comments and Reply]",
+      "width": 1080,
+      "height": 487,
+      "sha256": "718fbbeaff46386f2ced25856c2975bc9f777ccb97e82a8abcb26d1125b45123"
+    },
+    {
+      "slide": 34,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Care, craft and burial",
+      "image_id": "034-04",
+      "visual_label": "Cave Sediment Sampling",
+      "file": "assets/images/034/04-cave-sediment-sampling.webp",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/qmuBoTTL5yXRmybnHu2LxK.jpg",
+      "source_page": "https://www.livescience.com/58873-dna-from-extinct-humans-photos/2.html",
+      "source_title": "Photos: Looking for Extinct Humans in Ancient Cave Mud: Page 2 | Live Science",
+      "width": 1000,
+      "height": 753,
+      "sha256": "fd9549f375b0de1fad75724deed6613c66cc6170363290df04f640d4b42fa98b"
+    }
+  ]
+}

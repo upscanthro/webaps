@@ -1,0 +1,71 @@
+{
+  "n": 220,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Regional Neolithic traditions",
+  "fossil": false,
+  "recap": "Crops, herds, polished tools and pottery entered regional sequences at different times. Early Mehrgarh was aceramic.",
+  "images": [
+    {
+      "slide": 220,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Regional Neolithic traditions",
+      "image_id": "220-01",
+      "visual_label": "Mehrgarh Neolithic Settlement Foundations",
+      "file": "assets/images/220/01-mehrgarh-neolithic-settlement-foundations.webp",
+      "image_url": "https://miro.medium.com/1%2ADKcU5vgw5kAgNdZ6vWJkEg.jpeg",
+      "source_page": "https://medium.com/%40kartikey1/part-1-mehrgarh-the-forgotten-beginning-7000-3300-bce-883a8daf6695",
+      "source_title": "Part 1: Mehrgarh — The Forgotten Beginning (7000–3300 BCE) | by Kartikey B | Medium",
+      "width": 1000,
+      "height": 654,
+      "sha256": "23bcc67895ba852bb00fefe47202387b5029fb7cc94e4614a55adf6c227bce34"
+    },
+    {
+      "slide": 220,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Regional Neolithic traditions",
+      "image_id": "220-02",
+      "visual_label": "Burzahom Neolithic Pit House Reconstruction",
+      "file": "assets/images/220/02-burzahom-neolithic-pit-house-reconstruction.webp",
+      "image_url": "https://dtcauayj04l84.cloudfront.net/users/nicolas.boullosa/photos/7391934736_4f95fc29b4_b.jpg",
+      "source_page": "https://srkbxakkcqsuk.blogspot.com/2021/07/burzahom-pit-houses-glimpses-of.html",
+      "source_title": "Burzahom Pit Houses - Glimpses of Prehistoric Kashmir | Sahapedia _ One advantage to a pit house is that in the hot weather, it can be pleasantly cool inside the dwelling. - Srkbxakkcqsuk",
+      "width": 600,
+      "height": 450,
+      "sha256": "b823024a45934f24c69438ed7df771225f42f47b8af30ea8dc3f8331bc560ab0"
+    },
+    {
+      "slide": 220,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Regional Neolithic traditions",
+      "image_id": "220-03",
+      "visual_label": "Neolithic Stone Tools from Daojali Hading",
+      "file": "assets/images/220/03-neolithic-stone-tools-from-daojali-hading.webp",
+      "image_url": "https://figures.academia-assets.com/97623293/figure_002.jpg",
+      "source_page": "https://www.academia.edu/95441087/From_Stone_Tools_to_Stone_Jars_An_Overview_of_the_Archaeology_of_North_Cachar_Hills_Assam_Northeast_India",
+      "source_title": "(PDF) From Stone Tools to Stone Jars: An Overview of the Archaeology of North Cachar Hills, Assam, Northeast India",
+      "width": 692,
+      "height": 1000,
+      "sha256": "3504949f829c951d35cbf7a440d718ad2245460d0f133543664a7171a5388c0a"
+    },
+    {
+      "slide": 220,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Regional Neolithic traditions",
+      "image_id": "220-04",
+      "visual_label": "Profiles of Four South Indian Neolithic Ashmounds",
+      "file": "assets/images/220/04-profiles-of-four-south-indian-neolithic-ashmounds.webp",
+      "image_url": "https://figures.academia-assets.com/6819185/figure_006.jpg?response-content-disposition=attachment%3B+filename%3Dfigure-6-johansen-journal-of-anthropological-archaeology",
+      "source_page": "https://www.academia.edu/figures/48314386/figure-6-johansen-journal-of-anthropological-archaeology",
+      "source_title": "Figure 6 - from Landscape, monumental architecture, and",
+      "width": 1080,
+      "height": 890,
+      "sha256": "1e440ce524c8e61c0bbb6efbe35a01d331c0cf55b7223dbe17f22b817dda6ee8"
+    }
+  ]
+}

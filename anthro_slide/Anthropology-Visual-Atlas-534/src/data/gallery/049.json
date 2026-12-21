@@ -1,0 +1,71 @@
+{
+  "n": 49,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Homo rudolfensis",
+  "fossil": true,
+  "recap": "Read beside smaller KNM-ER 1813. Species separation, sex and normal variation compete as explanations for early Homo diversity.",
+  "images": [
+    {
+      "slide": 49,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo rudolfensis",
+      "image_id": "049-01",
+      "visual_label": "Homo rudolfensis Skull KNM-ER 1470",
+      "file": "assets/images/049/01-homo-rudolfensis-skull-knm-er-1470.webp",
+      "image_url": "https://www.dlt.ncssm.edu/tiger/360views/Hominid_Skull-H_rudolphensis_KNM-ER-1470%28B%29_1200x900/images/Hominid_Skull-Homo_rudolphensis_KNM-ER-1470_%28B%29_01.jpg",
+      "source_page": "https://www.dlt.ncssm.edu/tiger/360views/Hominid_Skull-H_rudolphensis_KNM-ER-1470%28B%29_1200x900/index.html",
+      "source_title": "360° View Hominid Skull - Homo rudolphensis KNM-ER 1470",
+      "width": 1080,
+      "height": 810,
+      "sha256": "ba25b43b5655ced172c55a9b59e625d0bac4a3f9f42e2e7c3aba6e33508528d1"
+    },
+    {
+      "slide": 49,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo rudolfensis",
+      "image_id": "049-02",
+      "visual_label": "Koobi Fora Map",
+      "file": "assets/images/049/02-koobi-fora-map.webp",
+      "image_url": "https://static.scientificamerican.com/sciam/assets/Image/articles/03-KENYA-Map.jpeg",
+      "source_page": "https://www.scientificamerican.com/article/quest-for-clues-to-humanitys-first-fires/",
+      "source_title": "Quest for Clues to Humanity's First Fires | Scientific American",
+      "width": 770,
+      "height": 1000,
+      "sha256": "a69262e8a4751b9568d99ddd8da3c8188d732f455dc05ea347f3a9cffc7008a7"
+    },
+    {
+      "slide": 49,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo rudolfensis",
+      "image_id": "049-03",
+      "visual_label": "KNM-ER 62000: Early Homo Face Fossil",
+      "file": "assets/images/049/03-knm-er-62000-early-homo-face-fossil.webp",
+      "image_url": "https://www.turkanabasin.org/wp-content/uploads/2012/08/knmer62000-face.jpg",
+      "source_page": "https://www.turkanabasin.org/2012/08/new-fossils-from-the-turkana-basin-shed-light-on-early-human-evolution/",
+      "source_title": "New fossils from the Turkana Basin shed light on early human evolution – Turkana Basin Institute",
+      "width": 901,
+      "height": 1000,
+      "sha256": "f61650e04b26a6bee0f4e98809c80dca238aeed01d28f8a3e3a96e8a77503220"
+    },
+    {
+      "slide": 49,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo rudolfensis",
+      "image_id": "049-04",
+      "visual_label": "Flat-Faced Early Homo Fossils from Kenya",
+      "file": "assets/images/049/04-flat-faced-early-homo-fossils-from-kenya.webp",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A90%2Ccw%3A820%2Cch%3A820%2Cq%3A80%2Cw%3A820/7n6KGWgXVVrXp7npxv9mXX.jpg",
+      "source_page": "https://www.livescience.com/22198-new-human-species-discovered.html",
+      "source_title": "New Flat-Faced Human Species Possibly Discovered | Live Science",
+      "width": 820,
+      "height": 820,
+      "sha256": "39d9f0de9490d49de5a70aef0f4a70c491005531a17550a591bb56450e55ba8e"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 183,
+  "paper": 1,
+  "unit": "9.8",
+  "topic": "Health",
+  "title": "Incidence and prevalence",
+  "fossil": false,
+  "recap": "Incidence counts new events over time. Prevalence counts all existing cases in a defined population at a point or period.",
+  "images": [
+    {
+      "slide": 183,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "Incidence and prevalence",
+      "image_id": "183-01",
+      "visual_label": "Epidemiology Bathtub Analogy",
+      "file": "assets/images/183/01-epidemiology-bathtub-analogy.webp",
+      "image_url": "https://media.licdn.com/dms/image/v2/D4E10AQHVOi9fkkqIzw/image-shrink_1280/image-shrink_1280/0/1713569401193?e=2147483647&t=0Uso5gH6wYbZCzO96_F2H0GuvBxbyE18b4mok8mbCXs&v=beta",
+      "source_page": "https://www.linkedin.com/posts/mmblivebio_curious-about-prevalence-vs-incidence-activity-7187230996738572288-TTzv",
+      "source_title": "Curious about \"prevalence\" vs. \"incidence\" in epidemiology? Think of the bathtub analogy: water level = prevalence (current cases), faucet flow = incidence (new cases). For Inflammatory Bowel… | Melius MicroBiomics",
+      "width": 940,
+      "height": 788,
+      "sha256": "c55e20970f74a411b788d29344c19e437906cc80e93972f7158fdba582700844"
+    },
+    {
+      "slide": 183,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "Incidence and prevalence",
+      "image_id": "183-02",
+      "visual_label": "Relationship of Cumulative Incidence to Incidence Rate",
+      "file": "assets/images/183/02-relationship-of-cumulative-incidence-to-incidence-rate.webp",
+      "image_url": "https://www.goldsteinepi.com/blog/therelationshipofcumulativeincidencetoincidencerate/figure1.png",
+      "source_page": "https://www.goldsteinepi.com/blog/therelationshipofcumulativeincidencetoincidencerate/index.html",
+      "source_title": "Neal D. Goldstein, PhD, MBI, FCPP > The relationship of cumulative incidence to incidence rate",
+      "width": 797,
+      "height": 553,
+      "sha256": "de5f6fce7013defb647aa1f6abdd759b2c10944dbbccf1200375bb3b531fbd52"
+    },
+    {
+      "slide": 183,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "Incidence and prevalence",
+      "image_id": "183-03",
+      "visual_label": "Person‑Time at Risk in Cohort Studies",
+      "file": "assets/images/183/03-persontime-at-risk-in-cohort-studies.webp",
+      "image_url": "https://image1.slideserve.com/3192051/person-time-at-risk-exposed-and-unexposed-l.jpg",
+      "source_page": "https://www.slideserve.com/bernie/cross-sectional-studies-son-hee-jung-2013-03-25",
+      "source_title": "PPT - Cross Sectional Studies Son Hee Jung 2013/03/25 PowerPoint Presentation - ID:3192051",
+      "width": 1024,
+      "height": 768,
+      "sha256": "4dcc79bbae565293cb4b8e0352eb57ab65e736b7c5975f05dda87fcc82fd9bb9"
+    },
+    {
+      "slide": 183,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "Incidence and prevalence",
+      "image_id": "183-04",
+      "visual_label": "Shenzhen COVID-19 Onset Timeline",
+      "file": "assets/images/183/04-shenzhen-covid-19-onset-timeline.webp",
+      "image_url": "https://wwwnc.cdc.gov/eid/images/20-0239-F1.jpg",
+      "source_page": "https://wwwnc.cdc.gov/eid/article/26/6/20-0239-f1",
+      "source_title": "Figure - Community Transmission of Severe Acute Respiratory Syndrome Coronavirus 2, Shenzhen, China, 2020 - Volume 26, Number 6—June 2020 - Emerging Infectious Diseases journal - CDC",
+      "width": 900,
+      "height": 546,
+      "sha256": "db2655cca4f9fd7a4c467c29a9f5cd4f080e8fe644cebfbf6f9bbd781f3be419"
+    }
+  ]
+}

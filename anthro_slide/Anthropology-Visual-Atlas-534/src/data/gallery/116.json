@@ -1,0 +1,71 @@
+{
+  "n": 116,
+  "paper": 1,
+  "unit": "5",
+  "topic": "Religion",
+  "title": "Religious specialists",
+  "fossil": false,
+  "recap": "Separate office, possession, acquired skill and attributed harm. A single practitioner may combine roles.",
+  "images": [
+    {
+      "slide": 116,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "Religious specialists",
+      "image_id": "116-01",
+      "visual_label": "Temple Aarti Ritual",
+      "file": "assets/images/116/01-temple-aarti-ritual.webp",
+      "image_url": "https://indiafacts.org/wp-content/uploads/2017/07/yd-10.jpg",
+      "source_page": "https://indiafacts.org/pejawar-swami/",
+      "source_title": "Sri Pejawar Swamiji: A Life Dedicated To Dalit Upliftment And Hindu Unity | IndiaFactsIndiaFacts",
+      "width": 625,
+      "height": 482,
+      "sha256": "a1d88f428d6d4ca4305b0fcf9183e7105dac36421413674fcbf43d53d745dfdf"
+    },
+    {
+      "slide": 116,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "Religious specialists",
+      "image_id": "116-02",
+      "visual_label": "Siberian Shamanic Gathering",
+      "file": "assets/images/116/02-siberian-shamanic-gathering.webp",
+      "image_url": "https://media.snl.no/media/252698/standard_sjamanisme_3.jpg",
+      "source_page": "https://snl.no/sjamanisme",
+      "source_title": "sjamanisme – Store norske leksikon",
+      "width": 1080,
+      "height": 761,
+      "sha256": "5a69399e521eaa07fe113f21a9ebeb6a47bc6a297730fcef234a5c3cfd85535d"
+    },
+    {
+      "slide": 116,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "Religious specialists",
+      "image_id": "116-03",
+      "visual_label": "Baiga Forest Healer",
+      "file": "assets/images/116/03-baiga-forest-healer.webp",
+      "image_url": "https://cdn.shopify.com/s/files/1/0781/7766/5303/files/SEOon_ChatGPT_Image_May_23_2025_06_17_52_PM.png?v=1747999120",
+      "source_page": "https://ayurvance.com/blogs/news/forest-healers-india-baiga-tribes",
+      "source_title": "– Ayurvance",
+      "width": 1080,
+      "height": 720,
+      "sha256": "de53932132edb63c9d68575a0c2942df53762f3ab4002cc44fd5e6d4ccc0538b"
+    },
+    {
+      "slide": 116,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "Religious specialists",
+      "image_id": "116-04",
+      "visual_label": "Evans-Pritchard • fieldwork context",
+      "file": "assets/images/116/04-evans-pritchard-fieldwork-context.webp",
+      "image_url": "https://pbs.twimg.com/media/EqPLi7LVEAAQhFM.jpg",
+      "source_page": "https://x.com/africanindex_/status/1343140918233235462",
+      "source_title": "African Index (@africanindex_) on X",
+      "width": 479,
+      "height": 640,
+      "sha256": "4c16661c50b11b0b11a97ac987cbcd529c6faa0c7c5b9cb4b24236c447a83f3a"
+    }
+  ]
+}

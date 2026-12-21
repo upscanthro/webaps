@@ -1,0 +1,71 @@
+{
+  "n": 244,
+  "paper": 2,
+  "unit": "1.3",
+  "topic": "Ethnoarchaeology",
+  "title": "Which activities leave traces?",
+  "fossil": false,
+  "recap": "An abandoned camp preserves selective debris. Compare decay, cleaning and reuse before matching remains to an economy.",
+  "images": [
+    {
+      "slide": 244,
+      "paper": 2,
+      "unit": "1.3",
+      "slide_title": "Which activities leave traces?",
+      "image_id": "244-01",
+      "visual_label": "Excavated Hearth Pit",
+      "file": "assets/images/244/01-excavated-hearth-pit.webp",
+      "image_url": "https://ems.dimu.org/image/019EBujzCNw3M?dimension=1200x1200",
+      "source_page": "https://digitaltmuseum.no/0210112621021/arkeologisk-utgravning-bosetningsspor",
+      "source_title": "Arkeologisk utgravning, bosetningsspor. -Arkeologisk museum, Universitetet i Stavanger - Foto / DigitaltMuseum",
+      "width": 1080,
+      "height": 720,
+      "sha256": "9d772189d67a969230b3486420811e6b66c21e383c78bda03c984a6efa3f7a22"
+    },
+    {
+      "slide": 244,
+      "paper": 2,
+      "unit": "1.3",
+      "slide_title": "Which activities leave traces?",
+      "image_id": "244-02",
+      "visual_label": "Stone Age Fish Bone Assemblage",
+      "file": "assets/images/244/02-stone-age-fish-bone-assemblage.webp",
+      "image_url": "https://www.lunduniversity.lu.se/sites/www.lunduniversity.lu.se/files/styles/lu_article_medium_desktop_and_tablet/public/fiskben_1_m2_av_647_g_16795.jpg.webp?h=623f249a&itok=dJUSpW9I",
+      "source_page": "https://www.lunduniversity.lu.se/article/fish-accounted-surprisingly-large-part-stone-age-diet",
+      "source_title": "Fish accounted for surprisingly large part of the Stone Age diet | Lund University",
+      "width": 960,
+      "height": 540,
+      "sha256": "e7c21d238294ab9d0a85bec8874ac3651779fe3269e940d36f1584b05c3143a3"
+    },
+    {
+      "slide": 244,
+      "paper": 2,
+      "unit": "1.3",
+      "slide_title": "Which activities leave traces?",
+      "image_id": "244-03",
+      "visual_label": "Community Conservancy Livestock Enclosure",
+      "file": "assets/images/244/03-community-conservancy-livestock-enclosure.webp",
+      "image_url": "https://yale-threesixty.files.svdcdn.com/production/CLAWS-Conservancy_CLAWS.jpg",
+      "source_page": "https://e360.yale.edu/features/africa-community-conservancies",
+      "source_title": "How African Communities Are Taking Lead on Protecting Wildlife - Yale E360",
+      "width": 900,
+      "height": 600,
+      "sha256": "658fbbf6ae281b4a2b78b794749f64e7714064d07793337cab4464fde505cf49"
+    },
+    {
+      "slide": 244,
+      "paper": 2,
+      "unit": "1.3",
+      "slide_title": "Which activities leave traces?",
+      "image_id": "244-04",
+      "visual_label": "Bronze Age Grain Silo Profile",
+      "file": "assets/images/244/04-bronze-age-grain-silo-profile.webp",
+      "image_url": "https://cdn.labrujulaverde.com/wp-content/uploads/2024/06/2024_06_19_poemmelte_04-2.jpg",
+      "source_page": "https://www.labrujulaverde.com/en/2024/06/78-silos-for-storing-grain-and-homes-of-the-builders-of-the-bronze-age-circular-sanctuary-of-pommelte-unearthed-in-germany/",
+      "source_title": "78 Silos for Storing Grain and Homes of the Builders of the Bronze Age Circular Sanctuary of Pömmelte Unearthed in Germany",
+      "width": 1080,
+      "height": 721,
+      "sha256": "830acd85c2fdeaa1ef389587b3cbec49e6a8d090c45c35d7303c3df5594f2f72"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 227,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "The four Daimabad bronzes",
+  "fossil": false,
+  "recap": "Recognise the objects before debating their date. A chance discovery weakens a secure link to any one occupation layer.",
+  "images": [
+    {
+      "slide": 227,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "The four Daimabad bronzes",
+      "image_id": "227-01",
+      "visual_label": "Chariot • driver and bullocks",
+      "file": "assets/images/227/01-chariot-driver-and-bullocks.webp",
+      "image_url": "https://archaeologymag.com/wp-content/uploads/2023/05/Daimabad-_hoard.jpg",
+      "source_page": "https://archaeologymag.com/encyclopedia/daimabad/",
+      "source_title": "Daimabad | Archaeology News Online Magazine",
+      "width": 1024,
+      "height": 768,
+      "sha256": "8f3fc338b79b0885362ec9d98ea3afbcd7fa4efb9c13d4c14021bc516aa93132"
+    },
+    {
+      "slide": 227,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "The four Daimabad bronzes",
+      "image_id": "227-02",
+      "visual_label": "Look for the single horn on the rhino",
+      "file": "assets/images/227/02-look-for-the-single-horn-on-the-rhino.webp",
+      "image_url": "https://fl-i.thgim.com/public/incoming/ymb8vc/article68145484.ece/alternates/FREE_1200/DSC_8107.jpg",
+      "source_page": "https://frontline.thehindu.com/arts-and-culture/national-museum-india-artefacts-jawaharlal-nehru-government-redevelopment/article68144867.ece",
+      "source_title": "Will the plans for a new National Museum put priceless artefacts at risk? - Frontline",
+      "width": 1080,
+      "height": 693,
+      "sha256": "7f017f95232e33674f7488934f751a58155c029b87b312d936ea4e818e1f9778"
+    },
+    {
+      "slide": 227,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "The four Daimabad bronzes",
+      "image_id": "227-03",
+      "visual_label": "Buffalo • paired horns",
+      "file": "assets/images/227/03-buffalo-paired-horns.webp",
+      "image_url": "https://pbs.twimg.com/media/GshTdywXMAASUs4.jpg",
+      "source_page": "https://x.com/ASIGoI/status/1929885080845201653",
+      "source_title": "Archaeological Survey of India (@ASIGoI) on X",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "c6fea857d47eaebd78636d0ab87f88696cf67e261a9c591b79957441059f8533"
+    },
+    {
+      "slide": 227,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "The four Daimabad bronzes",
+      "image_id": "227-04",
+      "visual_label": "Elephant • trunk and wheels",
+      "file": "assets/images/227/04-elephant-trunk-and-wheels.webp",
+      "image_url": "https://www.wisdomlib.org/uploads/photos/bronze-image.jpg",
+      "source_page": "https://www.wisdomlib.org/gallery/new-delhi-harappan-civilisation/8756",
+      "source_title": "Bronze Image [New Delhi Museum—Harappan Civilisation]",
+      "width": 685,
+      "height": 1000,
+      "sha256": "9bf9a2e78856fe5b7905edf9ee774542c30729bad4c9b79d91a4700f3fa96417"
+    }
+  ]
+}

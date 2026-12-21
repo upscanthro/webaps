@@ -1,0 +1,71 @@
+{
+  "n": 231,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Food and burial in Indus society",
+  "fossil": false,
+  "recap": "A cemetery samples particular people. Compare skeletal stress and grave goods with household food remains before inferring inequality.",
+  "images": [
+    {
+      "slide": 231,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Food and burial in Indus society",
+      "image_id": "231-01",
+      "visual_label": "Harappa Archaeobotanical Proportions",
+      "file": "assets/images/231/01-harappa-archaeobotanical-proportions.webp",
+      "image_url": "https://static.cambridge.org/binary/version/id/urn%3Acambridge.org%3Aid%3Abinary%3A20250210185512266-0419%3AS0003598X24001960%3AS0003598X24001960_fig8.png?pub-status=live",
+      "source_page": "https://www.cambridge.org/core/journals/antiquity/article/taphonomy-and-labour-at-the-indus-valley-site-of-harappa-37001300-bc/55810416F25148D686092A0968D5AD6F",
+      "source_title": "Taphonomy and labour at the Indus Valley site of Harappa (3700–1300 BC) | Antiquity | Cambridge Core",
+      "width": 1080,
+      "height": 608,
+      "sha256": "ffb0f3f24cde79ba0d2226f69411503ab5fe42fe842033fd32ae48514d9d9b7a"
+    },
+    {
+      "slide": 231,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Food and burial in Indus society",
+      "image_id": "231-02",
+      "visual_label": "Harappan Zooarchaeological Specimens",
+      "file": "assets/images/231/02-harappan-zooarchaeological-specimens.webp",
+      "image_url": "https://figures.academia-assets.com/57614896/figure_138.jpg",
+      "source_page": "https://www.academia.edu/figures/42119026/figure-138-centrotarsal-and-calcanea-and-calcanea-calcaneum",
+      "source_title": "Figure 138 - from A Study of Animal Utilization Strategies",
+      "width": 1080,
+      "height": 797,
+      "sha256": "dc10f5deed7147174b14aacfb7061eb60d372e6fd4306b8bec49dd8b43ab7ea6"
+    },
+    {
+      "slide": 231,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Food and burial in Indus society",
+      "image_id": "231-03",
+      "visual_label": "Harappan Pottery Assemblage in Burial Pit",
+      "file": "assets/images/231/03-harappan-pottery-assemblage-in-burial-pit.webp",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/80f1/5821334/1a2d9678feb8/pone.0192299.g006.jpg",
+      "source_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5821334/",
+      "source_title": "Archaeological and anthropological studies on the Harappan cemetery of Rakhigarhi, India - PMC",
+      "width": 740,
+      "height": 489,
+      "sha256": "97d3f7213fd124f3decab90d5d33639359aeae763c91aefadd0f674f46525ea4"
+    },
+    {
+      "slide": 231,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Food and burial in Indus society",
+      "image_id": "231-04",
+      "visual_label": "Indus Valley Burial with Pottery",
+      "file": "assets/images/231/04-indus-valley-burial-with-pottery.webp",
+      "image_url": "https://images.livemint.com/img/2021/10/08/960x540/skeleton_1633698586386_1633698596258.JPG",
+      "source_page": "https://www.livemint.com/mint-lounge/ideas/do-you-know-about-these-key-new-discoveries-from-the-old-world-111633697366224.html",
+      "source_title": "Do you know about these key new discoveries from the old world? | Mint",
+      "width": 960,
+      "height": 540,
+      "sha256": "acb6bacda36868aaa64636750bdb5154192ff9b0f7d24243679f054ce0f3fc38"
+    }
+  ]
+}

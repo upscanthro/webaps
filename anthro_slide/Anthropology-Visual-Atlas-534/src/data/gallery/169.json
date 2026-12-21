@@ -1,0 +1,71 @@
+{
+  "n": 169,
+  "paper": 1,
+  "unit": "9.4",
+  "topic": "Chromosomes and genomics",
+  "title": "From genome signal to counselling",
+  "fossil": false,
+  "recap": "A GWAS association can mark a linked region. Evaluate ancestry, effect size and replication before giving it clinical meaning.",
+  "images": [
+    {
+      "slide": 169,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "From genome signal to counselling",
+      "image_id": "169-01",
+      "visual_label": "GWAS Manhattan Plot Highlighting TCL1A",
+      "file": "assets/images/169/01-gwas-manhattan-plot-highlighting-tcl1a.webp",
+      "image_url": "https://weinstocklab.org/images/TCL1A_GWAS.png",
+      "source_page": "https://weinstocklab.org/",
+      "source_title": "index",
+      "width": 820,
+      "height": 686,
+      "sha256": "950dbe3a6e18cb52ca80dccc1d5e521692a7cad823708b07700eeaf141381f07"
+    },
+    {
+      "slide": 169,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "From genome signal to counselling",
+      "image_id": "169-02",
+      "visual_label": "Genome-wide Association Scan Workflow",
+      "file": "assets/images/169/02-genome-wide-association-scan-workflow.webp",
+      "image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fnrg2203/MediaObjects/41576_2008_Article_BFnrg2203_Fig1_HTML.jpg",
+      "source_page": "https://www.nature.com/articles/nrg2203",
+      "source_title": "New links to the pathogenesis of Crohn disease provided by genome-wide association scans | Nature Reviews Genetics",
+      "width": 555,
+      "height": 542,
+      "sha256": "691a46251b3c717471f3587c03366ad861f4317095e5b95d6219d85b9fba3644"
+    },
+    {
+      "slide": 169,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "From genome signal to counselling",
+      "image_id": "169-03",
+      "visual_label": "Forest Plot of Standardized Mean Differences",
+      "file": "assets/images/169/03-forest-plot-of-standardized-mean-differences.webp",
+      "image_url": "https://bookdown.org/content/25561078-f6d8-4a13-b4bd-45ebbc1b05c8/Doing_Meta_Analysis_in_R_files/figure-html/ch08-95-1.png",
+      "source_page": "https://bookdown.org/content/25561078-f6d8-4a13-b4bd-45ebbc1b05c8/forest.html",
+      "source_title": "6 フォレストプロット | Doing Meta-Analysis in R",
+      "width": 1080,
+      "height": 810,
+      "sha256": "5942367cef569b530b42377e53e78d3ffbadcd55400801229a85a68161829df5"
+    },
+    {
+      "slide": 169,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "From genome signal to counselling",
+      "image_id": "169-04",
+      "visual_label": "Genetic Counseling Session",
+      "file": "assets/images/169/04-genetic-counseling-session.webp",
+      "image_url": "https://ik.imagekit.io/fcrtams1i/articles/genetic-counseling-family-planning-discussion-clinic.webp",
+      "source_page": "https://wellri.com/understanding-genetic-counseling-why-it-matters",
+      "source_title": "Genetic Counseling: Your Guide to Informed Health Decisions",
+      "width": 1080,
+      "height": 589,
+      "sha256": "44f828329f4e865d6eca01eb7f4d72f61538e7831f2a66534cb08c07ecc8dbfd"
+    }
+  ]
+}

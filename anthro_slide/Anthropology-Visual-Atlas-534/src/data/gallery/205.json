@@ -1,0 +1,71 @@
+{
+  "n": 205,
+  "paper": 1,
+  "unit": "12",
+  "topic": "Applications",
+  "title": "From a face to a comparison",
+  "fossil": false,
+  "recap": "A facial approximation generates leads. Dental work, radiographs and traceable implants provide more specific comparisons.",
+  "images": [
+    {
+      "slide": 205,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "From a face to a comparison",
+      "image_id": "205-01",
+      "visual_label": "Forensic Facial Reconstruction Model",
+      "file": "assets/images/205/01-forensic-facial-reconstruction-model.webp",
+      "image_url": "https://static.cambridge.org/binary/version/id/urn%3Acambridge.org%3Aid%3Abinary%3A20170301103045782-0540%3A9781139683531%3A07354fig9_2.png?pub-status=live",
+      "source_page": "https://www.cambridge.org/core/books/studies-in-forensic-biohistory/facial-reconstruction-of-famous-historical-figures-between-science-and-art/08D40653F3BFF72DD159749891A7FE6F",
+      "source_title": "Facial Reconstruction of Famous Historical Figures: Between Science and Art (Chapter 9) - Studies in Forensic Biohistory",
+      "width": 728,
+      "height": 946,
+      "sha256": "ea7b5908d2b37d13fdc331d93b6918a023f7be2f28aa9a4c24541e59486684bf"
+    },
+    {
+      "slide": 205,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "From a face to a comparison",
+      "image_id": "205-02",
+      "visual_label": "Forensic Facial Reconstruction Stages",
+      "file": "assets/images/205/02-forensic-facial-reconstruction-stages.webp",
+      "image_url": "https://static.wixstatic.com/media/683256_dfe559acff7344aca8dba0c7f23db65d~mv2.jpg/v1/fill/w_510%2Ch_670%2Cal_c%2Clg_1%2Cq_80/683256_dfe559acff7344aca8dba0c7f23db65d~mv2.jpg",
+      "source_page": "https://www.theperfectvoice.in/post/forensic-facial-reconstruction-bridging-science-and-identity",
+      "source_title": "Forensic Facial Reconstruction: Bridging Science and Identity",
+      "width": 510,
+      "height": 670,
+      "sha256": "280008bd8dc880cc30b9c43b1cececba3c158f89c5068b4c168c5c35c2966554"
+    },
+    {
+      "slide": 205,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "From a face to a comparison",
+      "image_id": "205-03",
+      "visual_label": "Craniofacial Superimposition of January Uprising Remains",
+      "file": "assets/images/205/03-craniofacial-superimposition-of-january-uprising-remai.webp",
+      "image_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1007%2Fs00414-022-02929-4/MediaObjects/414_2022_2929_Fig1_HTML.png",
+      "source_page": "https://link.springer.com/article/10.1007/s00414-022-02929-4",
+      "source_title": "ded craniofacial superimposition validation study: the identification of the leaders and participants of the Polish-Lithuanian January Uprising (1863–1864) | International Journal of Legal Medicine | Springer Nature Link",
+      "width": 1080,
+      "height": 609,
+      "sha256": "556561e2b95efcfb7f286dbef34ccf2728d5ddb3b8e8745a3fab8625078830c1"
+    },
+    {
+      "slide": 205,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "From a face to a comparison",
+      "image_id": "205-04",
+      "visual_label": "Forensic Facial Approximation of Nazlet Khater 2",
+      "file": "assets/images/205/04-forensic-facial-approximation-of-nazlet-khater-2.webp",
+      "image_url": "https://ortogonline.com/doc/pt_br/OrtogOnLineMag/6/_images/NK2_2.jpg",
+      "source_page": "https://ortogonline.com/doc/pt_br/OrtogOnLineMag/6/NazletKhater2.html",
+      "source_title": "A Aproximação Facial do Crânio de Nazlet Khater 2 — documentação OrtogOnLineMag #6",
+      "width": 1080,
+      "height": 689,
+      "sha256": "bda49a95b84284fbe1841806910ad04eec91dbbc5e59d08dc89ffe5b65226d90"
+    }
+  ]
+}

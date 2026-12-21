@@ -1,0 +1,71 @@
+{
+  "n": 196,
+  "paper": 1,
+  "unit": "11.2",
+  "topic": "Population theory",
+  "title": "Why family sizes change",
+  "fossil": false,
+  "recap": "Caldwell asks which way resources flow. Becker asks how household constraints shape choices about family size and investment.",
+  "images": [
+    {
+      "slide": 196,
+      "paper": 1,
+      "unit": "11.2",
+      "slide_title": "Why family sizes change",
+      "image_id": "196-01",
+      "visual_label": "Caldwell’s Wealth Flows Theory of the Demographic Transition",
+      "file": "assets/images/196/01-caldwells-wealth-flows-theory-of-the-demographic-trans.webp",
+      "image_url": "https://www.unm.edu/~hkaplan/LECT24/Trans24-4.jpg",
+      "source_page": "https://www.unm.edu/~hkaplan/LECT24.htm",
+      "source_title": "Demographic Transition",
+      "width": 525,
+      "height": 392,
+      "sha256": "bf2da37d15237eef9214f2f8bc2d032dbe1a0bfdf0cc55f4956c23840f0042a0"
+    },
+    {
+      "slide": 196,
+      "paper": 1,
+      "unit": "11.2",
+      "slide_title": "Why family sizes change",
+      "image_id": "196-02",
+      "visual_label": "Becker’s Quantity–Quality Trade-Off Model",
+      "file": "assets/images/196/02-beckers-quantityquality-trade-off-model.webp",
+      "image_url": "https://image.slideserve.com/506727/why-it-should-becker-s-model-l.jpg",
+      "source_page": "https://www.slideserve.com/tovi/does-large-family-size-reduce-investment-in-children-the-realities-of-the-quantity-quality-trade-off-theory",
+      "source_title": "PPT - Does Large Family Size Reduce Investment in Children? The Realities of the Quantity-Quality Trade-Off Theory PowerPoint Presentation - ID:506727",
+      "width": 1024,
+      "height": 768,
+      "sha256": "545e75c9144f4fa95c1466ba62ecb3211094b86585f2d3e9c40fbb119f168aea"
+    },
+    {
+      "slide": 196,
+      "paper": 1,
+      "unit": "11.2",
+      "slide_title": "Why family sizes change",
+      "image_id": "196-03",
+      "visual_label": "Family Farming in Rural India",
+      "file": "assets/images/196/03-family-farming-in-rural-india.webp",
+      "image_url": "https://www.tarunbharat.net/Encyc/2026/5/20/Untitled-1_202605201616523296_H%40%40IGHT_400_W%40%40IDTH_600.jpg",
+      "source_page": "https://www.tarunbharat.net/Encyc/2026/5/20/dr-babasaheb-ambedkar-krishi-swavalamban-yojana-.html",
+      "source_title": "स्वावलंबी Dr Babasaheb Ambedkar Krishi Swavalamban Yojana, - Tarun Bharat Nagpur",
+      "width": 600,
+      "height": 400,
+      "sha256": "7be02aa46b9f6a5b7c4638beb07988b8fea5462da61c28e9eb7d4bf3f18416d7"
+    },
+    {
+      "slide": 196,
+      "paper": 1,
+      "unit": "11.2",
+      "slide_title": "Why family sizes change",
+      "image_id": "196-04",
+      "visual_label": "Teenage Girls in Classroom",
+      "file": "assets/images/196/04-teenage-girls-in-classroom.webp",
+      "image_url": "https://i0.wp.com/csep.org/wp-content/uploads/2018/03/cue_girls_pakistan_001.jpg?resize=1000%2C540&ssl=1",
+      "source_page": "https://csep.org/blog/teenage-girls-in-india-aspirations-and-reality/",
+      "source_title": "Teenage girls in India: Aspirations and reality - CSEP",
+      "width": 1000,
+      "height": 540,
+      "sha256": "09152833248011eea87cc03d501b6ee475f9b8d07dfcead4f6a06d906bbac7eb"
+    }
+  ]
+}

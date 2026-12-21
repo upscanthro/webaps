@@ -1,0 +1,71 @@
+{
+  "n": 190,
+  "paper": 1,
+  "unit": "10",
+  "topic": "Growth and ageing",
+  "title": "Reading a somatotype",
+  "fossil": false,
+  "recap": "Read 3–5–2 as relative fatness, musculoskeletal robustness and linearity. The middle component is largest.",
+  "images": [
+    {
+      "slide": 190,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Reading a somatotype",
+      "image_id": "190-01",
+      "visual_label": "Somatocharts of Young Swimmers’ Somatotypes",
+      "file": "assets/images/190/01-somatocharts-of-young-swimmers-somatotypes.webp",
+      "image_url": "https://ccd.ucam.edu/visores/17_52/8-1845-en/163070242009_gf5.png",
+      "source_page": "https://ccd.ucam.edu/visores/17_52/8-1845-en/index.html",
+      "source_title": "Anthropometric profile in young swimmers",
+      "width": 877,
+      "height": 607,
+      "sha256": "2f9f68a507323858a4402199eded84d6fc6319f20074dfff36a72786b24915f1"
+    },
+    {
+      "slide": 190,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Reading a somatotype",
+      "image_id": "190-02",
+      "visual_label": "ISAK Level 1 Arm Skinfold Measurement",
+      "file": "assets/images/190/02-isak-level-1-arm-skinfold-measurement.webp",
+      "image_url": "https://unisinos.br/lab/images/thumbs-horizontais/foto_redimensionada.png",
+      "source_page": "https://unisinos.br/lab/cursos/certificacao-internacional-em-cineantropometria-isak-nivel-1-ex122926-00005-1539",
+      "source_title": "Unisinos Lab - Certificação Internacional em Cineantropometria ISAK - Nível 1",
+      "width": 1000,
+      "height": 700,
+      "sha256": "5d3b24b70ecc3aa55d527e7895c471d76576cbee05970661dc8dc315925b7d59"
+    },
+    {
+      "slide": 190,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Reading a somatotype",
+      "image_id": "190-03",
+      "visual_label": "Biepicondylar Humerus Measurement",
+      "file": "assets/images/190/03-biepicondylar-humerus-measurement.webp",
+      "image_url": "https://files.passeidireto.com/0f55b759-46b6-4dbd-bca3-4a7e968a0ff8/bg7.png",
+      "source_page": "https://www.passeidireto.com/arquivo/105949524/medidas-e-avaliacao",
+      "source_title": "Grátis: medidas e Avaliação - Material Claro e Objetivo em PDF para Estudo Rápido",
+      "width": 721,
+      "height": 630,
+      "sha256": "71bbf92266f98f3b3524a7b86dff4ae68a67916fc7fee5be66c4957cfa14b147"
+    },
+    {
+      "slide": 190,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Reading a somatotype",
+      "image_id": "190-04",
+      "visual_label": "Calf Circumference Measurement",
+      "file": "assets/images/190/04-calf-circumference-measurement.webp",
+      "image_url": "https://acdn-us.mitiendanube.com/stores/001/737/128/products/cinta-rosscraft-nutritools-2-f26fe77fe1f2385ea417654639478799-1024-1024.webp",
+      "source_page": "https://www.nutritools.com.ar/productos/cinta-antropometrica-rosscraft-2m-flexible-e-inextensible-isak/",
+      "source_title": "Cinta Antropométrica Rosscraft 2m - Medición Precisa",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "51d86ac45a0f64f2011c94c48555b593baaa856570fc5e2cab3e67e416a50b88"
+    }
+  ]
+}

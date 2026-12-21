@@ -1,0 +1,71 @@
+{
+  "n": 50,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Homo erectus · Turkana Boy",
+  "fossil": true,
+  "recap": "Efficient terrestrial travel becomes plausible. Growth pattern estimates depend on dental and skeletal maturity.",
+  "images": [
+    {
+      "slide": 50,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo erectus · Turkana Boy",
+      "image_id": "050-01",
+      "visual_label": "Turkana Boy Skeleton Exhibit",
+      "file": "assets/images/050/01-turkana-boy-skeleton-exhibit.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Em_-_Homo_erectus%2C_Turkana_boy_-_1.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3AEm_-_Homo_erectus%2C_Turkana_boy_-_1.jpg",
+      "source_title": "File:Em - Homo erectus, Turkana boy - 1.jpg - Wikimedia Commons",
+      "width": 667,
+      "height": 1000,
+      "sha256": "e08ee31b0292069a97b351cc58421bcfc7fe1033f78aae28781faf7f779b0023"
+    },
+    {
+      "slide": 50,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo erectus · Turkana Boy",
+      "image_id": "050-02",
+      "visual_label": "Turkana Boy Skull Cast",
+      "file": "assets/images/050/02-turkana-boy-skull-cast.webp",
+      "image_url": "https://ids.si.edu/ids/deliveryService/id/ark%3A/65665/m3b6da0e403717446aaef503b566feb387",
+      "source_page": "https://www.si.edu/object/knm-wt-15000a-knm-wt-15000-turkana-boy-human-fossil%3Anmnheducation_13109587",
+      "source_title": "KNM-WT 15000A, KNM-WT 15000, Turkana Boy, Human Fossil | Smithsonian Institution",
+      "width": 1080,
+      "height": 717,
+      "sha256": "b7c904fd60c92a6293d0bca86af47cf4beb6d63f620cab94421ca0b146e67804"
+    },
+    {
+      "slide": 50,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo erectus · Turkana Boy",
+      "image_id": "050-03",
+      "visual_label": "Leakey and Kimeu at Lake Turkana",
+      "file": "assets/images/050/03-leakey-and-kimeu-at-lake-turkana.webp",
+      "image_url": "https://cdn.quillette.com/2022/01/Screen-Shot-2022-01-09-at-5.34.05-PM.png",
+      "source_page": "https://quillette.com/2022/01/10/remembering-richard-leakey-1944-2022-the-last-victorian-scientist/",
+      "source_title": "Remembering Richard Leakey (1944–2022), the Last...",
+      "width": 876,
+      "height": 586,
+      "sha256": "59e2e99f7087b59ee97fadce23b1728874d89498968efc40715522b17e9c49de"
+    },
+    {
+      "slide": 50,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo erectus · Turkana Boy",
+      "image_id": "050-04",
+      "visual_label": "Hominin Skeletal Proportions Comparison",
+      "file": "assets/images/050/04-hominin-skeletal-proportions-comparison.webp",
+      "image_url": "https://image1.slideserve.com/3327317/slide33-l.jpg",
+      "source_page": "https://www.slideserve.com/shyla/homo-ergaster-wt-15000-nariokotome-kenya-1-6-mya",
+      "source_title": "PPT - Homo ergaster WT 15000 Nariokotome, Kenya 1.6 mya PowerPoint Presentation - ID:3327317",
+      "width": 1024,
+      "height": 768,
+      "sha256": "9a4dc8ae75cec0a2c1eb4ed472336466ded0a4c772966722e4c04afcbf771b0c"
+    }
+  ]
+}

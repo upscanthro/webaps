@@ -1,0 +1,71 @@
+{
+  "n": 132,
+  "paper": 1,
+  "unit": "6h",
+  "topic": "Interpretation and symbols",
+  "title": "Geertz and the Balinese cockfight",
+  "fossil": false,
+  "recap": "A high-stakes match stages relationships between men and groups. Thick description explains why the stakes matter.",
+  "images": [
+    {
+      "slide": 132,
+      "paper": 1,
+      "unit": "6h",
+      "slide_title": "Geertz and the Balinese cockfight",
+      "image_id": "132-01",
+      "visual_label": "Balinese Portrait with Rooster",
+      "file": "assets/images/132/01-balinese-portrait-with-rooster.webp",
+      "image_url": "https://media.foodandtravel.mx/wp-content/uploads/2023/04/David-Lazar-hombre-con-gallo.jpg",
+      "source_page": "https://foodandtravel.mx/viajes/destinos-del-mundo/siente-la-magia-del-sudeste-asiatico-con-las-fotos-de-david-lazar/",
+      "source_title": "Siente la magia del Sudeste Asiático con las fotos de David Lazar",
+      "width": 1080,
+      "height": 721,
+      "sha256": "d16b5cb96f8ef6f0dce5bba709e7dab8c3381a770050dbc02ffb371bc98f7b9e"
+    },
+    {
+      "slide": 132,
+      "paper": 1,
+      "unit": "6h",
+      "slide_title": "Geertz and the Balinese cockfight",
+      "image_id": "132-02",
+      "visual_label": "Balinese Temple Ceremony",
+      "file": "assets/images/132/02-balinese-temple-ceremony.webp",
+      "image_url": "https://cdn.shopify.com/s/files/1/0745/2180/5042/files/Pagerwesi.png?v=1768397021",
+      "source_page": "https://www.trappetravel.com/blogs/news/bali-festivals",
+      "source_title": "– TRAppe",
+      "width": 600,
+      "height": 400,
+      "sha256": "683d1dd74d1c67fddbfd4f2c9d0139718ff790f5cf1b5ae0b06b69382241111e"
+    },
+    {
+      "slide": 132,
+      "paper": 1,
+      "unit": "6h",
+      "slide_title": "Geertz and the Balinese cockfight",
+      "image_id": "132-03",
+      "visual_label": "Rooster Cages in Tenganan Village",
+      "file": "assets/images/132/03-rooster-cages-in-tenganan-village.webp",
+      "image_url": "https://www.underwater.org/mermaid/Indonesia/Tenganan/20181120_CLR_3323-800.jpg",
+      "source_page": "https://www.underwater.org/mermaid/Indonesia/Tenganan/index.html",
+      "source_title": "Indonesia photo gallery: Tenganan Village",
+      "width": 900,
+      "height": 600,
+      "sha256": "5da7a8973782e494933e3fbf6a4767fb2f5a9937010be032472c6308b5883d27"
+    },
+    {
+      "slide": 132,
+      "paper": 1,
+      "unit": "6h",
+      "slide_title": "Geertz and the Balinese cockfight",
+      "image_id": "132-04",
+      "visual_label": "Clifford Geertz in Academic Setting",
+      "file": "assets/images/132/04-clifford-geertz-in-academic-setting.webp",
+      "image_url": "https://storage.lib.uchicago.edu/ucpa/series1/derivatives_series1/apf1-06276r.jpg",
+      "source_page": "https://photoarchive.lib.uchicago.edu/db.xqy?show=browse1.xml%7C1026",
+      "source_title": "Geertz, Clifford : Photographic Archive : The University of Chicago",
+      "width": 1000,
+      "height": 682,
+      "sha256": "a7da05e638b21b9627b440ad62ed78df6f54858f1440d0421dcfe8b29ee813f6"
+    }
+  ]
+}

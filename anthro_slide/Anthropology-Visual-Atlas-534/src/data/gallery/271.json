@@ -1,0 +1,71 @@
+{
+  "n": 271,
+  "paper": 2,
+  "unit": "4",
+  "topic": "Indian anthropology",
+  "title": "Applied work in tribal India",
+  "fossil": false,
+  "recap": "Compare movement history and survey, Lodha rehabilitation and policy analysis. Ask whose interests a project serves.",
+  "images": [
+    {
+      "slide": 271,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Applied work in tribal India",
+      "image_id": "271-01",
+      "visual_label": "Birsa Munda Memorial Statue in Ranchi",
+      "file": "assets/images/271/01-birsa-munda-memorial-statue-in-ranchi.webp",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2021/11/15/50b127600ddb8243147570b2219de41d_original.jpg?impolicy=abp_cdn&imwidth=720",
+      "source_page": "https://www.abplive.com/states/jharkhand/pm-narendra-modi-inaugurates-museum-in-memory-of-tribal-freedom-fighter-birsa-munda-ranchi-jharkhand-know-in-details-1998334",
+      "source_title": "Modi inaugurates museum in memory of tribal freedom fighter Birsa Munda Ranchi Jharkhand, know in details | Tribal Pride Day: कई मायनों में अनूठा है रांची में बना बिरसा मुंडा स्मृति संग्रहालय, पीएम मोदी ने किया उद्घाटन",
+      "width": 720,
+      "height": 540,
+      "sha256": "b9bf2fafec8ae4e440809bf04d09f471ace3f1aa3e4dfd3d4deda2d5cb3fe565"
+    },
+    {
+      "slide": 271,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Applied work in tribal India",
+      "image_id": "271-02",
+      "visual_label": "Lodha Family Processing Sal Leaves",
+      "file": "assets/images/271/02-lodha-family-processing-sal-leaves.webp",
+      "image_url": "https://indienhilfe-herrsching.de/sites/default/files/Bilder/Fotos-Infobriefe/som24-KJKS-Lodha-Familie.jpg",
+      "source_page": "https://indienhilfe-herrsching.de/Adivasi",
+      "source_title": "Adivasi | Indienhilfe e.V. Herrsching",
+      "width": 1080,
+      "height": 720,
+      "sha256": "e4b231a54eb300914c3a6da8aeef3daca52a28bd390a1b19081934b72528e39d"
+    },
+    {
+      "slide": 271,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Applied work in tribal India",
+      "image_id": "271-03",
+      "visual_label": "A Philosophy for NEFA Cover",
+      "file": "assets/images/271/03-a-philosophy-for-nefa-cover.webp",
+      "image_url": "https://cdn.ibpbooks.com/images/sdf/philosophy-for-nefa-reprint-edition.jpg",
+      "source_page": "https://www.ibpbooks.in/philosophy-for-nefa-reprint-edition-first-published-in-1960-by-government-of-assam/p/31276",
+      "source_title": "Philosophy for NEFA (Reprint Edition, first published in 1960 by Government of Assam) - Indian books and Periodicals",
+      "width": 634,
+      "height": 1000,
+      "sha256": "295c26b781581db229e40a74659aaf95d2948fcb68c47252e90510f1837d58ad"
+    },
+    {
+      "slide": 271,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Applied work in tribal India",
+      "image_id": "271-04",
+      "visual_label": "Tribal Museum Corridor",
+      "file": "assets/images/271/04-tribal-museum-corridor.webp",
+      "image_url": "https://media-cdn.tripadvisor.com/media/photo-s/1b/38/1e/9e/tribal-museum.jpg",
+      "source_page": "https://www.tripadvisor.com/Attraction_Review-g319726-d8425015-Reviews-Madhya_Pradesh_Tribal_Museum-Bhopal_Bhopal_District_Madhya_Pradesh.html",
+      "source_title": "Madhya Pradesh Tribal Museum - All You SHOULD Know Before Going 2026 (with Reviews)",
+      "width": 550,
+      "height": 413,
+      "sha256": "84c2120470cc65e7f8f1fb25cffe43aa763c7642e9bbe8a13849311d6fec6fe5"
+    }
+  ]
+}

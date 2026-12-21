@@ -1,0 +1,71 @@
+{
+  "n": 114,
+  "paper": 1,
+  "unit": "5",
+  "topic": "Religion",
+  "title": "Sacred space and myth",
+  "fossil": false,
+  "recap": "A shrine marks space, a myth supplies a charter and a performance renews shared obligations.",
+  "images": [
+    {
+      "slide": 114,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "Sacred space and myth",
+      "image_id": "114-01",
+      "visual_label": "Durkheim’s Religious Framework",
+      "file": "assets/images/114/01-durkheims-religious-framework.webp",
+      "image_url": "https://www.sociologyguide.com/assets/images/thinkers-img3.jpg",
+      "source_page": "https://www.sociologyguide.com/thinkers/Durkheim.php",
+      "source_title": "Emile Durkheim – Suicide, Social Facts, Anomie & Functionalism | Sociology Guide",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "f13a95ee8b6a60dc6ba60e7196d6a39d68a487f86818d02f16ae01c8209a9a8f"
+    },
+    {
+      "slide": 114,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "Sacred space and myth",
+      "image_id": "114-02",
+      "visual_label": "Bora Ceremony Egg Gathering",
+      "file": "assets/images/114/02-bora-ceremony-egg-gathering.webp",
+      "image_url": "https://iiif.wellcomecollection.org/image/b33187666_0001.jp2/full/1024%2C759/0/default.jpg",
+      "source_page": "https://wellcomecollection.org/works/g8dq28am",
+      "source_title": "M0005257: Bora ceremony, Wailwan land, near the Macquarie River, Australia, 1898 | Wellcome Collection",
+      "width": 1024,
+      "height": 759,
+      "sha256": "5e37c4cb2bf7c7457425581d615a2eff9de7b4941a56043a06067037ad05b1f4"
+    },
+    {
+      "slide": 114,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "Sacred space and myth",
+      "image_id": "114-03",
+      "visual_label": "Trobriand Canoe Ceremony",
+      "file": "assets/images/114/03-trobriand-canoe-ceremony.webp",
+      "image_url": "https://cloudfront-us-east-1.images.arcpublishing.com/infobae/32NUD2S3LFDWXAJDRCCWRP7JUI.jpg",
+      "source_page": "https://www.infobae.com/leamos/2022/09/18/invento-la-antropologia-moderna-valoro-las-culturas-indigenas-pero-en-la-intimidad-estaba-hastiado-de-los-salvajes-el-lado-b-de-malinowski/",
+      "source_title": "Inventó la Antropología moderna, valoró las culturas indígenas, pero en la intimidad estaba hastiado de los “salvajes”: el lado B de Malinowski - Infobae",
+      "width": 1080,
+      "height": 608,
+      "sha256": "509d7c84d268aab7055247d43c959abc878cfb3ec610cb680c36047c51f2433c"
+    },
+    {
+      "slide": 114,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "Sacred space and myth",
+      "image_id": "114-04",
+      "visual_label": "Navratri Pilgrimage at a White Temple Entrance",
+      "file": "assets/images/114/04-navratri-pilgrimage-at-a-white-temple-entrance.webp",
+      "image_url": "https://spiderimg.amarujala.com/assets/images/2023/03/22/whatsapp-image-2023-03-22-at-130319_641ae3cf65db0.jpeg",
+      "source_page": "https://www.amarujala.com/photo-gallery/rajasthan/chaitra-navratri-2023-rajasthan-famous-mata-temples-tripura-sundari-shaktipeeth-2023-03-22",
+      "source_title": "Navratri:राजस्थान के प्रसिद्ध 9 माता मंदिर, शक्तिपीठों से लेकर अग्निस्नान और चूहों वाली देवी के दर्शन करें - Chaitra Navratri 2023 Rajasthan Famous Mata Temples Tripura Sundari Shaktipeeth - Amar Ujala Hindi News Live",
+      "width": 1080,
+      "height": 810,
+      "sha256": "45c4936df520eb6143f39357c296fd8306de788faa5e97a7ffae45f751baa3fe"
+    }
+  ]
+}

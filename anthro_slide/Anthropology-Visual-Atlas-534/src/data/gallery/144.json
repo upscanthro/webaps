@@ -1,0 +1,71 @@
+{
+  "n": 144,
+  "paper": 1,
+  "unit": "8a",
+  "topic": "Fieldwork",
+  "title": "What goes in a field diary?",
+  "fossil": false,
+  "recap": "If elders claim equal shares, record serving order and portions. Ask privately about guests and special occasions.",
+  "images": [
+    {
+      "slide": 144,
+      "paper": 1,
+      "unit": "8a",
+      "slide_title": "What goes in a field diary?",
+      "image_id": "144-01",
+      "visual_label": "Fieldwork Notebooks from Zambia",
+      "file": "assets/images/144/01-fieldwork-notebooks-from-zambia.webp",
+      "image_url": "https://blogs.lib.umich.edu/sites/default/files/exhibits/zambiafieldnotes2.jpg",
+      "source_page": "https://blogs.lib.umich.edu/beyond-reading-room/eleanor-burke-leacock-feminist-anthropologist",
+      "source_title": "Eleanor Burke Leacock, Feminist Anthropologist",
+      "width": 577,
+      "height": 1080,
+      "sha256": "270f3241b06954c31a2638cc1b1124bae8b94ea4c5bc739aa197b0aa3b915237"
+    },
+    {
+      "slide": 144,
+      "paper": 1,
+      "unit": "8a",
+      "slide_title": "What goes in a field diary?",
+      "image_id": "144-02",
+      "visual_label": "Field Recording with the Tsimane’ Tribe",
+      "file": "assets/images/144/02-field-recording-with-the-tsimane-tribe.webp",
+      "image_url": "https://imageio.forbes.com/specials-images/imageserve/5d8641e018444200084e1956/0x0.jpg?fit=bounds&format=jpg&height=900&width=1600",
+      "source_page": "https://www.forbes.com/sites/evaamsen/2019/09/21/this-remote-bolivian-tribe-does-not-hear-pitch-the-same-way-we-do/",
+      "source_title": "This Remote Bolivian Tribe Does Not Hear Pitch The Same Way Most People Do",
+      "width": 1080,
+      "height": 720,
+      "sha256": "9c8cfa91b0fc319f55c8d61095771bced099cbec765eb8277147f7420cbbc434"
+    },
+    {
+      "slide": 144,
+      "paper": 1,
+      "unit": "8a",
+      "slide_title": "What goes in a field diary?",
+      "image_id": "144-03",
+      "visual_label": "Fieldwork in Chaglagam, 2008",
+      "file": "assets/images/144/03-fieldwork-in-chaglagam-2008.webp",
+      "image_url": "https://research.iitgn.ac.in/ehrg/assets/images/chaglagam-2009.jpg",
+      "source_page": "https://research.iitgn.ac.in/ehrg/gallery.html",
+      "source_title": "Gallery",
+      "width": 720,
+      "height": 540,
+      "sha256": "7908d8a5dd3990eda7a09c81c8e247ff3d5902bd8ded51d4fdad67fa2780482a"
+    },
+    {
+      "slide": 144,
+      "paper": 1,
+      "unit": "8a",
+      "slide_title": "What goes in a field diary?",
+      "image_id": "144-04",
+      "visual_label": "Observation Protocol Example",
+      "file": "assets/images/144/04-observation-protocol-example.webp",
+      "image_url": "https://i.pinimg.com/originals/00/80/6d/00806df014edae768807cf9011b69549.jpg",
+      "source_page": "https://educationsurvey.steelcase.com/template/field-notes-template.html",
+      "source_title": "Field Notes Template - Employee Onboarding Template",
+      "width": 1024,
+      "height": 768,
+      "sha256": "6efab9c90efb620570643af1e181619f174a82a1357d9bf9ba1d05945fa10765"
+    }
+  ]
+}

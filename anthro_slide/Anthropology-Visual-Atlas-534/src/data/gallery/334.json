@@ -1,0 +1,71 @@
+{
+  "n": 334,
+  "paper": 2,
+  "unit": "9.3",
+  "topic": "Regionalism and movements",
+  "title": "How a movement becomes political",
+  "fossil": false,
+  "recap": "Trace an issue from land or language to leadership and institutions. Compare formal concessions with who benefits afterward.",
+  "images": [
+    {
+      "slide": 334,
+      "paper": 2,
+      "unit": "9.3",
+      "slide_title": "How a movement becomes political",
+      "image_id": "334-01",
+      "visual_label": "Adivasi Aakrosh Rally in Ranchi",
+      "file": "assets/images/334/01-adivasi-aakrosh-rally-in-ranchi.webp",
+      "image_url": "https://images.catchnews.com/upload/2016/10/24/adivasi-rally-embed-1-dsc-2000.jpg",
+      "source_page": "https://www.catchnews.com/india-news/3-police-firings-7-deaths-is-jharkhand-govt-at-war-with-tribals-1477330122.html",
+      "source_title": "3 police firings, 7 deaths: Is Jharkhand govt at war with tribals? | Catch News",
+      "width": 730,
+      "height": 419,
+      "sha256": "ca90cdd021d02b44e13500ffd586e5faf061beab7b47bb70e5af89f7c5b2dc0b"
+    },
+    {
+      "slide": 334,
+      "paper": 2,
+      "unit": "9.3",
+      "slide_title": "How a movement becomes political",
+      "image_id": "334-02",
+      "visual_label": "Founding of the Adivasi Mahasabha, 1939",
+      "file": "assets/images/334/02-founding-of-the-adivasi-mahasabha-1939.webp",
+      "image_url": "https://journals.openedition.org/samaj/docannexe/image/9010/img-1-small580.jpg",
+      "source_page": "https://journals.openedition.org/samaj/9010",
+      "source_title": "From Performance to Literature and Cinema: Adivasi Art and Activism, with a Focus on Eastern India",
+      "width": 580,
+      "height": 442,
+      "sha256": "0138741f7cc96df8330ebc6c329a324ede64ae85a00572353c482784397b791d"
+    },
+    {
+      "slide": 334,
+      "paper": 2,
+      "unit": "9.3",
+      "slide_title": "How a movement becomes political",
+      "image_id": "334-03",
+      "visual_label": "Map of Jharkhand State",
+      "file": "assets/images/334/03-map-of-jharkhand-state.webp",
+      "image_url": "https://www.tamera.fr/sites/default/files/inline-images/photo_2_carte_jharkhand_avec_etats_limitrophes.jpg",
+      "source_page": "https://www.tamera.fr/blog/himalaya-et-inde/peuples-et-fetes-du-jharkhand-en-inde-orientale",
+      "source_title": "Peuples et fêtes du Jharkhand - Tamera",
+      "width": 1080,
+      "height": 804,
+      "sha256": "99563f2556aa6533020e61b6730aa60666e89020ea33d7f480eca9f70fff10b4"
+    },
+    {
+      "slide": 334,
+      "paper": 2,
+      "unit": "9.3",
+      "slide_title": "How a movement becomes political",
+      "image_id": "334-04",
+      "visual_label": "Tribal Gram Sabha Rights Plaque",
+      "file": "assets/images/334/04-tribal-gram-sabha-rights-plaque.webp",
+      "image_url": "https://images.indianexpress.com/2020/12/jharkhand.jpg?resize=728",
+      "source_page": "https://indianexpress.com/article/explained/explained-what-is-pathalgadi-movement-and-what-is-the-jmm-govts-stand-on-this-7114979/",
+      "source_title": "What is the Pathalgadi movement, and how did it begin?",
+      "width": 1080,
+      "height": 600,
+      "sha256": "c5e04c4adc390958333806b7cdb4f0c46a56a6b4e42a9abf0f06cc37ad901986"
+    }
+  ]
+}

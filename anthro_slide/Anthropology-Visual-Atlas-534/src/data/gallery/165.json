@@ -1,0 +1,71 @@
+{
+  "n": 165,
+  "paper": 1,
+  "unit": "9.4",
+  "topic": "Chromosomes and genomics",
+  "title": "Sex chromosome variation",
+  "fossil": false,
+  "recap": "A chromosome count identifies a complement. Mosaicism and variable gene expression complicate predictions for an individual.",
+  "images": [
+    {
+      "slide": 165,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Sex chromosome variation",
+      "image_id": "165-01",
+      "visual_label": "Turner’s Syndrome Karyotype 45,XO",
+      "file": "assets/images/165/01-turners-syndrome-karyotype-45-xo.webp",
+      "image_url": "https://iiif.wellcomecollection.org/image/B0000252/full/full/0/default.jpg",
+      "source_page": "https://wellcomecollection.org/works/pntmtsxu/images?id=ncsqys6n",
+      "source_title": "idely spaced nipples with shield chest, primary amenorrhea, sexual infantilism and sterility. The ovaries are reduced to fibrous streaks. Also known as XO syndrome or ovarian short-stature syndrome. | Wellcome Collection",
+      "width": 1080,
+      "height": 983,
+      "sha256": "044eb46176a064cb02719bb4ad7d3bdf833a5312957c229c73d16f85adcc00d7"
+    },
+    {
+      "slide": 165,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Sex chromosome variation",
+      "image_id": "165-02",
+      "visual_label": "Human 47,XXY Karyotype",
+      "file": "assets/images/165/02-human-47-xxy-karyotype.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Human_chromosomesXXY02.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3AHuman_chromosomesXXY02.png",
+      "source_title": "File:Human chromosomesXXY02.png - Wikimedia Commons",
+      "width": 1080,
+      "height": 859,
+      "sha256": "bbb0aef7e5e2b67beac011b09bf38f2f8d47a8623289f365a5b4e6967b652f08"
+    },
+    {
+      "slide": 165,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Sex chromosome variation",
+      "image_id": "165-03",
+      "visual_label": "Triple-X Chromosome Aberration Karyotype",
+      "file": "assets/images/165/03-triple-x-chromosome-aberration-karyotype.webp",
+      "image_url": "https://iiif.wellcomecollection.org/image/B0000254.jpg/full/full/0/default.jpg",
+      "source_page": "https://wellcomecollection.org/works/tdzsxrk2",
+      "source_title": "Triple-X chromosome aberration karyotype | Wellcome Collection",
+      "width": 1079,
+      "height": 1000,
+      "sha256": "b1a09bbe1cde20ae155124d2ee6519d49643290e135fa6328b40e57b89579f4d"
+    },
+    {
+      "slide": 165,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Sex chromosome variation",
+      "image_id": "165-04",
+      "visual_label": "47,XYY Karyotype Illustration",
+      "file": "assets/images/165/04-47-xyy-karyotype-illustration.webp",
+      "image_url": "https://iiif.wellcomecollection.org/image/B0000255/full/760%2C/0/default.jpg",
+      "source_page": "https://wellcomecollection.org/works/qw9y2h2q",
+      "source_title": "XYY syndrome karyotype 46,XYY | Wellcome Collection",
+      "width": 760,
+      "height": 724,
+      "sha256": "2694cb941864e00aae6241ffd6647d50cc6fdb0dded288e01734aa61c2b8b221"
+    }
+  ]
+}

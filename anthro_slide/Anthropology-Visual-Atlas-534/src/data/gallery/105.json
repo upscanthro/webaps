@@ -1,0 +1,71 @@
+{
+  "n": 105,
+  "paper": 1,
+  "unit": "3",
+  "topic": "Economy",
+  "title": "Kula exchange",
+  "fossil": false,
+  "recap": "Red goes clockwise. White returns the other way. Each transfer keeps a partnership alive.",
+  "images": [
+    {
+      "slide": 105,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Kula exchange",
+      "image_id": "105-01",
+      "visual_label": "Soulava • red shell necklaces move clockwise",
+      "file": "assets/images/105/01-soulava-red-shell-necklaces-move-clockwise.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/National_Museum_of_Ethnology%2C_Osaka_-_Shell_necklace_used_for_Kula_exchange_%28soulava%29_-_Trobriand_islands_in_Papua_New_Guinea_-_Made_in_the_latter_half_of_19th_Century_-_George_Brown_Collection.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3ANational_Museum_of_Ethnology%2C_Osaka_-_Shell_necklace_used_for_Kula_exchange_%28soulava%29_-_Trobriand_islands_in_Papua_New_Guinea_-_Made_in_the_latter_half_of_19th_Century_-_George_Brown_Collection.jpg",
+      "source_title": "le:National Museum of Ethnology, Osaka - Shell necklace used for Kula exchange (soulava) - Trobriand islands in Papua New Guinea - Made in the latter half of 19th Century - George Brown Collection.jpg - Wikimedia Commons",
+      "width": 653,
+      "height": 1000,
+      "sha256": "b49f2385656170424b3334aa529ab731fb3e12afe83135565cf040f2a0e0488e"
+    },
+    {
+      "slide": 105,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Kula exchange",
+      "image_id": "105-02",
+      "visual_label": "Mwali • white shell armbands return anticlockwise",
+      "file": "assets/images/105/02-mwali-white-shell-armbands-return-anticlockwise.webp",
+      "image_url": "https://web.prm.ox.ac.uk/LGweb/images/1933_40_18.jpg",
+      "source_page": "https://web.prm.ox.ac.uk/LGweb/body/1933_40_18.htm",
+      "source_title": "1933.40.18 - Pitt Rivers Museum",
+      "width": 600,
+      "height": 484,
+      "sha256": "8332449b454df088dd678808c920682d1a971a4ba35245cbe35b89e0432aa059"
+    },
+    {
+      "slide": 105,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Kula exchange",
+      "image_id": "105-03",
+      "visual_label": "Trace the two circuits around the Massim",
+      "file": "assets/images/105/03-trace-the-two-circuits-around-the-massim.webp",
+      "image_url": "https://i0.wp.com/geraldrknight.com/wp-content/uploads/2020/12/The-Kula-Ring.jpg?resize=720%2C434&ssl=1",
+      "source_page": "https://geraldrknight.com/2020/12/28/the-kula-ring/",
+      "source_title": "The Kula Ring - Gerald R. Knight",
+      "width": 720,
+      "height": 434,
+      "sha256": "fb04626b1a10e3503fab67c175d981335d42097833b17d206a8cd7fa666e066f"
+    },
+    {
+      "slide": 105,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Kula exchange",
+      "image_id": "105-04",
+      "visual_label": "Sailing connects exchange partners",
+      "file": "assets/images/105/04-sailing-connects-exchange-partners.webp",
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2017/themythoflan.jpg",
+      "source_page": "https://phys.org/news/2017-10-myth-language-history-languages.html",
+      "source_title": "The 'myth' of language history: Languages do not share a single history",
+      "width": 800,
+      "height": 480,
+      "sha256": "08c27d6ce5a91eee681aacf24b805e681ded573da33b31317e0f31b33e00e7c6"
+    }
+  ]
+}

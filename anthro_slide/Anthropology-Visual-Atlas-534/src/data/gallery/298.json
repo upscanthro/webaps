@@ -1,0 +1,71 @@
+{
+  "n": 298,
+  "paper": 2,
+  "unit": "6.3",
+  "topic": "Development and forests",
+  "title": "Cernea’s eight displacement risks",
+  "fossil": false,
+  "recap": "Landlessness, joblessness, homelessness, marginalisation, food insecurity, morbidity, lost commons and social disarticulation require different remedies.",
+  "images": [
+    {
+      "slide": 298,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Cernea’s eight displacement risks",
+      "image_id": "298-01",
+      "visual_label": "Overlooking the Sardar Sarovar Dam Construction",
+      "file": "assets/images/298/01-overlooking-the-sardar-sarovar-dam-construction.webp",
+      "image_url": "https://www.culturalsurvival.org/sites/default/files/styles/image_540x337/public/download%20%2825%29.jpg?itok=SopERlSS",
+      "source_page": "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/displacement-and-development-construction-sardar-dam",
+      "source_title": "Displacement and Development: Construction of the Sardar Dam | Cultural Survival",
+      "width": 900,
+      "height": 674,
+      "sha256": "5b673fbfab1f0e318b5ff557ea49e09577c3472754b088001b7d889cd3328855"
+    },
+    {
+      "slide": 298,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Cernea’s eight displacement risks",
+      "image_id": "298-02",
+      "visual_label": "Submerged Lohari Village in Uttarakhand",
+      "file": "assets/images/298/02-submerged-lohari-village-in-uttarakhand.webp",
+      "image_url": "https://www.newsclick.in/sites/default/files/styles/amp_1200x675_16_9/public/2022-05/An%20ariel%20view%20of%20the%20submerged%20Lohari%20village%20in%20Dehradun%20district%20of%20Uttarakhand%20%281%29.jpg?itok=qmcE1R32",
+      "source_page": "https://www.newsclick.in/uttarakhand-displaced-dam-lohari-residents-left-astray",
+      "source_title": "Uttarakhand: Displaced for Dam, Lohari Residents Left Astray | NewsClick",
+      "width": 1080,
+      "height": 608,
+      "sha256": "983e3b01b6751afe6ea6f7261eed1110c32fa433212f1f2d07f825f6480dc607"
+    },
+    {
+      "slide": 298,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Cernea’s eight displacement risks",
+      "image_id": "298-03",
+      "visual_label": "R&R Colony for Polavaram Displaced Families",
+      "file": "assets/images/298/03-r-r-colony-for-polavaram-displaced-families.webp",
+      "image_url": "https://static.wixstatic.com/media/64f0f1_59cd3d71797d4bc4b3884857d9357f0d~mv2.jpg/v1/fill/w_1450%2Ch_700%2Cq_90%2Cenc_avif%2Cquality_auto/64f0f1_59cd3d71797d4bc4b3884857d9357f0d~mv2.jpg",
+      "source_page": "https://www.kmvprojects.com/building-factories/r%26r-colony-for-polavaram-displaced-families-%2C-east-godavari-district%2C-andhra-pradesh",
+      "source_title": "R&R Colony for Polavaram displaced families , East Godavari district, Andhra Pradesh",
+      "width": 1080,
+      "height": 521,
+      "sha256": "4fa31c01a0aa17d93cda609c31708b69666cd112cae6bf8af72d38fbd3422630"
+    },
+    {
+      "slide": 298,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Cernea’s eight displacement risks",
+      "image_id": "298-04",
+      "visual_label": "Empowering Tribal Women Through Forest Land Rights",
+      "file": "assets/images/298/04-empowering-tribal-women-through-forest-land-rights.webp",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/27-04-23_tribal%20woman.jpg/image770x420cropped.jpg",
+      "source_page": "https://news.un.org/hi/story/2023/04/1067902",
+      "source_title": "‘भूमिहीन से भू-स्वामी’: आदिवासी समुदायों को उनके अधिकार दिलाने के प्रयास | Landless to landowners: helping Tribal communities claim their rights संयुक्त राष्ट्र समाचार",
+      "width": 770,
+      "height": 420,
+      "sha256": "cd4b8033ca84eb48d309396124f4320b644220d2714e8931cc399899864435a3"
+    }
+  ]
+}

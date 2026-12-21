@@ -1,0 +1,71 @@
+{
+  "n": 331,
+  "paper": 2,
+  "unit": "9.2",
+  "topic": "Anthropology in development",
+  "title": "Tribal research and impact assessment",
+  "fossil": false,
+  "recap": "Return findings in an accessible language. A community correction can change the impact boundary or reveal an overlooked resource.",
+  "images": [
+    {
+      "slide": 331,
+      "paper": 2,
+      "unit": "9.2",
+      "slide_title": "Tribal research and impact assessment",
+      "image_id": "331-01",
+      "visual_label": "Community Water Outreach in Tripura",
+      "file": "assets/images/331/01-community-water-outreach-in-tripura.webp",
+      "image_url": "https://horizons.tatatrusts.org/2025/december/images/cover-story/neha-singh.webp",
+      "source_page": "https://horizons.tatatrusts.org/2025/december/tata-trusts-horizons-protecting-the-precious.html",
+      "source_title": "Protecting the precious | Tata Trusts Horizons",
+      "width": 1080,
+      "height": 655,
+      "sha256": "295f145ced8902e8364c3431da2d11717fe5402eeb672ac98f8fe9f915290e10"
+    },
+    {
+      "slide": 331,
+      "paper": 2,
+      "unit": "9.2",
+      "slide_title": "Tribal research and impact assessment",
+      "image_id": "331-02",
+      "visual_label": "Participatory Mapping by Van Gujjar Women",
+      "file": "assets/images/331/02-participatory-mapping-by-van-gujjar-women.webp",
+      "image_url": "https://publications.smartforests.net/media/pages/community-led-forest-technologies/inside/four-stories-smart-forest-case-studies/dec01bf50d-1738089530/smart-forests-film-showing-van-gujjar-women-1500x-q80.jpg",
+      "source_page": "https://publications.smartforests.net/en/community-led-forest-technologies/four-stories-smart-forest-case-studies",
+      "source_title": "Smart Forests Publications | Community-led Forest Technologies: A Smart Forests Interim Report",
+      "width": 1080,
+      "height": 510,
+      "sha256": "00dd12ab455d653a056e262655a3e056da33b7d84384fc9a05abd85d918c0601"
+    },
+    {
+      "slide": 331,
+      "paper": 2,
+      "unit": "9.2",
+      "slide_title": "Tribal research and impact assessment",
+      "image_id": "331-03",
+      "visual_label": "Community Consultation Meeting",
+      "file": "assets/images/331/03-community-consultation-meeting.webp",
+      "image_url": "https://www.worldbank.org/content/dam/Worldbank/Feature%20Story/sar/in-vphep-consultation-with-villagers-763x423.jpg",
+      "source_page": "https://www.worldbank.org/en/news/feature/2011/06/30/vishnugad-pipalkoti-hydro-electric-project",
+      "source_title": "Vishnugad Pipalkoti Hydro Electric Project",
+      "width": 763,
+      "height": 423,
+      "sha256": "93484cc1063b1445d526319483e6f1e8eb74111694eaa3110930b8a3234b7345"
+    },
+    {
+      "slide": 331,
+      "paper": 2,
+      "unit": "9.2",
+      "slide_title": "Tribal research and impact assessment",
+      "image_id": "331-04",
+      "visual_label": "Kharaun Village Resource and Planning Map",
+      "file": "assets/images/331/04-kharaun-village-resource-and-planning-map.webp",
+      "image_url": "https://media.assettype.com/indiawaterportal%2F2024-09-16%2Fczxdxxik%2Fmap_1.jpg",
+      "source_page": "https://www.indiawaterportal.org/agriculture/farm/democratization-data-through-use-gis-technology",
+      "source_title": "Democratization of data through use of GIS technology",
+      "width": 921,
+      "height": 816,
+      "sha256": "8eb143eeff7365f38236342ecb29078fefffab0825a9db94fa90bbd76a50200e"
+    }
+  ]
+}

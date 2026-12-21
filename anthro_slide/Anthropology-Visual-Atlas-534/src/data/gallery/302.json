@@ -1,0 +1,71 @@
+{
+  "n": 302,
+  "paper": 2,
+  "unit": "6.3",
+  "topic": "Development and forests",
+  "title": "Three forest governance cases",
+  "fossil": false,
+  "recap": "Compare sacred claims in Odisha, community bamboo governance in Maharashtra and Soliga forest rights in Karnataka.",
+  "images": [
+    {
+      "slide": 302,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Three forest governance cases",
+      "image_id": "302-01",
+      "visual_label": "Rally of Defiance at Niyamgiri Hills",
+      "file": "assets/images/302/01-rally-of-defiance-at-niyamgiri-hills.webp",
+      "image_url": "https://assets.survivalinternational.org/pictures/2830/width1170-98b96b5adbddb7bd3e05d9215a0ff961.jpg",
+      "source_page": "https://www.survivalinternational.org/news/8863",
+      "source_title": "Thousands join rally of defiance as Vedanta mine ruling postponed",
+      "width": 1080,
+      "height": 702,
+      "sha256": "bcf1c74016c82c73e95a5cf2863569b8747fcad16b0cc57510efe075e64d3242"
+    },
+    {
+      "slide": 302,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Three forest governance cases",
+      "image_id": "302-02",
+      "visual_label": "Niyamgiri Hills Panorama",
+      "file": "assets/images/302/02-niyamgiri-hills-panorama.webp",
+      "image_url": "https://assets.survivalinternational.org/pictures/912/width1800-8d351d182e89e0adedbcc1dc8fb7e711.jpg",
+      "source_page": "https://www.survivalinternational.org/peoples/dongria",
+      "source_title": "Dongria Kondh",
+      "width": 1080,
+      "height": 723,
+      "sha256": "7a7a98b3693e25043b4464aba7db2f6ffa57271964dd0b25daa9d0c93b170d66"
+    },
+    {
+      "slide": 302,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Three forest governance cases",
+      "image_id": "302-03",
+      "visual_label": "Mendha-Lekha Gram Sabha Hall",
+      "file": "assets/images/302/03-mendha-lekha-gram-sabha-hall.webp",
+      "image_url": "https://i0.wp.com/vikalpsangam.org/wp-content/uploads/2021/05/naresh_gautam_on_mendha_lekha.jpg?fit=1600%2C1209&ssl=1",
+      "source_page": "https://vikalpsangam.org/article/%E0%A4%B9%E0%A4%AE%E0%A4%B0-%E0%A4%97%E0%A4%B5-%E0%A4%AE-%E0%A4%B9%E0%A4%AE-%E0%A4%B9-%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%B0-in-hindi/",
+      "source_title": "हमारे गाव में हम ही सरकार (in Hindi) - Vikalp Sangam",
+      "width": 1080,
+      "height": 816,
+      "sha256": "ba7a1bb79ee475fc87b70cecbb7081b47c251ce81d2cfba6b700d72f655b0e03"
+    },
+    {
+      "slide": 302,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Three forest governance cases",
+      "image_id": "302-04",
+      "visual_label": "Soliga Boys in the Biligirirangan Hills",
+      "file": "assets/images/302/04-soliga-boys-in-the-biligirirangan-hills.webp",
+      "image_url": "https://assets.survivalinternational.org/pictures/1727/width1800-6f77df9a9694ee7cc1f5831d84268b4b.jpg",
+      "source_page": "https://www.survivalinternational.org/news/7843",
+      "source_title": "Indian tribe secures unprecedented rights to tiger reserve",
+      "width": 1080,
+      "height": 766,
+      "sha256": "a354a2bef4525a6d648b4bb86d8c9ed4c10f5c9b7178a8d36e79ac2051a1e072"
+    }
+  ]
+}

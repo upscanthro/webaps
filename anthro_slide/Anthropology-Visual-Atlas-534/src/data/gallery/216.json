@@ -1,0 +1,71 @@
+{
+  "n": 216,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Reading a rock shelter",
+  "fossil": false,
+  "recap": "Bhimbetka preserves repeated visits. An overpainted figure is relatively later, but nearby tools cannot date the paint alone.",
+  "images": [
+    {
+      "slide": 216,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Reading a rock shelter",
+      "image_id": "216-01",
+      "visual_label": "Bhimbetka Cave Animal Paintings",
+      "file": "assets/images/216/01-bhimbetka-cave-animal-paintings.webp",
+      "image_url": "https://swarajya.gumlet.io/swarajya%2F2018-08%2Fd7bece04-afb6-425e-a3a4-aea2bae32037%2F4fc3c7e3_45f9_4a8e_b97b_d6693e410c25.jpg?ar=40%3A21&auto=format%2Ccompress&enlarge=true&mode=crop&ogImage=true&overlay=false&overlay_position=bottom&overlay_width=100&w=1200",
+      "source_page": "https://swarajyamag.com/culture/panchatantra-indias-gift-to-the-world",
+      "source_title": "Panchatantra: India’s Gift To The World",
+      "width": 815,
+      "height": 428,
+      "sha256": "5bac5ea176766282f4eecdcfff215f46d586edcf4e2346d3882103b6627d44ac"
+    },
+    {
+      "slide": 216,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Reading a rock shelter",
+      "image_id": "216-02",
+      "visual_label": "Bhimbetka Cave Paintings",
+      "file": "assets/images/216/02-bhimbetka-cave-paintings.webp",
+      "image_url": "https://cdn.kastatic.org/ka-perseus-images/acafac927f8dea51432a8dfc81baec7376365ef8.jpg",
+      "source_page": "https://www.khanacademy.org/humanities/art-asia/south-asia/x97ec695a%3A5000-b-c-e-1000-b-c-e/a/bhimbetka-cave-paintings",
+      "source_title": "Khan Academy",
+      "width": 1080,
+      "height": 720,
+      "sha256": "240eba84b4603005f245156cbf463df0c23cd2a9737d8d25cc2dd76d74bda424"
+    },
+    {
+      "slide": 216,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Reading a rock shelter",
+      "image_id": "216-03",
+      "visual_label": "Jwalapuram Locality 9 Rockshelter Stratigraphy",
+      "file": "assets/images/216/03-jwalapuram-locality-9-rockshelter-stratigraphy.webp",
+      "image_url": "https://figures.academia-assets.com/33927832/figure_004.jpg",
+      "source_page": "https://www.academia.edu/7321751/Jwalapuram9_rock_shelters",
+      "source_title": "(PDF) Jwalapuram9 rock shelters",
+      "width": 1080,
+      "height": 694,
+      "sha256": "9e6c6f8b182376ce8006b49ecfafac5a05c2d25aca56bdcdcae0be7650e9b58c"
+    },
+    {
+      "slide": 216,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Reading a rock shelter",
+      "image_id": "216-04",
+      "visual_label": "Bhimbetka Cave Painting: Man Hunted by Beast",
+      "file": "assets/images/216/04-bhimbetka-cave-painting-man-hunted-by-beast.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/A_man_being_hunted_by_a_beast%2C_Bhimbetka_Cave_paintings.jpg/1280px-A_man_being_hunted_by_a_beast%2C_Bhimbetka_Cave_paintings.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3AA_man_being_hunted_by_a_beast%2C_Bhimbetka_Cave_paintings.jpg",
+      "source_title": "File:A man being hunted by a beast, Bhimbetka Cave paintings.jpg - Wikimedia Commons",
+      "width": 1080,
+      "height": 810,
+      "sha256": "53bc4cbc8fbe2ef622d055490960de15b47699479fc192c9083b75dcbd0ff862"
+    }
+  ]
+}

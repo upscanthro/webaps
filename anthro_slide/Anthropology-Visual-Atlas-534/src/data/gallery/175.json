@@ -1,0 +1,71 @@
+{
+  "n": 175,
+  "paper": 1,
+  "unit": "9.6",
+  "topic": "Markers and physiology",
+  "title": "Comparing physiological traits",
+  "fossil": false,
+  "recap": "Altitude, hydration, age, sex and training can shift group means. Standardise conditions before interpreting variation.",
+  "images": [
+    {
+      "slide": 175,
+      "paper": 1,
+      "unit": "9.6",
+      "slide_title": "Comparing physiological traits",
+      "image_id": "175-01",
+      "visual_label": "Hemoglobin Saturation vs. Altitude and PaO2",
+      "file": "assets/images/175/01-hemoglobin-saturation-vs-altitude-and-pao2.webp",
+      "image_url": "https://www.inspq.qc.ca/sites/default/files/2026-01/haute-altitude-saturation-emoglobine.png",
+      "source_page": "https://www.inspq.qc.ca/sante-voyage/guide/risques/altitude",
+      "source_title": "Altitude | Institut national de santé publique du Québec",
+      "width": 456,
+      "height": 431,
+      "sha256": "2069f7f92c85711c94ee3d8f1a9605be8b986b6979c0c76803d2ae6b0eacdc69"
+    },
+    {
+      "slide": 175,
+      "paper": 1,
+      "unit": "9.6",
+      "slide_title": "Comparing physiological traits",
+      "image_id": "175-02",
+      "visual_label": "Sitting Height Measurement",
+      "file": "assets/images/175/02-sitting-height-measurement.webp",
+      "image_url": "https://biobank.ctsu.ox.ac.uk/showcase/ukb/images/ukb_measure.jpg",
+      "source_page": "https://biobank.ctsu.ox.ac.uk/showcase/refer.cgi?id=100122",
+      "source_title": ": Resource 100122",
+      "width": 690,
+      "height": 1000,
+      "sha256": "4ffb1b45fad025050a60133f8a0fb73c573e8213c1f8dc63d5c5255e51f029b9"
+    },
+    {
+      "slide": 175,
+      "paper": 1,
+      "unit": "9.6",
+      "slide_title": "Comparing physiological traits",
+      "image_id": "175-03",
+      "visual_label": "Handgrip Strength Assessment",
+      "file": "assets/images/175/03-handgrip-strength-assessment.webp",
+      "image_url": "https://static.wixstatic.com/media/8b8ef4_fe28e236309a4ba98994ca6aaf335814~mv2.png/v1/fill/w_1000%2Ch_667%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01/8b8ef4_fe28e236309a4ba98994ca6aaf335814~mv2.png",
+      "source_page": "https://www.tbw.com.br/post/a-import%C3%A2ncia-da-dinamometria-na-avalia%C3%A7%C3%A3o-de-idosos-acamados-e-praticantes-de-atividade-f%C3%ADsica",
+      "source_title": "A Importância da Dinamometria na Avaliação de Idosos, Acamados e Praticantes de Atividade Física",
+      "width": 1000,
+      "height": 667,
+      "sha256": "1fbb1e8b8380f03e682935a635edb12e2b8a59a9bdd4f04a3bbe9515049b3f8a"
+    },
+    {
+      "slide": 175,
+      "paper": 1,
+      "unit": "9.6",
+      "slide_title": "Comparing physiological traits",
+      "image_id": "175-04",
+      "visual_label": "Correct Sitting Posture for Blood Pressure Measurement",
+      "file": "assets/images/175/04-correct-sitting-posture-for-blood-pressure-measurement.webp",
+      "image_url": "https://static-data1.manualsee.com/1/img/128/5863888/2022/12/Screenshot_14-255.jpg",
+      "source_page": "https://manualsee.com/blog/jqPuVwupP.html",
+      "source_title": "Omron Bp7350can 7 Series Upper Arm Blood Pressure Monitor User Guide (+ pdf download)",
+      "width": 696,
+      "height": 543,
+      "sha256": "85e49ee255904b00aab564b5f544bb593b54a0ee085d67db36331b57140549b3"
+    }
+  ]
+}

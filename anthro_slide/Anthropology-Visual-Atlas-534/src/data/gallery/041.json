@@ -1,0 +1,71 @@
+{
+  "n": 41,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Taung Child",
+  "fossil": true,
+  "recap": "Skull base + pelvis + footprints  →  upright walking preceded major brain enlargement.",
+  "images": [
+    {
+      "slide": 41,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Taung Child",
+      "image_id": "041-01",
+      "visual_label": "Taung Child Fossil Close-Up",
+      "file": "assets/images/041/01-taung-child-fossil-close-up.webp",
+      "image_url": "https://stories.uq.edu.au/contact-magazine/raymond-dart/assets/bxTtVw75L6/uq-contact-magazine-taung-child-4096x3394.jpg",
+      "source_page": "https://stories.uq.edu.au/contact-magazine/raymond-dart/index.html",
+      "source_title": "One of science’s greatest scandals, a century on",
+      "width": 1080,
+      "height": 895,
+      "sha256": "b0c84760a4e82dea125dda5e171dc35cd5a0589d020c70c14472b262e1883e5c"
+    },
+    {
+      "slide": 41,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Taung Child",
+      "image_id": "041-02",
+      "visual_label": "Taung Child Australopithecus africanus Skull",
+      "file": "assets/images/041/02-taung-child-australopithecus-africanus-skull.webp",
+      "image_url": "https://substackcdn.com/image/fetch/%24s_%21U0ZS%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb764ed30-1e51-4177-aa3d-65e3de6ac094_835x557.webp",
+      "source_page": "https://www.anthropology.net/p/the-hidden-origins-of-humanity-how",
+      "source_title": "The Hidden Origins of Humanity: How the Taung Child Transformed the Story of Human Evolution",
+      "width": 835,
+      "height": 557,
+      "sha256": "f735c2641d5ff6ccec52ff8f05996c914fb9e1f554f236ae82a0cec37c7b88a2"
+    },
+    {
+      "slide": 41,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Taung Child",
+      "image_id": "041-03",
+      "visual_label": "Taung Juvenile Endocast with Damage Points",
+      "file": "assets/images/041/03-taung-juvenile-endocast-with-damage-points.webp",
+      "image_url": "https://taungskull.org/img/Endocast%20sup.jpg",
+      "source_page": "https://taungskull.org/features.html",
+      "source_title": "Features",
+      "width": 1080,
+      "height": 796,
+      "sha256": "1bbd2f39ec44704a970cd4dbdddfcc7895187a2c861f5afc5c063167f373b4b0"
+    },
+    {
+      "slide": 41,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Taung Child",
+      "image_id": "041-04",
+      "visual_label": "Taung Child Australopithecus Skull",
+      "file": "assets/images/041/04-taung-child-australopithecus-skull.webp",
+      "image_url": "https://cdn1.img.sputniknews.africa/img/07e9/03/07/1070973410_16%3A0%3A2747%3A2048_1920x0_80_0_0_c1fb8da6d42b26f2b7a98e53d260cdf4.jpg",
+      "source_page": "https://en.sputniknews.africa/20250307/taung-child-fossil-re-centering-entire-field-of-paleoanthropology-on-africa--1070974124.html",
+      "source_title": "Taung Child Fossil: 'Re-Centering Entire Field of Paleoanthropology on Africa' - 07.03.2025, Sputnik Africa",
+      "width": 1080,
+      "height": 809,
+      "sha256": "60cf56dc26b3da070cc86e3c5dc0a2a37434706751b27530c162f5dac219c716"
+    }
+  ]
+}

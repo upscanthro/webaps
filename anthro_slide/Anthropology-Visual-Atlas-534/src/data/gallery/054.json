@@ -1,0 +1,71 @@
+{
+  "n": 54,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Heidelberg · Mauer 1",
+  "fossil": true,
+  "recap": "The syllabus uses an older erectus grouping. Researchers differ over the geographical extent of H. heidelbergensis.",
+  "images": [
+    {
+      "slide": 54,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Heidelberg · Mauer 1",
+      "image_id": "054-01",
+      "visual_label": "Homo heidelbergensis Mandible Fossil",
+      "file": "assets/images/054/01-homo-heidelbergensis-mandible-fossil.webp",
+      "image_url": "https://daten.verwaltungsportal.de/dateien/mypage/1/3/1/4/2/1/4/Urmenschenfund_Gemeinde_Mauer.png?v=1655291007",
+      "source_page": "https://www.gemeinde-mauer.de/seite/589702/urmenschenfund.html",
+      "source_title": "Urmenschenfund - Gemeinde Mauer",
+      "width": 723,
+      "height": 541,
+      "sha256": "8f8358e0f8ef2e4207284bd6da811d544a2f96d8415d1ef407503fe3243774ce"
+    },
+    {
+      "slide": 54,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Heidelberg · Mauer 1",
+      "image_id": "054-02",
+      "visual_label": "Grafenrain Sand Quarry Wall",
+      "file": "assets/images/054/02-grafenrain-sand-quarry-wall.webp",
+      "image_url": "https://lgrbwissen.lgrb-bw.de/sites/default/files/public/lgrbwissen/fotos/lgrb-foto-geotopkataster-aufschluss-6618.10-3.jpg",
+      "source_page": "https://lgrbwissen.lgrb-bw.de/geotourismus/aufschluesse/gaeulandschaften/mauerer-sande",
+      "source_title": "Mauerer Sande | LGRBwissen",
+      "width": 1080,
+      "height": 810,
+      "sha256": "91b2638e6a8d9a38c0c1bda09c95a2ae9121b5fd9dd59568e820746dae1ac246"
+    },
+    {
+      "slide": 54,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Heidelberg · Mauer 1",
+      "image_id": "054-03",
+      "visual_label": "Mauer Jaw Fossil",
+      "file": "assets/images/054/03-mauer-jaw-fossil.webp",
+      "image_url": "https://antropogenez.ru/uploads/tx_fossils/Mauehr.jpg",
+      "source_page": "https://antropogenez.ru/fossil/133/",
+      "source_title": "Mauer jaw - Гейдельбергская челюсть; челюсть из Мауэера - Антропогенез.РУ",
+      "width": 700,
+      "height": 733,
+      "sha256": "ae9ffb52987b40e0ee4e9cfc432147b607c6bf9c6951c58373ed3595e3f05bb7"
+    },
+    {
+      "slide": 54,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Heidelberg · Mauer 1",
+      "image_id": "054-04",
+      "visual_label": "Sima de los Huesos Hominin Skull",
+      "file": "assets/images/054/04-sima-de-los-huesos-hominin-skull.webp",
+      "image_url": "https://images.csmonitor.com/csm/2014/06/0620-hominin-skull.jpg?alias=standard_1200x800",
+      "source_page": "https://www.csmonitor.com/Science/2014/0620/Neanderthal-ancestor-s-skull-reveals-possible-third-hand",
+      "source_title": "Neanderthal ancestor's skull reveals possible 'third hand' - CSMonitor.com",
+      "width": 1080,
+      "height": 720,
+      "sha256": "6d04c739761b74a65322cea55c306faee973713bd58ea7d818b3f633b01b1cb3"
+    }
+  ]
+}

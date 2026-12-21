@@ -1,0 +1,71 @@
+{
+  "n": 229,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "How Indus cities managed water",
+  "fossil": false,
+  "recap": "Distinguish a bath, covered street drain, reservoir and debated tidal basin. Engineering varied by terrain and water supply.",
+  "images": [
+    {
+      "slide": 229,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "How Indus cities managed water",
+      "image_id": "229-01",
+      "visual_label": "The Great Bath of Mohenjo-daro",
+      "file": "assets/images/229/01-the-great-bath-of-mohenjo-daro.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Great_Bath%2C_Mohenjo-daro_20160806_JYN-03.jpg/1280px-Great_Bath%2C_Mohenjo-daro_20160806_JYN-03.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3AGreat_Bath%2C_Mohenjo-daro_20160806_JYN-03.jpg",
+      "source_title": "File:Great Bath, Mohenjo-daro 20160806 JYN-03.jpg - Wikimedia Commons",
+      "width": 1080,
+      "height": 810,
+      "sha256": "4b7e1ae5a3be5bfaa83c07db8409a7c7644fb658fc5081d3a82078adb518e452"
+    },
+    {
+      "slide": 229,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "How Indus cities managed water",
+      "image_id": "229-02",
+      "visual_label": "First Street at Mohenjo-Daro",
+      "file": "assets/images/229/02-first-street-at-mohenjo-daro.webp",
+      "image_url": "https://i.dawn.com/large/2022/12/63ae7a29f37e6.jpg",
+      "source_page": "https://www.dawn.com/news/1728973",
+      "source_title": "Rediscovering the magic of Mohenjo-Daro - Pakistan - DAWN.COM",
+      "width": 800,
+      "height": 478,
+      "sha256": "29d73c2aa0fe201d765e889adaac17a13cb01ad83e58781776ea132a4c4e8056"
+    },
+    {
+      "slide": 229,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "How Indus cities managed water",
+      "image_id": "229-03",
+      "visual_label": "Dholavira’s Ancient Water Reservoir",
+      "file": "assets/images/229/03-dholaviras-ancient-water-reservoir.webp",
+      "image_url": "https://www.themysteriousindia.net/wp-content/uploads/2016/09/Dholavira03.jpg",
+      "source_page": "https://www.themysteriousindia.net/40-facts-about-indus-valley-civilization/2/",
+      "source_title": "40 Important Facts About the Indus Valley Civilization • The Mysterious India",
+      "width": 900,
+      "height": 545,
+      "sha256": "ec6ee899fc26cea1bf399920398cb671a7bdd964d2f0e4a79cd1cd8e76416407"
+    },
+    {
+      "slide": 229,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "How Indus cities managed water",
+      "image_id": "229-04",
+      "visual_label": "Lothal’s Ancient Dockyard",
+      "file": "assets/images/229/04-lothals-ancient-dockyard.webp",
+      "image_url": "https://assets.telegraphindia.com/abp/2025/Aug/1754796925_lothal.jpg",
+      "source_page": "https://www.anandabazar.com/india/lothal-of-gujarat-part-of-the-indus-valley-civilization-had-close-commercial-ties-with-contemporary-civilizations-in-west-asia-prnt/cid/1624626",
+      "source_title": "Lothal | Lothal of Gujarat, part of the Indus Valley Civilization had close commercial ties with contemporary civilizations in West Asia - Anandabazar",
+      "width": 900,
+      "height": 900,
+      "sha256": "651f1590cc6df5457c9812ed843c1781f8eeb7619c1cc462db0a15d9314e8ca6"
+    }
+  ]
+}

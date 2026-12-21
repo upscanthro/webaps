@@ -1,0 +1,71 @@
+{
+  "n": 30,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Early Homo in comparison",
+  "fossil": false,
+  "recap": "Compare like elements. A broad face and larger vault do not by themselves establish a separate species.",
+  "images": [
+    {
+      "slide": 30,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Early Homo in comparison",
+      "image_id": "030-01",
+      "visual_label": "Homo habilis Skull Cast ‘Twiggy’",
+      "file": "assets/images/030/01-homo-habilis-skull-cast-twiggy.webp",
+      "image_url": "https://media.australian.museum/media/dd/thumbnails/images/Some_image.width-1600.height-900.443fae4.jpg",
+      "source_page": "https://australian.museum/learn/science/human-evolution/homo-habilis/",
+      "source_title": "Homo habilis - The Australian Museum",
+      "width": 1080,
+      "height": 720,
+      "sha256": "97795906245579ea6f960c243fca8a24192f917578bd0335afb691de3a0be159"
+    },
+    {
+      "slide": 30,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Early Homo in comparison",
+      "image_id": "030-02",
+      "visual_label": "Comparison of KNM-ER 1470 and KNM-ER 1813 Skulls",
+      "file": "assets/images/030/02-comparison-of-knm-er-1470-and-knm-er-1813-skulls.webp",
+      "image_url": "https://www.valka.cz/imgproxy-dynamic/fit/532x800/html_images/03_2014/Clipboard03_-_H._rudolfensis_a_H._habilis.jpg",
+      "source_page": "https://www.valka.cz/15086-Anthropogeneze-aneb-strucne-kapitoly-z-historie-vyvoje-cloveka-cast-2",
+      "source_title": "Anthropogeneze aneb stručné kapitoly z historie vývoje člověka - část 2.",
+      "width": 532,
+      "height": 600,
+      "sha256": "377ef41726333ccaf728971eb0a3ac87691102ad2d34e0da73810bd2c32b3104"
+    },
+    {
+      "slide": 30,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Early Homo in comparison",
+      "image_id": "030-03",
+      "visual_label": "Homo rudolfensis Facial Reconstruction",
+      "file": "assets/images/030/03-homo-rudolfensis-facial-reconstruction.webp",
+      "image_url": "https://www.mchenry.edu/origins/images/skulls-slider/Homo_rudolfensis_g.jpg",
+      "source_page": "https://www.mchenry.edu/origins/",
+      "source_title": "Hall of Human Origins | McHenry County College",
+      "width": 600,
+      "height": 660,
+      "sha256": "ba59d80b0278401a55d1daba85fa7927a6780b5682b6b73ef7f1d83779a53fda"
+    },
+    {
+      "slide": 30,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Early Homo in comparison",
+      "image_id": "030-04",
+      "visual_label": "KNM-WT 15000 Pelvic Reconstruction",
+      "file": "assets/images/030/04-knm-wt-15000-pelvic-reconstruction.webp",
+      "image_url": "https://www.donsmaps.com/images29/1609.jpg",
+      "source_page": "https://donsmaps.com/erectus.html",
+      "source_title": "Homo erectus - Homo ergaster",
+      "width": 1080,
+      "height": 789,
+      "sha256": "fe60979273c42141b9c31a1431a30f8dab544596d9da36ad03bd19e56e55864a"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 297,
+  "paper": 2,
+  "unit": "6.3",
+  "topic": "Development and forests",
+  "title": "Development and displacement",
+  "fossil": false,
+  "recap": "Map the loss of fields, commons and fishing access separately. A household can lose a livelihood without losing its house.",
+  "images": [
+    {
+      "slide": 297,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Development and displacement",
+      "image_id": "297-01",
+      "visual_label": "Sardar Sarovar Dam Submergence Zones",
+      "file": "assets/images/297/01-sardar-sarovar-dam-submergence-zones.webp",
+      "image_url": "https://cf-images.assettype.com/down-to-earth%2Fimport%2Flibrary%2Flarge%2F2017-06-16%2F0.64817100_1497605481_20-1-20170630-english.jpg",
+      "source_page": "https://www.downtoearth.org.in/governance/drowned-in-uncertainty-58116",
+      "source_title": "As Sardar Sarovar dam's gates get shut, 192 villages fear submergence",
+      "width": 1024,
+      "height": 726,
+      "sha256": "7b93fca9061c667c8fc4b05dca7213ef7fc66c7170c1f7875dc7daf391b19e1c"
+    },
+    {
+      "slide": 297,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Development and displacement",
+      "image_id": "297-02",
+      "visual_label": "Coal-Dust Road in Singrauli",
+      "file": "assets/images/297/02-coal-dust-road-in-singrauli.webp",
+      "image_url": "https://images.livemint.com/img/2021/11/30/original/FILES-INDIA-ENVIRONMENT-ECONOMY-COAL-CLIMATE-3_1638258940888.jpg",
+      "source_page": "https://www.livemint.com/mint-lounge/ideas/why-phasing-out-coal-is-a-challenge-for-india-111638258410679.html",
+      "source_title": "Why phasing out coal is a challenge for India | Mint",
+      "width": 1080,
+      "height": 718,
+      "sha256": "528e9f83511cc30f05392bb9c31e15411b7e5ef2ae6ef0052f92291bb828a8f0"
+    },
+    {
+      "slide": 297,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Development and displacement",
+      "image_id": "297-03",
+      "visual_label": "Send-off Party at Rourkela Steel Plant",
+      "file": "assets/images/297/03-send-off-party-at-rourkela-steel-plant.webp",
+      "image_url": "https://www.indiaofthepast.org/sites/indiaofthepast.org/files/img/stories/smullick/rollingmillssendoffparty.jpg",
+      "source_page": "https://www.indiaofthepast.org/satinder-mullick/life-back-then/my-first-job-rourkela-and-india-s-five-year-plans",
+      "source_title": "My first job at Rourkela and India’s Five Year Plans | India of the Past",
+      "width": 948,
+      "height": 544,
+      "sha256": "3112a50021f4c460f1a5fb5d3584756f3fa77b52b736163ed0de8c9d9d06b1cc"
+    },
+    {
+      "slide": 297,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Development and displacement",
+      "image_id": "297-04",
+      "visual_label": "Narmada Bachao Andolan Protest at Sardar Sarovar Dam",
+      "file": "assets/images/297/04-narmada-bachao-andolan-protest-at-sardar-sarovar-dam.webp",
+      "image_url": "https://gumlet.assettype.com/down-to-earth%2Fimport%2Flibrary%2Flarge%2F2019-07-16%2F0.99027000_1563267444_narmada1.jpg?auto=format%2Ccompress&w=640",
+      "source_page": "https://hindi.downtoearth.org.in/amp/story/water/dispute-between-mp-and-gujarat-for-narmada-water-65652",
+      "source_title": "मध्यप्रदेश-गुजरात के बीच नर्मदा विवाद गहराया",
+      "width": 640,
+      "height": 426,
+      "sha256": "c2e82d7fe35e13fde8161b1b10cf78fa8a1eddb8028c19ae358780d9314155dc"
+    }
+  ]
+}

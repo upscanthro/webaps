@@ -1,0 +1,71 @@
+{
+  "n": 71,
+  "paper": 1,
+  "unit": "1.8a",
+  "topic": "Archaeological inference",
+  "title": "Reading an excavation section",
+  "fossil": false,
+  "recap": "A deep intrusion can be younger than the layer above its base. Record the cut, fill and find position separately.",
+  "images": [
+    {
+      "slide": 71,
+      "paper": 1,
+      "unit": "1.8a",
+      "slide_title": "Reading an excavation section",
+      "image_id": "071-01",
+      "visual_label": "Archaeological Trench Stratigraphy",
+      "file": "assets/images/071/01-archaeological-trench-stratigraphy.webp",
+      "image_url": "https://www.museum-westlausitz.de/images/3_veranstaltungen/2_vortraege/2026/Brunnen.jpg",
+      "source_page": "https://www.museum-westlausitz.de/kalender",
+      "source_title": "Veranstaltungen – Museum der Westlausitz",
+      "width": 1080,
+      "height": 675,
+      "sha256": "6d308a71294cb1ff95a186a0338135b5da8059281ac939d471f7020599cf582d"
+    },
+    {
+      "slide": 71,
+      "paper": 1,
+      "unit": "1.8a",
+      "slide_title": "Reading an excavation section",
+      "image_id": "071-02",
+      "visual_label": "Archaeological Pit Fill and Slumping Diagram",
+      "file": "assets/images/071/02-archaeological-pit-fill-and-slumping-diagram.webp",
+      "image_url": "https://static.wixstatic.com/media/78ff27_7c68d8655fef4381962a9f0bbc431bae~mv2_d_1660_1335_s_2.jpg/v1/fill/w_980%2Ch_788%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/78ff27_7c68d8655fef4381962a9f0bbc431bae~mv2_d_1660_1335_s_2.jpg",
+      "source_page": "https://www.digitwithraven.com/single-post/features-fills-and-cuts",
+      "source_title": "Archaeolgical Terminology: Features, Fills and Cuts",
+      "width": 980,
+      "height": 788,
+      "sha256": "79456e9a40aa552ca6b81d41028382e857811bc2427335b2777b5dc6fd402c35"
+    },
+    {
+      "slide": 71,
+      "paper": 1,
+      "unit": "1.8a",
+      "slide_title": "Reading an excavation section",
+      "image_id": "071-03",
+      "visual_label": "Avoiding “H” Relationships in Harris Matrix Mini‑Matrices",
+      "file": "assets/images/071/03-avoiding-h-relationships-in-harris-matrix-minimatrices.webp",
+      "image_url": "https://archgoodpractice.com/media/sites/10/2023/09/H-Relationship_Fig25_HE_Recording_manual.png",
+      "source_page": "https://archgoodpractice.com/check-stratigraphic-relationships-correlations/",
+      "source_title": "Check Stratigraphic Relationships & Correlations – The Archaeologist’s Guide To Good Practice (AG2GP)",
+      "width": 696,
+      "height": 564,
+      "sha256": "a9ceaf64bfadaa042e8a1b4614e7ed32a1e1376e8a52f79624e5f149ddb3f426"
+    },
+    {
+      "slide": 71,
+      "paper": 1,
+      "unit": "1.8a",
+      "slide_title": "Reading an excavation section",
+      "image_id": "071-04",
+      "visual_label": "Greenan Excavation Pit and Post-Hole Features",
+      "file": "assets/images/071/04-greenan-excavation-pit-and-post-hole-features.webp",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/5e31b1b469888b7d96de51e0/1581335120242-4SQQIAK6VO12UI863PTO/meso1.jpg?format=750w",
+      "source_page": "https://www.aocarchaeology.com/news/article/mesolithic-post-medieval-excavations-greenan",
+      "source_title": "Excavations at Greenan: from Mesolithic to Post-medieval — AOC Archaeology Group",
+      "width": 750,
+      "height": 563,
+      "sha256": "313a8d624cca5a4278979645879f8d6962012b234428f04e0d252961f00b489e"
+    }
+  ]
+}

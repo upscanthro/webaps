@@ -1,0 +1,71 @@
+{
+  "n": 8,
+  "paper": 1,
+  "unit": "1.4b",
+  "topic": "Evolutionary thought",
+  "title": "The modern synthesis",
+  "fossil": false,
+  "recap": "Selection favours some variants. A storm can sample survivors at random. Migrants bring alleles into the population.",
+  "images": [
+    {
+      "slide": 8,
+      "paper": 1,
+      "unit": "1.4b",
+      "slide_title": "The modern synthesis",
+      "image_id": "008-01",
+      "visual_label": "Crossing Over in Prophase I of Meiosis",
+      "file": "assets/images/008/01-crossing-over-in-prophase-i-of-meiosis.webp",
+      "image_url": "https://figviz.com/images/tools/meiosis-diagram-generator/crossing-over-prophase-1-v2.webp",
+      "source_page": "https://figviz.com/tools/meiosis-diagram-generator",
+      "source_title": "Free Meiosis Diagram Generator | Labeled Stages",
+      "width": 1080,
+      "height": 608,
+      "sha256": "ed1c295a4757811584f9632a4811f434cd18416ea793ec5c7559fe636cf3342e"
+    },
+    {
+      "slide": 8,
+      "paper": 1,
+      "unit": "1.4b",
+      "slide_title": "The modern synthesis",
+      "image_id": "008-02",
+      "visual_label": "Mendel’s Dihybrid Cross in Peas",
+      "file": "assets/images/008/02-mendels-dihybrid-cross-in-peas.webp",
+      "image_url": "https://www.sciencelearn.org.nz/_next/image?dpl=dpl_G4E8YDM9Vg8HtDdjvYFyYxhgghS4&q=85&url=https%3A%2F%2Fwww.datocms-assets.com%2F117510%2F1745459737-inheritance_of_multiple_traits_in_peas_2024.jpg%3Fw%3D1840%26h%3D1301.0157194679566&w=1920",
+      "source_page": "https://www.sciencelearn.org.nz/images/2481-inheritance-of-multiple-traits-in-peas",
+      "source_title": "Inheritance of multiple traits in peas",
+      "width": 1080,
+      "height": 764,
+      "sha256": "ba71aeea7cb37eed0bdef72726d0b876c12e1d23c2378cc05f916aa2e49b2616"
+    },
+    {
+      "slide": 8,
+      "paper": 1,
+      "unit": "1.4b",
+      "slide_title": "The modern synthesis",
+      "image_id": "008-03",
+      "visual_label": "Peppered Moth Color Variants",
+      "file": "assets/images/008/03-peppered-moth-color-variants.webp",
+      "image_url": "https://lejardindesoiseaux.fr/wp-content/uploads/2023/07/pollution-la-lecon-de-la-phalene-1-1800x1200-Photo-Alex-hyde-1024x683.jpg",
+      "source_page": "https://lejardindesoiseaux.fr/insectes/lepidopteres/la-phalene-du-bouleau-biston-betularia-ou-le-melanisme-industriel/",
+      "source_title": "La phalène du bouleau (Biston betularia) ou le mélanisme industriel. - le jardin des oiseaux",
+      "width": 1024,
+      "height": 683,
+      "sha256": "74507864a8f846b6044c81319e8fabe8b1ed502779d19dc6b91ecf91ecff9fdc"
+    },
+    {
+      "slide": 8,
+      "paper": 1,
+      "unit": "1.4b",
+      "slide_title": "The modern synthesis",
+      "image_id": "008-04",
+      "visual_label": "Temporal Dynamics of Allele Frequencies Under Selection",
+      "file": "assets/images/008/04-temporal-dynamics-of-allele-frequencies-under-selectio.webp",
+      "image_url": "https://media.springernature.com/lw703/springer-static/image/art%3A10.1038%2Fs41588-026-02562-6/MediaObjects/41588_2026_2562_Figa_HTML.png",
+      "source_page": "https://www.nature.com/articles/s41588-026-02562-6",
+      "source_title": "Insights into human adaptation from ancient DNA | Nature Genetics",
+      "width": 703,
+      "height": 491,
+      "sha256": "83cbb514bef4190054a5e6918668f4f232d229f6b6937777edb65a41f59d3026"
+    }
+  ]
+}

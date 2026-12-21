@@ -1,0 +1,71 @@
+{
+  "n": 52,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Java Man · Trinil 2",
+  "fossil": true,
+  "recap": "Asian H. erectus, historically H. e. javanicus. The dating and association of Trinil finds remain under study.",
+  "images": [
+    {
+      "slide": 52,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Java Man · Trinil 2",
+      "image_id": "052-01",
+      "visual_label": "Java Man Skullcap Returns Home",
+      "file": "assets/images/052/01-java-man-skullcap-returns-home.webp",
+      "image_url": "https://i.natgeofe.com/n/14aee64c-dd64-4fdb-894a-f854fdc75aa5/AP25352125222497_16x9.jpg?w=1200",
+      "source_page": "https://www.nationalgeographic.com/history/article/java-man-returns-indonesia",
+      "source_title": "The ‘Java Man’, the first fossil evidence of Homo erectus, is now home | National Geographic",
+      "width": 1080,
+      "height": 608,
+      "sha256": "d63e2c063ee1df06e3dfbec30c21388a71ea2b4fd8d39851e9b5177cd5e07c7f"
+    },
+    {
+      "slide": 52,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Java Man · Trinil 2",
+      "image_id": "052-02",
+      "visual_label": "Eugene Dubois Portrait",
+      "file": "assets/images/052/02-eugene-dubois-portrait.webp",
+      "image_url": "https://cdn.grid.id/crop/0x0%3A0x0/700x465/smart/filters%3Aformat%28webp%29%3Aquality%28100%29/photo/2025/01/31/eugene-duboisjpeg-20250131060620.jpeg",
+      "source_page": "https://nationalgeographic.grid.id/read/134211233/singkap-kebenaran-di-balik-arsip-surat-eugene-dubois?page=all",
+      "source_title": "Singkap Kebenaran di Balik Arsip Surat Eugene Dubois - Semua Halaman - National Geographic",
+      "width": 700,
+      "height": 465,
+      "sha256": "83798d39e60ff270ebf50adfde5ae940c34518718f5fd1db1ec6434ac20a089b"
+    },
+    {
+      "slide": 52,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Java Man · Trinil 2",
+      "image_id": "052-03",
+      "visual_label": "Java Man Fossils on Display",
+      "file": "assets/images/052/03-java-man-fossils-on-display.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Pithecanthropus_erectus-PeterMaas_Naturalis.jpg/960px-Pithecanthropus_erectus-PeterMaas_Naturalis.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3APithecanthropus_erectus-PeterMaas_Naturalis.jpg",
+      "source_title": "File:Pithecanthropus erectus-PeterMaas Naturalis.jpg - Wikimedia Commons",
+      "width": 960,
+      "height": 720,
+      "sha256": "9c04f4d5dd1db51ef8c356feb50e4eef4701c95229a7c495b1d986c861195a05"
+    },
+    {
+      "slide": 52,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Java Man · Trinil 2",
+      "image_id": "052-04",
+      "visual_label": "Homo erectus Shell Engraving Discovery",
+      "file": "assets/images/052/04-homo-erectus-shell-engraving-discovery.webp",
+      "image_url": "https://www.vistaalmar.es/images/ampliadas2/concha-grabada-java-2.png",
+      "source_page": "https://www.vistaalmar.es/ciencia-tecnologia/arqueologia/4409-grabados-en-conchas-de-hace-540-000-pueden-ser-el-arte-mas-antiguo-del-ancestro-humano.html",
+      "source_title": "Grabados en conchas de hace 540.000 pueden ser el arte más antiguo del ancestro humano - Vista al Mar",
+      "width": 944,
+      "height": 666,
+      "sha256": "cce6ec50c3b262929dc8c0bd558527d5e2a2d65442e30da6618cfc495c1dd748"
+    }
+  ]
+}

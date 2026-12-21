@@ -1,0 +1,71 @@
+{
+  "n": 124,
+  "paper": 1,
+  "unit": "6d",
+  "topic": "Structuralism",
+  "title": "Leach and Kachin politics",
+  "fossil": false,
+  "recap": "Gumlao challenges hierarchy. Gumsa permits ranked chiefs. Actual Kachin politics can move between ideals.",
+  "images": [
+    {
+      "slide": 124,
+      "paper": 1,
+      "unit": "6d",
+      "slide_title": "Leach and Kachin politics",
+      "image_id": "124-01",
+      "visual_label": "Mountain Valley Village",
+      "file": "assets/images/124/01-mountain-valley-village.webp",
+      "image_url": "https://www.asiantour-myanmar.com/media/cache/c7/b6/c7b631a3d303fc03efddc8a2dca2a221.jpg",
+      "source_page": "https://www.asiantour-myanmar.com/pages/kachin-myitkyina-putao/",
+      "source_title": "KACHIN / MYITKYINA / PUTAO - Asian Tour Myanmar",
+      "width": 880,
+      "height": 587,
+      "sha256": "9a2e22c32a69f91d5617567c39ba68ea011dcaeb231c648cdb13284039df7552"
+    },
+    {
+      "slide": 124,
+      "paper": 1,
+      "unit": "6d",
+      "slide_title": "Leach and Kachin politics",
+      "image_id": "124-02",
+      "visual_label": "Manaw Festival Communal Dance",
+      "file": "assets/images/124/02-manaw-festival-communal-dance.webp",
+      "image_url": "https://b-cdn.springnest.com/media/img/td/s_1527921756e93c6133.jpg",
+      "source_page": "https://www.asiantour-myanmar.com/activities/manaw-festival-2/",
+      "source_title": "Manaw Festival - Asian Tour Myanmar",
+      "width": 738,
+      "height": 505,
+      "sha256": "a128bc54986d5daed747a407edb98612dcd4d9b5acdc603c3325e67333e27e69"
+    },
+    {
+      "slide": 124,
+      "paper": 1,
+      "unit": "6d",
+      "slide_title": "Leach and Kachin politics",
+      "image_id": "124-03",
+      "visual_label": "Shan Palace Outside Hsipaw",
+      "file": "assets/images/124/03-shan-palace-outside-hsipaw.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Shan_Palace_-_Outside_Hsipaw_-_Myanmar_%28Burma%29_%2812223759836%29.jpg/1280px-Shan_Palace_-_Outside_Hsipaw_-_Myanmar_%28Burma%29_%2812223759836%29.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3AShan_Palace_-_Outside_Hsipaw_-_Myanmar_%28Burma%29_%2812223759836%29.jpg",
+      "source_title": "File:Shan Palace - Outside Hsipaw - Myanmar (Burma) (12223759836).jpg - Wikimedia Commons",
+      "width": 1080,
+      "height": 810,
+      "sha256": "7185456effb465ffbe6a2ab93e76dadfee8130cdd42816afc10b2bbb1a0f04c3"
+    },
+    {
+      "slide": 124,
+      "paper": 1,
+      "unit": "6d",
+      "slide_title": "Leach and Kachin politics",
+      "image_id": "124-04",
+      "visual_label": "Gumlao and Gumsa Lineage Structures",
+      "file": "assets/images/124/04-gumlao-and-gumsa-lineage-structures.webp",
+      "image_url": "https://static.cambridge.org/binary/version/id/urn%3Acambridge.org%3Aid%3Abinary%3A20211109170001670-0419%3A9781108936620%3A83795fig6_3.png?pub-status=live",
+      "source_page": "https://www.cambridge.org/core/books/history-and-theory-in-anthropology/action-and-process/10E9E9CF540C708B8FF57592470A92C6",
+      "source_title": "Action and Process (Chapter 6) - History and Theory in Anthropology",
+      "width": 1080,
+      "height": 776,
+      "sha256": "4c26360fed6ba5a948022edf63c9e57058ceeb436c274a845170e07730410050"
+    }
+  ]
+}

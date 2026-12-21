@@ -1,0 +1,71 @@
+{
+  "n": 6,
+  "paper": 1,
+  "unit": "1.4a",
+  "topic": "Biocultural evolution",
+  "title": "Hands, tools and cumulative culture",
+  "fossil": false,
+  "recap": "A dexterous hand enables flaking. Teaching lets a learner begin where an earlier knapper finished.",
+  "images": [
+    {
+      "slide": 6,
+      "paper": 1,
+      "unit": "1.4a",
+      "slide_title": "Hands, tools and cumulative culture",
+      "image_id": "006-01",
+      "visual_label": "Thumb–Index Pinch Demonstration",
+      "file": "assets/images/006/01-thumbindex-pinch-demonstration.webp",
+      "image_url": "https://stat.ameba.jp/user_images/20240529/21/aoi19780728/40/d0/j/o1080144015445013308.jpg",
+      "source_page": "https://ameblo.jp/aoi19780728/entry-12854102657.html",
+      "source_title": "つまみ動作：親指と人差し指が向かい合っているか？ | 脳卒中リハビリよろず屋相談所",
+      "width": 750,
+      "height": 1000,
+      "sha256": "f44f2f6038b52d292b728e7416f31c5ccf5623be5e2356e88327c004e99d77bd"
+    },
+    {
+      "slide": 6,
+      "paper": 1,
+      "unit": "1.4a",
+      "slide_title": "Hands, tools and cumulative culture",
+      "image_id": "006-02",
+      "visual_label": "Flint-Knapping Flake Features",
+      "file": "assets/images/006/02-flint-knapping-flake-features.webp",
+      "image_url": "https://askanexpert.asu.edu/sites/default/files/anthropology/assets/stories/Chipping_Away/story1_figure4_flake_features.jpg",
+      "source_page": "https://askanexpert.asu.edu/anthropology/flint-knapping",
+      "source_title": "Rock knapping | Ask An Expert",
+      "width": 857,
+      "height": 1000,
+      "sha256": "6ae9daeee3faf5a27242f5aed4e44a57e7b75cb718c0057e9559fa7434915e1e"
+    },
+    {
+      "slide": 6,
+      "paper": 1,
+      "unit": "1.4a",
+      "slide_title": "Hands, tools and cumulative culture",
+      "image_id": "006-03",
+      "visual_label": "Flint Knapping Demonstration at Newton Abbot Museum",
+      "file": "assets/images/006/03-flint-knapping-demonstration-at-newton-abbot-museum.webp",
+      "image_url": "https://www.teignmouth-today.co.uk/tindle-static/image/2026/05/10/8/32/MDA090526F_SP001.jpeg?crop=752%3A500&height=500&width=752",
+      "source_page": "https://www.teignmouth-today.co.uk/news/in-pictures-inaugural-archeology-fair-at-museum-905570",
+      "source_title": "In Pictures: Inaugural archeology fair at Newton Abbot Museum | teignmouth-today.co.uk",
+      "width": 752,
+      "height": 500,
+      "sha256": "4a0255cf5b9c401d80fa50725e49ffd36ff2da20d1c079fde0a23d28a515ad27"
+    },
+    {
+      "slide": 6,
+      "paper": 1,
+      "unit": "1.4a",
+      "slide_title": "Hands, tools and cumulative culture",
+      "image_id": "006-04",
+      "visual_label": "Chimpanzee Nut-Cracking Behavior",
+      "file": "assets/images/006/04-chimpanzee-nut-cracking-behavior.webp",
+      "image_url": "https://primobevolab.web.ox.ac.uk/sites/default/files/primobevolab/images/media/chimpanzee_nut-cracking.jpeg",
+      "source_page": "https://primobevolab.web.ox.ac.uk/article/new-comment-piece-published-by-lab-members-and-colleagues-chimpanzee-culture-in-context",
+      "source_title": "New comment piece published by Lab members and colleagues: Chimpanzee culture in context | Primate Models for Behavioural Evolution Lab",
+      "width": 1080,
+      "height": 721,
+      "sha256": "e2066da12d2b6aa21f5a2bbe4f7a7cbc1a3ecf934c3505a6d334c1ca3ff7cf32"
+    }
+  ]
+}

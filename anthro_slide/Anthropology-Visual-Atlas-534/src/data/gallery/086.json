@@ -1,0 +1,71 @@
+{
+  "n": 86,
+  "paper": 1,
+  "unit": "2.2",
+  "topic": "Society",
+  "title": "Group, role and institution",
+  "fossil": false,
+  "recap": "An age category need not interact. A class does. The teacher holds a status with expected conduct.",
+  "images": [
+    {
+      "slide": 86,
+      "paper": 1,
+      "unit": "2.2",
+      "slide_title": "Group, role and institution",
+      "image_id": "086-01",
+      "visual_label": "Government School Classroom Lesson",
+      "file": "assets/images/086/01-government-school-classroom-lesson.webp",
+      "image_url": "https://gumlet.assettype.com/swarajya/2018-09/fe0e77ff-430d-405f-b335-f69d9f78d139/56d39c46_d152_4d31_b0fe_e31b27bf0d1b.jpg?auto=format%2Ccompress&w=1200",
+      "source_page": "https://swarajyamag.com/topic/PM%20SHRI%20Schools",
+      "source_title": "PM%20SHRI%20Schools",
+      "width": 606,
+      "height": 404,
+      "sha256": "6d7a9720a6ae539fcb463e7f9d3fd17f514a2ef807b19a458e71353649173599"
+    },
+    {
+      "slide": 86,
+      "paper": 1,
+      "unit": "2.2",
+      "slide_title": "Group, role and institution",
+      "image_id": "086-02",
+      "visual_label": "School Assembly at Kendriya Vidyalaya No. 2 Srivijayanagar",
+      "file": "assets/images/086/02-school-assembly-at-kendriya-vidyalaya-no-2-srivijayana.webp",
+      "image_url": "https://cdnbbsr.s3waas.gov.in/s3kv01c77fad7097d2f1abaf5d7daa9e3f/uploads/2024/06/2024060155.jpeg",
+      "source_page": "https://no2srivijayanagar.kvs.ac.in/gallery/%E0%A4%AA%E0%A5%80%E0%A4%8F%E0%A4%AE-%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%95%E0%A5%87%E0%A4%B5%E0%A5%80-%E0%A4%A8%E0%A4%82%E0%A4%AC%E0%A4%B0-2-%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B5/",
+      "source_title": "पीएम श्री केवी नंबर 2 श्रीविजयनगर झलकियां | केन्द्रीय विद्यालय नंबर दो श्रीविजयनगर | भारत",
+      "width": 1080,
+      "height": 810,
+      "sha256": "ca47c93b5ca3474de7af75e8ca1a39a6701082226b19e50dd67e75e1eac1b149"
+    },
+    {
+      "slide": 86,
+      "paper": 1,
+      "unit": "2.2",
+      "slide_title": "Group, role and institution",
+      "image_id": "086-03",
+      "visual_label": "Village School Management Committee Meeting",
+      "file": "assets/images/086/03-village-school-management-committee-meeting.webp",
+      "image_url": "https://worldbank.scene7.com/is/image/worldbankprod/information-note-1",
+      "source_page": "https://www.worldbank.org/en/country/india/brief/enhancing-teacher-effectiveness-bihar",
+      "source_title": "Enhancing Teacher Effectiveness in Bihar (ETEB) Operation",
+      "width": 780,
+      "height": 439,
+      "sha256": "7f1294b0db43ee0875dc42af8cf13d2a2023820afa868c1f89a2c7d71781de1b"
+    },
+    {
+      "slide": 86,
+      "paper": 1,
+      "unit": "2.2",
+      "slide_title": "Group, role and institution",
+      "image_id": "086-04",
+      "visual_label": "JNU Students’ Free Education Protest",
+      "file": "assets/images/086/04-jnu-students-free-education-protest.webp",
+      "image_url": "https://static.toiimg.com/photo/msid-72434432%2Cwidth-400%2Cresizemode-4/72434432.jpg?imglength=1390637",
+      "source_page": "https://timesofindia.indiatimes.com/city/delhi/protesting-jnu-students-to-hold-padyatra-to-rashtrapati-bhawan/articleshow/72434404.cms",
+      "source_title": "JNU Protest: Protesting JNU students to hold 'padyatra' to Rashtrapati Bhawan | Delhi News - Times of India",
+      "width": 1080,
+      "height": 810,
+      "sha256": "7426e9a5fe42526a4b44d5c317a0816d217879907dc0ba0cd58339a21318f61b"
+    }
+  ]
+}

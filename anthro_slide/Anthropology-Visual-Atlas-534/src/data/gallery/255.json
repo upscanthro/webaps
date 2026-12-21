@@ -1,0 +1,71 @@
+{
+  "n": 255,
+  "paper": 2,
+  "unit": "3.2",
+  "topic": "Caste",
+  "title": "Srinivas and dominant caste",
+  "fossil": false,
+  "recap": "A numerically large landholding group may control local decisions without occupying the highest ritual position.",
+  "images": [
+    {
+      "slide": 255,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "Srinivas and dominant caste",
+      "image_id": "255-01",
+      "visual_label": "M.N. Srinivas: Pioneering Social Anthropologist",
+      "file": "assets/images/255/01-m-n-srinivas-pioneering-social-anthropologist.webp",
+      "image_url": "https://static.toiimg.com/thumb/msid-52064068%2Cwidth-1280%2Cheight-720%2Cimgsize-163677%2Cresizemode-6%2Coverlay-toi_sw%2Cpt-32%2Cy_pad-40/photo.jpg",
+      "source_page": "https://timesofindia.indiatimes.com/india/remembering-srinivas/articleshow/52063296.cms",
+      "source_title": "Remembering Srinivas | India News - Times of India",
+      "width": 1080,
+      "height": 608,
+      "sha256": "c02f9aa9a028807143f95874bfbf26e845e44294e7b1e6b622856aec02ce1a30"
+    },
+    {
+      "slide": 255,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "Srinivas and dominant caste",
+      "image_id": "255-02",
+      "visual_label": "Village Panchayat Meeting in Lokapur",
+      "file": "assets/images/255/02-village-panchayat-meeting-in-lokapur.webp",
+      "image_url": "https://miro.medium.com/1%2AJCzvx_L1S6jIqZSrf_XTUA.jpeg",
+      "source_page": "https://medium.com/%40goodbusinesslab/field-diaries-lessons-from-a-trip-to-bagalkot-3ae655934cb",
+      "source_title": "Field Diaries: Lessons from a trip to Bagalkot | by Good Business Lab | Medium",
+      "width": 1080,
+      "height": 810,
+      "sha256": "a85fc5c32d455280bb5a8e4ad559a67df6110d8f97c79925f703cadf9045a2c1"
+    },
+    {
+      "slide": 255,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "Srinivas and dominant caste",
+      "image_id": "255-03",
+      "visual_label": "Mayurvan Phase 2 Farmland Canal",
+      "file": "assets/images/255/03-mayurvan-phase-2-farmland-canal.webp",
+      "image_url": "https://aranyakaa.com/farmland/mayurvan-phase2/assets/images/gallery/mayurvan_gallery_img6.png",
+      "source_page": "https://aranyakaa.com/farmland/mayurvan-phase2/index.html",
+      "source_title": "Mayurvan Phase - 2 At Mandya - Karnataka",
+      "width": 600,
+      "height": 400,
+      "sha256": "f51adabe557620197bc36ff8fc199f26df05dc3f1a8544358ddc8fcd18f26d65"
+    },
+    {
+      "slide": 255,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "Srinivas and dominant caste",
+      "image_id": "255-04",
+      "visual_label": "Rural Voting Queue in Uttarakhand",
+      "file": "assets/images/255/04-rural-voting-queue-in-uttarakhand.webp",
+      "image_url": "https://files.prokerala.com/news/photos/imgs/1024/udham-singh-nagar-voters-stand-in-a-queue-to-cast-1326303.jpg",
+      "source_page": "https://www.prokerala.com/news/photos/udham-singh-nagar-voters-stand-in-a-queue-to-cast-a-vote-at-van-3132423.html",
+      "source_title": ": Udham Singh Nagar: Voters stand in a queue to cast a vote at Van Maholiya village",
+      "width": 1024,
+      "height": 618,
+      "sha256": "ffa1d3871cc83920233073707371c0eabd8829f6e23f4ceeb4133f389479db11"
+    }
+  ]
+}

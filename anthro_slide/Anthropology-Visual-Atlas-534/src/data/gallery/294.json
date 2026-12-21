@@ -1,0 +1,71 @@
+{
+  "n": 294,
+  "paper": 2,
+  "unit": "6.2",
+  "topic": "Deprivation",
+  "title": "Tribal health across seasons",
+  "fossil": false,
+  "recap": "Map infection, work demands, food access and clinic travel on the same calendar before attributing nutritional stress.",
+  "images": [
+    {
+      "slide": 294,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "Tribal health across seasons",
+      "image_id": "294-01",
+      "visual_label": "Flooded Pearlkota River Bridge Cuts Off Villages",
+      "file": "assets/images/294/01-flooded-pearlkota-river-bridge-cuts-off-villages.webp",
+      "image_url": "https://d3pc1xvrcw35tl.cloudfront.net/images/1200x900/317c36d0-ec69-4678-b8c2-361f02082514-12_202207850177.jpg",
+      "source_page": "https://www.lokmat.com/gadchiroli/hundreds-of-villages-including-bhamragad-in-gadchiroli-district-lost-contact-a313/amp/",
+      "source_title": "गडचिरोली जिल्ह्यात भामरागडसह शंभरावर गावांचा संपर्क तुटला Gadchiroli Marathi News | Hundreds of villages, including Bhamragad in Gadchiroli district, lost contact | Latest Gadchiroli News at Lokmat.com",
+      "width": 800,
+      "height": 451,
+      "sha256": "099928f715daa6f6029070fc621234cbe520fed0ed1ff3f3cb0426d789d2061b"
+    },
+    {
+      "slide": 294,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "Tribal health across seasons",
+      "image_id": "294-02",
+      "visual_label": "Family Protected by Mosquito Net",
+      "file": "assets/images/294/02-family-protected-by-mosquito-net.webp",
+      "image_url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/image_data/file/10958/battling-malaria-in-india-1.jpg",
+      "source_page": "https://www.gov.uk/government/case-studies/battling-malaria-in-india",
+      "source_title": "Battling malaria in India - Case study - GOV.UK",
+      "width": 960,
+      "height": 640,
+      "sha256": "c23936ccb988efd359647a7f81db1d9b6aa12cd3d23a270a59f8d2eb694589ca"
+    },
+    {
+      "slide": 294,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "Tribal health across seasons",
+      "image_id": "294-03",
+      "visual_label": "Boat Ambulance Vaccination Mission",
+      "file": "assets/images/294/03-boat-ambulance-vaccination-mission.webp",
+      "image_url": "https://static.toiimg.com/thumb/imgsize-23456%2Cmsid-82994718%2Cwidth-600%2Cresizemode-4/82994718.jpg",
+      "source_page": "https://timesofindia.indiatimes.com/city/nashik/health-workers-travel-4-hrs-to-maharashtra-tribal-village-vaccinate-11-under-tree/articleshow/82992537.cms",
+      "source_title": "Health workers travel 4 hrs to Maharashtra tribal village, vaccinate 11 under tree | Nashik News - Times of India",
+      "width": 600,
+      "height": 450,
+      "sha256": "e82abdc5a66ea978a46d9c3de3ea74aeb7d70c745006cd689084bf28357cb045"
+    },
+    {
+      "slide": 294,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "Tribal health across seasons",
+      "image_id": "294-04",
+      "visual_label": "Morning Classes at Odisha Anganwadi Center",
+      "file": "assets/images/294/04-morning-classes-at-odisha-anganwadi-center.webp",
+      "image_url": "https://akm-img-a-in.tosshub.com/sites/resources/campus/prod/img/newslisting/2024/3/healthandnutritioncover1374222490022.jpg",
+      "source_page": "https://www.aajtakcampus.in/news/empowering-early-education-odishas-anganwadi-centers-introduce-morning-classes",
+      "source_title": "Empowering Early Education: Odisha's Anganwadi Centers Introduce Morning Classes",
+      "width": 1080,
+      "height": 607,
+      "sha256": "fc693137dea59560fd92de8baaed39db086e1aa10c9658de89695b725238360b"
+    }
+  ]
+}

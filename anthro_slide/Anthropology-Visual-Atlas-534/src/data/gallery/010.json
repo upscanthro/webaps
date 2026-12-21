@@ -1,0 +1,71 @@
+{
+  "n": 10,
+  "paper": 1,
+  "unit": "1.4c",
+  "topic": "Evolutionary patterns",
+  "title": "Four patterns of evolutionary change",
+  "fossil": false,
+  "recap": "Shark and dolphin body shapes converge. A shared ancestor can diversify. Traits within one lineage can change at different rates.",
+  "images": [
+    {
+      "slide": 10,
+      "paper": 1,
+      "unit": "1.4c",
+      "slide_title": "Four patterns of evolutionary change",
+      "image_id": "010-01",
+      "visual_label": "Homologous Forelimb Structures Across Vertebrates",
+      "file": "assets/images/010/01-homologous-forelimb-structures-across-vertebrates.webp",
+      "image_url": "https://static.zpe.gov.pl/portal/f/res-minimized/R11hIhHZgfmXj/1/kUwURyfwDOzF5mS9qKr6nH33rloXsBEU.jpg",
+      "source_page": "https://zpe.gov.pl/a/evidence-of-evolution/DEcyHxilE",
+      "source_title": "Evidence of evolution - Evidence of evolution - zpe.gov.pl",
+      "width": 1080,
+      "height": 600,
+      "sha256": "5f18e81b2e7a9372bbc16df8a131c969d3171d097a7bd1c2c4ce81517d52a0ba"
+    },
+    {
+      "slide": 10,
+      "paper": 1,
+      "unit": "1.4c",
+      "slide_title": "Four patterns of evolutionary change",
+      "image_id": "010-02",
+      "visual_label": "Convergent Evolution Diagram",
+      "file": "assets/images/010/02-convergent-evolution-diagram.webp",
+      "image_url": "https://prezigram-assets.prezicdn.net/355985226e437ff43352e04777a573cdaa06d48a17746c9d569488b2d9d017e807205a2181b953f8403431ec86ced465c0d53e708c6ba46f13ba112c912f4d02",
+      "source_page": "https://prezi.com/i/ea-vecmghgd2/dolphins-and-sharks/",
+      "source_title": "Dolphins and Sharks by Riley Gerbereux on Prezi Design",
+      "width": 473,
+      "height": 392,
+      "sha256": "50d4a5cf21501cce145a812d0301e639b22627e37962cb2656a245f16b9e8ccd"
+    },
+    {
+      "slide": 10,
+      "paper": 1,
+      "unit": "1.4c",
+      "slide_title": "Four patterns of evolutionary change",
+      "image_id": "010-03",
+      "visual_label": "Adaptive Radiation of Galapagos Finches",
+      "file": "assets/images/010/03-adaptive-radiation-of-galapagos-finches.webp",
+      "image_url": "https://cdn.sanity.io/images/syubz90f/kantegano-prod/0db9e881e45bb61dd37cb87da0ca75aaf4cb1fe5-873x583.png?w=2500",
+      "source_page": "https://www.kantega.no/blogg/design-forklart-med-darwins-finker",
+      "source_title": "Design forklart med Darwins finker | Kantega",
+      "width": 1080,
+      "height": 721,
+      "sha256": "b1d60e6f28a26e94997b4901cdc4da510f6273eb088c04da74c942bced7f24c6"
+    },
+    {
+      "slide": 10,
+      "paper": 1,
+      "unit": "1.4c",
+      "slide_title": "Four patterns of evolutionary change",
+      "image_id": "010-04",
+      "visual_label": "Comparative Pelvic Anatomy in Primate Evolution",
+      "file": "assets/images/010/04-comparative-pelvic-anatomy-in-primate-evolution.webp",
+      "image_url": "https://commins.weebly.com/uploads/4/6/5/4/46544913/pelvis-differences_orig.jpg",
+      "source_page": "https://commins.weebly.com/36-human-evolution.html",
+      "source_title": "3.6 Human Evolution - Miss Commins",
+      "width": 490,
+      "height": 410,
+      "sha256": "52b177a76b5faa87554775a6d88bc54c5d80e2868738ec585cef415257195eec"
+    }
+  ]
+}

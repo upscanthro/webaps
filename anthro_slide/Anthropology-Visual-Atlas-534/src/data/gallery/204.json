@@ -1,0 +1,71 @@
+{
+  "n": 204,
+  "paper": 1,
+  "unit": "12",
+  "topic": "Applications",
+  "title": "Trauma and taphonomy",
+  "fossil": false,
+  "recap": "Healing supports injury before death. A fresh-bone fracture can occur after death while bone still retains moisture.",
+  "images": [
+    {
+      "slide": 204,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Trauma and taphonomy",
+      "image_id": "204-01",
+      "visual_label": "Healed Post-Traumatic Long Bone",
+      "file": "assets/images/204/01-healed-post-traumatic-long-bone.webp",
+      "image_url": "https://static.wixstatic.com/media/dd5762_e4416b4068b84b39b7825413aa95ac5b~mv2.jpg/v1/fill/w_980%2Ch_416%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/dd5762_e4416b4068b84b39b7825413aa95ac5b~mv2.jpg",
+      "source_page": "https://www.cestyarcheologie.cz/single-post/nemoci-nasich-predku-4-pourazove-zmeny-skeletu",
+      "source_title": "Nemoci našich předků (4): Poúrazové změny skeletu",
+      "width": 980,
+      "height": 416,
+      "sha256": "dd536ff8b7c1f2ced1beedb37e593a3415db4e4c27e85dcaa495b935aea95d61"
+    },
+    {
+      "slide": 204,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Trauma and taphonomy",
+      "image_id": "204-02",
+      "visual_label": "Bone Fracture Diagenesis Study",
+      "file": "assets/images/204/02-bone-fracture-diagenesis-study.webp",
+      "image_url": "https://journals.sagepub.com/cms/10.1177/00037028231213889/asset/e8318c24-9a88-4ebf-a263-f7b36f287ad1/assets/images/large/10.1177_00037028231213889-img1.jpg",
+      "source_page": "https://journals.sagepub.com/doi/10.1177/00037028231213889",
+      "source_title": "Recognition of the Presence of Bone Fractures Through Physicochemical Changes in Diagenetic Bone - Caley Mein, Jennifer R. Jones, Catherine Tennick, Anna Williams, 2024",
+      "width": 1080,
+      "height": 675,
+      "sha256": "bef2aaae26034811521a4c3c66d0cb9362b77ee146ada52c53f04b2023bd4b59"
+    },
+    {
+      "slide": 204,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Trauma and taphonomy",
+      "image_id": "204-03",
+      "visual_label": "Rodent Gnawing on Bone Shaft",
+      "file": "assets/images/204/03-rodent-gnawing-on-bone-shaft.webp",
+      "image_url": "https://static.wixstatic.com/media/40ed25_b498e2c11b184e8383c09ba9aec97507~mv2.png/v1/fill/w_980%2Ch_535%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_auto/40ed25_b498e2c11b184e8383c09ba9aec97507~mv2.png",
+      "source_page": "https://www.hdforensics.com/forensic-anthropology",
+      "source_title": "Forensic Anthropology | HD Forensics",
+      "width": 980,
+      "height": 535,
+      "sha256": "0d1aedc35643cd7e0877acb3090eb7fda73380054789f16500828bbf70a31b37"
+    },
+    {
+      "slide": 204,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Trauma and taphonomy",
+      "image_id": "204-04",
+      "visual_label": "Weathering Stage 3 Bone Examples",
+      "file": "assets/images/204/04-weathering-stage-3-bone-examples.webp",
+      "image_url": "https://www.researchgate.net/profile/Joshua-Miller-21/publication/261213860/figure/fig4/AS%3A296920384851977%401447802744499/Examples-of-bones-in-Weathering-Stage-3-a-Fossil-artiodactyl-metapodial-from-East_Q640.jpg",
+      "source_page": "https://www.researchgate.net/figure/Bones-showing-the-progressive-weathering-stages-WS-0-unweathered-WS-1-fine_fig3_261213860",
+      "source_title": "3 Bones showing the progressive weathering stages: WS 0 (unweathered),... | Download Scientific Diagram",
+      "width": 557,
+      "height": 557,
+      "sha256": "2f013f84c881a428f3efd1573b60eba58c5869ef0594d5e55fc31b86b6e2645b"
+    }
+  ]
+}

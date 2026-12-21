@@ -1,0 +1,71 @@
+{
+  "n": 182,
+  "paper": 1,
+  "unit": "9.8",
+  "topic": "Health",
+  "title": "Kleinman’s care sectors",
+  "fossil": false,
+  "recap": "Ask which explanation changed the next decision. Cost, trust and kinship shape the sequence as well as symptoms.",
+  "images": [
+    {
+      "slide": 182,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "Kleinman’s care sectors",
+      "image_id": "182-01",
+      "visual_label": "The Health Care System",
+      "file": "assets/images/182/01-the-health-care-system.webp",
+      "image_url": "https://image1.slideserve.com/2945441/slide22-l.jpg",
+      "source_page": "https://www.slideserve.com/bono/culturally-competent-health-promotion-and-disease-prevention-powerpoint-ppt-presentation",
+      "source_title": "PPT - CULTURALLY COMPETENT HEALTH PROMOTION AND DISEASE PREVENTION PowerPoint Presentation - ID:2945441",
+      "width": 1023,
+      "height": 682,
+      "sha256": "e85c3f95de104943eb71820ed5f041dd5bd6b5cb0469fb7e10c7415fab5e9f99"
+    },
+    {
+      "slide": 182,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "Kleinman’s care sectors",
+      "image_id": "182-02",
+      "visual_label": "Routine Health Check for Elderly Care",
+      "file": "assets/images/182/02-routine-health-check-for-elderly-care.webp",
+      "image_url": "https://www.tzuchi.org.sg/assets/News/Local/20230920/SG20230228_MEA_WSX_011.jpg",
+      "source_page": "https://www.tzuchi.org.sg/en/news-and-stories/local-news/when-fatigue-kicks-in-on-the-long-journey-as-a-caregiver/",
+      "source_title": "When Fatigue Kicks in on the Long Journey as a Caregiver - Tzu-Chi Foundation (Singapore)",
+      "width": 1000,
+      "height": 667,
+      "sha256": "a8ef7939c7770c57d7db87b0870e3024e11fcb02f935b8ddfd8e5dc84f11d9a0"
+    },
+    {
+      "slide": 182,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "Kleinman’s care sectors",
+      "image_id": "182-03",
+      "visual_label": "Traditional Healer’s Stall in Rural India",
+      "file": "assets/images/182/03-traditional-healers-stall-in-rural-india.webp",
+      "image_url": "https://www.mpg.de/4428758/original-1573053193.jpg?t=ZXlKM2FXUjBhQ0k2T1RZMkxDSnZZbXBmYVdRaU9qUTBNamczTlRoOS0tYWYxZWM5ZTk2NzQyYzRjZjUzZmIxOGFmNDM5NGE5M2MxMGNmODExNg",
+      "source_page": "https://www.mpg.de/4435613/health-system-india",
+      "source_title": "Health in India - Healing with Amulets and Antibiotics",
+      "width": 966,
+      "height": 725,
+      "sha256": "0cca4ad310bf37e96f5f901f593270fa8c8a2b7588d6feaf3e8db5bd744cf36f"
+    },
+    {
+      "slide": 182,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "Kleinman’s care sectors",
+      "image_id": "182-04",
+      "visual_label": "Upgraded Rural Health and Wellness Centre",
+      "file": "assets/images/182/04-upgraded-rural-health-and-wellness-centre.webp",
+      "image_url": "https://horizons.tatatrusts.org/2023/april/images/feature-stories/mental-health.jpg",
+      "source_page": "https://horizons.tatatrusts.org/2023/april/tata-trusts-horizons-healthier-canvas.html",
+      "source_title": "Healthier canvas| Horizons",
+      "width": 1080,
+      "height": 720,
+      "sha256": "1866ce23744e0871bd6662d74bb8dec7633ceeaa9c2b6459d2a396d33d3a7411"
+    }
+  ]
+}

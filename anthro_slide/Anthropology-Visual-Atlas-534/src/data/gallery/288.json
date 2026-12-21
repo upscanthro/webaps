@@ -1,0 +1,71 @@
+{
+  "n": 288,
+  "paper": 2,
+  "unit": "6.1",
+  "topic": "Tribal distribution and diversity",
+  "title": "Exchange in the Nilgiris",
+  "fossil": false,
+  "recap": "Pastoralists, artisans and cultivators exchanged goods and services. Wage work and markets changed the terms of dependence.",
+  "images": [
+    {
+      "slide": 288,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Exchange in the Nilgiris",
+      "image_id": "288-01",
+      "visual_label": "Salt Water–Pouring Ceremony for Sacred Buffaloes",
+      "file": "assets/images/288/01-salt-waterpouring-ceremony-for-sacred-buffaloes.webp",
+      "image_url": "https://sanctuarynaturefoundation.org/uploads/Article/The-salt-pouring-ceremony-for-the-sacred-buffaloes-is-an-indirect-form-of-ecosystem-management-performed-by-all-Toda-clans-during-the-various-seasons_C-1700_1626770134.jpg",
+      "source_page": "https://www.sanctuarynaturefoundation.org/article/the-toda-balsams",
+      "source_title": "The Toda Balsams",
+      "width": 1080,
+      "height": 810,
+      "sha256": "84a543aa9b8367494a3e82ec637699dc2e5becee505dd5d8cf59f4d1efb715bf"
+    },
+    {
+      "slide": 288,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Exchange in the Nilgiris",
+      "image_id": "288-02",
+      "visual_label": "Kota Women Potters at Work",
+      "file": "assets/images/288/02-kota-women-potters-at-work.webp",
+      "image_url": "https://kotacrafts.org/wp-content/uploads/2023/11/image-6.png?w=800",
+      "source_page": "https://kotacrafts.org/",
+      "source_title": "KOTACRAFTS.ORG | by C.P. Ramaswami Aiyar Foundation",
+      "width": 800,
+      "height": 448,
+      "sha256": "e39fb5e068e411bd54808df5f0f197fd14c72d1a018ffe6b301d548e68955e2c"
+    },
+    {
+      "slide": 288,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Exchange in the Nilgiris",
+      "image_id": "288-03",
+      "visual_label": "Terraced Hillside Fields",
+      "file": "assets/images/288/03-terraced-hillside-fields.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Fields_TR_Bazar_NH-181_Nilgiris_Aug25_A7CR_07388-HDR.jpg/960px-Fields_TR_Bazar_NH-181_Nilgiris_Aug25_A7CR_07388-HDR.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/Template%3APotd/2026-06",
+      "source_title": "Template:Potd/2026-06 - Wikimedia Commons",
+      "width": 960,
+      "height": 600,
+      "sha256": "e3486984ab05c92c2257542ddd321766e474661eb10c62a74bfb233977e7fb16"
+    },
+    {
+      "slide": 288,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Exchange in the Nilgiris",
+      "image_id": "288-04",
+      "visual_label": "Honey Hunters of the Nilgiris",
+      "file": "assets/images/288/04-honey-hunters-of-the-nilgiris.webp",
+      "image_url": "https://en-media.thebetterindia.com/uploads/2017/02/kurumba-tribe-rock-bee-honey-collectors.jpg",
+      "source_page": "https://thebetterindia.com/89333/honey-hunters-nilgiris-irula-tribe/",
+      "source_title": "Have You Wondered How the Honey You Consume Is Originally Collected?",
+      "width": 1080,
+      "height": 718,
+      "sha256": "2acd14d0b0028d925f5ad897c1344d1de4d574c125897506d40154ff7de1e2d6"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 75,
+  "paper": 1,
+  "unit": "1.8b",
+  "topic": "World prehistory",
+  "title": "Oldowan and Acheulean reduction",
+  "fossil": false,
+  "recap": "Oldowan flakes can be the desired product. A shaped biface records repeated removals from both surfaces.",
+  "images": [
+    {
+      "slide": 75,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Oldowan and Acheulean reduction",
+      "image_id": "075-01",
+      "visual_label": "Olduvai Gorge Stone Chopping Tool",
+      "file": "assets/images/075/01-olduvai-gorge-stone-chopping-tool.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Olduvai_stone_chopping_tool_british_museum.JPG",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3AOlduvai_stone_chopping_tool_british_museum.JPG",
+      "source_title": "File:Olduvai stone chopping tool british museum.JPG - Wikimedia Commons",
+      "width": 917,
+      "height": 1000,
+      "sha256": "97fd6a77bde49a9bbd825c8e095482e19148c9d96cae68b3ed5dcfdc696ce502"
+    },
+    {
+      "slide": 75,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Oldowan and Acheulean reduction",
+      "image_id": "075-02",
+      "visual_label": "Flint Flake Anatomy",
+      "file": "assets/images/075/02-flint-flake-anatomy.webp",
+      "image_url": "https://pressbooks.pub/app/uploads/sites/16080/2024/07/image5-4.jpg",
+      "source_page": "https://pressbooks.pub/guidetoarchaeology/chapter/__ancienttechnologies__-2/",
+      "source_title": "Ancient Technologies: Analyzing the Artifacts of the Past – Guide to Archaeology",
+      "width": 1080,
+      "height": 702,
+      "sha256": "a6a4875ac5e8baac0bb530c7f5b8282851c49b746a72de578f2c59c20a66a029"
+    },
+    {
+      "slide": 75,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Oldowan and Acheulean reduction",
+      "image_id": "075-03",
+      "visual_label": "Acheulean Flint Handaxe",
+      "file": "assets/images/075/03-acheulean-flint-handaxe.webp",
+      "image_url": "https://images.esy.com/essays/turkana-boy/lower-palaeolithic-acheulean-bifaced-ovate-flint-hand-axe-findid-1008304.6222612019.webp",
+      "source_page": "https://esy.com/essays/science/turkana-boy/",
+      "source_title": "Turkana Boy: The First Modern Body | Esy | Esy",
+      "width": 1080,
+      "height": 762,
+      "sha256": "6da3dbf7fe2922e1b8754e55888f07abb09b109e6717cf59704408ad3f4be804"
+    },
+    {
+      "slide": 75,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Oldowan and Acheulean reduction",
+      "image_id": "075-04",
+      "visual_label": "Use-Wear Analysis of Swan Point CZ4b Stone Tools",
+      "file": "assets/images/075/04-use-wear-analysis-of-swan-point-cz4b-stone-tools.webp",
+      "image_url": "https://static.cambridge.org/binary/version/id/urn%3Acambridge.org%3Aid%3Abinary%3A20241025190725168-0825%3AS0002731624000106%3AS0002731624000106_fig6.png?pub-status=live",
+      "source_page": "https://www.cambridge.org/core/journals/american-antiquity/article/early-beringian-traditions-functioning-and-economy-of-the-stone-toolkit-from-swan-point-cz4b-alaska/83D9BE5326B948484335369FFD3C713E",
+      "source_title": "Early Beringian Traditions: Functioning and Economy of the Stone Toolkit from Swan Point CZ4b, Alaska | American Antiquity | Cambridge Core",
+      "width": 1080,
+      "height": 743,
+      "sha256": "7f3fe8ac1914a5ea8a421e4dfd2f6c9f7df9e3c3cae5d22d8a5e64e859f32ad0"
+    }
+  ]
+}

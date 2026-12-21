@@ -1,0 +1,71 @@
+{
+  "n": 240,
+  "paper": 2,
+  "unit": "1.2",
+  "topic": "Siwaliks and Narmada",
+  "title": "Sivapithecus",
+  "fossil": true,
+  "recap": "Pongine affinity → close to the orangutan lineage. Facial resemblance alone cannot establish a direct ancestor of living Pongo.",
+  "images": [
+    {
+      "slide": 240,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Sivapithecus",
+      "image_id": "240-01",
+      "visual_label": "Replica Sivapithecus Skull Replica",
+      "file": "assets/images/240/01-replica-sivapithecus-skull-replica.webp",
+      "image_url": "https://www.skullsunlimited.com/cdn/shop/products/Sivapithecus--Main__BH-024__1_700x700.jpg?v=1704913187",
+      "source_page": "https://www.skullsunlimited.com/products/replica-sivapithecus-skull-bh-024",
+      "source_title": "Replica Sivapithecus Skull For Sale — Skulls Unlimited International, Inc.",
+      "width": 700,
+      "height": 700,
+      "sha256": "22f9b9c23dc98a63a4d397e6dc5ef962153911eacfc663f202794fe2d0f1a723"
+    },
+    {
+      "slide": 240,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Sivapithecus",
+      "image_id": "240-02",
+      "visual_label": "Comparison • orangutan skull",
+      "file": "assets/images/240/02-comparison-orangutan-skull.webp",
+      "image_url": "https://www.dlt.ncssm.edu/tiger/360views/Hominid_Skull-Orangutan_1200x900/top-bottom/Hominid_Skull-Orangutan_top-900.jpg",
+      "source_page": "https://www.dlt.ncssm.edu/tiger/360views/Hominid_Skull-Orangutan_1200x900/top.htm",
+      "source_title": "Top view Hominid Skull - Orangutan",
+      "width": 752,
+      "height": 900,
+      "sha256": "772d3effa0fb634ed39973a6da063423e6b8596ef4544e22b0776bca6a3d1a36"
+    },
+    {
+      "slide": 240,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Sivapithecus",
+      "image_id": "240-03",
+      "visual_label": "Indopithecus and Sivapithecus Molar Comparison",
+      "file": "assets/images/240/03-indopithecus-and-sivapithecus-molar-comparison.webp",
+      "image_url": "https://figures.academia-assets.com/45842438/figure_004.jpg",
+      "source_page": "https://www.academia.edu/12928456/Revised_correlation_of_the_Haritalyangar_magnetostratigraphy_Indian_Siwaliks_implications_for_the_age_of_the_Miocene_hominids_and_with_a_note_on_a_new_hominid_tooth",
+      "source_title": "(PDF) Revised correlation of the Haritalyangar magnetostratigraphy, Indian Siwaliks: implications for the age of the Miocene hominids and , with a note on a new hominid tooth",
+      "width": 1080,
+      "height": 796,
+      "sha256": "0cdc9e4fb31e9745a9649ef4b4b0deeed974d61537e6e1613802ad8f4a985397"
+    },
+    {
+      "slide": 240,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Sivapithecus",
+      "image_id": "240-04",
+      "visual_label": "Sivapithecus Pelvic Bone in Four Views",
+      "file": "assets/images/240/04-sivapithecus-pelvic-bone-in-four-views.webp",
+      "image_url": "https://antropogenez.ru/uploads/pics/sivapithecus.JPG",
+      "source_page": "https://antropogenez.ru/single-news/article/445/",
+      "source_title": "Сивапитек скакал по ветвям, как мартышка - Антропогенез.РУ",
+      "width": 643,
+      "height": 477,
+      "sha256": "a7db5e8092b873aaf570416774b612332eeac520e841dd330e1f2804e0e4376d"
+    }
+  ]
+}

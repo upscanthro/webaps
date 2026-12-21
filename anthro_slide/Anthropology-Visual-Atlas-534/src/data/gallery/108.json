@@ -1,0 +1,71 @@
+{
+  "n": 108,
+  "paper": 1,
+  "unit": "4",
+  "topic": "Politics",
+  "title": "Who can enforce a decision?",
+  "fossil": false,
+  "recap": "Compare jurisdiction, office, tribute and force. Service’s categories simplify societies with overlapping forms of authority.",
+  "images": [
+    {
+      "slide": 108,
+      "paper": 1,
+      "unit": "4",
+      "slide_title": "Who can enforce a decision?",
+      "image_id": "108-01",
+      "visual_label": "San Bushmen Gathering",
+      "file": "assets/images/108/01-san-bushmen-gathering.webp",
+      "image_url": "https://www.thetimes.com/imageserver/image/methode/sundaytimes/prod/web/bin/719d2844-a389-11e7-8987-9c1cc199e64e.jpg?crop=1429%2C804%2C36%2C98&resize=1200",
+      "source_page": "https://www.thetimes.com/culture/books/article/book-review-affluence-without-abundance-the-disappearing-world-of-the-bushmen-by-james-suzman-bh2kkjpvf",
+      "source_title": "Book review: Affluence Without Abundance: The Disappearing World of the Bushmen by James Suzman",
+      "width": 1080,
+      "height": 608,
+      "sha256": "4428adfd36c542984f156784e8b8292e1b7f7b75a63276ba732a0c0075da9f55"
+    },
+    {
+      "slide": 108,
+      "paper": 1,
+      "unit": "4",
+      "slide_title": "Who can enforce a decision?",
+      "image_id": "108-02",
+      "visual_label": "Nuer Cattle in Southern Sudan",
+      "file": "assets/images/108/02-nuer-cattle-in-southern-sudan.webp",
+      "image_url": "https://web.prm.ox.ac.uk/southernsudan/images/midsize/1998.355.541.2_O.jpg",
+      "source_page": "https://web.prm.ox.ac.uk/southernsudan/details/1998.355.541.2/index.html",
+      "source_title": "Nuer cattle markings (1998.355.541.2) from the Southern Sudan Project",
+      "width": 441,
+      "height": 450,
+      "sha256": "40f2f4be1b34f900347c5d6997865dec6533077ab902c3f3625ad91293595f1a"
+    },
+    {
+      "slide": 108,
+      "paper": 1,
+      "unit": "4",
+      "slide_title": "Who can enforce a decision?",
+      "image_id": "108-03",
+      "visual_label": "Hawaiian Chiefs in Ceremonial Regalia",
+      "file": "assets/images/108/03-hawaiian-chiefs-in-ceremonial-regalia.webp",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/64b4bae029c6c70b36ef48d2/1691218035064-W58BWNM0XKOXO0GFCMBS/HawaiianAtArt.jpg?format=1000w",
+      "source_page": "https://www.kuhikuhi.com/listings/lanis-island-snack-shack-4kgrn-p3cwm-52kyg-32lgc",
+      "source_title": "Hawaiian At Art — kuhikuhi",
+      "width": 1000,
+      "height": 750,
+      "sha256": "a500f308fb24d0a688df880c79a33225d8e5bf9cbe1950f5e4095bebceb411a6"
+    },
+    {
+      "slide": 108,
+      "paper": 1,
+      "unit": "4",
+      "slide_title": "Who can enforce a decision?",
+      "image_id": "108-04",
+      "visual_label": "Coronation of Oba Ewuare II",
+      "file": "assets/images/108/04-coronation-of-oba-ewuare-ii.webp",
+      "image_url": "https://cdn.sanity.io/images/cctd4ker/production/52dd2bcd24ebbc18deb0af1078cbbc4bce3c026a-1520x1013.jpg?auto=format&fit=clip&q=75&w=2048",
+      "source_page": "https://www.metmuseum.org/en/perspectives/benin-court-art-legacy",
+      "source_title": "The Legacy of Benin Court Art: From Tragedy to Resilience - The Metropolitan Museum of Art",
+      "width": 1080,
+      "height": 720,
+      "sha256": "3150b3fecb538ba480d2b48098940f1b83e77c8d162fb4729f981b09824956b2"
+    }
+  ]
+}

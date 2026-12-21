@@ -1,0 +1,71 @@
+{
+  "n": 32,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Neanderthals across regions",
+  "fossil": false,
+  "recap": "Compare occipital form, midface and body proportions. The old classic–progressive division obscures variation and chronology.",
+  "images": [
+    {
+      "slide": 32,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Neanderthals across regions",
+      "image_id": "032-01",
+      "visual_label": "Neanderthal Posture Reconsidered",
+      "file": "assets/images/032/01-neanderthal-posture-reconsidered.webp",
+      "image_url": "https://content.api.news/v3/images/bin/b599aeb478a8ca8c78b94c6a345a8453",
+      "source_page": "https://www.kidsnews.com.au/history/study-of-neanderthal-skeleton-concludes-they-werent-the-stooped-creatures-we-thought/news-story/0d6346dcb51d14661b8cafe799bd21b3",
+      "source_title": "Neanderthal’s posture wasn’t stooped | KidsNews",
+      "width": 1080,
+      "height": 608,
+      "sha256": "973abc6fafb3d818d4b173b16a5b6750fd91e9997deba29ba4adf1eb746e3646"
+    },
+    {
+      "slide": 32,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Neanderthals across regions",
+      "image_id": "032-02",
+      "visual_label": "Shanidar 1 Neanderthal Arm Fossil",
+      "file": "assets/images/032/02-shanidar-1-neanderthal-arm-fossil.webp",
+      "image_url": "https://www.hiddendepths.org/images/hdep-shanidar-03.jpg",
+      "source_page": "https://www.hiddendepths.org/one.html",
+      "source_title": "Hidden Depths: Developing Support Networks",
+      "width": 800,
+      "height": 1000,
+      "sha256": "5b3f1eca6acb6c7ec644467c848b7afd8e7fde9256ac9ca6959eb6f97a215bf2"
+    },
+    {
+      "slide": 32,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Neanderthals across regions",
+      "image_id": "032-03",
+      "visual_label": "Tabun Cave Entrance",
+      "file": "assets/images/032/03-tabun-cave-entrance.webp",
+      "image_url": "https://i.imgur.com/rFqZJPQ.jpg",
+      "source_page": "https://arkeofili.com/israilde-350-000-yil-once-ates-kullanimi/",
+      "source_title": "İsrail'de 350.000 Yıl Önce Ateş Kullanımı - Arkeofili",
+      "width": 800,
+      "height": 569,
+      "sha256": "d210e25803266ed347dabd794114060eb53077feff77b4d9e664b2835286230a"
+    },
+    {
+      "slide": 32,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Neanderthals across regions",
+      "image_id": "032-04",
+      "visual_label": "Skhul-5 Skull Reconstruction",
+      "file": "assets/images/032/04-skhul-5-skull-reconstruction.webp",
+      "image_url": "https://www.5.ua/media/pictures/original/274059.jpg?t=1692262728",
+      "source_page": "https://www.5.ua/dv/ru/life/311862",
+      "source_title": "Ходил по земле 90 тысяч лет назад: ученые показали, как выглядел самый старый Homo sapiens – фото",
+      "width": 1080,
+      "height": 599,
+      "sha256": "09019e1574fc9d98eabb7ab9415f03a1d1062a79f94cceb10f8c52919c520763"
+    }
+  ]
+}

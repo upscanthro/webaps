@@ -1,0 +1,71 @@
+{
+  "n": 207,
+  "paper": 1,
+  "unit": "12",
+  "topic": "Applications",
+  "title": "Disputed paternity",
+  "fossil": false,
+  "recap": "Trace 12 to the mother  →  test 14 against the proposed father  →  weigh the full profile.",
+  "images": [
+    {
+      "slide": 207,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Disputed paternity",
+      "image_id": "207-01",
+      "visual_label": "Collect a sample",
+      "file": "assets/images/207/01-collect-a-sample.webp",
+      "image_url": "https://cdn.genetrack.co.uk/wp-content/uploads/sites/48/genetrack-dna-paternity-test.jpg",
+      "source_page": "https://www.genetrack.co.uk/tests/dna-paternity-test/?srsltid=AfmBOorygdrfXbImNU_AkErzK0ckCVi-Jr2Z9IXqEG_GOe1jQIvf_DvJ",
+      "source_title": "Home DNA Paternity Test | Genetrack UK",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "45795000cb13bf4512c6fa117a38e4cfd9d6925a5277589969eae68b6249b7d8"
+    },
+    {
+      "slide": 207,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Disputed paternity",
+      "image_id": "207-02",
+      "visual_label": "Follow inherited bands",
+      "file": "assets/images/207/02-follow-inherited-bands.webp",
+      "image_url": "https://resource.download.wjec.co.uk/vtc/2025-26/mfw/mfw25-26_3-7/lesson-03/dna-question-2.png",
+      "source_page": "https://blended-learning.resources.wjec.co.uk/en/mfw25-26_3-7/2/3",
+      "source_title": "Blended Learning",
+      "width": 800,
+      "height": 748,
+      "sha256": "4d9eebd0fad86a1945ce64513a0d242df58bd0a822687d978f82f8aef696063f"
+    },
+    {
+      "slide": 207,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Disputed paternity",
+      "image_id": "207-03",
+      "visual_label": "Compare STR peaks",
+      "file": "assets/images/207/03-compare-str-peaks.webp",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ee1d/7444828/4703edb16043/03mjms27042020_ra2f4.jpg",
+      "source_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7444828/",
+      "source_title": "Checking your browser - reCAPTCHA",
+      "width": 748,
+      "height": 639,
+      "sha256": "43a37393ca280840accf422e4e15e12b6b0a9c5ddc681789c4d5be00a805c4ef"
+    },
+    {
+      "slide": 207,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Disputed paternity",
+      "image_id": "207-04",
+      "visual_label": "Read relatedness in a pedigree",
+      "file": "assets/images/207/04-read-relatedness-in-a-pedigree.webp",
+      "image_url": "https://www.frontiersin.org/files/Articles/513005/fevo-08-00083-HTML/image_m/fevo-08-00083-g001.jpg",
+      "source_page": "https://storage.googleapis.com/diaejzspaopxqe/kinship-by-margarita-engle-analysis.html",
+      "source_title": "Kinship By Margarita Engle Analysis at Bryan Hanes blog",
+      "width": 969,
+      "height": 741,
+      "sha256": "911767e6d0114605c23ece389486cfede386d0efbcebf86e5b5f3e82af71995c"
+    }
+  ]
+}

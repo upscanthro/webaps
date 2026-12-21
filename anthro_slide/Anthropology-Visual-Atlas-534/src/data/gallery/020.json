@@ -1,0 +1,71 @@
+{
+  "n": 20,
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and posture",
+  "title": "Morotopithecus bishopi",
+  "fossil": true,
+  "recap": "Orthogrady describes trunk posture. Habitual human-like bipedal walking requires further evidence.",
+  "images": [
+    {
+      "slide": 20,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Morotopithecus bishopi",
+      "image_id": "020-01",
+      "visual_label": "Morotopithecus bishopi Vertebra Cast",
+      "file": "assets/images/020/01-morotopithecus-bishopi-vertebra-cast.webp",
+      "image_url": "https://media.sketchfab.com/models/3d1b1bbf4fc34255b7a2283b0963add1/thumbnails/33481a7d6cd2486187b4f9721ff85dac/88ef14dc676b40c7b21b5edca9ef35f5.jpeg",
+      "source_page": "https://sketchfab.com/3d-models/morotopithecus-bishopi-25011rp62-3d1b1bbf4fc34255b7a2283b0963add1",
+      "source_title": "Morotopithecus bishopi (2501.1rp62) - Download Free 3D model by RLA Archaeology (@rla-archaeology) [3d1b1bb] - Sketchfab",
+      "width": 1080,
+      "height": 608,
+      "sha256": "f13a0e6f93ffb43618ec7ee121ff9834689cab4c01ebc9b94f88cdf53578c905"
+    },
+    {
+      "slide": 20,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Morotopithecus bishopi",
+      "image_id": "020-02",
+      "visual_label": "Morotopithecus in Open Woodland",
+      "file": "assets/images/020/02-morotopithecus-in-open-woodland.webp",
+      "image_url": "https://media.es.wired.com/photos/6439e149da332292a534d3bd/3%3A2/w_3000%2Ch_2000%2Cc_limit/simios%20evolucion%20caminan.jpg",
+      "source_page": "https://es.wired.com/articulos/morotopithecus-fosil-cambia-concepcion-sobre-como-nos-pusimos-de-pie",
+      "source_title": "| WIRED",
+      "width": 1080,
+      "height": 720,
+      "sha256": "db3466e14231c67c8176fb8f653e9dc9e3d6ebcdaa75a3f4e2e58103594a6260"
+    },
+    {
+      "slide": 20,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Morotopithecus bishopi",
+      "image_id": "020-03",
+      "visual_label": "Chimpanzee Arboreal Behavior in Savanna-Mosaic Habitat",
+      "file": "assets/images/020/03-chimpanzee-arboreal-behavior-in-savanna-mosaic-habitat.webp",
+      "image_url": "https://assets.newatlas.com/dims4/default/8f25dcb/2147483647/strip/true/crop/1613x1075%2B0%2B0/resize/1200x800%21/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.amazonaws.com%2Fb4%2F78%2Ffeee7c8f4f11898e65b5720663cb%2Fsamaki4.jpeg",
+      "source_page": "https://refractor.io/biology/chimpanzee-bipedalism-origins/",
+      "source_title": "Chimp study refutes prevailing theory on origins of bipedalism",
+      "width": 1080,
+      "height": 720,
+      "sha256": "3c198b296f0df83797c25cbf850791b92cb3feedcbd9c301c9b1acc9c8d2dd30"
+    },
+    {
+      "slide": 20,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Morotopithecus bishopi",
+      "image_id": "020-04",
+      "visual_label": "Vertebral Comparisons Among Primates",
+      "file": "assets/images/020/04-vertebral-comparisons-among-primates.webp",
+      "image_url": "https://static.cambridge.org/binary/version/id/urn%3Acambridge.org%3Aid%3Abinary%3A20200709022251961-0188%3A9781316339916%3A11859fig10_9.png?pub-status=live",
+      "source_page": "https://www.cambridge.org/core/books/chimpanzee/up-from-the-protoape/377372BFA435A047F4DE6E6C645463F9",
+      "source_title": "Up from the Protoape (Chapter 10) - Chimpanzee",
+      "width": 771,
+      "height": 841,
+      "sha256": "87df8f394ed18976226187826e57fcdaa59e883739eec6acf0afcec4c6781a89"
+    }
+  ]
+}

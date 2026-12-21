@@ -1,0 +1,71 @@
+{
+  "n": 123,
+  "paper": 1,
+  "unit": "6d",
+  "topic": "Structuralism",
+  "title": "The story of Asdiwal",
+  "fossil": false,
+  "recap": "Lévi-Strauss compared transformations across versions. Residence and subsistence oppositions structure the reading.",
+  "images": [
+    {
+      "slide": 123,
+      "paper": 1,
+      "unit": "6d",
+      "slide_title": "The story of Asdiwal",
+      "image_id": "123-01",
+      "visual_label": "Gitksan Fish Trap Beside the Skeena River",
+      "file": "assets/images/123/01-gitksan-fish-trap-beside-the-skeena-river.webp",
+      "image_url": "https://digitalcollections.lib.washington.edu/digital/api/singleitem/image/loc/1432/default.jpg",
+      "source_page": "https://digitalcollections.lib.washington.edu/digital/collection/loc/id/1432/",
+      "source_title": "CONTENTdm",
+      "width": 766,
+      "height": 639,
+      "sha256": "37511744fe12ed2df5ba996461f8c54c00f9b44930f1be75a417f97cfc33eae0"
+    },
+    {
+      "slide": 123,
+      "paper": 1,
+      "unit": "6d",
+      "slide_title": "The story of Asdiwal",
+      "image_id": "123-02",
+      "visual_label": "Historic Metlakatla Settlement in British Columbia",
+      "file": "assets/images/123/02-historic-metlakatla-settlement-in-british-columbia.webp",
+      "image_url": "https://www.krbd.org/wp-content/uploads/2016/08/General_view_of_Metlakatla_B.C._-_NARA_-By-Unknown-or-not-provided-U.S.-National-Archives-and-Records-Administration.-e1470259880950.jpg",
+      "source_page": "https://www.krbd.org/2016/08/03/a-tale-of-two-metlakatlas-part-1/",
+      "source_title": "A tale of two Metlakatlas: Part 1 - KRBD",
+      "width": 530,
+      "height": 414,
+      "sha256": "f1f9acf583bf1507e64c8f0ba10acd27b87534f0d65dcd909e337fbcf8a72dc6"
+    },
+    {
+      "slide": 123,
+      "paper": 1,
+      "unit": "6d",
+      "slide_title": "The story of Asdiwal",
+      "image_id": "123-03",
+      "visual_label": "Harvesting the Salvation Fish",
+      "file": "assets/images/123/03-harvesting-the-salvation-fish.webp",
+      "image_url": "https://i.natgeofe.com/n/f3ba2758-a2e1-4eb0-a2b5-b8f38de81d85/04salvationfisha.jpg",
+      "source_page": "https://www.nationalgeographic.com/history/article/150707-salvation-fish-canada-first-nations-animals-conservation-world",
+      "source_title": "‘Salvation Fish’ That Sustained Native People Now Needs Saving | National Geographic",
+      "width": 1080,
+      "height": 719,
+      "sha256": "ce47234ee22675b86dc874eccb8bf8599decdcf600a141a3e84f59941b64408c"
+    },
+    {
+      "slide": 123,
+      "paper": 1,
+      "unit": "6d",
+      "slide_title": "The story of Asdiwal",
+      "image_id": "123-04",
+      "visual_label": "Claude Lévi‑Strauss Portrait",
+      "file": "assets/images/123/04-claude-levistrauss-portrait.webp",
+      "image_url": "https://biographs.org/images/27/27693/claude-levi-strauss-1.jpg",
+      "source_page": "https://biographs.org/claude-levi-strauss",
+      "source_title": "Claude Levi-Strauss biography. French ethnographer, sociologist and cultural scientist",
+      "width": 640,
+      "height": 480,
+      "sha256": "8d30d9a4b7c0364fecfd8136a9333524dfd946b33162d9dd293f1712d62f36ba"
+    }
+  ]
+}

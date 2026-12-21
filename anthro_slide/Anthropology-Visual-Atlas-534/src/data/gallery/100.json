@@ -1,0 +1,71 @@
+{
+  "n": 100,
+  "paper": 1,
+  "unit": "2.5",
+  "topic": "Kinship",
+  "title": "Avoidance and joking",
+  "fossil": false,
+  "recap": "Radcliffe-Brown compared two ways of managing ambivalent ties. The relationship specifies who may joke with whom.",
+  "images": [
+    {
+      "slide": 100,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Avoidance and joking",
+      "image_id": "100-01",
+      "visual_label": "Guugu Yimithirr Moiety Family Tree",
+      "file": "assets/images/100/01-guugu-yimithirr-moiety-family-tree.webp",
+      "image_url": "https://2.bp.blogspot.com/-57QWwhbnrtg/ToPD8FmnK8I/AAAAAAAABg4/ysY7iS23Bh4/s1600/Moieties%2B5.jpg",
+      "source_page": "https://guurrbitours.blogspot.com/2011/09/aboriginal-family-marriage-taboos.html",
+      "source_title": "The Guurrbi Blog: The Aboriginal Family: Moieties & Marriage",
+      "width": 770,
+      "height": 759,
+      "sha256": "0242153fa044300e5d691d7262c8a129339a57415c6f48d0f1452326126ce25d"
+    },
+    {
+      "slide": 100,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Avoidance and joking",
+      "image_id": "100-02",
+      "visual_label": "Traditional Rhythms at the Journées des Yaadcés",
+      "file": "assets/images/100/02-traditional-rhythms-at-the-journees-des-yaadces.webp",
+      "image_url": "https://afrique.le360.ma/resizer/v2/XOEN5AX2FRABFGJCYDA6TKESXY.png?auth=75bce0cbe78251cd54c1508d60f3458525abdf5eb8162e980c6a6cf1b3a339b5&height=684&smart=true&width=1216",
+      "source_page": "https://afrique.le360.ma/culture/ouagadougou-parente-a-plaisanterie-cet-acte-de-resilience-repense-en-temps-de-conflit_ST7TXGJMYJF5BLKWLLKKC7MYY4/",
+      "source_title": "Ouagadougou. Parenté à plaisanterie: cet acte de résilience repensé en temps de conflit | Le360 Afrique",
+      "width": 1080,
+      "height": 608,
+      "sha256": "92bdbd707adb6fac1c0e0f3a82b5e8443935d02779df9ed83f0b621962ec1a22"
+    },
+    {
+      "slide": 100,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Avoidance and joking",
+      "image_id": "100-03",
+      "visual_label": "Nigerien Cultural Gathering",
+      "file": "assets/images/100/03-nigerien-cultural-gathering.webp",
+      "image_url": "https://afrique.le360.ma/resizer/v2/7IMOM3JKVFAHZCOHWHSULMANDY.jpg?auth=ae69f066ddff8eb37e2368873177c748ffca86bd72e7ba677549bd9eb00f5dc3",
+      "source_page": "https://afrique.le360.ma/societe/niger-le-cousinage-a-plaisanterie-identite-culturelle-seculaire-et-serieux-facteur-de-cohesion-des_YTSXFFY7ZJAVNJDIXVX5XGQXGA/",
+      "source_title": "Niger: le cousinage à plaisanterie, identité culturelle séculaire et sérieux facteur de cohésion des communautés | Le360 Afrique",
+      "width": 1080,
+      "height": 608,
+      "sha256": "91d3a78c912197a8c687b21d623fe3750eb101d3f5bf76ae3157d739c4dcf11f"
+    },
+    {
+      "slide": 100,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Avoidance and joking",
+      "image_id": "100-04",
+      "visual_label": "Alfred Reginald Radcliffe-Brown",
+      "file": "assets/images/100/04-alfred-reginald-radcliffe-brown.webp",
+      "image_url": "https://www.mominoun.com/picture/2015-08/reel/55d728619aed9259508856.jpg",
+      "source_page": "https://www.mominoun.com/articles/%D8%B1%D8%A7%D8%AF%D9%83%D9%84%D9%8A%D9%81-%D8%A8%D8%B1%D8%A7%D9%88%D9%86-adcliffe-rown-3045",
+      "source_title": "مؤسسة مؤمنون بلا حدود للدراسات والأبحاث - رادكليف براون (Radcliffe Brown)",
+      "width": 870,
+      "height": 400,
+      "sha256": "9388fa2d69f6c433c1564d9d0d75fc828860514fdc138dd256ce9573c29186ec"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 15,
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and posture",
+  "title": "Human and ape skeletons",
+  "fossil": false,
+  "recap": "Trace the load from the foramen magnum to the arch. A supporting foot sacrifices some grasping ability.",
+  "images": [
+    {
+      "slide": 15,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Human and ape skeletons",
+      "image_id": "015-01",
+      "visual_label": "Foramen Magnum Comparison",
+      "file": "assets/images/015/01-foramen-magnum-comparison.webp",
+      "image_url": "https://naturalhistory.si.edu/sites/default/files/styles/wysiwyg/public/media/image/260527-foramen-magnum.png.webp?itok=s-SKonjG",
+      "source_page": "https://naturalhistory.si.edu/education/teaching-resources/featured-collections/how-read-mammal-skull",
+      "source_title": "Collection – How to Read a Mammal Skull | Smithsonian National Museum of Natural History",
+      "width": 1080,
+      "height": 720,
+      "sha256": "b9341907521c0b453dfce067bb63b432b266c28baf3c15b2cf4c778853c90d99"
+    },
+    {
+      "slide": 15,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Human and ape skeletons",
+      "image_id": "015-02",
+      "visual_label": "Ape and Human Spine Comparison",
+      "file": "assets/images/015/02-ape-and-human-spine-comparison.webp",
+      "image_url": "https://media.australian.museum/media/dd/images/Some_image.width-1600.0dc28bc.jpg",
+      "source_page": "https://australian.museum/learn/science/human-evolution/walking-on-two-legs-bipedalism/",
+      "source_title": "Walking on two legs – bipedalism - The Australian Museum",
+      "width": 650,
+      "height": 599,
+      "sha256": "27026dbab76dc988c19b997842efc3766aa448c194226d7f6ddca5d09c1892ae"
+    },
+    {
+      "slide": 15,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Human and ape skeletons",
+      "image_id": "015-03",
+      "visual_label": "Comparative Primate Ilium Morphology",
+      "file": "assets/images/015/03-comparative-primate-ilium-morphology.webp",
+      "image_url": "https://www-s3-live.kent.edu/s3fs-root/s3fs-public/file/Zirkle.jpg",
+      "source_page": "https://www.kent.edu/anthropology/news/lab-hominid-ilium-shaped-synapomorphic-growth-mechanism-unique-within-primates",
+      "source_title": "From the lab: The hominid ilium is shaped by a synapomorphic growth mechanism that is unique within primates | Anthropology",
+      "width": 1072,
+      "height": 720,
+      "sha256": "46f2403f75241aaa977c32d8a88a2d3f5c5b85338cb3a9616e0e15a470402e07"
+    },
+    {
+      "slide": 15,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Human and ape skeletons",
+      "image_id": "015-04",
+      "visual_label": "Ape vs. Human Foot Anatomy",
+      "file": "assets/images/015/04-ape-vs-human-foot-anatomy.webp",
+      "image_url": "https://d1ka0itfguscri.cloudfront.net/oi9c/2020/10/15/20/28/cY6oYu73al/preview.jpg",
+      "source_page": "https://go.screenpal.com/watch/cY6oYu73al",
+      "source_title": "Evolutionary Characteristics of Bipedalism",
+      "width": 1080,
+      "height": 807,
+      "sha256": "1dd5edb7550611f0015ed4072ee221c4de751975bf411d825c53ebdae7699d20"
+    }
+  ]
+}

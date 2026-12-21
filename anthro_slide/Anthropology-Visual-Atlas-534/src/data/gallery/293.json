@@ -1,0 +1,71 @@
+{
+  "n": 293,
+  "paper": 2,
+  "unit": "6.2",
+  "topic": "Deprivation",
+  "title": "School access and language",
+  "fossil": false,
+  "recap": "Enrolment can conceal seasonal dropout. Compare the language of instruction with home speech and local teacher availability.",
+  "images": [
+    {
+      "slide": 293,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "School access and language",
+      "image_id": "293-01",
+      "visual_label": "Tribal Children’s Daily Trek for Education",
+      "file": "assets/images/293/01-tribal-childrens-daily-trek-for-education.webp",
+      "image_url": "https://www.deccanchronicle.com/h-upload/2025/06/26/1932212-26vzdc04.jpg",
+      "source_page": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/anakapalles-tribal-children-walk-miles-for-education-1887781",
+      "source_title": "Anakapalle's Tribal Children Walk Miles For Education",
+      "width": 1080,
+      "height": 720,
+      "sha256": "8d367930aa21cdc2289138b3ecacaf5250e2647a1add7287eca22ebc261912c6"
+    },
+    {
+      "slide": 293,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "School access and language",
+      "image_id": "293-02",
+      "visual_label": "Mother Tongue Learning in Odisha",
+      "file": "assets/images/293/02-mother-tongue-learning-in-odisha.webp",
+      "image_url": "https://www.unicef.org/india/sites/unicef.org.india/files/styles/open_graph_image/public/UNI933567.webp.jpeg?itok=LZ27zp3w",
+      "source_page": "https://www.unicef.org/india/stories/what-happens-when-classrooms-speak-your-language",
+      "source_title": "What Happens When Classrooms Speak Your Language? | UNICEF India",
+      "width": 1080,
+      "height": 720,
+      "sha256": "01da9902b3b0f08a1cce4011212e036af02a312e8c7eae8748c11255df384b27"
+    },
+    {
+      "slide": 293,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "School access and language",
+      "image_id": "293-03",
+      "visual_label": "Tribal Residential School Classroom",
+      "file": "assets/images/293/03-tribal-residential-school-classroom.webp",
+      "image_url": "https://images.indianexpress.com/2025/02/residential-school.jpg",
+      "source_page": "https://indianexpress.com/article/india/outlay-hike-residential-schools-welfare-schemes-tribal-affairs-budget-9812254/",
+      "source_title": "Union Budget 2025: Tribal Budget soars 45% to ₹14,900 crore; big push for Eklavya Schools | India News - The Indian Express",
+      "width": 1080,
+      "height": 608,
+      "sha256": "53773a1d06185ad39eec02172e07aa6d7f1bebf6393f93a66c870cf32ee474fb"
+    },
+    {
+      "slide": 293,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "School access and language",
+      "image_id": "293-04",
+      "visual_label": "Bonda-Odia Pictorial Primer",
+      "file": "assets/images/293/04-bonda-odia-pictorial-primer.webp",
+      "image_url": "https://cdn.exoticindia.com/images/products/original/book-01-2026/hcc650.jpg",
+      "source_page": "https://www.exoticindiaart.com/book/details/du-da-mam-mam-hasakhela-bonda-odia-pictorial-primer-oriya-hcc650/",
+      "source_title": "ଡ଼ୁଡ ମାଂମାଂ: Du Da Mam Mam (Hasakhela) An Bonda-Odia Pictorial Primer (Oriya) | Exotic India Art",
+      "width": 750,
+      "height": 1000,
+      "sha256": "e9c2589a72b1badaa93b669ca5ea6cbc5365b904b3e889ca79d8902ad9c4630f"
+    }
+  ]
+}

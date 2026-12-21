@@ -1,0 +1,71 @@
+{
+  "n": 192,
+  "paper": 1,
+  "unit": "10",
+  "topic": "Growth and ageing",
+  "title": "Three ages in one life",
+  "fossil": false,
+  "recap": "Retirement can change social age overnight. Functional ability depends on accumulated health and environmental support.",
+  "images": [
+    {
+      "slide": 192,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Three ages in one life",
+      "image_id": "192-01",
+      "visual_label": "Evolution of Epigenetic Aging Biomarkers",
+      "file": "assets/images/192/01-evolution-of-epigenetic-aging-biomarkers.webp",
+      "image_url": "https://dm5migu4zj3pb.cloudfront.net/manuscripts/205000/205777/medium/JCI205777.f1.jpg",
+      "source_page": "https://www.jci.org/articles/view/205777/figure/1",
+      "source_title": "Functional, molecular, and digital measurements of biological age",
+      "width": 900,
+      "height": 501,
+      "sha256": "9aace2a421e87b6c4577ece6ee67345bff94076820b073657fc0de9d86967182"
+    },
+    {
+      "slide": 192,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Three ages in one life",
+      "image_id": "192-02",
+      "visual_label": "Numbered Hand-Wrist Bone Regions for Automated Bone Age Assessment",
+      "file": "assets/images/192/02-numbered-hand-wrist-bone-regions-for-automated-bone-ag.webp",
+      "image_url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs40747-021-00376-z/MediaObjects/40747_2021_376_Fig1_HTML.jpg",
+      "source_page": "https://link.springer.com/article/10.1007/s40747-021-00376-z",
+      "source_title": "A deep learning-based computer-aided diagnosis method of X-ray images for bone age assessment | Complex & Intelligent Systems | Springer Nature Link",
+      "width": 544,
+      "height": 678,
+      "sha256": "dbb5e447becf713a504be93de2ddd3f85206e9c1675445bc43a51303375e2bcc"
+    },
+    {
+      "slide": 192,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Three ages in one life",
+      "image_id": "192-03",
+      "visual_label": "NTPC Singrauli Retirement Felicitation Ceremony",
+      "file": "assets/images/192/03-ntpc-singrauli-retirement-felicitation-ceremony.webp",
+      "image_url": "https://images.bhaskarassets.com/web2images/521/2025/10/01/88ba5c97-9513-4c1c-9f0e-6c7f609b838b_1759299916294.jpg",
+      "source_page": "https://www.bhaskar.com/local/uttar-pradesh/sonbhadra/shaktinagar/news/ntpc-singrauli-felicitated-four-employees-136063815.html",
+      "source_title": "NTPC Singrauli felicitated four employees | एनटीपीसी सिंगरौली ने चार कर्मचारियों को सम्मानित किया: सोनभद्र में लंबी सेवा के बाद सेवानिवृत्त हुए कर्मियों का विदाई समारोह - Shaktinagar News | Dainik Bhaskar",
+      "width": 1080,
+      "height": 810,
+      "sha256": "0d09e48ec061dd4070e9320a6830e365e86add999a3b613afe6efd789d1dd20c"
+    },
+    {
+      "slide": 192,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Three ages in one life",
+      "image_id": "192-04",
+      "visual_label": "Candid Family Moment with Indian Grandparents",
+      "file": "assets/images/192/04-candid-family-moment-with-indian-grandparents.webp",
+      "image_url": "https://img.magnific.com/premium-photo/candid-family-moment-with-indian-grandparents_1103944-11838.jpg?q=80&semt=ais_hybrid&w=740",
+      "source_page": "https://www.magnific.com/free-photos-vectors/indian-family-grandparents",
+      "source_title": "Indian family grandparents Images - Free Download on Magnific (formerly Freepik)",
+      "width": 740,
+      "height": 493,
+      "sha256": "710ffb56afd4cea46bff27e718e9d9c1697fbda68f183ed367f64728e111ea3e"
+    }
+  ]
+}

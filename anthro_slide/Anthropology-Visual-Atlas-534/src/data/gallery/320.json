@@ -1,0 +1,71 @@
+{
+  "n": 320,
+  "paper": 2,
+  "unit": "8.2",
+  "topic": "Nation-state",
+  "title": "Recognition and territorial institutions",
+  "fossil": false,
+  "recap": "ST recognition attaches to specified lists. Article 371A addresses particular matters in Nagaland. Their effects are distinct.",
+  "images": [
+    {
+      "slide": 320,
+      "paper": 2,
+      "unit": "8.2",
+      "slide_title": "Recognition and territorial institutions",
+      "image_id": "320-01",
+      "visual_label": "Tribal Mass Rally in Sonapur",
+      "file": "assets/images/320/01-tribal-mass-rally-in-sonapur.webp",
+      "image_url": "https://assamtribune.com/h-upload/2025/11/10/1754037-tribal-mass-rally.jpg",
+      "source_page": "https://assamtribune.com/assam/sonapur-sees-massive-tribal-rally-opposing-st-tag-for-six-communities-1597474",
+      "source_title": "Sonapur sees massive tribal rally opposing ST tag for six communities",
+      "width": 1080,
+      "height": 594,
+      "sha256": "e9a68b71c03bd23410491a5db530acf330f002af83ee04ff4b48a7ea8891aca6"
+    },
+    {
+      "slide": 320,
+      "paper": 2,
+      "unit": "8.2",
+      "slide_title": "Recognition and territorial institutions",
+      "image_id": "320-02",
+      "visual_label": "Scheduled Area Districts Map",
+      "file": "assets/images/320/02-scheduled-area-districts-map.webp",
+      "image_url": "https://pbs.twimg.com/media/F8EvzOZa0AA4-OY.jpg",
+      "source_page": "https://en.rattibha.com/thread/1711703926951891207",
+      "source_title": "Article 244 of Indian Constitution Confusing! Read this post to simplify The Article that caters to... - UPSC CSE WHY | Rattibha",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "4a17f1926117878e7d0e8517e943c110c9d91f15bb1319aa949de005c31ce5ee"
+    },
+    {
+      "slide": 320,
+      "paper": 2,
+      "unit": "8.2",
+      "slide_title": "Recognition and territorial institutions",
+      "image_id": "320-03",
+      "visual_label": "Zapami Land Division Map",
+      "file": "assets/images/320/03-zapami-land-division-map.webp",
+      "image_url": "https://figures.academia-assets.com/97475852/figure_013.jpg",
+      "source_page": "https://www.academia.edu/95239412/Northeast_Indian_megaliths_Monuments_and_social_structures",
+      "source_title": "(PDF) Northeast Indian megaliths: Monuments and social structures",
+      "width": 933,
+      "height": 1000,
+      "sha256": "ae85d6f0528f7b899ac65aac9ccfe8619937360a1fd190802445accdcea8232e"
+    },
+    {
+      "slide": 320,
+      "paper": 2,
+      "unit": "8.2",
+      "slide_title": "Recognition and territorial institutions",
+      "image_id": "320-04",
+      "visual_label": "Stilted Hillside Village in Mizoram",
+      "file": "assets/images/320/04-stilted-hillside-village-in-mizoram.webp",
+      "image_url": "https://pub-8417102908a54c969878e183e0191d42.r2.dev/wp-migration/wp-content_uploads_2026_02_19.jpg",
+      "source_page": "https://www.dearsusan.net/blog/2026/02/05/1432-the-blue-mountains-of-mizoram",
+      "source_title": "#1432. The Blue Mountains of Mizoram — DearSusan",
+      "width": 1080,
+      "height": 720,
+      "sha256": "efe0431c131d36d1929726640df2d7b78a1392355128631b175ba146d0a49dbf"
+    }
+  ]
+}

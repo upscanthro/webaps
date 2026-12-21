@@ -1,0 +1,71 @@
+{
+  "n": 274,
+  "paper": 2,
+  "unit": "5.1",
+  "topic": "Village studies",
+  "title": "Agrarian power and land",
+  "fossil": false,
+  "recap": "Record who owns the plot, who cultivates it, who borrows and who controls the income from the crop.",
+  "images": [
+    {
+      "slide": 274,
+      "paper": 2,
+      "unit": "5.1",
+      "slide_title": "Agrarian power and land",
+      "image_id": "274-01",
+      "visual_label": "Rajasthan Government Cadastral Map",
+      "file": "assets/images/274/01-rajasthan-government-cadastral-map.webp",
+      "image_url": "https://imgv2-1-f.scribdassets.com/img/document/920403090/original/3216e8ab66/1?v=1",
+      "source_page": "https://www.scribd.com/document/920403090/Kh-255-Sardar-Vir-Ram-Rishi",
+      "source_title": "KH 255 Sardar, Vir, Ram, Rishi | PDF",
+      "width": 750,
+      "height": 1000,
+      "sha256": "0eed65f542ef79010bf7a7ac8560c1bdf95bbe2ae156d08185843660acea8f75"
+    },
+    {
+      "slide": 274,
+      "paper": 2,
+      "unit": "5.1",
+      "slide_title": "Agrarian power and land",
+      "image_id": "274-02",
+      "visual_label": "Traditional Oxen Ploughing in Tamil Nadu",
+      "file": "assets/images/274/02-traditional-oxen-ploughing-in-tamil-nadu.webp",
+      "image_url": "https://media.assettype.com/tnm%2Fimport%2Fsites%2Fdefault%2Ffiles%2FIndia_Farming_1200.jpg",
+      "source_page": "https://www.thenewsminute.com/amp/story/tamil-nadu/how-online-platform-bringing-tn-farmers-and-consumers-closer-together-138038",
+      "source_title": "How an online platform is bringing TN farmers and consumers closer together",
+      "width": 1080,
+      "height": 720,
+      "sha256": "cf6d797a4f90d725c8dae4fba47ab367904b3152fe338d402eabcf98d24c3a95"
+    },
+    {
+      "slide": 274,
+      "paper": 2,
+      "unit": "5.1",
+      "slide_title": "Agrarian power and land",
+      "image_id": "274-03",
+      "visual_label": "Rice Transplanting in Rural India",
+      "file": "assets/images/274/03-rice-transplanting-in-rural-india.webp",
+      "image_url": "https://images.indianexpress.com/2019/03/farm-labour.jpg",
+      "source_page": "https://indianexpress.com/article/jobs/casual-farm-labour-shrinks-by-40-since-2011-12-total-job-loss-nearly-3-crore-nsso-data-shows-5636734/",
+      "source_title": "Casual farm labour shrinks by 40% since 2011-12, total job loss nearly 3 crore: NSSO data shows | Jobs News - The Indian Express",
+      "width": 759,
+      "height": 423,
+      "sha256": "bc1b3aab6c2715d88f96917e74b751328b1a30f5c1d17172ed9305fc419fb037"
+    },
+    {
+      "slide": 274,
+      "paper": 2,
+      "unit": "5.1",
+      "slide_title": "Agrarian power and land",
+      "image_id": "274-04",
+      "visual_label": "Basic Structure of the Zamindari System",
+      "file": "assets/images/274/04-basic-structure-of-the-zamindari-system.webp",
+      "image_url": "https://cdn-images.prepp.in/public/image/ab3977c9b70f3c3e6b0e1ca985a858f0.png?tr=w-448%2Ch-388%2Cc-force",
+      "source_page": "https://prepp.in/news/e-492-abolition-of-the-intermediaries-zamindari-system-agriculture-notes",
+      "source_title": "Abolition of the Intermediaries (Zamindari System) - Agriculture Notes",
+      "width": 448,
+      "height": 388,
+      "sha256": "17fa65e24e250280903f700da31b0bf90be085eb85cfab3bb848f2db999473c9"
+    }
+  ]
+}

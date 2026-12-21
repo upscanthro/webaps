@@ -1,0 +1,71 @@
+{
+  "n": 164,
+  "paper": 1,
+  "unit": "9.4",
+  "topic": "Chromosomes and genomics",
+  "title": "Nondisjunction and karyotypes",
+  "fossil": false,
+  "recap": "Failure at meiosis I involves homologues. Failure at meiosis II involves chromatids. Postzygotic errors can produce mosaicism.",
+  "images": [
+    {
+      "slide": 164,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Nondisjunction and karyotypes",
+      "image_id": "164-01",
+      "visual_label": "Nondisjunction in Meiosis I",
+      "file": "assets/images/164/01-nondisjunction-in-meiosis-i.webp",
+      "image_url": "https://herbmitchell.info/Figure.8-21A-Nondisjunctionmeiosis-1a.jpg",
+      "source_page": "https://herbmitchell.info/SECONDSESSION.htm",
+      "source_title": "9/21/02 SECOND SESSION SEMINAR O",
+      "width": 800,
+      "height": 611,
+      "sha256": "133fd7fd90d2285d19f41fa1e30eccdde31d76cff73aaacb961b17580aafdf60"
+    },
+    {
+      "slide": 164,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Nondisjunction and karyotypes",
+      "image_id": "164-02",
+      "visual_label": "Nondisjunction in Meiosis II",
+      "file": "assets/images/164/02-nondisjunction-in-meiosis-ii.webp",
+      "image_url": "https://christianblancobiohbs.weebly.com/uploads/2/3/7/2/23726311/4129936_orig.jpg",
+      "source_page": "https://christianblancobiohbs.weebly.com/chromosomal.html",
+      "source_title": "Chromosomal - ChristIan's Bio Site!",
+      "width": 800,
+      "height": 686,
+      "sha256": "ad9b6dc150374b6e091252d5aab250dc18a56d6d85dac7009e1fe388183eafb1"
+    },
+    {
+      "slide": 164,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Nondisjunction and karyotypes",
+      "image_id": "164-03",
+      "visual_label": "Chromosomal Aneuploidy Diagram",
+      "file": "assets/images/164/03-chromosomal-aneuploidy-diagram.webp",
+      "image_url": "https://media.labxchange.org/xblocks/lb-LabXchange-994f7cbf-html-1/lxc_p75_text-image_chromosomal-mutations_aneuploidy1714400251619-1ec9ca24277755caa2276e1c9cd262fd.png",
+      "source_page": "https://www.labxchange.org/library/items/lb%3ALabXchange%3A994f7cbf%3Ahtml%3A1",
+      "source_title": "LabXchange",
+      "width": 1080,
+      "height": 618,
+      "sha256": "1f0d26652130b4b10bf3ed603acbd3c79c47c6152cfadda7bc3db890044ee6f1"
+    },
+    {
+      "slide": 164,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Nondisjunction and karyotypes",
+      "image_id": "164-04",
+      "visual_label": "GTG-Banded Metaphase Chromosome Spread",
+      "file": "assets/images/164/04-gtg-banded-metaphase-chromosome-spread.webp",
+      "image_url": "https://imagebank.hematology.org/getimagebyid/61483?size=3",
+      "source_page": "https://imagebank.hematology.org/image/61483/image-showing-metaphase-processed-metaphase-and-karyotype-2",
+      "source_title": "Image showing metaphase, processed metaphase and Karyotype 2",
+      "width": 1000,
+      "height": 867,
+      "sha256": "002c32f88a4cf1350633e9ae397462982b79e5d9f73943fe5a4269bc71985ae8"
+    }
+  ]
+}

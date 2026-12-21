@@ -1,0 +1,71 @@
+{
+  "n": 23,
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and posture",
+  "title": "Pierolapithecus catalaunicus",
+  "fossil": true,
+  "recap": "Parts of the great-ape body plan could evolve at different times. This is mosaic evolution.",
+  "images": [
+    {
+      "slide": 23,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Pierolapithecus catalaunicus",
+      "image_id": "023-01",
+      "visual_label": "Pierolapithecus Skull Reconstruction",
+      "file": "assets/images/023/01-pierolapithecus-skull-reconstruction.webp",
+      "image_url": "https://media.es.wired.com/photos/65301ba70d4ee6f4bfe40a70/master/w_1600%2Cc_limit/reconstrucci%25C3%25B3n%2520del%2520Pierolapithecus%2520catalaunicus.jpg",
+      "source_page": "https://es.wired.com/articulos/pau-el-hominido-catalan-de-hace-12-millones-de-anos-recibe-un-nuevo-rostro",
+      "source_title": "Pau, el homínido catalán de hace 12 millones de años, recibe un nuevo rostro | WIRED",
+      "width": 839,
+      "height": 1000,
+      "sha256": "f595f5ba49d6fa60c1ac5d2455d2067538dfd9b6ba507a5abb2636db7e7f7c6e"
+    },
+    {
+      "slide": 23,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Pierolapithecus catalaunicus",
+      "image_id": "023-02",
+      "visual_label": "Pierolapithecus Hand Reconstruction",
+      "file": "assets/images/023/02-pierolapithecus-hand-reconstruction.webp",
+      "image_url": "https://www.sergioalmecija.com/wp-content/uploads/2020/12/Pierolapithecus-hand-render00-1003x1024.png",
+      "source_page": "https://www.sergioalmecija.com/the-hand/",
+      "source_title": "The Hand | Sergio Almécija",
+      "width": 979,
+      "height": 1000,
+      "sha256": "3b30dab73996237e823412d857cddafcf2477599a2f0991065d626611a9ac609"
+    },
+    {
+      "slide": 23,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Pierolapithecus catalaunicus",
+      "image_id": "023-03",
+      "visual_label": "Fossil Excavation at Can Mata Landfill",
+      "file": "assets/images/023/03-fossil-excavation-at-can-mata-landfill.webp",
+      "image_url": "https://i.natgeofe.com/n/8e8729b8-b0ed-4fe2-a421-6f162ae885c4/MM9421_200708_000848_4x3.jpg",
+      "source_page": "https://www.nationalgeographic.com/science/article/priceless-primate-fossils-found-in-a-garbage-dump",
+      "source_title": "The priceless primate fossils found in a garbage dump | National Geographic",
+      "width": 1080,
+      "height": 810,
+      "sha256": "7ceae9721f8f8f86366248bee283edb3044a1d94b7ccd2f8be63cadef75cb369"
+    },
+    {
+      "slide": 23,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Pierolapithecus catalaunicus",
+      "image_id": "023-04",
+      "visual_label": "Agile Orangutan Climber",
+      "file": "assets/images/023/04-agile-orangutan-climber.webp",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/2MpZ9drFE5T2tQjv7pUeDg.jpg",
+      "source_page": "https://www.techradar.com/cameras/photography/comedy-wildlife-awards-2025-winners-announced-here-are-the-hilarious-winning-photos",
+      "source_title": "Comedy Wildlife Awards 2025 winners announced — here are the hilarious winning photos | TechRadar",
+      "width": 1080,
+      "height": 720,
+      "sha256": "237351865c9a56ea4541e2718c7beace2a214912447a070a52282823480cc24e"
+    }
+  ]
+}

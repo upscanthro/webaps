@@ -1,0 +1,71 @@
+{
+  "n": 17,
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and posture",
+  "title": "Where the fossil apes lived",
+  "fossil": false,
+  "recap": "Place early catarrhines in the Oligocene, then trace Miocene ape diversity across Africa and Eurasia.",
+  "images": [
+    {
+      "slide": 17,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Where the fossil apes lived",
+      "image_id": "017-01",
+      "visual_label": "Miocene Hominoid Fossil Distribution",
+      "file": "assets/images/017/01-miocene-hominoid-fossil-distribution.webp",
+      "image_url": "https://image3.slideserve.com/5615854/miocene-hominoid-distribution-from-fossils-thus-far-discovered-l.jpg",
+      "source_page": "https://www.slideserve.com/neva/chapter-8-5615854",
+      "source_title": "PPT - Chapter 8 PowerPoint Presentation, free download - ID:5615854",
+      "width": 1024,
+      "height": 768,
+      "sha256": "1b2a3f60cd56a55a5e0d1438024fe28358277337b9fd5f7fd3cc987165c92d78"
+    },
+    {
+      "slide": 17,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Where the fossil apes lived",
+      "image_id": "017-02",
+      "visual_label": "Petrified Forest of Fayoum",
+      "file": "assets/images/017/02-petrified-forest-of-fayoum.webp",
+      "image_url": "https://d3rr2gvhjw0wwy.cloudfront.net/uploads/mandators/56119/cms/560619/940x500-1-50-efbf195b6df32a8f6ff8390c20a8cb5e.jpg",
+      "source_page": "https://excursiesegypte.nl/fr/10-top-attractions-in-fayoum",
+      "source_title": "10 des meilleures attractions à Fayoum - Egypt Tour Package",
+      "width": 940,
+      "height": 500,
+      "sha256": "d1b07525c2be80329e8e9c3a6936b71c08481c7e8aec3bca303aa66158616a9e"
+    },
+    {
+      "slide": 17,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Where the fossil apes lived",
+      "image_id": "017-03",
+      "visual_label": "Fossil Excavation on Rusinga Island",
+      "file": "assets/images/017/03-fossil-excavation-on-rusinga-island.webp",
+      "image_url": "https://leakeyfoundation.org/wp-content/uploads/2019/08/2.jpg",
+      "source_page": "https://leakeyfoundation.org/from-the-field-lauren-michel-rusinga-island-kenya/",
+      "source_title": "From the Field: Lauren Michel, Rusinga Island, Kenya - The Leakey Foundation",
+      "width": 1080,
+      "height": 810,
+      "sha256": "100365657b4e6595409f8f70d6133632658af7f5b4b76ddbc198dd5068eb94f8"
+    },
+    {
+      "slide": 17,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Where the fossil apes lived",
+      "image_id": "017-04",
+      "visual_label": "Siwalik Hills Geological Map and Stratigraphy",
+      "file": "assets/images/017/04-siwalik-hills-geological-map-and-stratigraphy.webp",
+      "image_url": "https://image.slidesharecdn.com/siwalikhillsofpakistanpresentation-200318102012/85/Siwalik-hills-of-pakistan-presentation-6-638.jpg",
+      "source_page": "https://www.slideshare.net/slideshow/siwalik-hills-of-pakistan-presentation/230459695",
+      "source_title": "Siwalik hills of pakistan presentation | PPTX",
+      "width": 638,
+      "height": 478,
+      "sha256": "cbe6530f49a5f7d374a879976380f1a6e60b88eea181c9b09eb30c7a49a401bd"
+    }
+  ]
+}

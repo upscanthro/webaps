@@ -1,0 +1,71 @@
+{
+  "n": 47,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Paranthropus robustus",
+  "fossil": true,
+  "recap": "Microwear indicates dietary flexibility. South African cave deposits may mix remains from multiple agents.",
+  "images": [
+    {
+      "slide": 47,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Paranthropus robustus",
+      "image_id": "047-01",
+      "visual_label": "Paranthropus robustus SK 48 Skull",
+      "file": "assets/images/047/01-paranthropus-robustus-sk-48-skull.webp",
+      "image_url": "https://humanorigins.si.edu/sites/default/files/styles/full_width/public/images/landscape/robustus_SK48_skull_CC_lt_3qtr_l_0.jpg.webp?itok=e9TCeyIJ",
+      "source_page": "https://humanorigins.si.edu/evidence/human-fossils/fossils/sk-48",
+      "source_title": "SK 48 | The Smithsonian Institution's Human Origins Program",
+      "width": 835,
+      "height": 557,
+      "sha256": "e3350c8f28648d5e0eaa75a6831d2970225657a691936784f238a68141e3b22d"
+    },
+    {
+      "slide": 47,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Paranthropus robustus",
+      "image_id": "047-02",
+      "visual_label": "Archaeological Cave Supports",
+      "file": "assets/images/047/02-archaeological-cave-supports.webp",
+      "image_url": "https://origins.wisc.edu/app/uploads/2018/04/swartkrans-site-04-1000x665-c-default.jpg",
+      "source_page": "https://origins.wisc.edu/chapter-3-humankind/",
+      "source_title": "Chapter 3: Humankind – Origins – UW–Madison",
+      "width": 1000,
+      "height": 665,
+      "sha256": "d64861ef0f8f4ebd4930c313f37591f44333f9009608b9dfa53354628e3662e5"
+    },
+    {
+      "slide": 47,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Paranthropus robustus",
+      "image_id": "047-03",
+      "visual_label": "Paranthropus robustus Jaw Fossil",
+      "file": "assets/images/047/03-paranthropus-robustus-jaw-fossil.webp",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/ePNXdxeNrRqLLxSJ8C4NuE-1200-80.png",
+      "source_page": "https://www.livescience.com/archaeology/2-2-million-year-old-teeth-reveal-secrets-of-human-relatives-found-in-a-south-african-cave",
+      "source_title": "2.2 million-year-old teeth reveal secrets of human relatives found in a South African cave | Live Science",
+      "width": 1080,
+      "height": 608,
+      "sha256": "9718424aef43cc18e9f6eb32b40d4d4ed6c8a0ce3009bdb229a6dc78d09d4bbe"
+    },
+    {
+      "slide": 47,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Paranthropus robustus",
+      "image_id": "047-04",
+      "visual_label": "Paleolithic Bone Tools from South African Hominin Sites",
+      "file": "assets/images/047/04-paleolithic-bone-tools-from-south-african-hominin-site.webp",
+      "image_url": "https://figures.academia-assets.com/76739014/figure_086.jpg",
+      "source_page": "https://www.academia.edu/figures/18033363/figure-1-bone-tools-paleolithic-selection-of-bone-tools-from",
+      "source_title": "Figure 86 - from Burra Charter: The Australia ICOMOS Charter",
+      "width": 1080,
+      "height": 877,
+      "sha256": "d5d33c3683488c1b87a3d30bcde80be0ca94f0163e3e305118b4d11a38b83c1f"
+    }
+  ]
+}

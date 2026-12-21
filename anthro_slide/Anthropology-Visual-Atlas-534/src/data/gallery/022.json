@@ -1,0 +1,71 @@
+{
+  "n": 22,
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and posture",
+  "title": "Dryopithecus fontani",
+  "fossil": true,
+  "recap": "European apes were diverse. The placement of dryopithecines relative to living great apes remains debated.",
+  "images": [
+    {
+      "slide": 22,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Dryopithecus fontani",
+      "image_id": "022-01",
+      "visual_label": "Dryopithecus Mandible Fossil",
+      "file": "assets/images/022/01-dryopithecus-mandible-fossil.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Dryopithecus_fontani_mio_med_francia.JPG",
+      "source_page": "https://en.wikipedia.org/wiki/Dryopithecus",
+      "source_title": "",
+      "width": 1080,
+      "height": 832,
+      "sha256": "fa114aaf03f024ade4c0c0246ec8c0ddafb8eb04c019faf816cda32d5def36f6"
+    },
+    {
+      "slide": 22,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Dryopithecus fontani",
+      "image_id": "022-02",
+      "visual_label": "Dh du lac de St pé Panorama",
+      "file": "assets/images/022/02-dh-du-lac-de-st-pe-panorama.webp",
+      "image_url": "https://ep1.pinkbike.org/p4pb20377573/p4pb20377573.jpg",
+      "source_page": "https://www.trailforks.com/trails/dh-du-lac-de-st-pe/",
+      "source_title": "Dh du lac de St pé Mountain Biking Trail - Saint Gaudens",
+      "width": 800,
+      "height": 577,
+      "sha256": "24e0fba7b903a1643e44204de19cdd37e839ce0db1e1250dbc00f9fa8f7eb85e"
+    },
+    {
+      "slide": 22,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Dryopithecus fontani",
+      "image_id": "022-03",
+      "visual_label": "Dryopithecus in a Swamp Forest",
+      "file": "assets/images/022/03-dryopithecus-in-a-swamp-forest.webp",
+      "image_url": "https://pofoto.club/uploads/posts/2023-10/thumbs/1697926359_pofoto-club-p-driopiteki-5.jpg",
+      "source_page": "https://pofoto.club/28159-driopiteki.html",
+      "source_title": "Дриопитеки - красивые фото и картинки pofoto.club",
+      "width": 800,
+      "height": 534,
+      "sha256": "1d772f0a0a0bc89dabc43911ae1930efd83433199a62fac306b6b9161fe88500"
+    },
+    {
+      "slide": 22,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Dryopithecus fontani",
+      "image_id": "022-04",
+      "visual_label": "Molar Occlusal Fissure Patterns",
+      "file": "assets/images/022/04-molar-occlusal-fissure-patterns.webp",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f0f5/6822311/464403a5b494/JFDS-11-42-g002.jpg",
+      "source_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6822311/",
+      "source_title": "Checking your browser - reCAPTCHA",
+      "width": 605,
+      "height": 453,
+      "sha256": "7e56400463fbbaa3ae8ec5de27cad901ba431c2fb8e69878360b3b6eee54f2a4"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 94,
+  "paper": 1,
+  "unit": "2.4",
+  "topic": "Family",
+  "title": "Who does the care work?",
+  "fossil": false,
+  "recap": "A smaller urban household can depend on a wider family. Count unpaid time alongside remittances.",
+  "images": [
+    {
+      "slide": 94,
+      "paper": 1,
+      "unit": "2.4",
+      "slide_title": "Who does the care work?",
+      "image_id": "094-01",
+      "visual_label": "Balancing Work and Family in a Home Office",
+      "file": "assets/images/094/01-balancing-work-and-family-in-a-home-office.webp",
+      "image_url": "https://img.theweek.in/content/dam/week/news/india/images/2022/1/14/work-from-home-wfh-bhanu.jpg.transform/schema-1x1/image.jpg",
+      "source_page": "https://www.theweek.in/news/biz-tech/2022/01/14/the-difficulty-of-returning-to-the-office-indian-companies-stick-with-work-from-home.html",
+      "source_title": "The difficulty of returning to the office: Indian companies stick with work-from-home- The Week",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "c3701dfb32393a10f28a97bc98242eac111f63bbdfd3b1c4a6fb59ef2ada436d"
+    },
+    {
+      "slide": 94,
+      "paper": 1,
+      "unit": "2.4",
+      "slide_title": "Who does the care work?",
+      "image_id": "094-02",
+      "visual_label": "Daily Water Collection in Rajasthan",
+      "file": "assets/images/094/02-daily-water-collection-in-rajasthan.webp",
+      "image_url": "https://opensocietyfoundations.imgix.net/uploads/a5b6946d-38d4-4087-95a3-937f200b8689/20160705-martin-rajasthan-women-water-collection-4000.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=%2C%2C%2C&w=760",
+      "source_page": "https://www.opensocietyfoundations.org/voices/are-we-undercounting-work-done-women",
+      "source_title": "Are We Undercounting Work Done by Women? - Open Society Foundations",
+      "width": 760,
+      "height": 507,
+      "sha256": "5ed4f2dbee397da32517448b9ca44d5f468414c9563819610230b90f4ab3b3cd"
+    },
+    {
+      "slide": 94,
+      "paper": 1,
+      "unit": "2.4",
+      "slide_title": "Who does the care work?",
+      "image_id": "094-03",
+      "visual_label": "Time Use Survey: Gendered Daily Time Allocation",
+      "file": "assets/images/094/03-time-use-survey-gendered-daily-time-allocation.webp",
+      "image_url": "https://images.indianexpress.com/2025/02/female-workforce_TUS.png?resize=585%2C600",
+      "source_page": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/knowledge-nugget-time-use-survey-upsc-care-economy-purple-women-9861330/",
+      "source_title": "Knowledge Nugget: What is the relevance of 'Time Use Survey' for UPSC?",
+      "width": 585,
+      "height": 600,
+      "sha256": "9444774ef2f69570ea5138306016f57aa37d1b12bd9521f230b64ea7275aff2d"
+    },
+    {
+      "slide": 94,
+      "paper": 1,
+      "unit": "2.4",
+      "slide_title": "Who does the care work?",
+      "image_id": "094-04",
+      "visual_label": "India Post Mumbai Creche Inauguration",
+      "file": "assets/images/094/04-india-post-mumbai-creche-inauguration.webp",
+      "image_url": "https://static.pib.gov.in/WriteReadData/userfiles/image/444GH.jpg",
+      "source_page": "https://bestcurrentaffairs.com/india-post-mumbai-region-starts-four-creches-in-four-zones-of-mumbai-city-for-its-employees/",
+      "source_title": "India Post, Mumbai Region, starts four crèches in four zones of Mumbai city for its employees - BestCurrentAffairs.com",
+      "width": 1080,
+      "height": 721,
+      "sha256": "d868c17296e0aa88b32568966bccee93448a9eb55fcc9b97f2e9120d84b30c19"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 151,
+  "paper": 1,
+  "unit": "8d",
+  "topic": "Analysis",
+  "title": "Coding a field account",
+  "fossil": false,
+  "recap": "A missed bus may be coded as transport exclusion. Search for people with transport who still miss care.",
+  "images": [
+    {
+      "slide": 151,
+      "paper": 1,
+      "unit": "8d",
+      "slide_title": "Coding a field account",
+      "image_id": "151-01",
+      "visual_label": "ATLAS.ti Coding of Sustainable Lifestyle Interview",
+      "file": "assets/images/151/01-atlas-ti-coding-of-sustainable-lifestyle-interview.webp",
+      "image_url": "https://atlasti.com/media/pages/research-hub/simultaneous-coding/87e14ff7ab-1739281502/qualitative-coding-can-draw-out-multiple-themes-or-ideas-from-the-same-segment-of-data.png",
+      "source_page": "https://atlasti.com/research-hub/simultaneous-coding",
+      "source_title": "Simultaneous Coding | Definition & How To Do It - ATLAS.ti",
+      "width": 1080,
+      "height": 820,
+      "sha256": "4b63eb37671c3946ac03f448e36240af2cdb51367ed0dda10320047e730e0c49"
+    },
+    {
+      "slide": 151,
+      "paper": 1,
+      "unit": "8d",
+      "slide_title": "Coding a field account",
+      "image_id": "151-02",
+      "visual_label": "Hierarchical Relationship Between Codes, Sub-themes, and Themes",
+      "file": "assets/images/151/02-hierarchical-relationship-between-codes-sub-themes-and.webp",
+      "image_url": "https://neuroqual.org/images/5_2.png",
+      "source_page": "https://neuroqual.org/units/unit5/",
+      "source_title": "Unit 5 - NEURO_QUAL",
+      "width": 1080,
+      "height": 918,
+      "sha256": "9ed8c0ae397b5ce51c062e75cf7a30ca7c496440c83bb3c226062bce54fc78d8"
+    },
+    {
+      "slide": 151,
+      "paper": 1,
+      "unit": "8d",
+      "slide_title": "Coding a field account",
+      "image_id": "151-03",
+      "visual_label": "NVivo Coding Stripes Comparison",
+      "file": "assets/images/151/03-nvivo-coding-stripes-comparison.webp",
+      "image_url": "https://media.springernature.com/lw685/springer-static/image/chp%3A10.1007%2F978-3-031-66014-6_8/MediaObjects/524775_1_En_8_Fig16_HTML.png",
+      "source_page": "https://link.springer.com/chapter/10.1007/978-3-031-66014-6_8",
+      "source_title": "Thematic Coding | Springer Nature Link",
+      "width": 685,
+      "height": 503,
+      "sha256": "b0acb3463f660d293b73ff53eda35a10706365b37a05b90cd009414204a544a7"
+    },
+    {
+      "slide": 151,
+      "paper": 1,
+      "unit": "8d",
+      "slide_title": "Coding a field account",
+      "image_id": "151-04",
+      "visual_label": "Code Matrix Browser Visualization",
+      "file": "assets/images/151/04-code-matrix-browser-visualization.webp",
+      "image_url": "https://cartong.pages.gitlab.cartong.org/learning-corner/assets/images/toolbox11/5_tools_qualitative_data_analysis/FR_5.3_image5.png",
+      "source_page": "https://cartong.pages.gitlab.cartong.org/learning-corner/fr/5_tools_qualitative_data_analysis/5_3_specialized_software",
+      "source_title": "5.3 Analyse avec un logiciel spécialisé -",
+      "width": 1080,
+      "height": 456,
+      "sha256": "df49becf42d20f5b7f5e1bb293f29828c75226f79a330e4ee36e0ade57d43271"
+    }
+  ]
+}

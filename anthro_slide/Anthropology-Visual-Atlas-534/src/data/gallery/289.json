@@ -1,0 +1,71 @@
+{
+  "n": 289,
+  "paper": 2,
+  "unit": "6.1",
+  "topic": "Tribal distribution and diversity",
+  "title": "Asur furnaces and Apatani fields",
+  "fossil": false,
+  "recap": "Compare control of forest fuel in Jharkhand with coordinated water management in the Ziro valley.",
+  "images": [
+    {
+      "slide": 289,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Asur furnaces and Apatani fields",
+      "image_id": "289-01",
+      "visual_label": "Worshiping the Ancestral Furnace",
+      "file": "assets/images/289/01-worshiping-the-ancestral-furnace.webp",
+      "image_url": "https://www.asurnation.in/images/portfolio/Worshiping-Furnace.jpg",
+      "source_page": "https://asurnation.in/",
+      "source_title": "Home | Asur Adivasi Wisdom Akhra",
+      "width": 600,
+      "height": 600,
+      "sha256": "885f0296eee110ad5e5ce51cf50177a6d0a62d1667b3483215a4c5eabc3852c4"
+    },
+    {
+      "slide": 289,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Asur furnaces and Apatani fields",
+      "image_id": "289-02",
+      "visual_label": "Kol Iron Furnace in Hindustan",
+      "file": "assets/images/289/02-kol-iron-furnace-in-hindustan.webp",
+      "image_url": "https://cdn11.bigcommerce.com/s-yzgoj/images/stencil/1280x1280/products/1544664/4639599/api8vjj2g__44434.1626757422.jpg?c=2",
+      "source_page": "https://www.posterazzi.com/india-iron-furnace-niron-furnace-of-the-kols-hindustan-india-line-engraving-19th-century-poster-print-by-granger-collection-item-vargrc0102338/",
+      "source_title": "India: Iron Furnace. /Niron Furnace Of The Kols, Hindustan, India. Line Engraving, 19Th Century. Poster Print by Granger Collection - Item # VARGRC0102338 - Posterazzi",
+      "width": 747,
+      "height": 1000,
+      "sha256": "66c8a34ab67a274867d7bf1c594b841dd3a9eb4f1d066a648d089bd194404f7f"
+    },
+    {
+      "slide": 289,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Asur furnaces and Apatani fields",
+      "image_id": "289-03",
+      "visual_label": "Apatani Rice–Fish Farming in Ziro Valley",
+      "file": "assets/images/289/03-apatani-ricefish-farming-in-ziro-valley.webp",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2025/07/30/885eeafb635a9e2413cf0eaa8817603e1753863473134874_original.jpg",
+      "source_page": "https://telugu.abplive.com/lifestyle/eco-friendly-farming-how-the-apatani-tribe-grows-rice-and-fish-together-here-are-some-fascinating-facts-215397",
+      "source_title": "Rice Fish Farming : ఓ వైపు వరి సాగు అదే పంటలో చేపల పెంపకం.. 60 ఏళ్లుగా లాభాలు అర్జిస్తోన్న అపతాని తెగ | Eco Friendly Farming How the Apatani Tribe Grows Rice and Fish Together Here Are Some Fascinating Facts",
+      "width": 1080,
+      "height": 608,
+      "sha256": "86398d7da0e17bb7593e0c46acd67759d75693969a2900a2074626f4fa3079ed"
+    },
+    {
+      "slide": 289,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Asur furnaces and Apatani fields",
+      "image_id": "289-04",
+      "visual_label": "Rice Transplantation in Apatani Terraces",
+      "file": "assets/images/289/04-rice-transplantation-in-apatani-terraces.webp",
+      "image_url": "https://cf-images.assettype.com/down-to-earth/import/library/large/2016-10-18/0.03109800_1476782878_40-20161031-dte.jpg?auto=format%2Ccompress&enlarge=true&fit=max&h=675&w=1200",
+      "source_page": "https://www.downtoearth.org.in/agriculture/vale-of-apatanis-56032",
+      "source_title": "Vale of Apatanis",
+      "width": 1009,
+      "height": 675,
+      "sha256": "b0b5926898c533bf9ae3e19bc60fa6deac2a397e35f4cbdd30bf9b294745b748"
+    }
+  ]
+}

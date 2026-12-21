@@ -1,0 +1,71 @@
+{
+  "n": 92,
+  "paper": 1,
+  "unit": "2.4",
+  "topic": "Family",
+  "title": "Household and domestic group",
+  "fossil": false,
+  "recap": "Co-residence, eating together and pooling earnings can draw three different boundaries around the same people.",
+  "images": [
+    {
+      "slide": 92,
+      "paper": 1,
+      "unit": "2.4",
+      "slide_title": "Household and domestic group",
+      "image_id": "092-01",
+      "visual_label": "Family Reunion at Heritage Homestay",
+      "file": "assets/images/092/01-family-reunion-at-heritage-homestay.webp",
+      "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/28/0e/c7/69/kolavara-heritage-homestay.jpg?h=1200&s=1&w=1200",
+      "source_page": "https://www.tripadvisor.in/Hotel_Review-g1156205-d1729415-Reviews-Kolavara_Heritage_Homestay-Shimoga_Shimoga_District_Karnataka.html",
+      "source_title": "KOLAVARA HERITAGE HOMESTAY (Shimoga, Karnataka) - Ranch Reviews & Photos - Tripadvisor",
+      "width": 1080,
+      "height": 668,
+      "sha256": "9cd8785b254f7c03e7e9a4a2d0f5213eea465e062c5ffc92c7f48c0ddb609be6"
+    },
+    {
+      "slide": 92,
+      "paper": 1,
+      "unit": "2.4",
+      "slide_title": "Household and domestic group",
+      "image_id": "092-02",
+      "visual_label": "Generations United in Cooking",
+      "file": "assets/images/092/02-generations-united-in-cooking.webp",
+      "image_url": "https://m.economictimes.com/thumb/msid-51270806%2Cwidth-1200%2Cheight-1200%2Cresizemode-4%2Cimgsize-303993/is-the-traditional-home-style-food-being-compromised-amidst-global-culinary-experiments.jpg",
+      "source_page": "https://m.economictimes.com/magazines/panache/is-the-traditional-home-style-food-being-compromised-amidst-global-culinary-experiments/articleshow/51270806.cms",
+      "source_title": "Is the traditional home-style food being compromised amidst global culinary experiments? - The Economic Times",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "a01bfe817a905672ba586ef34860be557c03472e87906d1d3fc284e99e0e6b98"
+    },
+    {
+      "slide": 92,
+      "paper": 1,
+      "unit": "2.4",
+      "slide_title": "Household and domestic group",
+      "image_id": "092-03",
+      "visual_label": "Family Dinner Celebration",
+      "file": "assets/images/092/03-family-dinner-celebration.webp",
+      "image_url": "https://www.daawat.com/cbss-html/img/family.png",
+      "source_page": "https://www.daawat.com/",
+      "source_title": "Best Quality Basmati Rice Brand in India | Daawat Rice",
+      "width": 522,
+      "height": 460,
+      "sha256": "6552fb474091fac91d3e536cf6de482cfc8778babe826173aca41ade825ebda9"
+    },
+    {
+      "slide": 92,
+      "paper": 1,
+      "unit": "2.4",
+      "slide_title": "Household and domestic group",
+      "image_id": "092-04",
+      "visual_label": "Family Structures and Kinship Diagram",
+      "file": "assets/images/092/04-family-structures-and-kinship-diagram.webp",
+      "image_url": "https://o.quizlet.com/CbuMqALocpRMiaF4rNEOeA_b.jpg",
+      "source_page": "https://quizlet.com/896453898/anthropology-2322-exam-2-review-diagram/",
+      "source_title": "Anthropology 2322 Exam 2 Review Diagram | Quizlet",
+      "width": 732,
+      "height": 1000,
+      "sha256": "283bf20bae4e46478ab5f6828ca304da029f891d12df83961c4619d4ded38641"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 74,
+  "paper": 1,
+  "unit": "1.8a",
+  "topic": "Archaeological inference",
+  "title": "Which event starts the clock?",
+  "fossil": false,
+  "recap": "Date the reset event. Heated pottery, buried sand and volcanic layers answer different chronological questions.",
+  "images": [
+    {
+      "slide": 74,
+      "paper": 1,
+      "unit": "1.8a",
+      "slide_title": "Which event starts the clock?",
+      "image_id": "074-01",
+      "visual_label": "Thermoluminescence Analysis of Hacilar Chalcolithic Vase",
+      "file": "assets/images/074/01-thermoluminescence-analysis-of-hacilar-chalcolithic-va.webp",
+      "image_url": "https://image.invaluable.com/housePhotos/ArsHistorica/96/683296/H21126-L224890534.jpg",
+      "source_page": "https://www.invaluable.com/auction-lot/hacilar-chalcolithic-vase-with-tl-111-c-1f44f4091c?srsltid=AfmBOoqZLfBRgdrw7J-TqieL4hfkLYLLmpZxh7unOzLh2S2LPZEy2sI0",
+      "source_title": "Sold at Auction: HACILAR CHALCOLITHIC VASE WITH TL",
+      "width": 708,
+      "height": 1000,
+      "sha256": "6671e0baa8c60df46d3f329d105e11dc5b13951908b98a59e9eb8cb093a6af7c"
+    },
+    {
+      "slide": 74,
+      "paper": 1,
+      "unit": "1.8a",
+      "slide_title": "Which event starts the clock?",
+      "image_id": "074-02",
+      "visual_label": "Optically Stimulated Luminescence Dating Cycle",
+      "file": "assets/images/074/02-optically-stimulated-luminescence-dating-cycle.webp",
+      "image_url": "https://historicalstudies.northwestern.edu/images/osl-chart.jpg",
+      "source_page": "https://historicalstudies.northwestern.edu/multimedia/featured-interviews/climate-soil-and-an-800-year-old-mystery-geoarchaeology-and-new-frontiers-of-urban-history.html",
+      "source_title": "Climate, Soil, and an 800-Year-Old Mystery: Geoarchaeology and New Frontiers of Urban History: Nicholas D. Chabraja Center for Historical Studies - Northwestern University",
+      "width": 521,
+      "height": 558,
+      "sha256": "9389d3b3aadea79fd62caab5c258a0d47c8591f47a64fc87215e9ff65d08146c"
+    },
+    {
+      "slide": 74,
+      "paper": 1,
+      "unit": "1.8a",
+      "slide_title": "Which event starts the clock?",
+      "image_id": "074-03",
+      "visual_label": "Potassium-Argon Dating Diagram",
+      "file": "assets/images/074/03-potassium-argon-dating-diagram.webp",
+      "image_url": "https://humanorigins.si.edu/sites/default/files/styles/full_width/public/2022-04/KAr%20Dating%203000px.jpg.webp?itok=obT-k-Oe",
+      "source_page": "https://humanorigins.si.edu/evidence/dating",
+      "source_title": "Dating | The Smithsonian Institution's Human Origins Program",
+      "width": 835,
+      "height": 437,
+      "sha256": "b451db8f50602309b93c07a63ef67e6cbe2ea71a3706f8acc26aa3fe7a7a13f7"
+    },
+    {
+      "slide": 74,
+      "paper": 1,
+      "unit": "1.8a",
+      "slide_title": "Which event starts the clock?",
+      "image_id": "074-04",
+      "visual_label": "Etched Fission Tracks in Mineral Samples",
+      "file": "assets/images/074/04-etched-fission-tracks-in-mineral-samples.webp",
+      "image_url": "https://fissiontrackstudio.com/papers/gleadow2015/img/chapter2fig12.png",
+      "source_page": "https://fissiontrackstudio.com/papers/gleadow2015/chapter2.html",
+      "source_title": "Fission Track Studio",
+      "width": 584,
+      "height": 858,
+      "sha256": "58d250637cb42788b65af142eff3fcc175437cad6fe1f9bfd9a42705a8a3dc22"
+    }
+  ]
+}

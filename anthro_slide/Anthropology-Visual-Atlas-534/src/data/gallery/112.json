@@ -1,0 +1,71 @@
+{
+  "n": 112,
+  "paper": 1,
+  "unit": "5",
+  "topic": "Religion",
+  "title": "One ritual, three explanations",
+  "fossil": false,
+  "recap": "Tylor asks about belief, Malinowski about uncertainty, Durkheim about solidarity and Geertz about symbols.",
+  "images": [
+    {
+      "slide": 112,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "One ritual, three explanations",
+      "image_id": "112-01",
+      "visual_label": "Sir Edward Burnett Tylor in His Study",
+      "file": "assets/images/112/01-sir-edward-burnett-tylor-in-his-study.webp",
+      "image_url": "https://kureansiklopedi.com/_next/image?q=75&url=https%3A%2F%2Fcdn.t3pedia.org%2Fmedia%2Fuploads%2F2025%2F12%2F07%2FXiIceVudTCBVDS63WrZ1eMfyxjCKbkAN.png&w=1280",
+      "source_page": "https://kureansiklopedi.com/en/detay/edward-burnett-tylor-a4501",
+      "source_title": "Edward Burnett Tylor | KÜRE Encyclopedia",
+      "width": 1080,
+      "height": 636,
+      "sha256": "2266b964e250b50acbaf36d1d0f4e297524798cd7f920ec11be371b27cd79f7c"
+    },
+    {
+      "slide": 112,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "One ritual, three explanations",
+      "image_id": "112-02",
+      "visual_label": "Malinowski Among the Trobriand Islanders",
+      "file": "assets/images/112/02-malinowski-among-the-trobriand-islanders.webp",
+      "image_url": "https://www.meer.com/attachments/87ec511d0e959790b28671ce8df21c51a9ad9767/store/fill/820/820/648807a93412e1762ac2fe7ddbaf1d6257a4c6964f749db107b70c53dcdb/Bronislaw-Malinowski-sentado-junto-a-nativos-en-las-Islas-Trobriand-entre-octubre-de-1917-y.jpg",
+      "source_page": "https://www.meer.com/es/83216-bronislav-malinowski-y-la-etnografia",
+      "source_title": "Bronislav Malinowski y la etnografía | Meer",
+      "width": 820,
+      "height": 820,
+      "sha256": "ad359f4edae11f82010ba6ad58a298ff9f42c75fa8ff6be3e195f24909006900"
+    },
+    {
+      "slide": 112,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "One ritual, three explanations",
+      "image_id": "112-03",
+      "visual_label": "Durkheim’s Flywheel of Collective Effervescence",
+      "file": "assets/images/112/03-durkheims-flywheel-of-collective-effervescence.webp",
+      "image_url": "https://substackcdn.com/image/fetch/%24s_%215ysj%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F6a5a26da-b372-4bde-b187-c44a6b1a03d6_8100x6300.png",
+      "source_page": "https://www.generalist.com/p/modern-gospels",
+      "source_title": "Modern Gospels - by Mario Gabriele - The Generalist",
+      "width": 1080,
+      "height": 840,
+      "sha256": "4427de0d120f886ec7ffbe27e3673e41879121958eb5f4bae37b88d439abc711"
+    },
+    {
+      "slide": 112,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "One ritual, three explanations",
+      "image_id": "112-04",
+      "visual_label": "Geertz’s Fieldwork in Indonesia",
+      "file": "assets/images/112/04-geertzs-fieldwork-in-indonesia.webp",
+      "image_url": "https://stephenjones.blog/wp-content/uploads/2017/09/b9d67-geertz.jpg",
+      "source_page": "https://stephenjones.blog/2017/09/03/geertz/",
+      "source_title": "Ethnography: Geertz, Nettl | Stephen Jones: a blog",
+      "width": 845,
+      "height": 450,
+      "sha256": "2c07fbe6d2a0bb59632c9b1840fd535a8f0dcbad9fe69ae92bfffc1b93d4ad12"
+    }
+  ]
+}

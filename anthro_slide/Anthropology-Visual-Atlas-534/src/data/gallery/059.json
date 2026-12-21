@@ -1,0 +1,71 @@
+{
+  "n": 59,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Denisova 3",
+  "fossil": true,
+  "recap": "Denisovan ancestry varies across Asia and Oceania. An introgressed EPAS1 haplotype contributes to Tibetan altitude adaptation.",
+  "images": [
+    {
+      "slide": 59,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Denisova 3",
+      "image_id": "059-01",
+      "visual_label": "Comparison of Fifth Finger Phalanges",
+      "file": "assets/images/059/01-comparison-of-fifth-finger-phalanges.webp",
+      "image_url": "https://cdn.sci.news/images/enlarge6/image_7566e-Denisovan-Finger.jpg",
+      "source_page": "https://www.sci.news/othersciences/anthropology/denisovan-fingers-07566.html",
+      "source_title": "Denisovan Fingers are Indistinguishable from Those of Modern Humans, Researchers Say | Sci.News",
+      "width": 1080,
+      "height": 802,
+      "sha256": "3e9efecce7d4eedfcf78782d10eb9556290e607306913cec439c9e1f2a610870"
+    },
+    {
+      "slide": 59,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Denisova 3",
+      "image_id": "059-02",
+      "visual_label": "Archaeological Survey in Stratified Cave Layers",
+      "file": "assets/images/059/02-archaeological-survey-in-stratified-cave-layers.webp",
+      "image_url": "https://media.nature.com/lw1200/magazine-assets/d41586-019-00264-0/d41586-019-00264-0_16420084.jpg",
+      "source_page": "https://www.nature.com/articles/d41586-019-00264-0",
+      "source_title": "Dating of hominin discoveries at Denisova | Nature",
+      "width": 1066,
+      "height": 600,
+      "sha256": "09b64556a3cecce272d8e7704b7a3ead7fff4814f80818fef5916faeb7ca158e"
+    },
+    {
+      "slide": 59,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Denisova 3",
+      "image_id": "059-03",
+      "visual_label": "Denisova 11 Bone Fragments",
+      "file": "assets/images/059/03-denisova-11-bone-fragments.webp",
+      "image_url": "https://scx2.b-cdn.net/gfx/news/hires/2018/neandertalmo.jpg",
+      "source_page": "https://phys.org/news/2018-08-neandertal-mother-denisovan-fathernewly-sequenced-genome.html",
+      "source_title": "Neandertal mother, Denisovan father—Newly-sequenced genome sheds light on interactions between ancient hominins",
+      "width": 1040,
+      "height": 1000,
+      "sha256": "ec9e4da3d17b4488293ac4c8ca239c88641355951abb020ad174879e66f0183c"
+    },
+    {
+      "slide": 59,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Denisova 3",
+      "image_id": "059-04",
+      "visual_label": "Hominin Divergence and Gene Flow Timeline",
+      "file": "assets/images/059/04-hominin-divergence-and-gene-flow-timeline.webp",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8b76/9741939/eef9ed1a1a11/nihms-1837083-f0002.jpg",
+      "source_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9741939/",
+      "source_title": "Checking your browser - reCAPTCHA",
+      "width": 1047,
+      "height": 1000,
+      "sha256": "c490331b790531c18994b0018d9043a31bd162497e5a2eff96a70303b375bdaf"
+    }
+  ]
+}

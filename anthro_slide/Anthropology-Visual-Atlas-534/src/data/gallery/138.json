@@ -1,0 +1,71 @@
+{
+  "n": 138,
+  "paper": 1,
+  "unit": "7",
+  "topic": "Language",
+  "title": "What makes language distinctive?",
+  "fossil": false,
+  "recap": "A speaker can describe an absent animal and invent a new sentence. Signed languages share both abilities.",
+  "images": [
+    {
+      "slide": 138,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "What makes language distinctive?",
+      "image_id": "138-01",
+      "visual_label": "Schoolgirls Practicing Sign Language",
+      "file": "assets/images/138/01-schoolgirls-practicing-sign-language.webp",
+      "image_url": "https://static.wixstatic.com/media/3daf0a_b9966292da414d2db96e7dc5acf41d80~mv2.jpg/v1/fill/w_950%2Ch_534%2Cal_c%2Cq_85/3daf0a_b9966292da414d2db96e7dc5acf41d80~mv2.jpg",
+      "source_page": "https://www.sounderic.com/post/indian-sign-language",
+      "source_title": "Indian Sign Language For Deaf And Dumb",
+      "width": 950,
+      "height": 534,
+      "sha256": "8a374749bcc2723beb3a29b8f0200d4a591b66f21a8eb4a81f5c0f0891e42e3f"
+    },
+    {
+      "slide": 138,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "What makes language distinctive?",
+      "image_id": "138-02",
+      "visual_label": "Three-Level Speech Production Process",
+      "file": "assets/images/138/02-three-level-speech-production-process.webp",
+      "image_url": "https://www.researchgate.net/publication/371013471/figure/fig1/AS%3A11431281162492202%401685340067827/Speech-production-entails-a-three-level-process-cognitive-planning-level-physiological.jpg",
+      "source_page": "https://www.researchgate.net/figure/Speech-production-entails-a-three-level-process-cognitive-planning-level-physiological_fig1_371013471",
+      "source_title": "Speech production entails a three-level process: cognitive planning... | Download Scientific Diagram",
+      "width": 850,
+      "height": 394,
+      "sha256": "448cdf626b95786220eceac68fad360e8d51981dd80706058594a703a2e4760a"
+    },
+    {
+      "slide": 138,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "What makes language distinctive?",
+      "image_id": "138-03",
+      "visual_label": "Honey Bee Recruitment Dances",
+      "file": "assets/images/138/03-honey-bee-recruitment-dances.webp",
+      "image_url": "https://www.bee-craft.com/wp-content/uploads/2025/03/diagram-2.jpg",
+      "source_page": "https://www.bee-craft.com/how-karl-von-frisch-deciphered-the-waggle-dance/",
+      "source_title": "How Karl von Frisch deciphered the waggle dance - Bee Craft Ltd",
+      "width": 988,
+      "height": 989,
+      "sha256": "ea1379660f3f5fd25a3a597eb661fd9896a30af10dbc09bba6303594408d90fc"
+    },
+    {
+      "slide": 138,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "What makes language distinctive?",
+      "image_id": "138-04",
+      "visual_label": "Recursive Self-Embedding in English Syntax",
+      "file": "assets/images/138/04-recursive-self-embedding-in-english-syntax.webp",
+      "image_url": "https://inference-review.com/assets/img/articles/lobina-brenchley/figure-1.jpg",
+      "source_page": "https://inference-review.com/article/fiat-recursio",
+      "source_title": "Fiat recursio! | David Lobina & Mark Brenchley | Inference",
+      "width": 1080,
+      "height": 741,
+      "sha256": "50eab8d8fc19abdd18e199c89e430cb848ecaf76ce0d604b4208ee29b318a1dd"
+    }
+  ]
+}

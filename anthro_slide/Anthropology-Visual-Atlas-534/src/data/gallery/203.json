@@ -1,0 +1,71 @@
+{
+  "n": 203,
+  "paper": 1,
+  "unit": "12",
+  "topic": "Applications",
+  "title": "Skeletal inventory and profile",
+  "fossil": false,
+  "recap": "Pair a long-bone estimate with its uncertainty and population reference. A profile identifies candidates for comparison.",
+  "images": [
+    {
+      "slide": 203,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Skeletal inventory and profile",
+      "image_id": "203-01",
+      "visual_label": "Skeletal Inventory Form",
+      "file": "assets/images/203/01-skeletal-inventory-form.webp",
+      "image_url": "https://static.cambridge.org/binary/version/id/urn%3Acambridge.org%3Aid%3Abinary%3A20191127061401508-0579%3A9781139013826%3A19522fig7_2a.png?pub-status=live",
+      "source_page": "https://www.cambridge.org/core/books/archaeological-science/human-osteology/3D681FBB5656D3C494627B739DBBB977",
+      "source_title": "Human Osteology (Chapter 7) - Archaeological Science",
+      "width": 1080,
+      "height": 607,
+      "sha256": "b16ebb2c51cb5ce30c8fbc5a689c65324fd3f2b72496672479cc7189adae1e3f"
+    },
+    {
+      "slide": 203,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Skeletal inventory and profile",
+      "image_id": "203-02",
+      "visual_label": "Suchey-Brooks Pubic Symphyseal Aging Phases",
+      "file": "assets/images/203/02-suchey-brooks-pubic-symphyseal-aging-phases.webp",
+      "image_url": "https://ebrary.net/htm/img/14/1312/52.png",
+      "source_page": "https://ebrary.net/147129/health/estimation_adult_skeleton",
+      "source_title": "Age estimation in the adult skeleton",
+      "width": 772,
+      "height": 518,
+      "sha256": "cb8ddd0d75a399c2e1128bfad2d3e245e065b11ae4f568d1f279335aa3c30c1e"
+    },
+    {
+      "slide": 203,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Skeletal inventory and profile",
+      "image_id": "203-03",
+      "visual_label": "Greater Sciatic Notch and Composite Arch Sexual Morphology",
+      "file": "assets/images/203/03-greater-sciatic-notch-and-composite-arch-sexual-morpho.webp",
+      "image_url": "https://figures.academia-assets.com/6618027/figure_002.jpg",
+      "source_page": "https://www.academia.edu/1080578/A_method_for_visual_determination_of_sex_using_the_human_hip_bone",
+      "source_title": "(PDF) A method for visual determination of sex, using the human hip bone",
+      "width": 1080,
+      "height": 992,
+      "sha256": "0ef9550f90d0d89ede298f42569cccd06279b13a2c86baa6329ea5647e206a80"
+    },
+    {
+      "slide": 203,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Skeletal inventory and profile",
+      "image_id": "203-04",
+      "visual_label": "Osteometric Board for Bone Measurement",
+      "file": "assets/images/203/04-osteometric-board-for-bone-measurement.webp",
+      "image_url": "https://www.leermiddelen.be/image_cache/leermiddelen/A26000/26688/car_249800-8aacf7eadc892d0936fbb0c333f274f3-article-zoom-default.jpg",
+      "source_page": "https://www.leermiddelen.be/de/osteometric-board-car249800/",
+      "source_title": "OSTEOMETRIC BOARD - CAR.249800 | Leermiddelen",
+      "width": 800,
+      "height": 800,
+      "sha256": "38c294b47b914da5a06ada9e970cb8fa3f66563a2a3b5116687b303483b5fb6c"
+    }
+  ]
+}

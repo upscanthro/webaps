@@ -1,0 +1,71 @@
+{
+  "n": 12,
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and posture",
+  "title": "A primate’s habitat and diet",
+  "fossil": false,
+  "recap": "Howlers ferment leaves in the hindgut. The proboscis monkey uses a chambered stomach. Similar diets can use different anatomy.",
+  "images": [
+    {
+      "slide": 12,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "A primate’s habitat and diet",
+      "image_id": "012-01",
+      "visual_label": "Ring-tailed Lemur Foraging",
+      "file": "assets/images/012/01-ring-tailed-lemur-foraging.webp",
+      "image_url": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2024/10/hayvanjpg-QYbTU11ZYUi621DvPtGuKg.jpg?h=900&mode=crop&scale=both&w=1200",
+      "source_page": "https://www.sozcu.com.tr/hayvanlar-yedikleri-an-sarhos-oluyor-iste-alkol-orani-3-biraya-esit-olan-meyve-p99065",
+      "source_title": "Hayvanlar yedikleri an sarhoş oluyor: İşte alkol oranı 3 biraya eşit olan meyve! - Sözcü",
+      "width": 1080,
+      "height": 810,
+      "sha256": "58a11f3e878411191e3bdfa0b0a04865b3c80ee1bf8606c970bde76cd5c90d71"
+    },
+    {
+      "slide": 12,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "A primate’s habitat and diet",
+      "image_id": "012-02",
+      "visual_label": "Southern Brown Howler Monkey in the Canopy",
+      "file": "assets/images/012/02-southern-brown-howler-monkey-in-the-canopy.webp",
+      "image_url": "https://s3.animalia.bio/animals/photos/full/1.25x1/678px-alouatta-fusca-clamitans.webp?id=20811e64a61b102729bba2acdfcf90e5",
+      "source_page": "https://animalia.bio/pt/southern-brown-howler",
+      "source_title": "Alouatta guariba clamitans - Fatos, dieta, habitat e fotos em Animalia.bio",
+      "width": 678,
+      "height": 542,
+      "sha256": "05e2f678a735df15f5cd489abc5d0fe052ed8760ed1c48c789538cfa654f490b"
+    },
+    {
+      "slide": 12,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "A primate’s habitat and diet",
+      "image_id": "012-03",
+      "visual_label": "Rediscovery of the Horton Plains Slender Loris",
+      "file": "assets/images/012/03-rediscovery-of-the-horton-plains-slender-loris.webp",
+      "image_url": "https://img2.rtve.es/i/?i=https%3A%2F%2Fimg.rtve.es%2Fimagenes%2Fejemplar-macho-adulto-loris-esbelto-llanos-horton%2F1279632838066.jpg&w=1200",
+      "source_page": "https://www.rtve.es/noticias/20100720/uno-mamiferos-mas-raros-del-mundo-fotografiado-por-primera-vez/340460.shtml",
+      "source_title": "Uno de los mamíferos más raros del mundo l RTVE.es",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "3413a08a5742e1b7fcd59e96ac6719db22de9093094eb1126b45581af41cfea8"
+    },
+    {
+      "slide": 12,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "A primate’s habitat and diet",
+      "image_id": "012-04",
+      "visual_label": "Proboscis Monkey Crossing the Kinabatangan River",
+      "file": "assets/images/012/04-proboscis-monkey-crossing-the-kinabatangan-river.webp",
+      "image_url": "https://www.ardeaprints.com/p/172/proboscis-monkey-jpf-10496-adult-male-crossing-5261983.jpg.webp",
+      "source_page": "https://www.ardeaprints.com/proboscis-monkey-jpf-10496-adult-male-crossing-5261983.html?srsltid=AfmBOoreGMDtPckfza4rueKHTUnTl9JkdLK9zgzji_lnGC4Fz_LUz_i6",
+      "source_title": "Proboscis Monkey JPF 10496 Adult male crossing Kinabatangan",
+      "width": 700,
+      "height": 566,
+      "sha256": "3abd8cfc78d71ae23e2c255191faaa8bea2897badb45cc07b0a5d85d56660bc0"
+    }
+  ]
+}

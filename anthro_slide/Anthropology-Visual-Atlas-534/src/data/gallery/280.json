@@ -1,0 +1,71 @@
+{
+  "n": 280,
+  "paper": 2,
+  "unit": "5.3",
+  "topic": "Social change",
+  "title": "Panchayats and media scrutiny",
+  "fossil": false,
+  "recap": "Publishing a budget changes accountability only if residents can question expenditure and obtain a response.",
+  "images": [
+    {
+      "slide": 280,
+      "paper": 2,
+      "unit": "5.3",
+      "slide_title": "Panchayats and media scrutiny",
+      "image_id": "280-01",
+      "visual_label": "Gram Sabha Meeting in Lupungpat",
+      "file": "assets/images/280/01-gram-sabha-meeting-in-lupungpat.webp",
+      "image_url": "https://ruralindiaonline.org/_next/image?q=80&url=https%3A%2F%2Fproduction.ruralindiaonline.org%2Fuploads%2F01_DSC_04686_1_PT_0d8d6e8496.jpg&w=1080",
+      "source_page": "https://ruralindiaonline.org/article/lupungpats-gram-sabha-saves-the-day",
+      "source_title": "Lupungpat's gram sabha saves the day - PARI - PARI",
+      "width": 1080,
+      "height": 720,
+      "sha256": "ee47363fcd6c61f99c8b22dfb82e3cf0c0611563ced3dd176a152eeed7017934"
+    },
+    {
+      "slide": 280,
+      "paper": 2,
+      "unit": "5.3",
+      "slide_title": "Panchayats and media scrutiny",
+      "image_id": "280-02",
+      "visual_label": "Governance Goals Wall Mural",
+      "file": "assets/images/280/02-governance-goals-wall-mural.webp",
+      "image_url": "https://pbs.twimg.com/media/GInHkjOXQAAKUMd.jpg",
+      "source_page": "https://x.com/mopr_goi/status/1768165508891673055",
+      "source_title": "Ministry of Panchayati Raj, Government of India (@mopr_goi) on X",
+      "width": 1080,
+      "height": 810,
+      "sha256": "0172ed02aa6db61b692a04e0c9c6a10c09395159c21b65cc7ec77f3c60790801"
+    },
+    {
+      "slide": 280,
+      "paper": 2,
+      "unit": "5.3",
+      "slide_title": "Panchayats and media scrutiny",
+      "image_id": "280-03",
+      "visual_label": "Community Radio Gathering in Bundelkhand",
+      "file": "assets/images/280/03-community-radio-gathering-in-bundelkhand.webp",
+      "image_url": "https://static.globalissues.org/ips/2015/06/stella_11.jpg",
+      "source_page": "https://www.globalissues.org/news/2015/06/19/21139",
+      "source_title": "Farmers Find their Voice Through Radio in the Badlands of India — Global Issues",
+      "width": 640,
+      "height": 427,
+      "sha256": "405d5eecda0fb70110fcfa7047b666c78fc53225435478594d912ef20088a6ac"
+    },
+    {
+      "slide": 280,
+      "paper": 2,
+      "unit": "5.3",
+      "slide_title": "Panchayats and media scrutiny",
+      "image_id": "280-04",
+      "visual_label": "MNREGA Social Audit Meeting",
+      "file": "assets/images/280/04-mnrega-social-audit-meeting.webp",
+      "image_url": "https://images.bhaskarassets.com/web2images/521/2025/10/07/51763505-9f75-40d6-b546-eba31715e576_1759821364968.jpg",
+      "source_page": "https://www.bhaskar.com/local/uttar-pradesh/kasganj/kadarganj/news/social-audit-of-mnrega-works-completed-136110906.html",
+      "source_title": "Social audit of MNREGA works completed | मनरेगा कार्यों का सोशल ऑडिट संपन्न: कासगंज की अकबर नगर पालिया पंचायत में मजदूरी बढ़ाने की मांग - Kadarganj(Patiyali) News | Dainik Bhaskar",
+      "width": 1080,
+      "height": 810,
+      "sha256": "bd67c4455f22000ce69f3231ef1497be53f178d3611101c83524a690ffdc1dae"
+    }
+  ]
+}

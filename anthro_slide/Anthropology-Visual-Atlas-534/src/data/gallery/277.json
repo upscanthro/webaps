@@ -1,0 +1,71 @@
+{
+  "n": 277,
+  "paper": 2,
+  "unit": "5.2",
+  "topic": "Minorities",
+  "title": "Minority institutions and access",
+  "fossil": false,
+  "recap": "The Sachar Committee reported on Muslims in 2006. Disaggregate by gender, locality and class before explaining an average gap.",
+  "images": [
+    {
+      "slide": 277,
+      "paper": 2,
+      "unit": "5.2",
+      "slide_title": "Minority institutions and access",
+      "image_id": "277-01",
+      "visual_label": "Campus Life at Aligarh Muslim University",
+      "file": "assets/images/277/01-campus-life-at-aligarh-muslim-university.webp",
+      "image_url": "https://media.assettype.com/outlooktraveller%2F2024-01%2F6db68e0c-cf3e-4493-8b7b-56bf7bae17b5%2FAligarh_Muslim_University.jpg?auto=format%2Ccompress&w=640",
+      "source_page": "https://www.outlooktraveller.com/experiences/places-of-interest/republic-day-weekend-5-places-to-visit-for-a-dose-of-patriotism",
+      "source_title": "Republic Day Weekend: 5 Places To Visit For A Dose Of Patriotism",
+      "width": 640,
+      "height": 406,
+      "sha256": "9d69f8bff9e915e7a597582012e9ee2ee97f544ce06238946dc6e28a97b5d812"
+    },
+    {
+      "slide": 277,
+      "paper": 2,
+      "unit": "5.2",
+      "slide_title": "Minority institutions and access",
+      "image_id": "277-02",
+      "visual_label": "Classroom Reading Support",
+      "file": "assets/images/277/02-classroom-reading-support.webp",
+      "image_url": "https://images.khalsaaid.org/images/96we70iw/uk/829f121ac0172cc7579e597c54502e641eef9457-4032x3024.jpg",
+      "source_page": "https://khalsaaid.org/projects/panjab/2010/supporting-education-in-panjab",
+      "source_title": "Khalsa Aid | Supporting Education in Panjab",
+      "width": 1080,
+      "height": 810,
+      "sha256": "90e7c9658bd74d9db68624c82a69e101282c1a5f721b1f6f2c90b1c62b1b787d"
+    },
+    {
+      "slide": 277,
+      "paper": 2,
+      "unit": "5.2",
+      "slide_title": "Minority institutions and access",
+      "image_id": "277-03",
+      "visual_label": "Decade of Data on India’s Muslim Community",
+      "file": "assets/images/277/03-decade-of-data-on-indias-muslim-community.webp",
+      "image_url": "https://images.indianexpress.com/2016/12/sachar-1-759.jpg",
+      "source_page": "https://indianexpress.com/article/explained/ten-years-after-sachar-report-no-major-change-in-the-condition-of-indias-muslims-4444809/",
+      "source_title": "Ten years after Sachar Report | Explained News - The Indian Express",
+      "width": 759,
+      "height": 685,
+      "sha256": "e790ed88b19009bb44f5e7b2d6c9b7ed0a86a6c13a26ea1a6545d88bdc875a5f"
+    },
+    {
+      "slide": 277,
+      "paper": 2,
+      "unit": "5.2",
+      "slide_title": "Minority institutions and access",
+      "image_id": "277-04",
+      "visual_label": "MMF Vocational Training Centre for Women",
+      "file": "assets/images/277/04-mmf-vocational-training-centre-for-women.webp",
+      "image_url": "https://escoindia.org/women-tailoring-centers/page-img4.jpg",
+      "source_page": "https://escoindia.org/women-tailoring-centers.php",
+      "source_title": "ESCO - Educational Social Cultural Organization",
+      "width": 800,
+      "height": 530,
+      "sha256": "dc2b4e3627d4feb92b8f854d81d83aec57652e3bc02357ebf93a5a42655dcfb9"
+    }
+  ]
+}

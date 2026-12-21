@@ -1,0 +1,71 @@
+{
+  "n": 153,
+  "paper": 1,
+  "unit": "9.1",
+  "topic": "Human genetics methods",
+  "title": "Separating heredity and environment",
+  "fossil": false,
+  "recap": "Shared rearing can resemble shared inheritance. Compare several designs and test selective placement and equal environments.",
+  "images": [
+    {
+      "slide": 153,
+      "paper": 1,
+      "unit": "9.1",
+      "slide_title": "Separating heredity and environment",
+      "image_id": "153-01",
+      "visual_label": "Family Pedigree with Proline Measurements",
+      "file": "assets/images/153/01-family-pedigree-with-proline-measurements.webp",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b5b3/12832875/292bd1fa9fa5/fped-13-1726800-g001.jpg",
+      "source_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12832875/",
+      "source_title": "Checking your browser - reCAPTCHA",
+      "width": 700,
+      "height": 520,
+      "sha256": "f621a749bd9e2146ce2b4afa1a81c2b57c51ad498adc61a96a8e8893b0e815c0"
+    },
+    {
+      "slide": 153,
+      "paper": 1,
+      "unit": "9.1",
+      "slide_title": "Separating heredity and environment",
+      "image_id": "153-02",
+      "visual_label": "Adoption Study: Genetic vs. Environmental Influence",
+      "file": "assets/images/153/02-adoption-study-genetic-vs-environmental-influence.webp",
+      "image_url": "https://pub-images.revisiondojo.com/notes/7dcc7590-56f6-4036-8c3e-55078fdca7d5.jpeg",
+      "source_page": "https://www.revisiondojo.com/ib/ib-psychology-new/ib-psychology-new-223-interaction-with-environment/notes",
+      "source_title": "Notes for 2.1.6 Genetic Inheritance - IB | RevisionDojo",
+      "width": 1080,
+      "height": 603,
+      "sha256": "30d6c5b6e95a61e296d6a8750601de648205130ffdeda2cae85699ae8b4730d7"
+    },
+    {
+      "slide": 153,
+      "paper": 1,
+      "unit": "9.1",
+      "slide_title": "Separating heredity and environment",
+      "image_id": "153-03",
+      "visual_label": "Epigenetic Analysis of Discordant Monozygotic Twins",
+      "file": "assets/images/153/03-epigenetic-analysis-of-discordant-monozygotic-twins.webp",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b5e4/3629377/e397ef5e80b3/nihms454955f1.jpg",
+      "source_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3629377/",
+      "source_title": "Checking your browser - reCAPTCHA",
+      "width": 509,
+      "height": 622,
+      "sha256": "db2687b2058fcbbd13f6655fd855d299e5e57d1ba704c6f219ba77cbccce826f"
+    },
+    {
+      "slide": 153,
+      "paper": 1,
+      "unit": "9.1",
+      "slide_title": "Separating heredity and environment",
+      "image_id": "153-04",
+      "visual_label": "Norm of Reaction in Plant Height",
+      "file": "assets/images/153/04-norm-of-reaction-in-plant-height.webp",
+      "image_url": "https://www.mun.ca/biology/scarr/MGA2_18-04smc5.jpg",
+      "source_page": "https://www.mun.ca/biology/scarr/MGA2_18-08smc.html",
+      "source_title": "MGA2_18-04smc5",
+      "width": 600,
+      "height": 600,
+      "sha256": "01b757fd1925f0471b415fcc55e43887e7e019bd58f852e5e414db9daefe0294"
+    }
+  ]
+}

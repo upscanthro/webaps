@@ -1,0 +1,71 @@
+{
+  "n": 9,
+  "paper": 1,
+  "unit": "1.4c",
+  "topic": "Evolutionary patterns",
+  "title": "Dollo, Cope and Gause",
+  "fossil": false,
+  "recap": "Complex losses can constrain reversal. Size increases are trends. Complete competitors cannot coexist indefinitely under constant conditions.",
+  "images": [
+    {
+      "slide": 9,
+      "paper": 1,
+      "unit": "1.4c",
+      "slide_title": "Dollo, Cope and Gause",
+      "image_id": "009-01",
+      "visual_label": "Vestigial Structures in Snakes",
+      "file": "assets/images/009/01-vestigial-structures-in-snakes.webp",
+      "image_url": "https://image1.slideserve.com/2134044/vestigial-structures1-n.jpg",
+      "source_page": "https://www.slideserve.com/alexa/have-you-seen-this-famous-image",
+      "source_title": "PPT - Have you seen this famous image? PowerPoint Presentation, free download - ID:2134044",
+      "width": 720,
+      "height": 540,
+      "sha256": "ee06ec6bca86217f2b50b702566854bf85c1dda8e21b7a3b3d3046b7a01dedcd"
+    },
+    {
+      "slide": 9,
+      "paper": 1,
+      "unit": "1.4c",
+      "slide_title": "Dollo, Cope and Gause",
+      "image_id": "009-02",
+      "visual_label": "Evolution of the Horse",
+      "file": "assets/images/009/02-evolution-of-the-horse.webp",
+      "image_url": "https://dt565gqrz3z7y.cloudfront.net/ce/image/FLl2lNon5elldp6l0kguIw.jpg",
+      "source_page": "https://gb.readly.com/magazines/your-horse/2023-09-14/6500763390baba2bc6d5ea53",
+      "source_title": "What makes and breaks our horses? - 14 Sep 2023 - Your Horse Magazine - Readly",
+      "width": 750,
+      "height": 436,
+      "sha256": "20f99f5e5143e3850e72cca0d2b007ece0e5b9284d1129a9f19f53128682adb5"
+    },
+    {
+      "slide": 9,
+      "paper": 1,
+      "unit": "1.4c",
+      "slide_title": "Dollo, Cope and Gause",
+      "image_id": "009-03",
+      "visual_label": "Gause’s Paramecium Competition Experiment",
+      "file": "assets/images/009/03-gauses-paramecium-competition-experiment.webp",
+      "image_url": "https://d2lvgg3v3hfg70.cloudfront.net/SM1237/11eb9770_2b52_7f00_a72e_a9ef7e2c33cc_SM1237_00.jpg",
+      "source_page": "https://quizplus.com/textbook-solutions/8244-environmental-science-a-global-concernenvironmental-science-a-global-concern-11th-mary-cunningham-william-cunningham-mary-ann-cunningham-william-p-cunningham/12247972-in-a-classic-experiment-on-competition-between-species-for-a",
+      "source_title": "In a Classic Experiment on Competition Between Species for a Common | Quiz+",
+      "width": 486,
+      "height": 439,
+      "sha256": "760559216194ba459502389d17e08a6e782b909d006eec1f284a42d99ed40e10"
+    },
+    {
+      "slide": 9,
+      "paper": 1,
+      "unit": "1.4c",
+      "slide_title": "Dollo, Cope and Gause",
+      "image_id": "009-04",
+      "visual_label": "Character Displacement in Finch Species",
+      "file": "assets/images/009/04-character-displacement-in-finch-species.webp",
+      "image_url": "https://o.quizlet.com/3dQFZC9E9oeLKSG1ToV9NA.png",
+      "source_page": "https://quizlet.com/1007726746/ecological-niches-competition-flash-cards/",
+      "source_title": "Ecological Niches & Competition Flashcards | Quizlet",
+      "width": 500,
+      "height": 486,
+      "sha256": "24b8d8619bda28f879b669c2fb4b8ad503db1a09f40fed8d8f8a4831f8c2f082"
+    }
+  ]
+}

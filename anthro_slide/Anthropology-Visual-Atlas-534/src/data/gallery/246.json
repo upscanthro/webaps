@@ -1,0 +1,71 @@
+{
+  "n": 246,
+  "paper": 2,
+  "unit": "2",
+  "topic": "Indian population",
+  "title": "Reading population composition",
+  "fossil": false,
+  "recap": "Census 2011 counted about 1.21 billion people in India. A subgroup’s share and its growth rate answer different questions.",
+  "images": [
+    {
+      "slide": 246,
+      "paper": 2,
+      "unit": "2",
+      "slide_title": "Reading population composition",
+      "image_id": "246-01",
+      "visual_label": "India’s Population Density (2011 Census)",
+      "file": "assets/images/246/01-indias-population-density-2011-census.webp",
+      "image_url": "https://journals.openedition.org/eps/docannexe/image/16335/img-1-small580.jpg",
+      "source_page": "https://journals.openedition.org/eps/16335",
+      "source_title": "L’Union Indienne, première population de la planète",
+      "width": 543,
+      "height": 580,
+      "sha256": "2c07b1bfb4f9076514e120441f2f501da6d4e4db34c29eb0bf89ad7e2f82b00a"
+    },
+    {
+      "slide": 246,
+      "paper": 2,
+      "unit": "2",
+      "slide_title": "Reading population composition",
+      "image_id": "246-02",
+      "visual_label": "India’s 2011 Population Pyramid",
+      "file": "assets/images/246/02-indias-2011-population-pyramid.webp",
+      "image_url": "https://figures.academia-assets.com/50161734/figure_006.jpg",
+      "source_page": "https://www.academia.edu/29712074/Indias_Population_Growth_Issues_Challenges_and_Future_Trajectory",
+      "source_title": "(PDF) India's Population Growth - Issues, Challenges and Future Trajectory",
+      "width": 1016,
+      "height": 698,
+      "sha256": "e9e96b895c6cf4738a447896295b4b72dc3619e78e6aa607fac0d1731dab0c3a"
+    },
+    {
+      "slide": 246,
+      "paper": 2,
+      "unit": "2",
+      "slide_title": "Reading population composition",
+      "image_id": "246-03",
+      "visual_label": "India 2011 Rural–Urban Population Breakdown",
+      "file": "assets/images/246/03-india-2011-ruralurban-population-breakdown.webp",
+      "image_url": "https://image3.slideserve.com/6750170/population-rural-urban-india-2011-l.jpg",
+      "source_page": "https://www.slideserve.com/sara-morrison/primary-census-abstract",
+      "source_title": "PPT - PRIMARY CENSUS ABSTRACT PowerPoint Presentation, free download - ID:6750170",
+      "width": 1024,
+      "height": 768,
+      "sha256": "86e165d38fd4dd0a9a30e9dde3efa21ead9036b2f712fb7d24a7cc8ee54c427a"
+    },
+    {
+      "slide": 246,
+      "paper": 2,
+      "unit": "2",
+      "slide_title": "Reading population composition",
+      "image_id": "246-04",
+      "visual_label": "India’s Century of Population Growth Trends",
+      "file": "assets/images/246/04-indias-century-of-population-growth-trends.webp",
+      "image_url": "https://www.polstrat.com/assets/images/our-work/cpad_may23/image7.jpg",
+      "source_page": "https://www.polstrat.com/resources/census-2021-pandemic-and-delays",
+      "source_title": "Polstrat",
+      "width": 1080,
+      "height": 756,
+      "sha256": "eb49d737d0510d3c7560638ecd7f8d7e9929027be407029c4955b54e3f21fb51"
+    }
+  ]
+}

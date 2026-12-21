@@ -1,0 +1,71 @@
+{
+  "n": 193,
+  "paper": 1,
+  "unit": "11.1",
+  "topic": "Reproductive life",
+  "title": "The reproductive life course",
+  "fossil": false,
+  "recap": "Menarche and menopause bound potential reproductive time. Partnership, breastfeeding and contraception shape actual births.",
+  "images": [
+    {
+      "slide": 193,
+      "paper": 1,
+      "unit": "11.1",
+      "slide_title": "The reproductive life course",
+      "image_id": "193-01",
+      "visual_label": "Female Hormone Changes Across Life Stages",
+      "file": "assets/images/193/01-female-hormone-changes-across-life-stages.webp",
+      "image_url": "https://www.fujipharma.jp/patients/img/menopause_about_img03.jpg",
+      "source_page": "https://www.fujipharma.jp/patients/menopause/about/",
+      "source_title": "更年期障害ってどんな病気？：更年期障害について｜富士製薬工業株式会社",
+      "width": 850,
+      "height": 649,
+      "sha256": "615d649d76d37cbd4cad14cce2f1e910a9aaf63284666b6335c5372c3a72a234"
+    },
+    {
+      "slide": 193,
+      "paper": 1,
+      "unit": "11.1",
+      "slide_title": "The reproductive life course",
+      "image_id": "193-02",
+      "visual_label": "Monthly Fertility Rate by Age",
+      "file": "assets/images/193/02-monthly-fertility-rate-by-age.webp",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/611d14815e1d5e6bc56faa5a/3de78313-6cbb-4b5a-ab7a-d7ba9400faa8/Untitled%2Bdesign%2B%2836%29.jpg",
+      "source_page": "https://drlorashahine.com/podcast/5-tips-for-getting-pregnant-after-40",
+      "source_title": "5 Tips for Getting Pregnant After 40 — Dr. Lora Shahine",
+      "width": 1080,
+      "height": 607,
+      "sha256": "a22e955b2f68f3273a6b40c5e65996fa68f573769ac3f409866449c7ff3be556"
+    },
+    {
+      "slide": 193,
+      "paper": 1,
+      "unit": "11.1",
+      "slide_title": "The reproductive life course",
+      "image_id": "193-03",
+      "visual_label": "Infant Mortality vs. Birth Spacing",
+      "file": "assets/images/193/03-infant-mortality-vs-birth-spacing.webp",
+      "image_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1007%2Fs13524-019-00798-y/MediaObjects/13524_2019_798_Fig2_HTML.png",
+      "source_page": "https://link.springer.com/article/10.1007/s13524-019-00798-y",
+      "source_title": "When and Where Birth Spacing Matters for Child Survival: An International Comparison Using the DHS | Demography | Springer Nature Link",
+      "width": 916,
+      "height": 648,
+      "sha256": "f02b7367ee82a55ffd050a27586a27f787462d987219dd59c066649207daf33c"
+    },
+    {
+      "slide": 193,
+      "paper": 1,
+      "unit": "11.1",
+      "slide_title": "The reproductive life course",
+      "image_id": "193-04",
+      "visual_label": "Menopause Age Distribution",
+      "file": "assets/images/193/04-menopause-age-distribution.webp",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4b4e/11095817/772ec2961950/nihms-1987978-f0003.jpg",
+      "source_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11095817/",
+      "source_title": "Checking your browser - reCAPTCHA",
+      "width": 1080,
+      "height": 922,
+      "sha256": "fe2cf9c39b67b043d55e433f529c76f1269770ae5ed8d42541cb0be49d21cec9"
+    }
+  ]
+}

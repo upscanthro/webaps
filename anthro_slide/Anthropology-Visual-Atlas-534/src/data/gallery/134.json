@@ -1,0 +1,71 @@
+{
+  "n": 134,
+  "paper": 1,
+  "unit": "6i",
+  "topic": "Cognitive anthropology",
+  "title": "Conklin and Hanunóo colour",
+  "fossil": false,
+  "recap": "Compare fresh foliage with drying leaves. Local categories can combine colour, texture and moisture.",
+  "images": [
+    {
+      "slide": 134,
+      "paper": 1,
+      "unit": "6i",
+      "slide_title": "Conklin and Hanunóo colour",
+      "image_id": "134-01",
+      "visual_label": "Traditional Hanunuo Mangyan Weaving",
+      "file": "assets/images/134/01-traditional-hanunuo-mangyan-weaving.webp",
+      "image_url": "https://i0.wp.com/outoftownblog.com/wp-content/uploads/2020/01/Mansalay-Hanunuo-Women-wearing-traditional-woven-cloth-and-woven-bags.jpeg?ssl=1&w=1200",
+      "source_page": "https://outoftownblog.com/the-mangyan-tribe-of-mansalay-oriental-mindoro/",
+      "source_title": "The Mangyan Tribe of Mansalay, Oriental Mindoro - Out of Town Blog",
+      "width": 1080,
+      "height": 720,
+      "sha256": "38fd4f1c4c971acc6ecb0c439682ee43736b023ab43ede0b913c5944c34315b2"
+    },
+    {
+      "slide": 134,
+      "paper": 1,
+      "unit": "6i",
+      "slide_title": "Conklin and Hanunóo colour",
+      "image_id": "134-02",
+      "visual_label": "Grass Stem Comparison",
+      "file": "assets/images/134/02-grass-stem-comparison.webp",
+      "image_url": "https://cdn.myshoptet.com/usr/www.prirodadokapsy.cz/user/documents/upload/steblo-trav.jpg",
+      "source_page": "https://www.prirodadokapsy.cz/blog/lodyha-stvol-steblo-vite-jaky-je-mezi-nimi-rozdil/",
+      "source_title": "Lodyha, stvol, stéblo: víte jaký je mezi nimi rozdíl? | Příroda do kapsy.cz",
+      "width": 1080,
+      "height": 720,
+      "sha256": "84bdfcceb2978ef92092c9fd95e9ca266f1fd044064307f8401cfe93fcdf7f0b"
+    },
+    {
+      "slide": 134,
+      "paper": 1,
+      "unit": "6i",
+      "slide_title": "Conklin and Hanunóo colour",
+      "image_id": "134-03",
+      "visual_label": "Photinia x fraseri 'Nana' Foliage Close-Up",
+      "file": "assets/images/134/03-photinia-x-fraseri-nana-foliage-close-up.webp",
+      "image_url": "https://www.promessedefleurs.com/media/ri/1640/catalog/product/P/h/Photinia-x-fraseri-Nana-Photinia-nain-copyright-8893811-1.jpg",
+      "source_page": "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/photinias/photinia-x-fraseri-nana-photinia-nain.html",
+      "source_title": "Photinia x fraseri Nana - Photinia nain",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "9e87bd338a44bbea8985ea22abafef8c0646bbfada31fbb5c17a80cd510530ad"
+    },
+    {
+      "slide": 134,
+      "paper": 1,
+      "unit": "6i",
+      "slide_title": "Conklin and Hanunóo colour",
+      "image_id": "134-04",
+      "visual_label": "Harold Conklin’s Fieldwork Among the Hanunóo",
+      "file": "assets/images/134/04-harold-conklins-fieldwork-among-the-hanunoo.webp",
+      "image_url": "https://image.slideserve.com/1331327/consolidaci-n-del-movimiento-ii-conklin-l.jpg",
+      "source_page": "https://www.slideserve.com/jack/an-lisis-componencial-1331327",
+      "source_title": "PPT - Análisis Componencial PowerPoint Presentation, free download - ID:1331327",
+      "width": 1024,
+      "height": 768,
+      "sha256": "7439fb265e1c03ae8d033ebddd822da8014316a4e5ddc096348a00327be23464"
+    }
+  ]
+}

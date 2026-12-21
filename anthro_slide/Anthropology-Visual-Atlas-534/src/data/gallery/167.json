@@ -1,0 +1,71 @@
+{
+  "n": 167,
+  "paper": 1,
+  "unit": "9.4",
+  "topic": "Chromosomes and genomics",
+  "title": "Structural chromosome changes",
+  "fossil": false,
+  "recap": "Track C through deletion and duplication. Reversal of BCD gives ADCBE. A translocation moves material between chromosomes.",
+  "images": [
+    {
+      "slide": 167,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Structural chromosome changes",
+      "image_id": "167-01",
+      "visual_label": "Copy Number Variations: Deletion and Duplication",
+      "file": "assets/images/167/01-copy-number-variations-deletion-and-duplication.webp",
+      "image_url": "https://www.frontiersin.org/files/Articles/611379/fncel-14-611379-HTML-r1/image_m/fncel-14-611379-g001.jpg",
+      "source_page": "https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2020.611379/full",
+      "source_title": "Frontiers | Cell Adhesion Molecules Involved in Neurodevelopmental Pathways Implicated in 3p-Deletion Syndrome and Autism Spectrum Disorder",
+      "width": 1080,
+      "height": 946,
+      "sha256": "f8a03bbd3cf493c5c071da63e91f7342e486b1d857edfbb46a082aff5562e30c"
+    },
+    {
+      "slide": 167,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Structural chromosome changes",
+      "image_id": "167-02",
+      "visual_label": "Chromosome Inversion Types",
+      "file": "assets/images/167/02-chromosome-inversion-types.webp",
+      "image_url": "https://cdn2.sophia.org/markup_pictures/48921/file/309b2287ab2327ccbddba266b1d0a7a5.png",
+      "source_page": "https://app.sophia.org/tutorials/chromosome-changes",
+      "source_title": "Chromosome Changes Tutorial | Sophia Learning",
+      "width": 1080,
+      "height": 797,
+      "sha256": "7189f048fa22d3c8e52f1bd27a90808a7e6b8353417578f1b090c15850b03ab5"
+    },
+    {
+      "slide": 167,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Structural chromosome changes",
+      "image_id": "167-03",
+      "visual_label": "Reciprocal Translocation Diagram",
+      "file": "assets/images/167/03-reciprocal-translocation-diagram.webp",
+      "image_url": "https://cdn2.sophia.org/markup_pictures/48923/file/afb1cb94834be3bf7158551b337e9402.png",
+      "source_page": "https://app.sophia.org/tutorials/chromosome-changes",
+      "source_title": "Chromosome Changes Tutorial | Sophia Learning",
+      "width": 1080,
+      "height": 854,
+      "sha256": "56a4007c6b7c9d306ab513270f4d9ca2973510617ab16eb3843f53e22eba8280"
+    },
+    {
+      "slide": 167,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Structural chromosome changes",
+      "image_id": "167-04",
+      "visual_label": "Robertsonian Translocation Mechanism",
+      "file": "assets/images/167/04-robertsonian-translocation-mechanism.webp",
+      "image_url": "https://d2sw9xkbx9pqb1.cloudfront.net/default/_768x768_crop_center-center_82_line/Robertsonian.jpg",
+      "source_page": "https://www.stowers.org/news/investigating-human-genomes-provides-unexpected-insight-into-infertility-and-congenital-conditions",
+      "source_title": "Investigating human genomes… | Stowers Institute for Medical Research",
+      "width": 768,
+      "height": 768,
+      "sha256": "bb228166bc775ab2e10f828752e7e19fd736c781323cb0bd485da980adbfd2ed"
+    }
+  ]
+}

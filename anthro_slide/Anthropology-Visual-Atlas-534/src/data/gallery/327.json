@@ -1,0 +1,71 @@
+{
+  "n": 327,
+  "paper": 2,
+  "unit": "9.1",
+  "topic": "Administration and planning",
+  "title": "Island communities and contact",
+  "fossil": false,
+  "recap": "Different contact histories require different safeguards. The Shompen live on Great Nicobar. Respect voluntary isolation.",
+  "images": [
+    {
+      "slide": 327,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "Island communities and contact",
+      "image_id": "327-01",
+      "visual_label": "Territorial Shifts of Andaman’s Indigenous Peoples",
+      "file": "assets/images/327/01-territorial-shifts-of-andamans-indigenous-peoples.webp",
+      "image_url": "https://media.assettype.com/homegrown%2Fimport%2Fimg%2Farticle%2F3292-oaxjgtntdx-1488147774.jpg?auto=format%2Ccompress&w=640",
+      "source_page": "https://homegrown.co.in/homegrown-explore/to-protect-andaman-islands-jarawa-tribe-well-have-to-curb-our-curiosity-about-them",
+      "source_title": "To Protect Andaman Island's Jarawa Tribe, We'll Have To Curb Our Curiosity About Them",
+      "width": 640,
+      "height": 426,
+      "sha256": "8c26f7dd64e2cbe2e92889dedef60cc9c9be8cfeef882e7d4b6045950fb0df86"
+    },
+    {
+      "slide": 327,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "Island communities and contact",
+      "image_id": "327-02",
+      "visual_label": "Little Andaman Coastal Forest",
+      "file": "assets/images/327/02-little-andaman-coastal-forest.webp",
+      "image_url": "https://saarthiandaman.com/_next/image?q=75&url=%2Fmayabunder%2Flight2.jpg&w=3840",
+      "source_page": "https://saarthiandaman.com/islands/little-andaman/light-house",
+      "source_title": "Islands - Saarthi Andaman",
+      "width": 1080,
+      "height": 810,
+      "sha256": "a81758cc6f7a060bd375b67f9d91d27bfc4c8ee59ff7a70da80f53c8bce077d2"
+    },
+    {
+      "slide": 327,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "Island communities and contact",
+      "image_id": "327-03",
+      "visual_label": "North Sentinel Island",
+      "file": "assets/images/327/03-north-sentinel-island.webp",
+      "image_url": "https://eng.rbc.ua/static/ckef2/img/North_Sentinel_Island_1.jpg",
+      "source_page": "https://newsukraine.rbc.ua/news/10-secret-places-you-can-t-visit-no-matter-1724496301.html",
+      "source_title": "10 secret places you can't visit, no matter how much you pay | RBC-Ukraine",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "8f98540bdbba15a11edd2a38e014c37289342f360e0953dd5a8db3fc3f48060f"
+    },
+    {
+      "slide": 327,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "Island communities and contact",
+      "image_id": "327-04",
+      "visual_label": "Great Nicobar Island Coastal Vista",
+      "file": "assets/images/327/04-great-nicobar-island-coastal-vista.webp",
+      "image_url": "https://tourism.andamannicobar.gov.in/userpages/admin/uploads/islands/1756050828_greatnicobar1.jpg",
+      "source_page": "https://tourism.andamannicobar.gov.in/islands_details.php?data=1A_fv7wQnEtktZBNDZKLd_AcTLFJWy_Qd3l-2-b0WxzUY9nxBWR0k26Z",
+      "source_title": "Beaches of Andaman & Nicobar | India's Emerald Islands",
+      "width": 1080,
+      "height": 720,
+      "sha256": "ed5d3d770c257fbadf2130c4a1ad9c62c4e2472c9da84d4f6f9cf11e23058e55"
+    }
+  ]
+}

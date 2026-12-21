@@ -1,0 +1,71 @@
+{
+  "n": 305,
+  "paper": 2,
+  "unit": "7.1",
+  "topic": "Safeguards and implementation",
+  "title": "From safeguards to enforcement",
+  "fossil": false,
+  "recap": "Separate formal equality, affirmative measures and protection against atrocities. Each addresses a different mechanism of exclusion.",
+  "images": [
+    {
+      "slide": 305,
+      "paper": 2,
+      "unit": "7.1",
+      "slide_title": "From safeguards to enforcement",
+      "image_id": "305-01",
+      "visual_label": "Illuminated Constitution Page",
+      "file": "assets/images/305/01-illuminated-constitution-page.webp",
+      "image_url": "https://images-cdn.auctionmobility.com/is3/auctionmobility-static/GPmA-1-48OXP/1-AN9M63/2276_4.jpg",
+      "source_page": "https://auctions.milleabros.com/lots/view/1-AN9M63/the-constitution-of-india-limited-edition-1950",
+      "source_title": "The Constitution of India, limited edition, 1950 | Millea Brothers",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "50e378108c320042ffe7ff1fced8fff3209d6ccd3be21c682ecd74cf58b3dbe0"
+    },
+    {
+      "slide": 305,
+      "paper": 2,
+      "unit": "7.1",
+      "slide_title": "From safeguards to enforcement",
+      "image_id": "305-02",
+      "visual_label": "Dalit Women’s Self Respect Yatra in Kurukshetra",
+      "file": "assets/images/305/02-dalit-womens-self-respect-yatra-in-kurukshetra.webp",
+      "image_url": "https://newint.org/sites/default/files/d7/2021/Dalit_Women%27s_Swabimaan_Self-Respect_Yatra_In_Kurukshetra.jpg",
+      "source_page": "https://newint.org/features/2022/10/25/view-india-dalit-history-month",
+      "source_title": "The caste factor | New Internationalist",
+      "width": 1080,
+      "height": 721,
+      "sha256": "2a452557971c3dd9e81e4e7f566b46976acf5c5351e9dc322ee78824f5226179"
+    },
+    {
+      "slide": 305,
+      "paper": 2,
+      "unit": "7.1",
+      "slide_title": "From safeguards to enforcement",
+      "image_id": "305-03",
+      "visual_label": "Dalit Rights Rally at Jantar Mantar",
+      "file": "assets/images/305/03-dalit-rights-rally-at-jantar-mantar.webp",
+      "image_url": "https://www.newsclick.in/sites/default/files/2023-12/IMG_6835.jpg",
+      "source_page": "https://www.newsclick.in/delhi-thousands-dalits-converge-capital-demand-dignity-and-equality",
+      "source_title": "Delhi: Thousands of Dalits Converge in the Capital, Demand Dignity and Equality | NewsClick",
+      "width": 1080,
+      "height": 608,
+      "sha256": "4ba08e790e1548e0dd93d997f9c969849b01de552c12f643409ded0f2d4dd78f"
+    },
+    {
+      "slide": 305,
+      "paper": 2,
+      "unit": "7.1",
+      "slide_title": "From safeguards to enforcement",
+      "image_id": "305-04",
+      "visual_label": "Rural Legal Assistance Camp in Sirohi",
+      "file": "assets/images/305/04-rural-legal-assistance-camp-in-sirohi.webp",
+      "image_url": "https://cdnbbsr.s3waas.gov.in/s35065a82a3b4e103b6f33c206062dd768/uploads/2025/06/20250624441609233-1024x577.jpg",
+      "source_page": "https://rajasthan.nalsa.gov.in/gallery/dlsas-activities-in-legal-awareness-camps-august-2022/",
+      "source_title": "DLSAs Activities in Legal Awareness Camps August 2022. | Rajasthan State Legal Services Authority (RSLSA) | India",
+      "width": 1024,
+      "height": 577,
+      "sha256": "590a352aac5531b0abb6b839284cee499b1e085c99a9a3c43a7acdc21b75f290"
+    }
+  ]
+}

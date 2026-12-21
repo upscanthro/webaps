@@ -1,0 +1,71 @@
+{
+  "n": 118,
+  "paper": 1,
+  "unit": "6a",
+  "topic": "Classical evolutionism",
+  "title": "Testing universal stages",
+  "fossil": false,
+  "recap": "Specialised maritime technology challenges the ranking of entire societies on a single scale.",
+  "images": [
+    {
+      "slide": 118,
+      "paper": 1,
+      "unit": "6a",
+      "slide_title": "Testing universal stages",
+      "image_id": "118-01",
+      "visual_label": "19th-Century Inuit Kayak",
+      "file": "assets/images/118/01-19th-century-inuit-kayak.webp",
+      "image_url": "https://sma-search-api.ku.edu/271eaba00a5896ad7d382f6b3cfa5eeedb2599d8ed4071cc8fc9bad7b36fd308/2007.0607det10.jpg",
+      "source_page": "https://spencerart.ku.edu/art/collections-online/object/34570",
+      "source_title": "kayak | Spencer Museum of Art",
+      "width": 1080,
+      "height": 720,
+      "sha256": "014e37d04c8a3f33d67c25aa0d9d4b1c283b59037ab4f0b3c15b1533a04ca26f"
+    },
+    {
+      "slide": 118,
+      "paper": 1,
+      "unit": "6a",
+      "slide_title": "Testing universal stages",
+      "image_id": "118-02",
+      "visual_label": "Traditional Inuit Seal-Hunting Kayak",
+      "file": "assets/images/118/02-traditional-inuit-seal-hunting-kayak.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Greenland_kayak_seal_hunter_2006.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/Kayak",
+      "source_title": "Kayak - Wikimedia Commons",
+      "width": 1080,
+      "height": 625,
+      "sha256": "8f30ec850a600385598924584572e2f9c0666db4eeb99f7bea66f0d2aa725e94"
+    },
+    {
+      "slide": 118,
+      "paper": 1,
+      "unit": "6a",
+      "slide_title": "Testing universal stages",
+      "image_id": "118-03",
+      "visual_label": "Inuit Bone Harpoon Head",
+      "file": "assets/images/118/03-inuit-bone-harpoon-head.webp",
+      "image_url": "https://ids.si.edu/ids/deliveryService?id=ark%3A%2F65665%2Fom8844f084558cb447e8ea000da03795c26&max_w=800",
+      "source_page": "https://www.si.edu/object/harpoon-head%3ANMAI_163515",
+      "source_title": "Harpoon head | Smithsonian Institution",
+      "width": 799,
+      "height": 528,
+      "sha256": "e0d1cf4f536e60792b3f7933ad1d7dccfdc3d5f50e896439ca0900835461bf0c"
+    },
+    {
+      "slide": 118,
+      "paper": 1,
+      "unit": "6a",
+      "slide_title": "Testing universal stages",
+      "image_id": "118-04",
+      "visual_label": "Inuit Bone Snow Goggles",
+      "file": "assets/images/118/04-inuit-bone-snow-goggles.webp",
+      "image_url": "https://assets.workybooks.com/INTERACTIVE/media/pd-Snow-goggles-MET-DP-15396-001-1766532631530-487190802.webp",
+      "source_page": "https://www.workybooks.com/reader/inuit-snow-goggles",
+      "source_title": "Inuit Snow Goggles: Ancient Innovation in the Arctic | World History Passage - Reading Passage with Quiz for Teachers, Parents & Homeschoolers | Interactive + Printable",
+      "width": 1080,
+      "height": 842,
+      "sha256": "a2e5a1b817dcbcf26fdf2042a63291425c07f3b1ab66491f37e1864c319265d3"
+    }
+  ]
+}

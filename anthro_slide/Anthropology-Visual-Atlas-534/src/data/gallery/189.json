@@ -1,0 +1,71 @@
+{
+  "n": 189,
+  "paper": 1,
+  "unit": "10",
+  "topic": "Growth and ageing",
+  "title": "Designs for growth studies",
+  "fossil": false,
+  "recap": "Only repeated measures directly show individual velocity. Overlapping age cohorts shorten follow-up but introduce cohort effects.",
+  "images": [
+    {
+      "slide": 189,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Designs for growth studies",
+      "image_id": "189-01",
+      "visual_label": "Cross-Sectional vs. Longitudinal Study Designs",
+      "file": "assets/images/189/01-cross-sectional-vs-longitudinal-study-designs.webp",
+      "image_url": "https://www.editage.co.kr/insights/sites/default/files/cross%20sectional%20study.jpg",
+      "source_page": "https://www.editage.co.kr/insights/cross-sectional-studies-overview-applications-advantages-and-challenges",
+      "source_title": "횡단 연구란? 횡단 연구의 뜻과 사례, 장점 및 한계점 | Editage Insights",
+      "width": 850,
+      "height": 560,
+      "sha256": "1ce6373c2804ce78bd164d3e49e9b8a75c09931dc035955a01c1c84d499b71b1"
+    },
+    {
+      "slide": 189,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Designs for growth studies",
+      "image_id": "189-02",
+      "visual_label": "Cohort Entry Percentages in Accelerated Longitudinal Designs",
+      "file": "assets/images/189/02-cohort-entry-percentages-in-accelerated-longitudinal-d.webp",
+      "image_url": "https://www.tandfonline.com/cms/asset/6454d361-e8c7-4ffd-9889-466887b217b0/hsem_a_2163647_f0004_c.jpg",
+      "source_page": "https://www.tandfonline.com/doi/full/10.1080/10705511.2022.2163647",
+      "source_title": "A Dynamic Approach to Control for Cohort Differences in Maturation Speed Using Accelerated Longitudinal Designs: Structural Equation Modeling: A Multidisciplinary Journal: Vol 30 , No 5 - Get Access",
+      "width": 500,
+      "height": 466,
+      "sha256": "dcb2be1a158a6fb493c47a716af258049bd875114027d7632993c3b2f23fc538"
+    },
+    {
+      "slide": 189,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Designs for growth studies",
+      "image_id": "189-03",
+      "visual_label": "Children’s Height Growth Trajectories",
+      "file": "assets/images/189/03-childrens-height-growth-trajectories.webp",
+      "image_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1186%2Fs41043-023-00425-y/MediaObjects/41043_2023_425_Fig4_HTML.png",
+      "source_page": "https://link.springer.com/article/10.1186/s41043-023-00425-y",
+      "source_title": "Analysis of heterogeneous growth changes in longitudinal height of children | Journal of Health, Population and Nutrition | Springer Nature Link",
+      "width": 1080,
+      "height": 663,
+      "sha256": "41fd3a772522c90f58ddfebcfb123801bab1f773a19c44a56632b8edc58d6ca8"
+    },
+    {
+      "slide": 189,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Designs for growth studies",
+      "image_id": "189-04",
+      "visual_label": "Cohort-Sequential Developmental Design",
+      "file": "assets/images/189/04-cohort-sequential-developmental-design.webp",
+      "image_url": "https://image3.slideserve.com/5722752/developmental-designs8-l.jpg",
+      "source_page": "https://www.slideserve.com/carr/non-experimental-designs",
+      "source_title": "PPT - Non-Experimental designs PowerPoint Presentation, free download - ID:5722752",
+      "width": 1024,
+      "height": 768,
+      "sha256": "31ebaccb83999834f85980de504fbe4c6ec6872f1e441e81b99180d5e31d23ea"
+    }
+  ]
+}

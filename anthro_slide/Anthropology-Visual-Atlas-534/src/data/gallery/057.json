@@ -1,0 +1,71 @@
+{
+  "n": 57,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Mount Carmel · Tabun 1",
+  "fossil": true,
+  "recap": "“Progressive” is a historical label. Neighbouring Skhul preserves H. sapiens. The caves do not form a simple evolutionary ladder.",
+  "images": [
+    {
+      "slide": 57,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Mount Carmel · Tabun 1",
+      "image_id": "057-01",
+      "visual_label": "Tabun 1 Neanderthal Skull",
+      "file": "assets/images/057/01-tabun-1-neanderthal-skull.webp",
+      "image_url": "https://humanorigins.si.edu/sites/default/files/styles/full_width/public/images/landscape/neanderthalensis_tabun_1_skull_jddh_s_l.jpg.webp?itok=dQ6gzfgs",
+      "source_page": "https://humanorigins.si.edu/evidence/human-fossils/fossils/tabun-1",
+      "source_title": "Tabun 1 | The Smithsonian Institution's Human Origins Program",
+      "width": 835,
+      "height": 626,
+      "sha256": "c346114ba6c335637b66a146b3e38b62b9914f8f5c5fa2955f38431af85a3c13"
+    },
+    {
+      "slide": 57,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Mount Carmel · Tabun 1",
+      "image_id": "057-02",
+      "visual_label": "Tabun Cave Excavation at Mount Carmel",
+      "file": "assets/images/057/02-tabun-cave-excavation-at-mount-carmel.webp",
+      "image_url": "https://www.prm.ox.ac.uk/sites/default/files/prm/images/media/a_pioneer_of_prehistory_image_11_1998.294.389_-_main_image_banner_image_top.jpg",
+      "source_page": "https://www.prm.ox.ac.uk/event/pioneer-of-prehistory",
+      "source_title": "A Pioneer of Prehistory: Dorothy Garrod and the Caves of Mount Carmel | Pitt Rivers Museum",
+      "width": 958,
+      "height": 1000,
+      "sha256": "2b21d55c2bde55f9b3167eaa9b1e8b2be5870404457414a28213500099e00ce1"
+    },
+    {
+      "slide": 57,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Mount Carmel · Tabun 1",
+      "image_id": "057-03",
+      "visual_label": "Mount Carmel Excavation Team",
+      "file": "assets/images/057/03-mount-carmel-excavation-team.webp",
+      "image_url": "https://www.prm.ox.ac.uk/sites/default/files/prm/images/media/a_pioneer_of_prehistory_image_2_1998.294.161.jpg",
+      "source_page": "https://www.prm.ox.ac.uk/event/pioneer-of-prehistory",
+      "source_title": "A Pioneer of Prehistory: Dorothy Garrod and the Caves of Mount Carmel | Pitt Rivers Museum",
+      "width": 1080,
+      "height": 778,
+      "sha256": "6a297913343fc189f6ec76a19608dd46f0d9ca54f81889d2d2960b58cb7fe4f4"
+    },
+    {
+      "slide": 57,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Mount Carmel · Tabun 1",
+      "image_id": "057-04",
+      "visual_label": "Tabun Cave Handaxes Display",
+      "file": "assets/images/057/04-tabun-cave-handaxes-display.webp",
+      "image_url": "https://images.archaeolist.com/sites/tabun-cave/FileHandaxes_Israel_Tabun_1934-12-15_tray.jpg",
+      "source_page": "https://archaeolist.com/sites/israel/tabun-cave",
+      "source_title": "Tabun Cave | Israel | Archaeolist",
+      "width": 1080,
+      "height": 810,
+      "sha256": "16e771df639f3ac2a3759a8c58f1489ed8f68d8b60ebc9f1be344d1be09727e7"
+    }
+  ]
+}

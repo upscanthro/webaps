@@ -1,0 +1,71 @@
+{
+  "n": 222,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Rice and eastern Neolithics",
+  "fossil": false,
+  "recap": "Rice remains show use. Husk form, spikelet bases, weeds and direct dates help distinguish gathering from cultivation.",
+  "images": [
+    {
+      "slide": 222,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Rice and eastern Neolithics",
+      "image_id": "222-01",
+      "visual_label": "Rice Impressions in Lahuradewa Potsherds",
+      "file": "assets/images/222/01-rice-impressions-in-lahuradewa-potsherds.webp",
+      "image_url": "https://prehistoryofindia.wordpress.com/wp-content/uploads/2019/11/img_0036.jpg?w=1024",
+      "source_page": "https://prehistoryofindia.wordpress.com/2019/11/15/the-history-of-lahuradewa/",
+      "source_title": "The History of Lahuradewa – Pre History of India",
+      "width": 1024,
+      "height": 538,
+      "sha256": "082c89952c5c1011f485272caec4b7b63fe44fea312fe7ce9333b4044e7d1a3d"
+    },
+    {
+      "slide": 222,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Rice and eastern Neolithics",
+      "image_id": "222-02",
+      "visual_label": "Traditional Rice Harvest in Nagaland",
+      "file": "assets/images/222/02-traditional-rice-harvest-in-nagaland.webp",
+      "image_url": "https://gumlet.assettype.com/down-to-earth/import/library/large/2017-12-13/0.49999900_1513165552_nagaland-rice-variety.jpg?ar=40%3A21&auto=format%2Ccompress&enlarge=true&mode=crop&ogImage=true&overlay=false&overlay_position=bottom&overlay_width=100&w=1200",
+      "source_page": "https://www.downtoearth.org.in/climate-change/faced-with-climate-change-nagaland-to-revive-traditional-rice-varieties-59331",
+      "source_title": "Faced with climate change, Nagaland to revive traditional rice varieties",
+      "width": 1080,
+      "height": 719,
+      "sha256": "558bcef64c507fee57a8201e4ade02251a0301b65d9530d9baaa768d69a5f0ee"
+    },
+    {
+      "slide": 222,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Rice and eastern Neolithics",
+      "image_id": "222-03",
+      "visual_label": "Neolithic Bone and Antler Tools from Chirand",
+      "file": "assets/images/222/03-neolithic-bone-and-antler-tools-from-chirand.webp",
+      "image_url": "https://media.licdn.com/dms/image/v2/D5622AQELPkgARzQluw/feedshare-shrink_800/feedshare-shrink_800/0/1708002691911?e=2147483647&t=Bj-S7uXBtKr8rQ5gUxO9NJyh8y6AT-rJDkJsyrVvMhs&v=beta",
+      "source_page": "https://www.linkedin.com/posts/dr-suman-ghosh-39b214138_archaeology-indianhistory-culturalevolution-activity-7163882526330007552-5u43",
+      "source_title": "#archaeology #indianhistory #culturalevolution | Dr. Suman Ghosh",
+      "width": 800,
+      "height": 462,
+      "sha256": "9f9d25d6fd3beebfaecf3b03d3f9e0a5394c34857e0fa289dfcea1ebb92cc4a7"
+    },
+    {
+      "slide": 222,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Rice and eastern Neolithics",
+      "image_id": "222-04",
+      "visual_label": "Cord-Marked Pottery Sherds from Daojali Hading",
+      "file": "assets/images/222/04-cord-marked-pottery-sherds-from-daojali-hading.webp",
+      "image_url": "https://figures.academia-assets.com/68159556/figure_020.jpg",
+      "source_page": "https://www.academia.edu/50017502/2013_Cord_impressed_pottery_in_Neolithic_Chalcolithic_context_of_eastern_India_pp_78_110_in_K_N_Dikshit_ed_Neolithic_Chalcolithic_Cultures_of_Eastern_India_New_Delhi_Indian_Archaeological_Society",
+      "source_title": "(PDF) 2013. Cord-impressed pottery in Neolithic-Chalcolithic context of eastern India’, pp. 78-110 in K.N. Dikshit, ed., Neolithic-Chalcolithic Cultures of Eastern India. New Delhi: Indian Archaeological Society",
+      "width": 1080,
+      "height": 662,
+      "sha256": "5967977b52ba8701e213b84ca67122a861e8e91d566a8052ef0d7f9b5d451638"
+    }
+  ]
+}

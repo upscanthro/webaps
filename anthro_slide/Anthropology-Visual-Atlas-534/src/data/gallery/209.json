@@ -1,0 +1,71 @@
+{
+  "n": 209,
+  "paper": 1,
+  "unit": "12",
+  "topic": "Applications",
+  "title": "Genomics, consent and eugenics",
+  "fossil": false,
+  "recap": "Distinguish compulsory reproductive control from non-directive counselling. Access to testing must include freedom to decline.",
+  "images": [
+    {
+      "slide": 209,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Genomics, consent and eugenics",
+      "image_id": "209-01",
+      "visual_label": "Inheritance of Defect Poster",
+      "file": "assets/images/209/01-inheritance-of-defect-poster.webp",
+      "image_url": "https://collections.londonmuseum.net/media/57/877/large_84_1_122.jpg",
+      "source_page": "https://www.londonmuseum.org.uk/collections/v/object-719785/inheritance-of-defect-eugenics-education-society/",
+      "source_title": "Inheritance of defect, Eugenics Education Society. | London Museum",
+      "width": 1080,
+      "height": 810,
+      "sha256": "0022b192c7eb388cee326a445a87646f23c1985a5e41d5c0f16ec7f03fdae50c"
+    },
+    {
+      "slide": 209,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Genomics, consent and eugenics",
+      "image_id": "209-02",
+      "visual_label": "Demanding Justice for Forced Sterilization",
+      "file": "assets/images/209/02-demanding-justice-for-forced-sterilization.webp",
+      "image_url": "https://media.assettype.com/gulfnews/import/2024/07/03/japan-sterilisation-law_190787f6f6f_medium.jpg?ar=40%3A21&auto=format%2Ccompress&enlarge=true&mode=crop&ogImage=true&overlay=false&overlay_position=bottom&overlay_width=100&w=1200",
+      "source_page": "https://gulfnews.com/world/asia/japans-top-court-rules-forced-sterilisation-law-unconstitutional-1.103405777",
+      "source_title": "Japan’s top court rules forced sterilisation law unconstitutional",
+      "width": 1080,
+      "height": 810,
+      "sha256": "90db6ab7a287b90e88218214e2b380982e5a31c2e373e6a13182ea7185560e11"
+    },
+    {
+      "slide": 209,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Genomics, consent and eugenics",
+      "image_id": "209-03",
+      "visual_label": "Genetic Counseling Session",
+      "file": "assets/images/209/03-genetic-counseling-session.webp",
+      "image_url": "https://ik.imagekit.io/36134ch7t/articles/genetic-counseling-explanation-family-health.webp",
+      "source_page": "https://wellri.com/genetic-counseling-who-needs-it-what-to-expect",
+      "source_title": "Genetic Counseling: Essential Guide & Benefits",
+      "width": 1080,
+      "height": 589,
+      "sha256": "dd0a2a1ddb6a68abfc99bf888e3b06c194dc95f1ff5237cf96d1b92326dd607d"
+    },
+    {
+      "slide": 209,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Genomics, consent and eugenics",
+      "image_id": "209-04",
+      "visual_label": "Sociotechnical Safeguards for Genomic Data Privacy",
+      "file": "assets/images/209/04-sociotechnical-safeguards-for-genomic-data-privacy.webp",
+      "image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41576-022-00455-y/MediaObjects/41576_2022_455_Fig1_HTML.png",
+      "source_page": "https://www.nature.com/articles/s41576-022-00455-y",
+      "source_title": "Sociotechnical safeguards for genomic data privacy | Nature Reviews Genetics",
+      "width": 1080,
+      "height": 631,
+      "sha256": "23a1a77db65e5d1406ecff5769eda99029e9b232cd3926841919b1c8efc8539b"
+    }
+  ]
+}

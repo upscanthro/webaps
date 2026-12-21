@@ -1,0 +1,71 @@
+{
+  "n": 299,
+  "paper": 2,
+  "unit": "6.3",
+  "topic": "Development and forests",
+  "title": "Acquisition and rehabilitation",
+  "fossil": false,
+  "recap": "Compare post-move income, tenure, school access and commons against the original baseline. Compensation is only one part of recovery.",
+  "images": [
+    {
+      "slide": 299,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Acquisition and rehabilitation",
+      "image_id": "299-01",
+      "visual_label": "Dewas Project-4 Public Hearing",
+      "file": "assets/images/299/01-dewas-project-4-public-hearing.webp",
+      "image_url": "https://images.bhaskarassets.com/thumb/1200x900/web2images/521/2024/06/20/app_17188082066672ee8e234c0_1001480069.jpg",
+      "source_page": "https://www.bhaskar.com/local/rajasthan/udaipur/news/dewas-project-4-gogunda-sdm-conducted-public-hearing-for-land-acquisition-133195730.html",
+      "source_title": "Dewas Project- 4; Gogunda SDM conducted public hearing for land acquisition | देवास परियोजना- 4; भूमि अवाप्ति करने के लिए गोगुंदा एसडीएम ने की जनसुनवाई - Udaipur News | Dainik Bhaskar",
+      "width": 1080,
+      "height": 810,
+      "sha256": "be86a04df21d32b3cbda3638bf7e8ba84bd550da5ba26e3d39ca1c06fb57f344"
+    },
+    {
+      "slide": 299,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Acquisition and rehabilitation",
+      "image_id": "299-02",
+      "visual_label": "Rural Land Survey Operation",
+      "file": "assets/images/299/02-rural-land-survey-operation.webp",
+      "image_url": "https://dy3rma73kowlp.cloudfront.net/uploads/2024/08/Bihar-Land-Survey-1.jpg",
+      "source_page": "https://www.prabhatkhabar.com/state/bihar/patna/bihar-land-survey-get-the-khatian-of-your-land-sitting-at-home-know-how-to-apply",
+      "source_title": "Bihar Land Survey: घर बैठे अपने जमीन का खतियान निकालें, जाने कैसे करें आवेदन",
+      "width": 1080,
+      "height": 661,
+      "sha256": "0e354f099a851440145eca82b7231b4b2884435d39bee6098a5e88ae7b560f73"
+    },
+    {
+      "slide": 299,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Acquisition and rehabilitation",
+      "image_id": "299-03",
+      "visual_label": "Water Collection in Bhalswa Resettlement Colony",
+      "file": "assets/images/299/03-water-collection-in-bhalswa-resettlement-colony.webp",
+      "image_url": "https://images.deccanherald.com/deccanherald/import/sites/dh/files/articleimages/2023/07/23/djb-1239847-1690106487.jpg?ar=40%3A21&auto=format%2Ccompress&mode=crop&ogImage=true&w=1200",
+      "source_page": "https://www.deccanherald.com/india/ensure-regular-supply-of-drinking-water-in-bhalswa-resettlement-colony-delhi-hc-to-djb-1239847.html",
+      "source_title": "Ensure regular supply of drinking water in Bhalswa resettlement colony: Delhi HC to DJB",
+      "width": 1080,
+      "height": 608,
+      "sha256": "f4eb4cd298e7772a9b2ce257817fac9e9b57eb2fb65e998a5a3793d9796eb726"
+    },
+    {
+      "slide": 299,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Acquisition and rehabilitation",
+      "image_id": "299-04",
+      "visual_label": "Skill Training for Displaced Women in Manipur Relief Camps",
+      "file": "assets/images/299/04-skill-training-for-displaced-women-in-manipur-relief-c.webp",
+      "image_url": "https://cf-img-a-in.tosshub.com/lingo/itne/images/story/202403/66092ed268b9e-manipur-self-help-groups-giving-skill-based-training-to-women-staying-in-relief-camps-313721200-16x9.jpg?size=948%3A533",
+      "source_page": "https://www.indiatodayne.in/manipur/story/manipur-self-help-groups-giving-skill-based-training-to-women-staying-in-relief-camps-945297-2024-03-31",
+      "source_title": "- Manipur: Self help groups giving skill based training to women staying in relief camps -",
+      "width": 1080,
+      "height": 608,
+      "sha256": "ebf5c0114202782ba261f62e47dfa88e6bde2265b3460649d7de372d3360ae18"
+    }
+  ]
+}

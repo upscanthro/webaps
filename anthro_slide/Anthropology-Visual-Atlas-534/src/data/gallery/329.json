@@ -1,0 +1,71 @@
+{
+  "n": 329,
+  "paper": 2,
+  "unit": "9.1",
+  "topic": "Administration and planning",
+  "title": "NGOs, missions and accountability",
+  "fossil": false,
+  "recap": "Check who sets priorities, who controls funds and whether local institutions can sustain the service when funding ends.",
+  "images": [
+    {
+      "slide": 329,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "NGOs, missions and accountability",
+      "image_id": "329-01",
+      "visual_label": "Tribal Health Outreach Visit",
+      "file": "assets/images/329/01-tribal-health-outreach-visit.webp",
+      "image_url": "https://horizons.tatatrusts.org/2019/may/images/newborn-baby.jpg",
+      "source_page": "https://horizons.tatatrusts.org/2019/may/tata-trusts-gadchiroli-tribal-health.html",
+      "source_title": "In search of cures | Cover Story | Tata Trusts Horizons",
+      "width": 480,
+      "height": 526,
+      "sha256": "1a8ad601a1f52184e5c214b1195e58e827a47ac21875bcb8e1d27e281273b810"
+    },
+    {
+      "slide": 329,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "NGOs, missions and accountability",
+      "image_id": "329-02",
+      "visual_label": "Hemalkasa Tribal Day Celebration",
+      "file": "assets/images/329/02-hemalkasa-tribal-day-celebration.webp",
+      "image_url": "https://d3pc1xvrcw35tl.cloudfront.net/images/1200x900/whatsapp-image-2019-08-09-at-3.32.44-pm_201908280050.jpeg",
+      "source_page": "https://www.lokmat.com/photos/gadchiroli/tribal-day-celebrated-hemalkasa-gadchiroli-prakash-amate-and-his-family/",
+      "source_title": "हेमलकसा येथे आदिवासी दिन उत्साहात साजरा; विद्यार्थ्यांनी सादर केलं नृत्य Gadchiroli Marathi News | Tribal day celebrated in Hemalkasa at Gadchiroli by Prakash Amate and his family | Latest Gadchiroli News at Lokmat.com",
+      "width": 1040,
+      "height": 780,
+      "sha256": "7ff60b6cb8b8dc346bababc64be9eca05510c9781506fc7d36ef47bb2c6f43a5"
+    },
+    {
+      "slide": 329,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "NGOs, missions and accountability",
+      "image_id": "329-03",
+      "visual_label": "Rural Self-Help Group Meeting",
+      "file": "assets/images/329/03-rural-self-help-group-meeting.webp",
+      "image_url": "https://i0.wp.com/vikalpsangam.org/wp-content/uploads/migrate/Livelihoods/radhikaselfhelpgroup.jpg?resize=640%2C480&ssl=1",
+      "source_page": "https://vikalpsangam.org/article/badlao-a-step-towards-transformation/",
+      "source_title": "‘Badlao’- A step towards transformation - Vikalp Sangam",
+      "width": 640,
+      "height": 480,
+      "sha256": "f92cb325a32e1e600c95c606cba0fb9a6530b36edebfe94071369b13e41f69f1"
+    },
+    {
+      "slide": 329,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "NGOs, missions and accountability",
+      "image_id": "329-04",
+      "visual_label": "State-Level Jan Sunwai on Social Security and Pensions",
+      "file": "assets/images/329/04-state-level-jan-sunwai-on-social-security-and-pensions.webp",
+      "image_url": "https://www.makingallvoicescount.org/wp-content/uploads/2016/09/IT4change-2.jpg",
+      "source_page": "https://www.makingallvoicescount.org/blog/towards-new-meanings-citizen-engagement-lessons-voice-chatter/",
+      "source_title": "Voice or chatter: towards new meanings of citizen engagement - Making All Voices Count - Voice or chatter: towards new meanings of citizen engagement - Making All Voices Count",
+      "width": 1080,
+      "height": 810,
+      "sha256": "155a8e22effb081d15b328cb2ea0cd1f083e68707d02778b3cc017986ca681f7"
+    }
+  ]
+}

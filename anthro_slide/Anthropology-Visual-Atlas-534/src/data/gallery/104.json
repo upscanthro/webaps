@@ -1,0 +1,71 @@
+{
+  "n": 104,
+  "paper": 1,
+  "unit": "3",
+  "topic": "Economy",
+  "title": "Where does a harvest go?",
+  "fossil": false,
+  "recap": "Redistribution requires a centre that receives and reallocates. Exchange by price can coexist with it.",
+  "images": [
+    {
+      "slide": 104,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Where does a harvest go?",
+      "image_id": "104-01",
+      "visual_label": "Community Seed Bank in Silpidi Village",
+      "file": "assets/images/104/01-community-seed-bank-in-silpidi-village.webp",
+      "image_url": "https://gumlet.assettype.com/downtoearth%2F2025-06-02%2Fh5udv200%2F38.jpg?ar=40%3A21&auto=format%2Ccompress&enlarge=true&mode=crop&ogImage=true&overlay=false&overlay_position=bottom&overlay_width=100&w=1200",
+      "source_page": "https://www.downtoearth.org.in/wildlife-biodiversity/seed-saviours",
+      "source_title": "Seed Revolution: Women Farmers Lead Telangana's Sangham Seed Bank",
+      "width": 1080,
+      "height": 611,
+      "sha256": "71bc78fea77e78eed3612ae78860650486a123790c86c6b42e3f2c762eb635b9"
+    },
+    {
+      "slide": 104,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Where does a harvest go?",
+      "image_id": "104-02",
+      "visual_label": "Family Harvest in Rice Paddy",
+      "file": "assets/images/104/02-family-harvest-in-rice-paddy.webp",
+      "image_url": "https://www.fao.org/media/images/statisticslibraries/default-album/710x468.png?sfvrsn=4f1a389e_7",
+      "source_page": "https://www.fao.org/statistics/data-dissemination/economic-social-and-rural-development/es",
+      "source_title": "Desarrollo económico, social y rural",
+      "width": 711,
+      "height": 468,
+      "sha256": "45c715ccd623128d4260a771327cb0fa03751fae1551fbba85834230bdc8ee66"
+    },
+    {
+      "slide": 104,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Where does a harvest go?",
+      "image_id": "104-03",
+      "visual_label": "Grain Weighing at Rural PDS Center",
+      "file": "assets/images/104/03-grain-weighing-at-rural-pds-center.webp",
+      "image_url": "https://www.csm.tech/storage/uploads/images/2609PDS_3%20%281%29.jpg",
+      "source_page": "https://www.csm.tech/blog-details/how-technology-can-revitalize-the-public-distribution-system-pds",
+      "source_title": "How Technology Can Revitalize the Public Distribution System (PDS)",
+      "width": 1080,
+      "height": 608,
+      "sha256": "3b0e837528aa74e1f7c38169760a203155cc39a1601d47178c74eb633c78ba9c"
+    },
+    {
+      "slide": 104,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Where does a harvest go?",
+      "image_id": "104-04",
+      "visual_label": "Weekly Market in Amabeda Haat",
+      "file": "assets/images/104/04-weekly-market-in-amabeda-haat.webp",
+      "image_url": "https://ruralindiaonline.org/_next/image?q=65&url=https%3A%2F%2Fproduction.ruralindiaonline.org%2Fuploads%2F04_DSC_08460_PST_Ambling_through_Amabeda_haat_60bf054911.jpg&w=1080",
+      "source_page": "https://ruralindiaonline.org/article/ambling-through-amabeda-haat",
+      "source_title": "Ambling through Amabeda haat - PARI - PARI",
+      "width": 1080,
+      "height": 721,
+      "sha256": "e2403ebf8b699c33e717efb113dcc071cf5d04637a6dbd5814096f981ff91986"
+    }
+  ]
+}

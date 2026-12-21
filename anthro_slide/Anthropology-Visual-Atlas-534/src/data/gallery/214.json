@@ -1,0 +1,71 @@
+{
+  "n": 214,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "The Middle Palaeolithic transition",
+  "fossil": false,
+  "recap": "At Attirampakkam the shift begins around 385 ka. A change in technique cannot by itself identify a migrating population.",
+  "images": [
+    {
+      "slide": 214,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "The Middle Palaeolithic transition",
+      "image_id": "214-01",
+      "visual_label": "Attirampakkam Lithic Artefact Assemblage",
+      "file": "assets/images/214/01-attirampakkam-lithic-artefact-assemblage.webp",
+      "image_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fnature25444/MediaObjects/41586_2018_Article_BFnature25444_Fig3_HTML.jpg",
+      "source_page": "https://www.nature.com/articles/nature25444",
+      "source_title": "Early Middle Palaeolithic culture in India around 385–172 ka reframes Out of Africa models | Nature",
+      "width": 969,
+      "height": 1000,
+      "sha256": "0d14c1cb2d4a1419a4f30386ef640318a3716b64085acfa9075a08edf09f737c"
+    },
+    {
+      "slide": 214,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "The Middle Palaeolithic transition",
+      "image_id": "214-02",
+      "visual_label": "Attirampakkam Middle Palaeolithic Stratigraphy",
+      "file": "assets/images/214/02-attirampakkam-middle-palaeolithic-stratigraphy.webp",
+      "image_url": "https://www.ucl.ac.uk/human-evolution/sites/human_evolution/files/styles/large_image/public/middle-palaeolithic-india.jpg?itok=zBojA8VP",
+      "source_page": "https://www.ucl.ac.uk/human-evolution/news/2018/feb/early-middle-palaeolithic-culture-india-around-385-172-ka-reframes-out-africa-models",
+      "source_title": "Early Middle Palaeolithic culture in India around 385-172 ka reframes Out of Africa models | Human Evolution @ UCL - UCL – University College London",
+      "width": 768,
+      "height": 536,
+      "sha256": "c7f53296501c21fa6c8b45f607db09eaf52f23373574c56be4c9d97211106079"
+    },
+    {
+      "slide": 214,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "The Middle Palaeolithic transition",
+      "image_id": "214-03",
+      "visual_label": "Recurrent Levallois Core Reduction Techniques",
+      "file": "assets/images/214/03-recurrent-levallois-core-reduction-techniques.webp",
+      "image_url": "https://figures.academia-assets.com/117666650/figure_010.jpg",
+      "source_page": "https://www.academia.edu/123168388/The_Neanderthal_Legacy_An_Archaeological_Perspective_from_Western_Europe_Paul_Mellars",
+      "source_title": "(PDF) The Neanderthal Legacy: An Archaeological Perspective from Western Europe. Paul Mellars",
+      "width": 1080,
+      "height": 758,
+      "sha256": "d2a44a01c08d80ddd9524d3cb80904aefb960af6e1cf4c477490516510543399"
+    },
+    {
+      "slide": 214,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "The Middle Palaeolithic transition",
+      "image_id": "214-04",
+      "visual_label": "Levallois and Blade Assemblages from Motravulapadu",
+      "file": "assets/images/214/04-levallois-and-blade-assemblages-from-motravulapadu.webp",
+      "image_url": "https://www.frontiersin.org/files/Articles/1302419/xml-images/feart-11-1302419-g008.webp",
+      "source_page": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2023.1302419/full",
+      "source_title": "Frontiers | Diversity of MIS 3 Levallois technology from Motravulapadu, Andhra Pradesh, India‐implications of MIS 3 cultural diversity in South Asia",
+      "width": 1080,
+      "height": 764,
+      "sha256": "21282975e31fd4f46332ba855aab3894d2b6bb4cf200da130c4a32249e6e0d5e"
+    }
+  ]
+}

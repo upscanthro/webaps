@@ -1,0 +1,71 @@
+{
+  "n": 148,
+  "paper": 1,
+  "unit": "8c",
+  "topic": "Data collection",
+  "title": "Schedules and samples",
+  "fossil": false,
+  "recap": "An interviewer fills a schedule. Respondents complete a questionnaire. Neither instrument repairs an incomplete sampling frame.",
+  "images": [
+    {
+      "slide": 148,
+      "paper": 1,
+      "unit": "8c",
+      "slide_title": "Schedules and samples",
+      "image_id": "148-01",
+      "visual_label": "Sampling Design for Tamil Nadu Household Survey",
+      "file": "assets/images/148/01-sampling-design-for-tamil-nadu-household-survey.webp",
+      "image_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1186%2Fs12875-025-03064-w/MediaObjects/12875_2025_3064_Fig1_HTML.png",
+      "source_page": "https://link.springer.com/article/10.1186/s12875-025-03064-w",
+      "source_title": "Makkalai Thedi Maruthuvam: evaluating equity in non-communicable disease care through a doorstep primary health program in Tamil Nadu, India | BMC Primary Care | Springer Nature Link",
+      "width": 1080,
+      "height": 911,
+      "sha256": "d19d9f689b7af0243b96f4f084b33e6116b5c753e0e10e1671289368c040bb1e"
+    },
+    {
+      "slide": 148,
+      "paper": 1,
+      "unit": "8c",
+      "slide_title": "Schedules and samples",
+      "image_id": "148-02",
+      "visual_label": "Stratified Sampling Diagram",
+      "file": "assets/images/148/02-stratified-sampling-diagram.webp",
+      "image_url": "https://miro.medium.com/v2/resize%3Afit%3A1400/0%2AJ8zjvPFHFXLzz8S-",
+      "source_page": "https://medium.com/data-science/online-experiments-tricks-variance-reduction-291b6032dcd7",
+      "source_title": "Online Experiments Tricks — Variance Reduction | by Sophia Yang, Ph.D. | TDS Archive | Medium",
+      "width": 800,
+      "height": 702,
+      "sha256": "3ffc8404b41e0533f54050c824c50060b1d1550e709175bbe6128614d228d7a8"
+    },
+    {
+      "slide": 148,
+      "paper": 1,
+      "unit": "8c",
+      "slide_title": "Schedules and samples",
+      "image_id": "148-03",
+      "visual_label": "Systematic Sampling Example",
+      "file": "assets/images/148/03-systematic-sampling-example.webp",
+      "image_url": "https://image.slidesharecdn.com/bini-finalsampling-220819065457-bb409a62/75/Sampling-and-Sampling-Methods-pdf-31-2048.jpg",
+      "source_page": "https://www.slideshare.net/slideshow/sampling-and-sampling-methods-pdf/252608955",
+      "source_title": "Sampling and Sampling Methods .pdf",
+      "width": 1080,
+      "height": 810,
+      "sha256": "e1f3049cd6f2bbd5f338fb23aa3c47324af562f75173f04d886b736cc773fec5"
+    },
+    {
+      "slide": 148,
+      "paper": 1,
+      "unit": "8c",
+      "slide_title": "Schedules and samples",
+      "image_id": "148-04",
+      "visual_label": "Doorstep Census Enumeration",
+      "file": "assets/images/148/04-doorstep-census-enumeration.webp",
+      "image_url": "https://m.economictimes.com/thumb/msid-129893773%2Cwidth-1200%2Cheight-1200%2Cresizemode-4%2Cimgsize-184214/no-documents-needed-during-census-govt-clarifies-as-indians-can-also-digitally-submit-information.jpg",
+      "source_page": "https://m.economictimes.com/news/india/census-2027-no-documents-needed-during-enumeration-govt-clarifies-as-indians-can-also-digitally-submit-information/articleshow/129893757.cms",
+      "source_title": "No documents needed during Census, govt clarifies as Indians can also digitally submit information - The Economic Times",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "10423cb7b2f4280c9f70ed2a1b5f73579cd8e89f7c94d4e43b95d3528aeed770"
+    }
+  ]
+}

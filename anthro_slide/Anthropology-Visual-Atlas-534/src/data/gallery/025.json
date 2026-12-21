@@ -1,0 +1,71 @@
+{
+  "n": 25,
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and posture",
+  "title": "Gigantopithecus blacki",
+  "fossil": true,
+  "recap": "Extinction estimated around 295–215 ka. Exact stature and gait are uncertain because postcranial evidence is lacking.",
+  "images": [
+    {
+      "slide": 25,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Gigantopithecus blacki",
+      "image_id": "025-01",
+      "visual_label": "Gigantopithecus blacki Molar Casts",
+      "file": "assets/images/025/01-gigantopithecus-blacki-molar-casts.webp",
+      "image_url": "https://www.krantz-online.de/media/fd/59/d1/1679053864/C311_3593.jpg?ts=1679053864",
+      "source_page": "https://www.krantz-online.de/en/gigantopithecus-blacki-two-molars-cast/C311",
+      "source_title": "Gigantopithecus blacki, two molars (Cast) | C311",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "940af59a3c276ccb1d8cb28ec4efdc251565a16fff9ef526dbc21326cf085eb5"
+    },
+    {
+      "slide": 25,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Gigantopithecus blacki",
+      "image_id": "025-02",
+      "visual_label": "Gigantopithecus blacki Mandible",
+      "file": "assets/images/025/02-gigantopithecus-blacki-mandible.webp",
+      "image_url": "https://earimediaprodweb.azurewebsites.net/Api/v1/Multimedia/1dd7ba32-42ce-4475-aedd-f614fed19d60/Rendition/low-res/Content/Public",
+      "source_page": "https://www.eurekalert.org/multimedia/690929",
+      "source_title": "<em>Gigantopithecus</em> Mandible (2 of 2) [IMAGE] | EurekAlert! Science News Releases",
+      "width": 999,
+      "height": 1000,
+      "sha256": "2ae0fda5f5dc7651060f509972921ce55d08f9b1b2b0487e6c9bd8c8285f9464"
+    },
+    {
+      "slide": 25,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Gigantopithecus blacki",
+      "image_id": "025-03",
+      "visual_label": "Cave Excavation for Ancient Ape Extinction",
+      "file": "assets/images/025/03-cave-excavation-for-ancient-ape-extinction.webp",
+      "image_url": "https://www.scu.edu.au/media/scu-dep/news/images/2024/Excavations-in-Bapeng-Cave-in-southern-China.JPG",
+      "source_page": "https://www.scu.edu.au/news/2024/disappearance-of-giant-apes-solved/",
+      "source_title": "Disappearance of giant apes solved - Southern Cross University",
+      "width": 1080,
+      "height": 720,
+      "sha256": "5dba15debf625b955042ba7de6cde34604a2905282b463674c94a705955d7636"
+    },
+    {
+      "slide": 25,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Gigantopithecus blacki",
+      "image_id": "025-04",
+      "visual_label": "Gigantopithecus in a Primeval Forest",
+      "file": "assets/images/025/04-gigantopithecus-in-a-primeval-forest.webp",
+      "image_url": "https://www.nespechej.cz/uploads/page/2526-vyhynuly-lidoop-gigantopithecus-predchudce-orangutana-byl-mylne-povazovan-za-naseho-vyhynul-zrejme-v-dobe-ledove-2024-04-12-14-14-04.jpg",
+      "source_page": "https://www.nespechej.cz/clanky/vyhynuly-lidoop-gigantopithecus-20240414-2526.html",
+      "source_title": "Vyhynulý lidoop Gigantopithecus: Předchůdce orangutana vyhynul zřejmě v době ledové | NESPECHEJ.cz",
+      "width": 1080,
+      "height": 607,
+      "sha256": "ea0aa1b9fd9d37864b2559a0b153e5e743fd18c802e750c5c6c5feac204fdaee"
+    }
+  ]
+}

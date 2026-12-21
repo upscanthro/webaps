@@ -1,0 +1,71 @@
+{
+  "n": 162,
+  "paper": 1,
+  "unit": "9.3",
+  "topic": "Population genetics",
+  "title": "Balanced and transient variation",
+  "fossil": false,
+  "recap": "In malarial settings, heterozygote advantage can maintain HbS. Directional replacement instead gives temporary coexistence.",
+  "images": [
+    {
+      "slide": 162,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "Balanced and transient variation",
+      "image_id": "162-01",
+      "visual_label": "Photomicrograph of Sickled Versus Normal Red Blood Cells",
+      "file": "assets/images/162/01-photomicrograph-of-sickled-versus-normal-red-blood-cel.webp",
+      "image_url": "https://www.researchgate.net/publication/283044238/figure/fig1/AS%3A963135611625472%401606640832473/A-figure-of-photomicrograph-results-for-blood-obtained-from-a-person-without-and-with.jpg",
+      "source_page": "https://www.researchgate.net/figure/A-figure-of-photomicrograph-results-for-blood-obtained-from-a-person-without-and-with_fig1_283044238",
+      "source_title": "A figure of photomicrograph results for blood obtained from a person... | Download Scientific Diagram",
+      "width": 709,
+      "height": 398,
+      "sha256": "b8bd0a5cc227f95c9974d9604c7331414eac110106acea7288c7fffdf9e03bb2"
+    },
+    {
+      "slide": 162,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "Balanced and transient variation",
+      "image_id": "162-02",
+      "visual_label": "Global Distribution of HbS Allele and Malaria Endemicity",
+      "file": "assets/images/162/02-global-distribution-of-hbs-allele-and-malaria-endemici.webp",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/bc4d/7613509/9490a2d2fd7a/EMS153422-f002.jpg",
+      "source_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7613509/",
+      "source_title": "Checking your browser - reCAPTCHA",
+      "width": 800,
+      "height": 655,
+      "sha256": "40b1386c2ebf9bbbdb3b9d09613cd0cb530d4ccfd7c0c9b6c19ed3d607a247e0"
+    },
+    {
+      "slide": 162,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "Balanced and transient variation",
+      "image_id": "162-03",
+      "visual_label": "Sickle Cell Genotype Fitness Comparison",
+      "file": "assets/images/162/03-sickle-cell-genotype-fitness-comparison.webp",
+      "image_url": "https://o.quizlet.com/6qvAeZkL5YVnZl3LHIio9g.png",
+      "source_page": "https://quizlet.com/au/445422859/24-the-effects-of-natural-selection-and-drift-flash-cards/",
+      "source_title": "(24) The effects of natural selection and drift Flashcards | Quizlet",
+      "width": 500,
+      "height": 410,
+      "sha256": "5213e723c67105221e3f59c64f0de1f7525f7e90aa2e49a4a241d78e556a4df8"
+    },
+    {
+      "slide": 162,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "Balanced and transient variation",
+      "image_id": "162-04",
+      "visual_label": "Decline of Melanistic Peppered Moths in Leeds",
+      "file": "assets/images/162/04-decline-of-melanistic-peppered-moths-in-leeds.webp",
+      "image_url": "https://i.natgeofe.com/n/a6b42715-9e27-4d8d-adfd-615140f9422b/leeds-moths1_4x3.jpg",
+      "source_page": "https://www.nationalgeographic.com/science/article/evolution-in-color-from-peppered-moths-to-walking-sticks",
+      "source_title": "Evolution in Color: From Peppered Moths to Walking Sticks | National Geographic",
+      "width": 1080,
+      "height": 810,
+      "sha256": "98b335e11319aefd0eeb5fa313c2b9c30319348a09c9f9c10673d270e1005e12"
+    }
+  ]
+}

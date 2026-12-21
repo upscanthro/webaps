@@ -1,0 +1,71 @@
+{
+  "n": 330,
+  "paper": 2,
+  "unit": "9.2",
+  "topic": "Anthropology in development",
+  "title": "From a transect to action",
+  "fossil": false,
+  "recap": "If women identify a seasonal water crossing, map travel time in both seasons before deciding where a bridge belongs.",
+  "images": [
+    {
+      "slide": 330,
+      "paper": 2,
+      "unit": "9.2",
+      "slide_title": "From a transect to action",
+      "image_id": "330-01",
+      "visual_label": "Transect Walk and Map of Dungra Village",
+      "file": "assets/images/330/01-transect-walk-and-map-of-dungra-village.webp",
+      "image_url": "https://image.slidesharecdn.com/prareportfinal2018-200428171230/75/PRA-Report-of-Dungra-village-Khunti-District-Jharkhand-5-2048.jpg",
+      "source_page": "https://www.slideshare.net/slideshow/pra-report-of-dungra-village-khunti-district-jharkhand/232779311",
+      "source_title": "PRA Report of Dungra village, Khunti District, Jharkhand. | DOCX",
+      "width": 773,
+      "height": 1000,
+      "sha256": "b6f2c4e72586a19899cd52c37a27b718d13c56349875f3fa8327c813c7fb0daa"
+    },
+    {
+      "slide": 330,
+      "paper": 2,
+      "unit": "9.2",
+      "slide_title": "From a transect to action",
+      "image_id": "330-02",
+      "visual_label": "Community-Led Landscape Planning in Matli",
+      "file": "assets/images/330/02-community-led-landscape-planning-in-matli.webp",
+      "image_url": "https://wri-india.org/sites/default/files/styles/1222x722/public/2026-03/rangloi%20map.jpeg?h=6a3d7e66&itok=LkxbYpoS",
+      "source_page": "https://wri-india.org/perspectives/people-land-barwanis-community-led-planning-landscape-restoration",
+      "source_title": "By the People, For the Land: Barwani's Community-Led Planning for Landscape Restoration | WRI India",
+      "width": 1080,
+      "height": 638,
+      "sha256": "41f3cd8ae27d9d07632a1a4ca353b4a1bfd112e9de19fde4092f9f8e26ef314d"
+    },
+    {
+      "slide": 330,
+      "paper": 2,
+      "unit": "9.2",
+      "slide_title": "From a transect to action",
+      "image_id": "330-03",
+      "visual_label": "Participatory Rural Appraisal Matrix Ranking",
+      "file": "assets/images/330/03-participatory-rural-appraisal-matrix-ranking.webp",
+      "image_url": "https://static.wixstatic.com/media/97d957_d2e4b7aaddeb401a9b50e1cf38dad782~mv2.jpg/v1/fill/w_1024%2Ch_685%2Cal_c%2Cq_90/file.jpg",
+      "source_page": "https://varachittem.wixsite.com/varaprasadonline/fullscreen-page/comp-jfsbv2vr/62841737-39f1-4af3-a190-93198e2f545e/1/%3Fi%3D1%26p%3Dh38uv%26s%3Dstyle-ji0cwkh9",
+      "source_title": "Participatory Rural Appraisal- Matrix ranking with extension worker",
+      "width": 1024,
+      "height": 685,
+      "sha256": "8848c977f9b3abefa07b4865c3eb31b174436b331743be1db0977aadd0e8edfa"
+    },
+    {
+      "slide": 330,
+      "paper": 2,
+      "unit": "9.2",
+      "slide_title": "From a transect to action",
+      "image_id": "330-04",
+      "visual_label": "Community‑Built Check Dam in Baripada",
+      "file": "assets/images/330/04-communitybuilt-check-dam-in-baripada.webp",
+      "image_url": "https://www.sewagatha.org/uploads/blogs/original_cover_images/1-79.JPG",
+      "source_page": "https://www.sewagatha.org/parivartan-yatra/baripada-maharashtra",
+      "source_title": "| सेवागाथा",
+      "width": 684,
+      "height": 513,
+      "sha256": "038baf9bf3e36bbf835932d17739bde426863846c8648a05898933f0fad45069"
+    }
+  ]
+}

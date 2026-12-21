@@ -1,0 +1,71 @@
+{
+  "n": 235,
+  "paper": 2,
+  "unit": "1.2",
+  "topic": "Siwaliks and Narmada",
+  "title": "Reading the Siwalik deposits",
+  "fossil": false,
+  "recap": "Sediment age, fossil deposition and later exposure are separate events. Record the formation and horizon of a find.",
+  "images": [
+    {
+      "slide": 235,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Reading the Siwalik deposits",
+      "image_id": "235-01",
+      "visual_label": "Geological Cross-Section of Himalayan Foothills",
+      "file": "assets/images/235/01-geological-cross-section-of-himalayan-foothills.webp",
+      "image_url": "https://hi-static.z-dn.net/files/d9c/655959374ce17ce0c15d9d6f823c3862.jpg",
+      "source_page": "https://brainly.in/question/16797492",
+      "source_title": "What are duns?give example.explain with the help of digrams - Brainly.in",
+      "width": 712,
+      "height": 556,
+      "sha256": "9f4c03d8e5b5b31c09a5d8ba636eec95d8a4c4ef81353d92086060750d2ded5f"
+    },
+    {
+      "slide": 235,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Reading the Siwalik deposits",
+      "image_id": "235-02",
+      "visual_label": "Siwalik Fossil Park Elephant Exhibit",
+      "file": "assets/images/235/02-siwalik-fossil-park-elephant-exhibit.webp",
+      "image_url": "https://i0.wp.com/depositsmag.com/wp-content/uploads/2020/08/the-section-displaying-the-elephant-fossils.jpg?resize=1024%2C449&ssl=1",
+      "source_page": "https://depositsmag.com/2020/09/03/siwalik-fossil-park-himachal-pradesh-state-india-part-2/",
+      "source_title": "Siwalik Fossil Park, Himachal Pradesh State, India (Part 2) – Deposits",
+      "width": 1024,
+      "height": 449,
+      "sha256": "9b1efc39c658a5c8e747b518ba6e420f9cefe43f634744ec3981dc5bc77a57fd"
+    },
+    {
+      "slide": 235,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Reading the Siwalik deposits",
+      "image_id": "235-03",
+      "visual_label": "Evolution of the NW Himalayan Foreland Basin",
+      "file": "assets/images/235/03-evolution-of-the-nw-himalayan-foreland-basin.webp",
+      "image_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1186%2Fs40645-024-00663-6/MediaObjects/40645_2024_663_Figa_HTML.png",
+      "source_page": "https://link.springer.com/article/10.1186/s40645-024-00663-6",
+      "source_title": "Terminated Main Himalayan Thrust, evidence of Pre-Siwalik Tertiary rocks beneath and evolution of NW Himalayan foreland basin | Progress in Earth and Planetary Science | Springer Nature Link",
+      "width": 1080,
+      "height": 665,
+      "sha256": "b07e925c86cc28b7052423e8b74db88a6ace0d349e845cb7485e9ce9fb5d403e"
+    },
+    {
+      "slide": 235,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Reading the Siwalik deposits",
+      "image_id": "235-04",
+      "visual_label": "Rocky Riverbed at Urquhart Bay",
+      "file": "assets/images/235/04-rocky-riverbed-at-urquhart-bay.webp",
+      "image_url": "https://penntoday.upenn.edu/sites/default/files/River_Coiltie_at_Urquhart_Bay._Drought_of_June_2006_-_geograph.org_.uk_-_1112413.jpg",
+      "source_page": "https://penntoday.upenn.edu/news/brazil-nut-effect-helps-explain-how-rivers-resist-erosion-penn-team-finds",
+      "source_title": "‘Brazil Nut Effect’ Helps Explain How Rivers Resist Erosion, Penn Team Finds | Penn Today",
+      "width": 640,
+      "height": 480,
+      "sha256": "ed8a16c17f9030de8d0e2250ead72ebfaa8dddd0b2e573040ef72efb4d0d9783"
+    }
+  ]
+}

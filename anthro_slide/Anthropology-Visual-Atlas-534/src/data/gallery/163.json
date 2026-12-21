@@ -1,0 +1,71 @@
+{
+  "n": 163,
+  "paper": 1,
+  "unit": "9.3",
+  "topic": "Population genetics",
+  "title": "Inbreeding and genetic load",
+  "fossil": false,
+  "recap": "A child of first cousins has F = 1/16 assuming unrelated, non-inbred founders. This is an identity-by-descent probability.",
+  "images": [
+    {
+      "slide": 163,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "Inbreeding and genetic load",
+      "image_id": "163-01",
+      "visual_label": "Inbred Pedigree and Allele Transmission",
+      "file": "assets/images/163/01-inbred-pedigree-and-allele-transmission.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Child_first_cousins_Homozy_BD.png/1280px-Child_first_cousins_Homozy_BD.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3AChild_first_cousins_Homozy_BD.png",
+      "source_title": "File:Child first cousins Homozy BD.png - Wikimedia Commons",
+      "width": 1080,
+      "height": 614,
+      "sha256": "c9ad2f04c4ed1de996ea08cf60f858ed596036ea589293e26e2b33e53cc20714"
+    },
+    {
+      "slide": 163,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "Inbreeding and genetic load",
+      "image_id": "163-02",
+      "visual_label": "Consanguinity Path Analysis in Cousin Offspring",
+      "file": "assets/images/163/02-consanguinity-path-analysis-in-cousin-offspring.webp",
+      "image_url": "https://image.slideserve.com/860492/slide22-n.jpg",
+      "source_page": "https://www.slideserve.com/zena/tema-33-deriva-gen-tica-y-consanguinidad",
+      "source_title": "PPT - Tema 33. Deriva genética y Consanguinidad PowerPoint Presentation - ID:860492",
+      "width": 720,
+      "height": 540,
+      "sha256": "868a74ffbf8733908c8799a1b209e74b5ae8861ea29811a3ddf3f3723955d257"
+    },
+    {
+      "slide": 163,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "Inbreeding and genetic load",
+      "image_id": "163-03",
+      "visual_label": "Inheritance and Shared DNA Across Relatives",
+      "file": "assets/images/163/03-inheritance-and-shared-dna-across-relatives.webp",
+      "image_url": "https://ars.els-cdn.com/content/image/1-s2.0-S0379073819301264-gr2.jpg",
+      "source_page": "https://www.sciencedirect.com/science/article/pii/S0379073819301264",
+      "source_title": "Genetic genealogy for cold case and active investigations - ScienceDirect",
+      "width": 492,
+      "height": 444,
+      "sha256": "9e0a985c32a950c319f23c0501acc457be41bb304ebee23990e837f8df0faf0f"
+    },
+    {
+      "slide": 163,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "Inbreeding and genetic load",
+      "image_id": "163-04",
+      "visual_label": "Consequences of Effective Population Size",
+      "file": "assets/images/163/04-consequences-of-effective-population-size.webp",
+      "image_url": "https://www.instituteofcaninebiology.org/uploads/1/9/6/9/19691109/2017-04-26-1142_orig.png",
+      "source_page": "https://www.instituteofcaninebiology.org/blog/the-genetic-status-of-the-bernese-mountain-dog",
+      "source_title": "The genetic status of the Bernese Mountain Dog - The Institute of Canine Biology",
+      "width": 694,
+      "height": 709,
+      "sha256": "7ae88a8cd581f906299ebbdebd5e5a55316c5f16f9530ba507fddc910a1cd7ba"
+    }
+  ]
+}

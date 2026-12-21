@@ -1,0 +1,71 @@
+{
+  "n": 241,
+  "paper": 2,
+  "unit": "1.2",
+  "topic": "Siwaliks and Narmada",
+  "title": "Indopithecus giganteus",
+  "fossil": true,
+  "recap": "Often discussed under Indopithecus giganteus. Distinguish the Indian Miocene material from Pleistocene G. blacki of China.",
+  "images": [
+    {
+      "slide": 241,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Indopithecus giganteus",
+      "image_id": "241-01",
+      "visual_label": "Haritalyangar Fossil Mammal Specimens",
+      "file": "assets/images/241/01-haritalyangar-fossil-mammal-specimens.webp",
+      "image_url": "https://figures.academia-assets.com/83733787/figure_004.jpg",
+      "source_page": "https://www.academia.edu/76048411/India_at_the_cross_roads_of_human_evolution",
+      "source_title": "(PDF) India at the cross-roads of human evolution",
+      "width": 1080,
+      "height": 555,
+      "sha256": "34548cc9b6a55286cfc78faec7238793c3ab770af3f832d76488cbe7d288f0ad"
+    },
+    {
+      "slide": 241,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Indopithecus giganteus",
+      "image_id": "241-02",
+      "visual_label": "Siwalik Type Localities Map",
+      "file": "assets/images/241/02-siwalik-type-localities-map.webp",
+      "image_url": "https://indplex.geolex.org/uploads/Boulder%20Conglomerate%20Fm/locality/BoulderConglomerate_1_Siwalik%20Type%20localities%20in%20Pakistan%20and%20India.jpg",
+      "source_page": "https://indplex.geolex.org/formations/Boulder%20Conglomerate%20Fm",
+      "source_title": "Boulder Conglomerate Formation",
+      "width": 605,
+      "height": 477,
+      "sha256": "e13d9fce1704769c2d1080a180e5d6c3987ff3178fbf1356ff6893628542b377"
+    },
+    {
+      "slide": 241,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Indopithecus giganteus",
+      "image_id": "241-03",
+      "visual_label": "Haritalyangar Fossil Locality Map",
+      "file": "assets/images/241/03-haritalyangar-fossil-locality-map.webp",
+      "image_url": "https://palaeo-electronica.org/content/images/844/figure1_a.jpg",
+      "source_page": "https://palaeo-electronica.org/content/2018/2206-haritalyangar-proboscideans-figures",
+      "source_title": "Haritalyangar Proboscideans: Figures",
+      "width": 700,
+      "height": 574,
+      "sha256": "bd1be746236c18fd92537d26bebf140535373da13e9be3fb646427dcc95e1b7b"
+    },
+    {
+      "slide": 241,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Indopithecus giganteus",
+      "image_id": "241-04",
+      "visual_label": "Comparison • Gigantopithecus blacki molars",
+      "file": "assets/images/241/04-comparison-gigantopithecus-blacki-molars.webp",
+      "image_url": "https://scx2.b-cdn.net/gfx/news/2013/1-exploringden.jpg",
+      "source_page": "https://phys.org/news/2013-09-exploring-dental-enamel-thickness-giant.html",
+      "source_title": "Exploring dental enamel thickness of giant ape by using high-resolution CT",
+      "width": 500,
+      "height": 492,
+      "sha256": "edce1412a7559efa8a7573bddcfff71644f29781114caecc393bb0ba9f69e075"
+    }
+  ]
+}

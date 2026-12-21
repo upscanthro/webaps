@@ -1,0 +1,71 @@
+{
+  "n": 33,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Modern human origins and admixture",
+  "fossil": false,
+  "recap": "African origins and limited archaic gene flow can coexist. A maternal genealogy captures just one line of descent.",
+  "images": [
+    {
+      "slide": 33,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Modern human origins and admixture",
+      "image_id": "033-01",
+      "visual_label": "Spatial Distribution of African Hominin Fossil Sites",
+      "file": "assets/images/033/01-spatial-distribution-of-african-hominin-fossil-sites.webp",
+      "image_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41559-024-02524-3/MediaObjects/41559_2024_2524_Fig1_HTML.png",
+      "source_page": "https://www.nature.com/articles/s41559-024-02524-3",
+      "source_title": "Spatial bias in the fossil record affects understanding of human evolution | Nature Ecology & Evolution",
+      "width": 1034,
+      "height": 1000,
+      "sha256": "8615c39cff320c7e6c83233b23d30d199be4a69a3315b77ab69dc70438f7bd33"
+    },
+    {
+      "slide": 33,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Modern human origins and admixture",
+      "image_id": "033-02",
+      "visual_label": "Early Migrations: Out of Africa",
+      "file": "assets/images/033/02-early-migrations-out-of-africa.webp",
+      "image_url": "https://nerd.wwnorton.com/ebooks/epub/worldstogether7/EPUB/images/M1-2.png",
+      "source_page": "https://nerd.wwnorton.com/ebooks/epub/worldstogether7/EPUB/content/1.3-chapter01.xhtml",
+      "source_title": "The First Modern Humans",
+      "width": 1080,
+      "height": 607,
+      "sha256": "9746f91eb13a40cfa18acf312a8ae14f5f9f2e275b9543593c5e985f0850ed76"
+    },
+    {
+      "slide": 33,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Modern human origins and admixture",
+      "image_id": "033-03",
+      "visual_label": "Hominin Introgression Timeline",
+      "file": "assets/images/033/03-hominin-introgression-timeline.webp",
+      "image_url": "https://figures.academia-assets.com/81676265/figure_002.jpg",
+      "source_page": "https://www.academia.edu/72965024/Hybridization_in_human_evolution_insights_from_other_organisms",
+      "source_title": "(PDF) Hybridization in human evolution: insights from other organisms - Evolutionary Biology",
+      "width": 1080,
+      "height": 775,
+      "sha256": "f55f14fbb9544f27a7a57c5d9558304add81a0d7ba945b41ba98d49225856235"
+    },
+    {
+      "slide": 33,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Modern human origins and admixture",
+      "image_id": "033-04",
+      "visual_label": "Neanderthal DNA Distribution in Ancient Genomes",
+      "file": "assets/images/033/04-neanderthal-dna-distribution-in-ancient-genomes.webp",
+      "image_url": "https://figures.academia-assets.com/77110645/figure_012.jpg",
+      "source_page": "https://www.academia.edu/65575911/Initial_Upper_Palaeolithic_humans_in_Europe_had_recent_Neanderthal_ancestry",
+      "source_title": "(PDF) Initial Upper Palaeolithic humans in Europe had recent Neanderthal ancestry",
+      "width": 1080,
+      "height": 882,
+      "sha256": "4226096301092a7bafb42be5867e4c960184ef0ed4bf2c82085ebcf709de3595"
+    }
+  ]
+}

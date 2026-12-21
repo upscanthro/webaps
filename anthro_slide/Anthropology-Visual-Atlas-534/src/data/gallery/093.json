@@ -1,0 +1,71 @@
+{
+  "n": 93,
+  "paper": 1,
+  "unit": "2.4",
+  "topic": "Family",
+  "title": "Residence and inheritance",
+  "fossil": false,
+  "recap": "A son can reside near his father yet inherit through his mother’s brother. Residence alone cannot establish descent.",
+  "images": [
+    {
+      "slide": 93,
+      "paper": 1,
+      "unit": "2.4",
+      "slide_title": "Residence and inheritance",
+      "image_id": "093-01",
+      "visual_label": "Matrilocal Residence Diagram",
+      "file": "assets/images/093/01-matrilocal-residence-diagram.webp",
+      "image_url": "https://image.slidesharecdn.com/kinshipandfamily-110629151823-phpapp02/75/Kinship-and-family-20-2048.jpg",
+      "source_page": "https://www.slideshare.net/slideshow/kinship-and-family/8461868",
+      "source_title": "Kinship and family | PPT",
+      "width": 1080,
+      "height": 810,
+      "sha256": "ea0ef4358ec054bb88572da9b0a4a0948857f68347729856b94c81cf73d34ed0"
+    },
+    {
+      "slide": 93,
+      "paper": 1,
+      "unit": "2.4",
+      "slide_title": "Residence and inheritance",
+      "image_id": "093-02",
+      "visual_label": "Courtyard Ritual at Chorinjath Tharavadu",
+      "file": "assets/images/093/02-courtyard-ritual-at-chorinjath-tharavadu.webp",
+      "image_url": "https://volzero.com/img/article/106076_28001.jpg",
+      "source_page": "https://volzero.com/articles/view/chorinjath-tharavadu-by-art-on-architecture",
+      "source_title": "Chorinjath Tharavadu by Art on Architecture",
+      "width": 1080,
+      "height": 720,
+      "sha256": "74dc723ccf909e711bbd21d3ea4f1103ece0fc998fa9513f295968038103b954"
+    },
+    {
+      "slide": 93,
+      "paper": 1,
+      "unit": "2.4",
+      "slide_title": "Residence and inheritance",
+      "image_id": "093-03",
+      "visual_label": "Three Generations of Khasi Women",
+      "file": "assets/images/093/03-three-generations-of-khasi-women.webp",
+      "image_url": "https://cloudfront-eu-central-1.images.arcpublishing.com/leparisien/3TWOLXP2L6GJFMJNKAODT3AHMU.jpg",
+      "source_page": "https://www.leparisien.fr/week-end/au-pays-des-femmes-puissantes-09-03-2016-5611547.php",
+      "source_title": "LE PARISIEN MAGAZINE. Au pays des femmes puissantes - Le Parisien",
+      "width": 840,
+      "height": 977,
+      "sha256": "60de26e32af25daf9cc42903564f0f9aae81f9d461c4ddb05532cf2e6248dd17"
+    },
+    {
+      "slide": 93,
+      "paper": 1,
+      "unit": "2.4",
+      "slide_title": "Residence and inheritance",
+      "image_id": "093-04",
+      "visual_label": "Avunculocal Residence Diagram",
+      "file": "assets/images/093/04-avunculocal-residence-diagram.webp",
+      "image_url": "https://image.slidesharecdn.com/kinshipandfamily-110629151823-phpapp02/95/kinship-and-family-22-728.jpg?cb=1309361742",
+      "source_page": "https://www.slideshare.net/windykuya/kinship-and-family",
+      "source_title": "Kinship and family | PPT",
+      "width": 728,
+      "height": 546,
+      "sha256": "f02040606cff13fbfc24b84f1cba297abfdf6e25f1d676b1e2f39bb7de14f5e2"
+    }
+  ]
+}

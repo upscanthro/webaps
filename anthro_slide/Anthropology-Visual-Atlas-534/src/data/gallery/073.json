@@ -1,0 +1,71 @@
+{
+  "n": 73,
+  "paper": 1,
+  "unit": "1.8a",
+  "topic": "Archaeological inference",
+  "title": "Radiocarbon and calibration",
+  "fossil": false,
+  "recap": "Decay measures time since carbon exchange ended. An old timber reused in a new house can predate construction.",
+  "images": [
+    {
+      "slide": 73,
+      "paper": 1,
+      "unit": "1.8a",
+      "slide_title": "Radiocarbon and calibration",
+      "image_id": "073-01",
+      "visual_label": "Radiocarbon Production, Distribution, and Decay",
+      "file": "assets/images/073/01-radiocarbon-production-distribution-and-decay.webp",
+      "image_url": "https://www.frontiersin.org/files/Articles/907467/xml-images/fenvs-10-907467-g001.webp",
+      "source_page": "https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2022.907467/full",
+      "source_title": "Frontiers | Radiocarbon (14C) Analysis of Carbonaceous Aerosols: Revisiting the Existing Analytical Techniques for Isolation of Black Carbon",
+      "width": 964,
+      "height": 1000,
+      "sha256": "cc3a2e07dd4f06c702f740bb39a920bd6db23f2c47f3a66db180020f0502fdcf"
+    },
+    {
+      "slide": 73,
+      "paper": 1,
+      "unit": "1.8a",
+      "slide_title": "Radiocarbon and calibration",
+      "image_id": "073-02",
+      "visual_label": "Radiocarbon Decay Curve",
+      "file": "assets/images/073/02-radiocarbon-decay-curve.webp",
+      "image_url": "https://assets.forensicspot.com/topics/instrumental-techniques/0df57e72-7cea-4214-8b6f-dd05023556d8.webp",
+      "source_page": "https://forensicspot.com/topics/instrumental-techniques/radiochemistry-carbon-dating-and-neutron-activation",
+      "source_title": "Radiochemistry in Forensics | ForensicSpot",
+      "width": 1080,
+      "height": 720,
+      "sha256": "f89de33423ddbde86ee22d56f4c7dd2504ad1af3864f75d204cc149244878068"
+    },
+    {
+      "slide": 73,
+      "paper": 1,
+      "unit": "1.8a",
+      "slide_title": "Radiocarbon and calibration",
+      "image_id": "073-03",
+      "visual_label": "Calibration of a 2725 ± 50 BP Radiocarbon Date",
+      "file": "assets/images/073/03-calibration-of-a-2725-50-bp-radiocarbon-date.webp",
+      "image_url": "https://programminghistorian.org/images/calibration-radiocarbone-avec-r/en-tr-calibrating-radiocarbon-dates-r-04.png",
+      "source_page": "https://programminghistorian.org/en/lessons/calibrating-radiocarbon-dates-r",
+      "source_title": "Calibrating Radiocarbon Dates with R | Programming Historian",
+      "width": 840,
+      "height": 755,
+      "sha256": "5c4185ed9629234084dfc85b285f5607d94166a90e72a481906cc7a40f6176c2"
+    },
+    {
+      "slide": 73,
+      "paper": 1,
+      "unit": "1.8a",
+      "slide_title": "Radiocarbon and calibration",
+      "image_id": "073-04",
+      "visual_label": "Tree-Ring Radiocarbon Calibration Curve",
+      "file": "assets/images/073/04-tree-ring-radiocarbon-calibration-curve.webp",
+      "image_url": "https://image3.slideserve.com/6620842/tree-ring-calibration-curve-l.jpg",
+      "source_page": "https://www.slideserve.com/chloe-levine/radiocarbon-course-students",
+      "source_title": "PPT - Radiocarbon Course Students: PowerPoint Presentation, free download - ID:6620842",
+      "width": 1024,
+      "height": 768,
+      "sha256": "a8955bb802b745c7593662fe48bc72151384edfbd0f22b7cea229c8587369930"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 316,
+  "paper": 2,
+  "unit": "7.3",
+  "topic": "Identity and conflict",
+  "title": "How disputes escalate",
+  "fossil": false,
+  "recap": "Compare an initial grievance with the institutions that amplify or contain it. Identify who gains from escalation.",
+  "images": [
+    {
+      "slide": 316,
+      "paper": 2,
+      "unit": "7.3",
+      "slide_title": "How disputes escalate",
+      "image_id": "316-01",
+      "visual_label": "Displaced Lives on the Brahmaputra Char",
+      "file": "assets/images/316/01-displaced-lives-on-the-brahmaputra-char.webp",
+      "image_url": "https://www.liberation.org.in/uploads/liberation/revisiting-darrang.jpg",
+      "source_page": "https://www.liberation.org.in/detail/revisiting-darrang",
+      "source_title": "Revisiting Darrang",
+      "width": 1040,
+      "height": 585,
+      "sha256": "ce63de9e8e3e57453b57f70556189d851ae837e6b851f3ab4055b37e0145712a"
+    },
+    {
+      "slide": 316,
+      "paper": 2,
+      "unit": "7.3",
+      "slide_title": "How disputes escalate",
+      "image_id": "316-02",
+      "visual_label": "Assam Peace Accord Signing",
+      "file": "assets/images/316/02-assam-peace-accord-signing.webp",
+      "image_url": "https://static.toiimg.com/thumb/msid-106389914%2Cwidth-1280%2Cheight-720%2Cresizemode-4/106389914.jpg",
+      "source_page": "https://timesofindia.indiatimes.com/india/golden-day-centre-signs-peace-deal-with-ulfa-faction/articleshow/106389847.cms",
+      "source_title": "'Golden day': Centre signs peace deal with Ulfa faction | India News - Times of India",
+      "width": 1080,
+      "height": 608,
+      "sha256": "90b8b575b9c77ea041ae882ec39d774ae1f452e2c7f1aac3c851b2aaf4a72537"
+    },
+    {
+      "slide": 316,
+      "paper": 2,
+      "unit": "7.3",
+      "slide_title": "How disputes escalate",
+      "image_id": "316-03",
+      "visual_label": "Community Dialogue in Utkoor Village",
+      "file": "assets/images/316/03-community-dialogue-in-utkoor-village.webp",
+      "image_url": "https://media.assettype.com/thenewsminute%2Fimport%2Fsites%2Fdefault%2Ffiles%2FUtkoor_Ganesh_3.jpg?ar=40%3A21&auto=format%2Ccompress&enlarge=true&mode=crop&ogImage=true&overlay=false&overlay_position=bottom&overlay_width=100&w=1200",
+      "source_page": "https://www.thenewsminute.com/telangana/how-telangana-cops-prevented-riots-utkoor-village-year-after-communal-clash-88817",
+      "source_title": "How Telangana cops prevented riots in Utkoor village, a year after communal clash",
+      "width": 1080,
+      "height": 718,
+      "sha256": "ce45e35f62b91353ffd8ca56534a3651fdcf21ef5891d0681a49d4fa38abd4ce"
+    },
+    {
+      "slide": 316,
+      "paper": 2,
+      "unit": "7.3",
+      "slide_title": "How disputes escalate",
+      "image_id": "316-04",
+      "visual_label": "Prefabricated Housing for Displaced Families",
+      "file": "assets/images/316/04-prefabricated-housing-for-displaced-families.webp",
+      "image_url": "https://images.mid-day.com/images/images/2023/aug/Manipur-ja_d.jpg",
+      "source_page": "https://www.mid-day.com/news/india-news/article/violence-deaths-were-misunderstandings-foreign-plot-manipur-cm-biren-singh-23303861",
+      "source_title": "Violence, deaths were misunderstandings, foreign plot: Manipur CM Biren Singh",
+      "width": 1080,
+      "height": 608,
+      "sha256": "0cbe5eb89b51f477f4d28d6bcc16111b31d77095338f1d903f6aecd06c7fe545"
+    }
+  ]
+}

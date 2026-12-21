@@ -1,0 +1,71 @@
+{
+  "n": 172,
+  "paper": 1,
+  "unit": "9.5",
+  "topic": "Human variation",
+  "title": "How racism becomes embodied",
+  "fossil": false,
+  "recap": "Trace the social pathway from a discriminatory rule to an exposure before interpreting group differences in health.",
+  "images": [
+    {
+      "slide": 172,
+      "paper": 1,
+      "unit": "9.5",
+      "slide_title": "How racism becomes embodied",
+      "image_id": "172-01",
+      "visual_label": "1937 St. Louis Redlining Map",
+      "file": "assets/images/172/01-1937-st-louis-redlining-map.webp",
+      "image_url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i9u5t0mQUKyw/v1/-1x-1.webp",
+      "source_page": "https://www.bloomberg.com/news/articles/2023-08-11/holding-the-real-estate-industry-accountable-for-segregation",
+      "source_title": "Holding the Real Estate Industry Accountable for Segregation - Bloomberg",
+      "width": 1080,
+      "height": 729,
+      "sha256": "d5e98ed151a09c6c6eeef411317124f76e5532d6f96c7c3ae0d9e663bb371e34"
+    },
+    {
+      "slide": 172,
+      "paper": 1,
+      "unit": "9.5",
+      "slide_title": "How racism becomes embodied",
+      "image_id": "172-02",
+      "visual_label": "Neighborhood Beside a Polluting Refinery",
+      "file": "assets/images/172/02-neighborhood-beside-a-polluting-refinery.webp",
+      "image_url": "https://www.climatesolutions.org/sites/default/files/2020-10/wilmington.jpg",
+      "source_page": "https://www.climatesolutions.org/article/1588363614-connecting-dots-covid-19-environmental-racism",
+      "source_title": "Connecting the dots: COVID-19 and environmental racism | Climate Solutions",
+      "width": 620,
+      "height": 410,
+      "sha256": "6a121cc6527360f2b98019f3806a0cc6ec6231b343888481efac5f2c58e74006"
+    },
+    {
+      "slide": 172,
+      "paper": 1,
+      "unit": "9.5",
+      "slide_title": "How racism becomes embodied",
+      "image_id": "172-03",
+      "visual_label": "Allostatic Load and Cognitive Outcomes Model",
+      "file": "assets/images/172/03-allostatic-load-and-cognitive-outcomes-model.webp",
+      "image_url": "https://static.cambridge.org/binary/version/id/urn%3Acambridge.org%3Aid%3Abinary%3A20241121110359203-0221%3AS1355617724000298%3AS1355617724000298_fig1.png?pub-status=live",
+      "source_page": "https://www.cambridge.org/core/journals/journal-of-the-international-neuropsychological-society/article/allostatic-load-and-cognitive-recall-among-young-adults-racial-ethnic-and-sexspecific-variations/FEBD9B7E9A856CEFFA30F8D0234F8644",
+      "source_title": "Allostatic load and cognitive recall among young adults: Racial, ethnic, and sex-specific variations | Journal of the International Neuropsychological Society | Cambridge Core",
+      "width": 1080,
+      "height": 713,
+      "sha256": "fa0dfdcf7e6d806d85d372b63d9fca030fcd783afd8fb89a714c9ad36aa2aea3"
+    },
+    {
+      "slide": 172,
+      "paper": 1,
+      "unit": "9.5",
+      "slide_title": "How racism becomes embodied",
+      "image_id": "172-04",
+      "visual_label": "Levesque’s Patient-Centered Access to Health Care Framework",
+      "file": "assets/images/172/04-levesques-patient-centered-access-to-health-care-frame.webp",
+      "image_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs00431-024-05523-5/MediaObjects/431_2024_5523_Fig1_HTML.png",
+      "source_page": "https://link.springer.com/article/10.1007/s00431-024-05523-5",
+      "source_title": "Perspectives of refugee parents and unaccompanied minors on initial health assessment and access to care | European Journal of Pediatrics | Springer Nature Link",
+      "width": 685,
+      "height": 504,
+      "sha256": "7b11aa5e04865acf329aa5dfebc5005d0b89fed92e6ff01e69a2db250cf26b78"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 45,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Paranthropus aethiopicus",
+  "fossil": true,
+  "recap": "Often placed near the base of the robust eastern African radiation. Compare the flatter face of P. boisei.",
+  "images": [
+    {
+      "slide": 45,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Paranthropus aethiopicus",
+      "image_id": "045-01",
+      "visual_label": "Paranthropus aethiopicus KNM-WT 17000 Skull",
+      "file": "assets/images/045/01-paranthropus-aethiopicus-knm-wt-17000-skull.webp",
+      "image_url": "https://www.dlt.ncssm.edu/tiger/360views/Hominid_Skull-A_Aethiopicus_KNM-WT-17000_1200x900/images/Hominid_Skull-Australopithecus_Aethiopicus_KNM-WT-17000_001.JPG",
+      "source_page": "https://www.dlt.ncssm.edu/tiger/360views/Hominid_Skull-A_Aethiopicus_KNM-WT-17000_1200x900/index.html",
+      "source_title": "360° View Hominid Skull - Paranthropus aethiopicus KNM-WT 17000",
+      "width": 1080,
+      "height": 720,
+      "sha256": "efe67de7c45e781f06606eca86699a7690fee51b8d1a82fc02c6c8c528e69046"
+    },
+    {
+      "slide": 45,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Paranthropus aethiopicus",
+      "image_id": "045-02",
+      "visual_label": "Paranthropus aethiopicus Skull (KNM-WT 17000)",
+      "file": "assets/images/045/02-paranthropus-aethiopicus-skull-knm-wt-17000.webp",
+      "image_url": "https://www.mediastorehouse.com/p/173/paranthropus-aethiopicus-knm-wt-17000-9216479.jpg.webp",
+      "source_page": "https://www.mediastorehouse.com/science-photo-library/paranthropus-aethiopicus-knm-wt-17000-9216479.html",
+      "source_title": "Paranthropus aethiopicus (KNM-WT 17000) C015 / 6932",
+      "width": 700,
+      "height": 498,
+      "sha256": "f57d57d1da5bec25774a7a323be1fd65b6cec559a79740a36fd7300072f40e11"
+    },
+    {
+      "slide": 45,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Paranthropus aethiopicus",
+      "image_id": "045-03",
+      "visual_label": "Lake Turkana Basin Stratigraphy and Archaeological Sites",
+      "file": "assets/images/045/03-lake-turkana-basin-stratigraphy-and-archaeological-sit.webp",
+      "image_url": "https://figures.academia-assets.com/6305380/figure_001.jpg",
+      "source_page": "https://www.academia.edu/1033082/New_considerations_on_the_stratigraphy_and_environmental_context_of_the_oldest_2_34_Ma_Lokalalei_archaeological_site_complex_of_the_Nachukui_Formation_West_",
+      "source_title": "(PDF) New considerations on the stratigraphy and environmental context of the oldest (2.34 Ma) Lokalalei archaeological site complex of the Nachukui Formation, West …",
+      "width": 998,
+      "height": 995,
+      "sha256": "7bc2532613c5b524dc8cdf63f32f5d93cb244de047e8f397bb9d81e655a8898e"
+    },
+    {
+      "slide": 45,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Paranthropus aethiopicus",
+      "image_id": "045-04",
+      "visual_label": "Paranthropus boisei Cranial Specimens",
+      "file": "assets/images/045/04-paranthropus-boisei-cranial-specimens.webp",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/a9d73621-76ab-42f1-9acd-b21038a1c144_1920x1080.jpeg",
+      "source_page": "https://www.johnhawks.net/p/guide-to-paranthropus-species",
+      "source_title": "Guide to Paranthropus species - John Hawks",
+      "width": 1080,
+      "height": 608,
+      "sha256": "e59775fbfb2d7aa2b5bbc3a735bdb511b7012a803ca2c0f1c92b3569b3bade4a"
+    }
+  ]
+}

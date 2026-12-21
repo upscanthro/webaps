@@ -1,0 +1,71 @@
+{
+  "n": 234,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Tribal contributions to Indian life",
+  "fossil": false,
+  "recap": "Connect skill to its community. Asur ironworking, Apatani rice fields and Santhal mobilisation illuminate different histories.",
+  "images": [
+    {
+      "slide": 234,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Tribal contributions to Indian life",
+      "image_id": "234-01",
+      "visual_label": "Traditional Asur Iron Furnace Preparation",
+      "file": "assets/images/234/01-traditional-asur-iron-furnace-preparation.webp",
+      "image_url": "https://asurnation.in/images/portfolio/gallery/g-Asur-Iron-Furnace.jpg",
+      "source_page": "https://asurnation.in/",
+      "source_title": "Home | Asur Adivasi Wisdom Akhra",
+      "width": 1080,
+      "height": 720,
+      "sha256": "d37f699c503389934b2de73f919a9f8f2dd2ab876513f4c41147cbd8a22da415"
+    },
+    {
+      "slide": 234,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Tribal contributions to Indian life",
+      "image_id": "234-02",
+      "visual_label": "Ziro Valley’s Terraced Rice-Fish Fields",
+      "file": "assets/images/234/02-ziro-valleys-terraced-rice-fish-fields.webp",
+      "image_url": "https://media.assettype.com/indiawaterportal/2025-08-21/q2tva38a/ApataniRicePaddies.jpg?auto=format%2Ccompress&enlarge=true&fit=max&h=900&w=1200",
+      "source_page": "https://www.indiawaterportal.org/agriculture/fish-fields-and-feminism-how-apatani-women-sustain-ziros-aquaculture-in-arunachal-pradesh",
+      "source_title": "Apatani Women Lead: Ziro Valley's Sustainable Rice-Fish Farming",
+      "width": 1080,
+      "height": 734,
+      "sha256": "f0af5768264f66d46a64293b82c9d85f3b061b4358c4d6e5b4c8eaa26d9078ad"
+    },
+    {
+      "slide": 234,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Tribal contributions to Indian life",
+      "image_id": "234-03",
+      "visual_label": "Santali Ol Chiki Script Chart",
+      "file": "assets/images/234/03-santali-ol-chiki-script-chart.webp",
+      "image_url": "https://www.ritiriwaz.com/wp-content/uploads/2021/01/Santali-script.jpg",
+      "source_page": "https://www.ritiriwaz.com/santhali-language/",
+      "source_title": "Santhali Language | RitiRiwaz",
+      "width": 529,
+      "height": 413,
+      "sha256": "dd66fdb2adbbd8105b4c70f51778ed9ab996fe8a7cdae578d9dde543f3908953"
+    },
+    {
+      "slide": 234,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Tribal contributions to Indian life",
+      "image_id": "234-04",
+      "visual_label": "Statues of Santhal Heroes Sido and Kanhu Murmu",
+      "file": "assets/images/234/04-statues-of-santhal-heroes-sido-and-kanhu-murmu.webp",
+      "image_url": "https://www.hindi.awazthevoice.in/upload/news/1656591961Roza_-_2022-06-30T175338.801.jpg",
+      "source_page": "https://www.hindi.awazthevoice.in/culture-news/on-june-sido-kanhu-started-the-first-revolt-of-independence-from-bhognadih-village-of-jharkhand-19324.html",
+      "source_title": "30 जून 1855 को झारखंड के भोगनाडीह गांव से सिदो-कान्हू ने शुरू किया था आजादी का पहला विद्रोह",
+      "width": 750,
+      "height": 500,
+      "sha256": "3c2c632a9b69193aa043aa2475ff4df96aa8f721209cf9378ef20fe31c18c77a"
+    }
+  ]
+}

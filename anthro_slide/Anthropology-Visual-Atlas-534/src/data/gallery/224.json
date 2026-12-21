@@ -1,0 +1,71 @@
+{
+  "n": 224,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Ahar, Kayatha and Malwa",
+  "fossil": false,
+  "recap": "Ahar’s white-painted black-and-red vessels and Malwa’s dark-painted buff wares guide comparison. Check local sequences.",
+  "images": [
+    {
+      "slide": 224,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Ahar, Kayatha and Malwa",
+      "image_id": "224-01",
+      "visual_label": "Ahar Culture Black and Red Ware Pottery",
+      "file": "assets/images/224/01-ahar-culture-black-and-red-ware-pottery.webp",
+      "image_url": "https://figures.academia-assets.com/77606002/figure_003.jpg",
+      "source_page": "https://www.academia.edu/figures/1898246/figure-3-conclusion-with-the-aforesaid-evidence-it-may-be",
+      "source_title": "Figure 3 - from Black and Red Ware from Southern Rajasthan",
+      "width": 1048,
+      "height": 1000,
+      "sha256": "6ac6348c6df77443f203dd6e62e98d2c748bc326f290c0258672744b73510dae"
+    },
+    {
+      "slide": 224,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Ahar, Kayatha and Malwa",
+      "image_id": "224-02",
+      "visual_label": "Kayatha Combed Ware Illustrations",
+      "file": "assets/images/224/02-kayatha-combed-ware-illustrations.webp",
+      "image_url": "https://cdn.exoticindia.com/images/products/original/books-2019/ubb447d.jpg",
+      "source_page": "https://www.exoticindiaart.com/book/details/excavations-at-kayatha-old-and-rare-book-ubb447/",
+      "source_title": "Excavations At Kayatha (An Old and Rare Book) | Exotic India Art",
+      "width": 600,
+      "height": 399,
+      "sha256": "d80ed1ac527b499f0e0706c755d02a74b9d8ecba31e495e6043c659e3796d782"
+    },
+    {
+      "slide": 224,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Ahar, Kayatha and Malwa",
+      "image_id": "224-03",
+      "visual_label": "Malwa Ware Pottery Designs",
+      "file": "assets/images/224/03-malwa-ware-pottery-designs.webp",
+      "image_url": "https://cdn.exoticindia.com/images/products/original/books-2019/ubj141m.jpg",
+      "source_page": "https://www.exoticindiaart.com/book/details/chalcolithic-navdatoli-excavations-at-navdatoli-1957-59-old-and-rare-book-ubj141/",
+      "source_title": "Chalcolithic Navdatoli: Excavations at Navdatoli, 1957-59 (An Old and Rare Book) | Exotic India Art",
+      "width": 600,
+      "height": 466,
+      "sha256": "bcfb28096f20e6241ad37b612220788279f851f7bfc0fb7afef2b61d1bb0a252"
+    },
+    {
+      "slide": 224,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Ahar, Kayatha and Malwa",
+      "image_id": "224-04",
+      "visual_label": "Indus Valley Ram‑Head Spouted Pottery Jar",
+      "file": "assets/images/224/04-indus-valley-ramhead-spouted-pottery-jar.webp",
+      "image_url": "https://images.trocadero.com/stores/Senatus/items/1500153/picture2.jpg",
+      "source_page": "https://www.trocadero.com/stores/Senatus/items/1500153/Indus-Valley-Rams-Head-spouted-pottery-jar-Bronzeage-3rd-mill-BC",
+      "source_title": "Indus Valley Rams Head spouted pottery jar, Bronzeage 3rd. mill. BC (item #1500153)",
+      "width": 800,
+      "height": 734,
+      "sha256": "f22022aca8ab54d533edbfe7f57c46d3093960ea219a7292f8211f9dab720665"
+    }
+  ]
+}

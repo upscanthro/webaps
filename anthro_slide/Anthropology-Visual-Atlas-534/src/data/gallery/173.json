@@ -1,0 +1,71 @@
+{
+  "n": 173,
+  "paper": 1,
+  "unit": "9.6",
+  "topic": "Markers and physiology",
+  "title": "ABO, Bombay phenotype and RhD",
+  "fossil": false,
+  "recap": "Without H antigen, ordinary A and B expression is blocked. Bombay phenotype illustrates recessive epistasis.",
+  "images": [
+    {
+      "slide": 173,
+      "paper": 1,
+      "unit": "9.6",
+      "slide_title": "ABO, Bombay phenotype and RhD",
+      "image_id": "173-01",
+      "visual_label": "ABO Blood Group System",
+      "file": "assets/images/173/01-abo-blood-group-system.webp",
+      "image_url": "https://i0.wp.com/livedoor.blogimg.jp/crazybio/imgs/a/d/adfa78f2.jpg?resize=600%2C450",
+      "source_page": "https://manabu-biology.com/archives/48922489.html",
+      "source_title": "血液型と輸血 | ねこでもわかる生物学",
+      "width": 600,
+      "height": 450,
+      "sha256": "4d7168badedf59f26b494f36f1e3b910ea1dff81ab09774f5ff712c4daf6c8be"
+    },
+    {
+      "slide": 173,
+      "paper": 1,
+      "unit": "9.6",
+      "slide_title": "ABO, Bombay phenotype and RhD",
+      "image_id": "173-02",
+      "visual_label": "Blood Group Antigen Biosynthesis and Bombay Phenotype",
+      "file": "assets/images/173/02-blood-group-antigen-biosynthesis-and-bombay-phenotype.webp",
+      "image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-023-37324-z/MediaObjects/41467_2023_37324_Fig1_HTML.png",
+      "source_page": "https://www.nature.com/articles/s41467-023-37324-z",
+      "source_title": "Turning universal O into rare Bombay type blood | Nature Communications",
+      "width": 1034,
+      "height": 1000,
+      "sha256": "99642fd66e962cd637808b9818ca551f825bcf34ff6a1e7e3b9e82a71d88988e"
+    },
+    {
+      "slide": 173,
+      "paper": 1,
+      "unit": "9.6",
+      "slide_title": "ABO, Bombay phenotype and RhD",
+      "image_id": "173-03",
+      "visual_label": "Serafol ABO+D Blood Typing Card",
+      "file": "assets/images/173/03-serafol-abo-d-blood-typing-card.webp",
+      "image_url": "https://www.bibliomed-pflege.de/fileadmin/_processed_/c/2/csm_x_01_image_1_d549c15d67.jpg",
+      "source_page": "https://www.bibliomed-pflege.de/sp/artikel/32546-transfusion-wer-macht-was",
+      "source_title": "Transfusion: Wer macht was?",
+      "width": 1080,
+      "height": 831,
+      "sha256": "fdfbe74758f90f8f8d872398e46ca900deca57d432ed37ee0d95d6428e265841"
+    },
+    {
+      "slide": 173,
+      "paper": 1,
+      "unit": "9.6",
+      "slide_title": "ABO, Bombay phenotype and RhD",
+      "image_id": "173-04",
+      "visual_label": "Rh Blood Types Overview",
+      "file": "assets/images/173/04-rh-blood-types-overview.webp",
+      "image_url": "https://o.quizlet.com/h--ji4q8.0rpXVsGHmf.VQ.jpg",
+      "source_page": "https://quizlet.com/571747688/blood-bank-flash-cards/",
+      "source_title": "Blood Bank Flashcards | Quizlet",
+      "width": 500,
+      "height": 418,
+      "sha256": "b4e58b08ae10a3a1d2b1fae9f4cd61d8adfdbbf2381adef8aa7b27513a5d2021"
+    }
+  ]
+}

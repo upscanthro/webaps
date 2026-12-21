@@ -1,0 +1,71 @@
+{
+  "n": 326,
+  "paper": 2,
+  "unit": "9.1",
+  "topic": "Administration and planning",
+  "title": "PVTGs and vulnerability",
+  "fossil": false,
+  "recap": "Compare Baiga, Birhor and Chenchu livelihoods. Administrative criteria describe vulnerability without predicting every household’s situation.",
+  "images": [
+    {
+      "slide": 326,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "PVTGs and vulnerability",
+      "image_id": "326-01",
+      "visual_label": "Distribution of Particularly Vulnerable Tribal Groups in India",
+      "file": "assets/images/326/01-distribution-of-particularly-vulnerable-tribal-groups.webp",
+      "image_url": "https://drishtiias.com/images/uploads/1705469825_India-map.png",
+      "source_page": "https://www.drishtiias.com/daily-updates/daily-news-analysis/status-of-adivasi-livelihoods-sal-report-2022",
+      "source_title": "Status of Adivasi Livelihoods (SAL) Report, 2022",
+      "width": 864,
+      "height": 920,
+      "sha256": "f8c29db5cc5fe76c687f4e3324ed914add315d74cdd2b340cde8333c5baf8d02"
+    },
+    {
+      "slide": 326,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "PVTGs and vulnerability",
+      "image_id": "326-02",
+      "visual_label": "Baiga Women with Sikiya Millet",
+      "file": "assets/images/326/02-baiga-women-with-sikiya-millet.webp",
+      "image_url": "https://gumlet.assettype.com/down-to-earth%2Fimport%2Flibrary%2Flarge%2F2018-06-13%2F0.71574500_1528890179_sikiya.jpg?auto=format%2Ccompress&w=640",
+      "source_page": "https://www.downtoearth.org.in/food/can-baiga-millet-be-part-of-mainstream--60845",
+      "source_title": "Can Baiga millet be part of mainstream?",
+      "width": 640,
+      "height": 423,
+      "sha256": "bd99af5b5b90fbce0dc239c6889951233153bdf3d942b543197612c9f90fffa8"
+    },
+    {
+      "slide": 326,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "PVTGs and vulnerability",
+      "image_id": "326-03",
+      "visual_label": "Chenchu Woman in the Forest",
+      "file": "assets/images/326/03-chenchu-woman-in-the-forest.webp",
+      "image_url": "https://assets.survivalinternational.org/pictures/12667/width1800-0891720dffeca5024783f17ad43c6356.jpg",
+      "source_page": "https://www.survivalinternational.org/articles/3495-chenchuletter",
+      "source_title": "An Open Letter from the Chenchu tribe of Amrabad tiger Reserve - Survival International",
+      "width": 1080,
+      "height": 608,
+      "sha256": "19f9f1690ab5a9183922235e5328c77d35a17c82a5617747e1f6b89cf0865f93"
+    },
+    {
+      "slide": 326,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "PVTGs and vulnerability",
+      "image_id": "326-04",
+      "visual_label": "Birhor Traditional Rope-Making",
+      "file": "assets/images/326/04-birhor-traditional-rope-making.webp",
+      "image_url": "https://digital.library.unt.edu/ark%3A/67531/metadc2356100/m1/1/med_res/",
+      "source_page": "https://digital.library.unt.edu/ark%3A/67531/metadc2356100/",
+      "source_title": "Birhor Traditional Rope-Making (4) - UNT Digital Library",
+      "width": 615,
+      "height": 491,
+      "sha256": "2fcf787cfac41a3a0d10967658d1008b1863dd243e9b680c445698fd1917ea28"
+    }
+  ]
+}

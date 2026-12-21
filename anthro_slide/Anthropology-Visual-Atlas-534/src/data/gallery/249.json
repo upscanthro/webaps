@@ -1,0 +1,71 @@
+{
+  "n": 249,
+  "paper": 2,
+  "unit": "2",
+  "topic": "Indian population",
+  "title": "Reading old population classifications",
+  "fossil": false,
+  "recap": "Use the historical labels to explain how classification changed. Clinal variation and admixture undermine fixed racial boxes.",
+  "images": [
+    {
+      "slide": 249,
+      "paper": 2,
+      "unit": "2",
+      "slide_title": "Reading old population classifications",
+      "image_id": "249-01",
+      "visual_label": "Anthropometric Head Measurement",
+      "file": "assets/images/249/01-anthropometric-head-measurement.webp",
+      "image_url": "https://static.wixstatic.com/media/e4dc21_0dc26ba2ef5a4ce7bfeb23111e19debf~mv2.webp/v1/fill/w_587%2Ch_693%2Cal_c%2Cq_85%2Cenc_avif%2Cquality_auto/e4dc21_0dc26ba2ef5a4ce7bfeb23111e19debf~mv2.webp",
+      "source_page": "https://www.byarcadia.org/post/philosophy-of-race-hardimon-s-minimalist-concept-of-race",
+      "source_title": "Philosophy of Race: Hardimon's 'Minimalist' Concept of Race",
+      "width": 587,
+      "height": 693,
+      "sha256": "c44fdec13a01e9feb70ecbcc362e1c0ace22be7436fd86287e609a8b5fe25560"
+    },
+    {
+      "slide": 249,
+      "paper": 2,
+      "unit": "2",
+      "slide_title": "Reading old population classifications",
+      "image_id": "249-02",
+      "visual_label": "1931 Imperial Gazetteer Religions Map",
+      "file": "assets/images/249/02-1931-imperial-gazetteer-religions-map.webp",
+      "image_url": "https://www.antiquemapsandprints.com/cdn/shop/files/P-6-018132a.jpg?v=1771442642&width=1000",
+      "source_page": "https://www.antiquemapsandprints.com/products/british-india-religions-hindu-muslim-christian-buddhist-sikh-jain-1931-map-p-6-018132",
+      "source_title": "– Antiquemapsandprints.com",
+      "width": 1000,
+      "height": 815,
+      "sha256": "5042ddd34c5f79b54c2d6a2a3e2013563652b1b34330406b1ccc976d49088e4c"
+    },
+    {
+      "slide": 249,
+      "paper": 2,
+      "unit": "2",
+      "slide_title": "Reading old population classifications",
+      "image_id": "249-03",
+      "visual_label": "Cephalic Index Head Shape Classification",
+      "file": "assets/images/249/03-cephalic-index-head-shape-classification.webp",
+      "image_url": "https://looksmax.gg/data/attachments/4/4195-d392028b77c01076ced79c42c1e12a77.jpg",
+      "source_page": "https://looksmax.gg/threads/phenotypes-quick.8852/",
+      "source_title": "Guide - Phenotypes: Quick",
+      "width": 964,
+      "height": 793,
+      "sha256": "81efdd13b9f0b2a9195aacf9140fc0330289e28572e886c8a1adec1b1f19f752"
+    },
+    {
+      "slide": 249,
+      "paper": 2,
+      "unit": "2",
+      "slide_title": "Reading old population classifications",
+      "image_id": "249-04",
+      "visual_label": "Genetic Structure of South Asian Populations",
+      "file": "assets/images/249/04-genetic-structure-of-south-asian-populations.webp",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/11c6/3769933/56ecbe97781a/gr1.jpg",
+      "source_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3769933/",
+      "source_title": "Genetic Evidence for Recent Population Mixture in India - PMC",
+      "width": 769,
+      "height": 473,
+      "sha256": "79c3469cebe1c9b28c73722b9aadefd3c8aa0574d630107f2677be3f46e950b7"
+    }
+  ]
+}

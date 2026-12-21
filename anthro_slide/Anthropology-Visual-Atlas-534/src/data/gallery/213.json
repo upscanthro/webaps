@@ -1,0 +1,71 @@
+{
+  "n": 213,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Soanian and Acheulean",
+  "fossil": false,
+  "recap": "The Soan terraces and peninsular quarry sites preserve different opportunities for stone working and different depositional histories.",
+  "images": [
+    {
+      "slide": 213,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Soanian and Acheulean",
+      "image_id": "213-01",
+      "visual_label": "Map of the Potwar Plateau, Northern Pakistan",
+      "file": "assets/images/213/01-map-of-the-potwar-plateau-northern-pakistan.webp",
+      "image_url": "https://figures.academia-assets.com/49853607/figure_001.jpg",
+      "source_page": "https://www.academia.edu/4449031/Faunal_and_environmental_change_in_the_late_Miocene_Siwaliks_of_northern_Pakistan",
+      "source_title": "(PDF) Faunal and environmental change in the late Miocene Siwaliks of northern Pakistan",
+      "width": 1080,
+      "height": 716,
+      "sha256": "5657da16060ebae749ac1af0373dbf9b5d666c40fad635e6fd9b497c9b52f882"
+    },
+    {
+      "slide": 213,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Soanian and Acheulean",
+      "image_id": "213-02",
+      "visual_label": "Masol 2 Simple Choppers",
+      "file": "assets/images/213/02-masol-2-simple-choppers.webp",
+      "image_url": "https://static.cambridge.org/binary/version/id/urn%3Acambridge.org%3Aid%3Abinary%3A20180104054829471-0196%3AS0003598X17000436%3AS0003598X17000436_fig3g.jpeg?pub-status=live",
+      "source_page": "https://www.cambridge.org/core/journals/antiquity/article/on-the-late-pliocene-stone-tools-of-the-quranwala-zone-northwest-subhimalayas-india/C0AC770974844CF83105B5045ABF0E73",
+      "source_title": "On the Late Pliocene stone tools of the Quranwala Zone, north-west sub-Himalayas, India | Antiquity | Cambridge Core",
+      "width": 513,
+      "height": 505,
+      "sha256": "4605baabe2511ca6365435a5470589ff6447d28450dcf88d8c6befba263f733e"
+    },
+    {
+      "slide": 213,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Soanian and Acheulean",
+      "image_id": "213-03",
+      "visual_label": "Bifacial Flaking Technique",
+      "file": "assets/images/213/03-bifacial-flaking-technique.webp",
+      "image_url": "https://www.mi.sanu.ac.rs/vismath/avital/toth1.jpg",
+      "source_page": "https://www.mi.sanu.ac.rs/vismath/avital/a13.htm",
+      "source_title": "Toolmaking",
+      "width": 517,
+      "height": 507,
+      "sha256": "2939b1f9788d0cef8d723c66ea8e2e68a2d8d3773ef4e4bb37a70d773b2797e0"
+    },
+    {
+      "slide": 213,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Soanian and Acheulean",
+      "image_id": "213-04",
+      "visual_label": "Acheulean Stone Tools from the Upper Son Valley",
+      "file": "assets/images/213/04-acheulean-stone-tools-from-the-upper-son-valley.webp",
+      "image_url": "https://static.cambridge.org/binary/version/id/urn%3Acambridge.org%3Aid%3Abinary%3A20260707080904124-0979%3AS0003598X25000201%3AS0003598X25000201_fig4.png?pub-status=live",
+      "source_page": "https://www.cambridge.org/core/journals/antiquity/article/acheulean-habitation-in-the-upper-son-valley-india-insights-into-early-occupation-and-environment/15902540040AA35F00386879377FBD22",
+      "source_title": "Acheulean habitation in the Upper Son Valley, India: insights into early occupation and environment | Antiquity | Cambridge Core",
+      "width": 907,
+      "height": 1000,
+      "sha256": "54389fedb4411752d976b77e10632276b715a5df78891d2f6bb7545d46536ff7"
+    }
+  ]
+}

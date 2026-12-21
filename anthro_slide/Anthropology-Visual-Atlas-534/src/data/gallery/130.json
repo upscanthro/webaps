@@ -1,0 +1,71 @@
+{
+  "n": 130,
+  "paper": 1,
+  "unit": "6g",
+  "topic": "Cultural materialism",
+  "title": "Harris and the sacred cow",
+  "fossil": false,
+  "recap": "Count the living animal’s services across seasons, then ask who owns cattle and who performs the labour.",
+  "images": [
+    {
+      "slide": 130,
+      "paper": 1,
+      "unit": "6g",
+      "slide_title": "Harris and the sacred cow",
+      "image_id": "130-01",
+      "visual_label": "Traditional Bullock Plowing in India",
+      "file": "assets/images/130/01-traditional-bullock-plowing-in-india.webp",
+      "image_url": "https://images.csmonitor.com/csmarchives/2010/02/0201-OCENCOW-600.jpg?alias=standard_1200x800",
+      "source_page": "https://www.csmonitor.com/World/Asia-South-Central/2010/0201/India-s-sacred-cows-also-touted-as-economic-savior",
+      "source_title": "India's sacred cows also touted as economic savior - CSMonitor.com",
+      "width": 1080,
+      "height": 720,
+      "sha256": "bfd4c60a5550894bb3f4654ad216c7220dff432ae37ccd7dcb5b43c938f5ce89"
+    },
+    {
+      "slide": 130,
+      "paper": 1,
+      "unit": "6g",
+      "slide_title": "Harris and the sacred cow",
+      "image_id": "130-02",
+      "visual_label": "Cow Dung Cakes Drying in Rural India",
+      "file": "assets/images/130/02-cow-dung-cakes-drying-in-rural-india.webp",
+      "image_url": "https://stat.ameba.jp/user_images/20211003/12/hola-el-mundo/12/f2/j/o1024076815010213309.jpg",
+      "source_page": "https://ameblo.jp/hola-el-mundo/entry-12701595227.html",
+      "source_title": "牛糞ケーキの話。 | Sonokoの一人ときどき二人旅",
+      "width": 1024,
+      "height": 768,
+      "sha256": "ceb77bf29f6ccebf53fd241903babb0aabff407763a60ba9f6eb0dd881bf432c"
+    },
+    {
+      "slide": 130,
+      "paper": 1,
+      "unit": "6g",
+      "slide_title": "Harris and the sacred cow",
+      "image_id": "130-03",
+      "visual_label": "Traditional Organic Compost Preparation",
+      "file": "assets/images/130/03-traditional-organic-compost-preparation.webp",
+      "image_url": "https://static.wixstatic.com/media/6e62e5_fc987ea0a93d4cf8821d6736bbf846c7~mv2.webp/v1/fill/w_700%2Ch_467%2Cal_c%2Cq_80%2Cenc_avif%2Cquality_auto/6e62e5_fc987ea0a93d4cf8821d6736bbf846c7~mv2.webp",
+      "source_page": "https://www.mykisan.net/post/organic-farming",
+      "source_title": "Organic Farming:कैसे की जाती है जैविक खेती?",
+      "width": 700,
+      "height": 467,
+      "sha256": "5797ddf000ee476bcbc9117af3a1bd2b6062ae7201ed2b2c4f996b3ca40f04b8"
+    },
+    {
+      "slide": 130,
+      "paper": 1,
+      "unit": "6g",
+      "slide_title": "Harris and the sacred cow",
+      "image_id": "130-04",
+      "visual_label": "Rural Dairy Milking",
+      "file": "assets/images/130/04-rural-dairy-milking.webp",
+      "image_url": "https://www.hindustantimes.com/ht-img/img/2024/11/26/1600x900/India-observes-November-26-as-the-National-Milk-Da_1732635450043.jpg",
+      "source_page": "https://avesei.com/milk-output-jumps-4-in-india-shows-annual-animal-husbandry-report/",
+      "source_title": "Milk output jumps 4% in India, shows annual animal husbandry report - Avesei.com",
+      "width": 1080,
+      "height": 608,
+      "sha256": "774751ccfe0122c9407efc6c727a0952f4498372f1817e1a481a32d1e331715f"
+    }
+  ]
+}

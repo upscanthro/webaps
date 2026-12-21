@@ -1,0 +1,71 @@
+{
+  "n": 157,
+  "paper": 1,
+  "unit": "9.2",
+  "topic": "Inheritance",
+  "title": "Mendelian ratios after selection",
+  "fossil": false,
+  "recap": "If aa is lethal before observation, surviving offspring show a 1 to 2 genotype ratio. Conception probabilities are unchanged.",
+  "images": [
+    {
+      "slide": 157,
+      "paper": 1,
+      "unit": "9.2",
+      "slide_title": "Mendelian ratios after selection",
+      "image_id": "157-01",
+      "visual_label": "Monohybrid Cross Between Heterozygotes",
+      "file": "assets/images/157/01-monohybrid-cross-between-heterozygotes.webp",
+      "image_url": "https://image2.slideserve.com/4734517/cruce-monoh-brido-entre-dos-organismos-heterocigotos-l.jpg",
+      "source_page": "https://www.slideserve.com/liora/principios-b-sicos-de-la-herencia",
+      "source_title": "PPT - Principios básicos de la herencia PowerPoint Presentation, free download - ID:4734517",
+      "width": 1024,
+      "height": 768,
+      "sha256": "f23efb9016389d599ce03de114b49f24364b3ede2eeb60e47795cc51339e317c"
+    },
+    {
+      "slide": 157,
+      "paper": 1,
+      "unit": "9.2",
+      "slide_title": "Mendelian ratios after selection",
+      "image_id": "157-02",
+      "visual_label": "Lethal Allele Cross in Mice",
+      "file": "assets/images/157/02-lethal-allele-cross-in-mice.webp",
+      "image_url": "https://media.geeksforgeeks.org/wp-content/uploads/20240124110632/Lethal-Allele-768.png",
+      "source_page": "https://www.geeksforgeeks.org/biology/lethal-allele%E2%80%8B-examples-its-types/",
+      "source_title": "Lethal Allele​ - Examples, & its Types - GeeksforGeeks",
+      "width": 768,
+      "height": 400,
+      "sha256": "7585fc81b72633288670e31a704a184f7229cbcd95426a6d2a7fece7135b81cd"
+    },
+    {
+      "slide": 157,
+      "paper": 1,
+      "unit": "9.2",
+      "slide_title": "Mendelian ratios after selection",
+      "image_id": "157-03",
+      "visual_label": "F2 Genotype and Phenotype Ratios",
+      "file": "assets/images/157/03-f2-genotype-and-phenotype-ratios.webp",
+      "image_url": "https://image.slideserve.com/376973/f2-genotype-and-phenotype-ratios-l.jpg",
+      "source_page": "https://www.slideserve.com/marge/exercise-3-mendelian-genetics",
+      "source_title": "PPT - Exercise 3: Mendelian Genetics PowerPoint Presentation, free download - ID:376973",
+      "width": 1024,
+      "height": 768,
+      "sha256": "703abab4584b152fd06f1865b9f4af5f34dbbae385755a6c6210eb6a2628cad3"
+    },
+    {
+      "slide": 157,
+      "paper": 1,
+      "unit": "9.2",
+      "slide_title": "Mendelian ratios after selection",
+      "image_id": "157-04",
+      "visual_label": "Lethal Alleles and Inheritance Patterns",
+      "file": "assets/images/157/04-lethal-alleles-and-inheritance-patterns.webp",
+      "image_url": "https://image1.slideserve.com/3212859/slide18-l.jpg",
+      "source_page": "https://www.slideserve.com/perdy/dihybrid-crosses",
+      "source_title": "PPT - Dihybrid Crosses PowerPoint Presentation, free download - ID:3212859",
+      "width": 1024,
+      "height": 768,
+      "sha256": "df62d724bbc4847571921e04d2a3c63dcb9f0e2c2001363249978d0462a38398"
+    }
+  ]
+}

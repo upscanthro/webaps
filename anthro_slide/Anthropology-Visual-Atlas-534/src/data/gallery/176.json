@@ -1,0 +1,71 @@
+{
+  "n": 176,
+  "paper": 1,
+  "unit": "9.6",
+  "topic": "Markers and physiology",
+  "title": "Respiration and sensory tests",
+  "fossil": false,
+  "recap": "Compare respiratory measurements at similar age and stature. Standard illumination matters when testing colour discrimination.",
+  "images": [
+    {
+      "slide": 176,
+      "paper": 1,
+      "unit": "9.6",
+      "slide_title": "Respiration and sensory tests",
+      "image_id": "176-01",
+      "visual_label": "Pulmonary Function Testing Session",
+      "file": "assets/images/176/01-pulmonary-function-testing-session.webp",
+      "image_url": "https://drvaibhavkubal.com/img/s4.jpg",
+      "source_page": "https://drvaibhavkubal.com/",
+      "source_title": "Cough Clinic - Dr. Vaibhav Kubal | Best Pulmonologist & Chest Physician in Santacruz | Expert Lung Care, Asthma & TB Treatment",
+      "width": 600,
+      "height": 436,
+      "sha256": "c30362ee3700f36f7fa17e5e5b902d02ba7534c1c2b36c1cc5c383cadcd03849"
+    },
+    {
+      "slide": 176,
+      "paper": 1,
+      "unit": "9.6",
+      "slide_title": "Respiration and sensory tests",
+      "image_id": "176-02",
+      "visual_label": "Normal Spirometry Flow–Volume Loop",
+      "file": "assets/images/176/02-normal-spirometry-flowvolume-loop.webp",
+      "image_url": "https://scielo.org.za/img/revistas/samj/v103n12/32f01.jpg",
+      "source_page": "https://scielo.org.za/scielo.php?pid=S0256-95742013001200031&script=sci_arttext",
+      "source_title": "Paediatric spirometry guideline of the South African Thoracic Society: Part 1",
+      "width": 530,
+      "height": 481,
+      "sha256": "9a01cac2a129fedfff0a3a7d50186868ea192516db760bc05612e02b56e9fcf0"
+    },
+    {
+      "slide": 176,
+      "paper": 1,
+      "unit": "9.6",
+      "slide_title": "Respiration and sensory tests",
+      "image_id": "176-03",
+      "visual_label": "Ishihara Plate Number 12",
+      "file": "assets/images/176/03-ishihara-plate-number-12.webp",
+      "image_url": "https://schoolnursesupplyinc.com/cdn/shop/files/44255_detail.jpg?v=1723753785&width=3840",
+      "source_page": "https://schoolnursesupplyinc.com/products/ishihara-test-chart-books-for-color-deficiency-14-plate",
+      "source_title": "– School Nurse Supply",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "16f222aeb813432b4c806290d4cd370b2ea5171dbe1bd1bb611ab20f63479f54"
+    },
+    {
+      "slide": 176,
+      "paper": 1,
+      "unit": "9.6",
+      "slide_title": "Respiration and sensory tests",
+      "image_id": "176-04",
+      "visual_label": "Snellen Chart in Clinical Eye Test",
+      "file": "assets/images/176/04-snellen-chart-in-clinical-eye-test.webp",
+      "image_url": "https://media.rnib.org.uk/images/Snellen-chart-eye-test-1024x576.2e16d0ba.fill-1000x500.jpg",
+      "source_page": "https://www.rnib.org.uk/your-eyes/",
+      "source_title": "Your eyes - find information on sight and conditions | RNIB",
+      "width": 1000,
+      "height": 500,
+      "sha256": "5be9abd11942119a4ec9210d1bd67cb76cbf4e9d238e64ae4812487378b0a028"
+    }
+  ]
+}

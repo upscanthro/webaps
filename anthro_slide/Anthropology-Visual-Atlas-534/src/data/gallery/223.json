@@ -1,0 +1,71 @@
+{
+  "n": 223,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Southern Neolithic ash mounds",
+  "fossil": false,
+  "recap": "Utnur and Budihal put cattle at the centre of settlement. Repeated burning permits practical and ritual interpretations.",
+  "images": [
+    {
+      "slide": 223,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Southern Neolithic ash mounds",
+      "image_id": "223-01",
+      "visual_label": "Map of the Sanganakallu-Kupgal Heritage Area",
+      "file": "assets/images/223/01-map-of-the-sanganakallu-kupgal-heritage-area.webp",
+      "image_url": "https://architexturez.net/data/styles/large/public/media/boivin2004-1.jpg?itok=ltPoTW3a",
+      "source_page": "https://architexturez.net/doc/10-1017/s0003598x00092917",
+      "source_title": "Rock art and rock music: Petroglyphs of the south Indian Neolithic | Aζ South Asia",
+      "width": 729,
+      "height": 1000,
+      "sha256": "985c6d8c81b0a4a79595fcf02dd110bf2c37ce31ad67d446487f75272473b6c4"
+    },
+    {
+      "slide": 223,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Southern Neolithic ash mounds",
+      "image_id": "223-02",
+      "visual_label": "Prehistoric Ash Mound Landscape",
+      "file": "assets/images/223/02-prehistoric-ash-mound-landscape.webp",
+      "image_url": "https://4.bp.blogspot.com/-E2CW-_onDvQ/Uq3bJLGxOyI/AAAAAAAAVW4/uRrep02x2MA/s1600/10%2BBudhihal%2BPrehistoric%2BAshmound.jpg",
+      "source_page": "https://karnatakatravel.blogspot.com/2014/02/prehistoric-ash-mounds-of-budihal.html",
+      "source_title": "Journeys across Karnataka: Prehistoric Ash Mounds of Budihal",
+      "width": 1080,
+      "height": 720,
+      "sha256": "a1951747a1eb22b48cb222da3455c9e90994971e7b0d104b63211d31fa645dec"
+    },
+    {
+      "slide": 223,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Southern Neolithic ash mounds",
+      "image_id": "223-03",
+      "visual_label": "Prehistoric Ash Mound in Karnataka",
+      "file": "assets/images/223/03-prehistoric-ash-mound-in-karnataka.webp",
+      "image_url": "https://1.bp.blogspot.com/-aPOEdu_B1ic/Vn0tqWKwR7I/AAAAAAAAbMY/pf0mjS-hlzM/s1600/05%2BPrehistoric%2BAsh%2BMound%2BKappagallu.jpg",
+      "source_page": "https://karnatakatravel.blogspot.com/2016/05/prehistoric-ash-mounds-of-karnataka.html",
+      "source_title": "Journeys across Karnataka: Prehistoric Ash-mounds of Karnataka",
+      "width": 1080,
+      "height": 720,
+      "sha256": "27b6c4e74166837883ac99bdbb37569aea0ae0be20f3d537a0c62c21ebf0acb8"
+    },
+    {
+      "slide": 223,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Southern Neolithic ash mounds",
+      "image_id": "223-04",
+      "visual_label": "Neolithic Bull Petroglyph at Kappagallu",
+      "file": "assets/images/223/04-neolithic-bull-petroglyph-at-kappagallu.webp",
+      "image_url": "https://4.bp.blogspot.com/-Z5inTQZ2r90/Unc9bTwd3CI/AAAAAAAAU3s/SunGceX3l1g/s1600/10%2BKappagallu%2BSanganakallu%2BDolerite%2BDyke%2BRitual%2BBull.jpg",
+      "source_page": "https://karnatakatravel.blogspot.com/2013/12/prehistoric-petroglyphs-of-kappagallu.html",
+      "source_title": "Journeys across Karnataka: Prehistoric Petroglyphs of Kappagallu - part I",
+      "width": 1080,
+      "height": 720,
+      "sha256": "c15ff88d1765bc21de2cfda0d3fae07d7d2a81df5caa79da53b4ae9c748d4df7"
+    }
+  ]
+}

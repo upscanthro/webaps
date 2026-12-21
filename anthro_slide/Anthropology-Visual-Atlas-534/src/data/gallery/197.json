@@ -1,0 +1,71 @@
+{
+  "n": 197,
+  "paper": 1,
+  "unit": "11.3",
+  "topic": "Vital rates",
+  "title": "Fecundity and realised fertility",
+  "fossil": false,
+  "recap": "Davis and Blake organise intermediate variables. Bongaarts highlights unions, contraception, abortion and postpartum infecundability.",
+  "images": [
+    {
+      "slide": 197,
+      "paper": 1,
+      "unit": "11.3",
+      "slide_title": "Fecundity and realised fertility",
+      "image_id": "197-01",
+      "visual_label": "Proximate Determinants of Fertility",
+      "file": "assets/images/197/01-proximate-determinants-of-fertility.webp",
+      "image_url": "https://hanowell.github.io/uwsoc533a/images/proximate-fertility-factors.png",
+      "source_page": "https://hanowell.github.io/uwsoc533a/fertility-and-reproduction.html",
+      "source_title": "Chapter 5 Fertility and reproduction | UW SOC/CS&SS/CSDE 533 A Course Notes",
+      "width": 579,
+      "height": 850,
+      "sha256": "d166abe368ec101c84eb3f6596048749e2db904279e45621fb244ac3c4baaa88"
+    },
+    {
+      "slide": 197,
+      "paper": 1,
+      "unit": "11.3",
+      "slide_title": "Fecundity and realised fertility",
+      "image_id": "197-02",
+      "visual_label": "Pregnancy Probability by Age",
+      "file": "assets/images/197/02-pregnancy-probability-by-age.webp",
+      "image_url": "https://stat.ameba.jp/user_images/20231019/12/kazutom/b6/9a/p/o1446100215352903638.png",
+      "source_page": "https://ameblo.jp/kazutom/entry-12825144213.html",
+      "source_title": "何も原因がない38歳の女性が自然妊娠をトライする場合６割が半年で妊娠：根拠は | 両角 和人（生殖医療専門医）のブログ",
+      "width": 1080,
+      "height": 748,
+      "sha256": "8ea07498a38544493078c24f1ef39c7f9c478d9e734dd75eca7f64902057b8a5"
+    },
+    {
+      "slide": 197,
+      "paper": 1,
+      "unit": "11.3",
+      "slide_title": "Fecundity and realised fertility",
+      "image_id": "197-03",
+      "visual_label": "ART Cycle Selection and Pregnancy Outcomes Flowchart",
+      "file": "assets/images/197/03-art-cycle-selection-and-pregnancy-outcomes-flowchart.webp",
+      "image_url": "https://www.frontiersin.org/files/Articles/1460976/fendo-16-1460976-HTML-r1/image_m/fendo-16-1460976-g001.jpg",
+      "source_page": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2025.1460976/full",
+      "source_title": "Frontiers | Associations of maternal PM2.5 exposure with preterm birth and miscarriage in women undergoing in vitro fertilization: a retrospective cohort study",
+      "width": 714,
+      "height": 1000,
+      "sha256": "34ccce4443e0f95f04c833a3e3cb4c8b23f339628af490e26f0e7a57c30ef6d3"
+    },
+    {
+      "slide": 197,
+      "paper": 1,
+      "unit": "11.3",
+      "slide_title": "Fecundity and realised fertility",
+      "image_id": "197-04",
+      "visual_label": "Age-Related Decline in Female Fertility",
+      "file": "assets/images/197/04-age-related-decline-in-female-fertility.webp",
+      "image_url": "https://media.springernature.com/original/springer-static/image/art%3A10.1007%2Fs41969-021-00127-y/MediaObjects/41969_2021_127_Fig1_HTML.png?as=jpg",
+      "source_page": "https://www.springermedizin.at/fertilitaet-mythos-und-realitaet/18926880",
+      "source_title": "Fertilität – Mythos und Realität | springermedizin.at",
+      "width": 1080,
+      "height": 886,
+      "sha256": "6bd080267e4805d0ffded84badbd42ba0deb596f2b6c28d131360ef1243c9912"
+    }
+  ]
+}

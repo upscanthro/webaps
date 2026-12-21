@@ -1,0 +1,71 @@
+{
+  "n": 106,
+  "paper": 1,
+  "unit": "3",
+  "topic": "Economy",
+  "title": "Potlatch and public rank",
+  "fossil": false,
+  "recap": "At a Northwest Coast feast, guests witness claims to names and rights. A costly distribution can consolidate standing.",
+  "images": [
+    {
+      "slide": 106,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Potlatch and public rank",
+      "image_id": "106-01",
+      "visual_label": "Kwakwaka’wakw Ceremonial Feast Dish",
+      "file": "assets/images/106/01-kwakwakawakw-ceremonial-feast-dish.webp",
+      "image_url": "https://umistapotlatch.ca/img/labels/pano_3/plat_ceremoniel-feast_dish.jpg",
+      "source_page": "https://umistapotlatch.ca/visite-tour-eng.php?label=plat_ceremoniel-feast_dish&nojs=true&pano=3",
+      "source_title": "Virtual Tour | Living Tradition, The Kwakwaka'wakw Potlatch on the Northwest Coast",
+      "width": 1080,
+      "height": 805,
+      "sha256": "2cf9636d08a6ce7dcba2caf7caff7b61ce0d2c234e025d671a0641cfdac847d6"
+    },
+    {
+      "slide": 106,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Potlatch and public rank",
+      "image_id": "106-02",
+      "visual_label": "Haida Copper Plaque with Owl Crest",
+      "file": "assets/images/106/02-haida-copper-plaque-with-owl-crest.webp",
+      "image_url": "https://www.bgc.bard.edu/images/Copper_Featured-1.jpg%2C2000x2000",
+      "source_page": "https://www.bgc.bard.edu/research-forum/articles/326/copper-tawa-in-kwakwala",
+      "source_title": "Copper (`tłaḵwa in Kwak’wala) - Bard Graduate Center",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "382b029c944dc534ab0f962d1805d005ae27b057404abf752a331c40add57b95"
+    },
+    {
+      "slide": 106,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Potlatch and public rank",
+      "image_id": "106-03",
+      "visual_label": "Heiltsuk Big House Ceremony",
+      "file": "assets/images/106/03-heiltsuk-big-house-ceremony.webp",
+      "image_url": "https://heiltsuk.ca/public/images/hero_bg.webp",
+      "source_page": "https://heiltsuk.ca/",
+      "source_title": "Heiltsuk Nation — Haíɫzaqv | Heiltsuk Tribal Council",
+      "width": 1080,
+      "height": 544,
+      "sha256": "6ecc29c8c9a01fca71bed8cbea70dd8ed33a6b1e26ec943a9fb56310c1799d61"
+    },
+    {
+      "slide": 106,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Potlatch and public rank",
+      "image_id": "106-04",
+      "visual_label": "Kwakiutl Bridal Group at Potlatch Ceremony",
+      "file": "assets/images/106/04-kwakiutl-bridal-group-at-potlatch-ceremony.webp",
+      "image_url": "https://ea.fflch.usp.br/sites/ea.fflch.usp.br/files/inline-images/Edward_S._Curtis%2C_Kwakiutl_bridal_group%2C_British_Columbia%2C_1914_%28published_version%29.jpg",
+      "source_page": "https://ea.fflch.usp.br/obra/ensaio-sobre-dadiva",
+      "source_title": "Ensaio sobre a dádiva | Enciclopédia de Antropologia",
+      "width": 936,
+      "height": 747,
+      "sha256": "08bd47ebfb83c745e3d0199faa39f07ef884b3d2b26733d625018138ad47ba10"
+    }
+  ]
+}

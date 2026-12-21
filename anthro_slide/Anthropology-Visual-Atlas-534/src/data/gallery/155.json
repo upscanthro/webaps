@@ -1,0 +1,71 @@
+{
+  "n": 155,
+  "paper": 1,
+  "unit": "9.1",
+  "topic": "Human genetics methods",
+  "title": "What does a genetic marker measure?",
+  "fossil": false,
+  "recap": "Choose the scale first. A karyotype can reveal a large rearrangement while a single-base change may remain invisible.",
+  "images": [
+    {
+      "slide": 155,
+      "paper": 1,
+      "unit": "9.1",
+      "slide_title": "What does a genetic marker measure?",
+      "image_id": "155-01",
+      "visual_label": "Gel Electrophoresis of Protein Samples",
+      "file": "assets/images/155/01-gel-electrophoresis-of-protein-samples.webp",
+      "image_url": "https://www.solumbokvennen.no/cdn/shop/files/lab_38str.jpg?v=1712142676&width=962",
+      "source_page": "https://www.solumbokvennen.no/products/vg2-kjemiprosess-og-laboratoriefag-kpl02-01",
+      "source_title": "Vg2 kjemiprosess- og laboratoriefag (KPL02‑01)",
+      "width": 962,
+      "height": 768,
+      "sha256": "4b7df6aefd15dc4438c6905c424af0bd30f87d8e8b772f0b81446595d45a93b8"
+    },
+    {
+      "slide": 155,
+      "paper": 1,
+      "unit": "9.1",
+      "slide_title": "What does a genetic marker measure?",
+      "image_id": "155-02",
+      "visual_label": "ABO Blood Typing Slide Test",
+      "file": "assets/images/155/02-abo-blood-typing-slide-test.webp",
+      "image_url": "https://2.bp.blogspot.com/-C53q3boR95I/V_x78TdEzrI/AAAAAAAAANo/UihIES1Y2dIMzHErwNmLY85NpqcLNF4VgCLcB/s1600/golongan%2Bgendut.jpg",
+      "source_page": "https://laboratoriumanaliskesehatan.blogspot.com/2016/10/macam-macam-golongan-darah-pada-manusia.html",
+      "source_title": "Laboratorium Analis Kesehatan: Macam-Macam Golongan Darah pada Manusia",
+      "width": 1024,
+      "height": 768,
+      "sha256": "b190ebf974c3cd2bac16a16bd59d10e597babdb5e8274e470f265a4bca9458a7"
+    },
+    {
+      "slide": 155,
+      "paper": 1,
+      "unit": "9.1",
+      "slide_title": "What does a genetic marker measure?",
+      "image_id": "155-03",
+      "visual_label": "Human Male G-Banded Karyotype",
+      "file": "assets/images/155/03-human-male-g-banded-karyotype.webp",
+      "image_url": "https://manula.r.sizr.io/large/user/3235/img/karyotype.jpg",
+      "source_page": "https://www.manula.com/manuals/cibmtr/fim/1/en/topic/karyotyping",
+      "source_title": "Karyotyping - Forms Instruction Manual - 1",
+      "width": 1000,
+      "height": 750,
+      "sha256": "2ee385227095ca088cfbd80ea03df256ba7f37ecf5ab10ab4ee51f93ffc4b52a"
+    },
+    {
+      "slide": 155,
+      "paper": 1,
+      "unit": "9.1",
+      "slide_title": "What does a genetic marker measure?",
+      "image_id": "155-04",
+      "visual_label": "PCA of Cowpea Mini-Core Genetic Structure",
+      "file": "assets/images/155/04-pca-of-cowpea-mini-core-genetic-structure.webp",
+      "image_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-018-34555-9/MediaObjects/41598_2018_34555_Fig4_HTML.png",
+      "source_page": "https://www.nature.com/articles/s41598-018-34555-9",
+      "source_title": "Genetic diversity and population structure of a mini-core subset from the world cowpea (Vigna unguiculata (L.) Walp.) germplasm collection | Scientific Reports",
+      "width": 685,
+      "height": 567,
+      "sha256": "909b2784899bc86c255dec3b6bfc6f1c62e1dc151fad11f3e39cc7cb391889ed"
+    }
+  ]
+}

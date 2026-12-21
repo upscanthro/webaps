@@ -1,0 +1,71 @@
+{
+  "n": 61,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Homo floresiensis",
+  "fossil": true,
+  "recap": "Island dwarfism and descent from an earlier small-bodied population remain competing explanations. Fossil and tool ranges differ.",
+  "images": [
+    {
+      "slide": 61,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo floresiensis",
+      "image_id": "061-01",
+      "visual_label": "Comparative Skull Morphology of Homo Specimens",
+      "file": "assets/images/061/01-comparative-skull-morphology-of-homo-specimens.webp",
+      "image_url": "https://static.archaeologie-online.de/fileadmin/_processed_/7/9/csm_homo_floresiensis_abb-1_a250c53d03.jpg",
+      "source_page": "https://www.archaeologie-online.de/nachrichten/homo-floresiensis-doch-eine-eigene-species-2317/",
+      "source_title": "Homo floresiensis doch eine eigene Species | Nachricht @ Archäologie Online",
+      "width": 1080,
+      "height": 881,
+      "sha256": "b56b47d22d6c4a0e5dc4d9352392c2eddaf3cc2eeb63ad91660f3289eebd6eb5"
+    },
+    {
+      "slide": 61,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo floresiensis",
+      "image_id": "061-02",
+      "visual_label": "Archaeological Excavation in Liang Bua Cave",
+      "file": "assets/images/061/02-archaeological-excavation-in-liang-bua-cave.webp",
+      "image_url": "https://www.adventureindonesia.com/komodo/mt-content/uploads/2018/10/liang-bua-flores.jpg",
+      "source_page": "https://adventureindonesia.com/komodo/blog/liang-bua.html",
+      "source_title": "Liang Bua | Komodo Island Tour Package",
+      "width": 750,
+      "height": 500,
+      "sha256": "911d4184ad2034aa5dcd4c3b3f5581a8f25b6fd14bbe0c12ce93d3cca78674b3"
+    },
+    {
+      "slide": 61,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo floresiensis",
+      "image_id": "061-03",
+      "visual_label": "LB1 Foot Compared to Modern Human Foot",
+      "file": "assets/images/061/03-lb1-foot-compared-to-modern-human-foot.webp",
+      "image_url": "https://media.australian.museum/media/dd/images/LB1foot_human.15f9ec6.width-1600.b9c7c57.jpg",
+      "source_page": "https://australian.museum/learn/science/human-evolution/homo-floresiensis/",
+      "source_title": "Homo floresiensis - The Australian Museum",
+      "width": 1080,
+      "height": 810,
+      "sha256": "5c03fad54efc6e6b3e6c82b7648d396a09ec199f6f06e3901c7395dba532e0e3"
+    },
+    {
+      "slide": 61,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo floresiensis",
+      "image_id": "061-04",
+      "visual_label": "Biogeographical Boundaries in Island Southeast Asia",
+      "file": "assets/images/061/04-biogeographical-boundaries-in-island-southeast-asia.webp",
+      "image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fnature16448/MediaObjects/41586_2016_BFnature16448_Fig1_HTML.jpg",
+      "source_page": "https://www.nature.com/articles/nature16448",
+      "source_title": "Earliest hominin occupation of Sulawesi, Indonesia | Nature",
+      "width": 844,
+      "height": 564,
+      "sha256": "3bab68de176157b8348a25068fc654fb38384e0d6bb397e07d4cb5e9bbf69f21"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 315,
+  "paper": 2,
+  "unit": "7.3",
+  "topic": "Identity and conflict",
+  "title": "Statehood and territorial autonomy",
+  "fossil": false,
+  "recap": "A new state and a territorial council allocate different powers. Compare representation, finance and safeguards for other residents.",
+  "images": [
+    {
+      "slide": 315,
+      "paper": 2,
+      "unit": "7.3",
+      "slide_title": "Statehood and territorial autonomy",
+      "image_id": "315-01",
+      "visual_label": "Tribal Statehood Rally",
+      "file": "assets/images/315/01-tribal-statehood-rally.webp",
+      "image_url": "https://theindiantribal.com/wp-content/uploads/2021/10/statehood-finally.jpg",
+      "source_page": "https://theindiantribal.com/2021/10/25/statehood-finally/",
+      "source_title": "After A Long Haul, Statehood Finally For Jharkhand - The Indian Tribal",
+      "width": 1080,
+      "height": 540,
+      "sha256": "06013366a00ed3ceb23db3f29461e5bdb8bbd90b8c72fb2559464646aa0aa7f3"
+    },
+    {
+      "slide": 315,
+      "paper": 2,
+      "unit": "7.3",
+      "slide_title": "Statehood and territorial autonomy",
+      "image_id": "315-02",
+      "visual_label": "Telangana Sagara Haram Protest",
+      "file": "assets/images/315/02-telangana-sagara-haram-protest.webp",
+      "image_url": "https://2.bp.blogspot.com/-XaC2x7TnzOw/UGlWFisS34I/AAAAAAAAAiY/TKMdOfnYYd4/s1600/30march1.jpg",
+      "source_page": "https://telanganaagitations.blogspot.com/2012/10/telangana-march-sagara-haram.html",
+      "source_title": "AGITATION OF TELANGANA: Telangana March (Sagara Haram)",
+      "width": 580,
+      "height": 387,
+      "sha256": "f6be480f6abafe5009151f4d7b1f8576e1a265aef710abe76f3cdd90f207946c"
+    },
+    {
+      "slide": 315,
+      "paper": 2,
+      "unit": "7.3",
+      "slide_title": "Statehood and territorial autonomy",
+      "image_id": "315-03",
+      "visual_label": "Bodoland Territorial Region Map",
+      "file": "assets/images/315/03-bodoland-territorial-region-map.webp",
+      "image_url": "https://i0.wp.com/iaspoint.com/wp-content/uploads/2023/02/bodoland-territorial-region-btr.png?fit=1200%2C675&ssl=1",
+      "source_page": "https://iaspoint.com/bodoland-territorial-region-btr/",
+      "source_title": "Bodoland Territorial Region (BTR) | IASPOINT",
+      "width": 1080,
+      "height": 608,
+      "sha256": "501c6f83928fbf2e2efb6c1ed5b1043e17e4c5e5fb651bfdad58a0e1d3824614"
+    },
+    {
+      "slide": 315,
+      "paper": 2,
+      "unit": "7.3",
+      "slide_title": "Statehood and territorial autonomy",
+      "image_id": "315-04",
+      "visual_label": "Signing of the Bodo Peace Accord 2020",
+      "file": "assets/images/315/04-signing-of-the-bodo-peace-accord-2020.webp",
+      "image_url": "https://i0.wp.com/nenow.in/wp-content/uploads/2020/01/Bodo-Accord-2020.jpg?resize=1024%2C576&ssl=1",
+      "source_page": "https://nenow.in/north-east-news/assam/bodo-peace-accord-2020-journey-from-autonomous-council-to-a-territorial-region.html",
+      "source_title": "Bodo Peace Accord 2020: Journey from Autonomous Council to a Territorial Region",
+      "width": 1024,
+      "height": 576,
+      "sha256": "c9441d29d57f7c62ef019ffea7f664b4e050d9b19fb02316936536fbae6330dc"
+    }
+  ]
+}

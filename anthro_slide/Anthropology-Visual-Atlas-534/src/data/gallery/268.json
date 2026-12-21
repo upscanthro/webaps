@@ -1,0 +1,71 @@
+{
+  "n": 268,
+  "paper": 2,
+  "unit": "4",
+  "topic": "Indian anthropology",
+  "title": "Guha, Sarkar and Karve",
+  "fossil": false,
+  "recap": "Karve’s 1953 Kinship Organization in India mapped regional differences through terminology, marriage and family organisation.",
+  "images": [
+    {
+      "slide": 268,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Guha, Sarkar and Karve",
+      "image_id": "268-01",
+      "visual_label": "Cephalometer Head-Measuring Caliper",
+      "file": "assets/images/268/01-cephalometer-head-measuring-caliper.webp",
+      "image_url": "https://s.alicdn.com/%40sc04/kf/S7bf9ce8b908d4ff39db3cbab986d4870D/Wholesale-Bertillon-Cephalometer-Head-Measuring-Caliper-Traditional-Head-Measurement-with-a-Spreading-Caliper-by-Surgicon.jpg",
+      "source_page": "https://www.alibaba.com/showroom/cephalometer.html",
+      "source_title": "Order Online Cephalometer Non-Calibrated & Surgical Precision | Alibaba.com",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "556129e8cad9a83954a349c49b459a0348f060390ca5ec670f91491928530560"
+    },
+    {
+      "slide": 268,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Guha, Sarkar and Karve",
+      "image_id": "268-02",
+      "visual_label": "S.S. Sarkar’s Racial Classification of India",
+      "file": "assets/images/268/02-s-s-sarkars-racial-classification-of-india.webp",
+      "image_url": "https://imgv2-2-f.scribdassets.com/img/document/385412028/original/79b327f143/1?v=1",
+      "source_page": "https://www.scribd.com/document/385412028/Indian-Races",
+      "source_title": "Racial Classification of India by S.S. Sarkar | PDF | Biological Anthropology | Race (Human Categorization)",
+      "width": 750,
+      "height": 1000,
+      "sha256": "4a6949b9bd8a6d92d438a7c7b4df91545aab6fe0cf3eaa9b5e90a7258ef943ac"
+    },
+    {
+      "slide": 268,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Guha, Sarkar and Karve",
+      "image_id": "268-03",
+      "visual_label": "Early Anthropological Research at the Kaiser Wilhelm Institute",
+      "file": "assets/images/268/03-early-anthropological-research-at-the-kaiser-wilhelm-i.webp",
+      "image_url": "https://journals.openedition.org/rhsh/docannexe/image/7670/img-1-small580.jpg",
+      "source_page": "https://journals.openedition.org/rhsh/7670",
+      "source_title": "Indian Sociology and Anthropology Between a Decolonising Quest and the West",
+      "width": 580,
+      "height": 448,
+      "sha256": "c1f901d06f2bc74a0cd138b4ecf0af4021374aea7031fb0036cfa3027c3e0f52"
+    },
+    {
+      "slide": 268,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Guha, Sarkar and Karve",
+      "image_id": "268-04",
+      "visual_label": "India Regional Map",
+      "file": "assets/images/268/04-india-regional-map.webp",
+      "image_url": "https://bubo.org/images/stories/maps/India-Regions-and-States1.jpg",
+      "source_page": "https://bubo.org/india.html",
+      "source_title": "India",
+      "width": 1064,
+      "height": 1000,
+      "sha256": "1cafef8867eb703d1eee78f5f32b5dd606418a4c311fdea47a209dd3f022faed"
+    }
+  ]
+}

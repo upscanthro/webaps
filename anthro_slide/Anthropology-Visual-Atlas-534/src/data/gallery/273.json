@@ -1,0 +1,71 @@
+{
+  "n": 273,
+  "paper": 2,
+  "unit": "5.1",
+  "topic": "Village studies",
+  "title": "What a village plan reveals",
+  "fossil": false,
+  "recap": "A settlement map can expose segregation. Trace temple access, markets and commuting to see ties beyond the boundary.",
+  "images": [
+    {
+      "slide": 273,
+      "paper": 2,
+      "unit": "5.1",
+      "slide_title": "What a village plan reveals",
+      "image_id": "273-01",
+      "visual_label": "Kunkeri Village Hamlet Map",
+      "file": "assets/images/273/01-kunkeri-village-hamlet-map.webp",
+      "image_url": "https://journals.sagepub.com/cms/10.1177/0260107918776563/asset/2232be77-217e-4ef4-9d6f-336fd0b24028/assets/images/large/10.1177_0260107918776563-fig2.jpg",
+      "source_page": "https://journals.sagepub.com/doi/10.1177/0260107918776563",
+      "source_title": "Mass Migration from Rural India: A Restudy of Kunkeri Village in Konkan, Maharashtra, 1961–1987–2017 - Kalyani Vartak, Chinmay Tumbe, Amita Bhide, 2019",
+      "width": 644,
+      "height": 1000,
+      "sha256": "bdf444fdca8a0d26c20dc863bd2ff5d2a495fac97f9502c4eee0b262e42cee58"
+    },
+    {
+      "slide": 273,
+      "paper": 2,
+      "unit": "5.1",
+      "slide_title": "What a village plan reveals",
+      "image_id": "273-02",
+      "visual_label": "Community Water Pump in Rural Bihar",
+      "file": "assets/images/273/02-community-water-pump-in-rural-bihar.webp",
+      "image_url": "https://www.onedrop.org/workspace/uploads/site/she1-fetching-water-en-1551365337.jpg",
+      "source_page": "https://www.onedrop.org/en/stories/story-of-geeta-devi/",
+      "source_title": "The story of Geeta Devi and her new latrine | One Drop foundation",
+      "width": 1080,
+      "height": 720,
+      "sha256": "1ec22519fe59c0698a5a4ba3f42ec838d151c54c4e388cc1228813dff1341b1d"
+    },
+    {
+      "slide": 273,
+      "paper": 2,
+      "unit": "5.1",
+      "slide_title": "What a village plan reveals",
+      "image_id": "273-03",
+      "visual_label": "Village Social Maps",
+      "file": "assets/images/273/03-village-social-maps.webp",
+      "image_url": "https://datajourney.akvo.org/hs-fs/hubfs/Maps.jpg?name=Maps.jpg&width=850",
+      "source_page": "https://datajourney.akvo.org/blog/the-importance-of-end-user-feedback-in-development-aid",
+      "source_title": "The importance of end-user feedback in development aid",
+      "width": 850,
+      "height": 524,
+      "sha256": "1d48cf163aab1935c5354980c1d6ac296d3ae4caff73a5984bede6f15ed0b97a"
+    },
+    {
+      "slide": 273,
+      "paper": 2,
+      "unit": "5.1",
+      "slide_title": "What a village plan reveals",
+      "image_id": "273-04",
+      "visual_label": "Dalit Women’s Temple Entry in Amlihal",
+      "file": "assets/images/273/04-dalit-womens-temple-entry-in-amlihal.webp",
+      "image_url": "https://media.assettype.com/thequint%2F2022-06%2F1dc5a966-4501-4de1-aa0c-d23311b8ac73%2FDalit_Women_Yadgir_Temple_1200.jpg?auto=format%2Ccompress&fmt=webp&w=1200&width=720",
+      "source_page": "https://www.thequint.com/news/india/dalit-women-enter-hanuman-temple-with-police-help-despite-protests-from-upper-caste-hindus",
+      "source_title": "‘Had To Be Brave’: Five Dalit Women Defy Barriers To Enter a Temple in Karnataka",
+      "width": 750,
+      "height": 422,
+      "sha256": "f95549784063e95f78870fdb0414e5471d8a9b3ceeb33f309e056fa9f32260f6"
+    }
+  ]
+}

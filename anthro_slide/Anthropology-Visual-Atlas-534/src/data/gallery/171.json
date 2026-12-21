@@ -1,0 +1,71 @@
+{
+  "n": 171,
+  "paper": 1,
+  "unit": "9.5",
+  "topic": "Human variation",
+  "title": "Where racial typologies fail",
+  "fossil": false,
+  "recap": "Human variation reflects migration, selection and shared descent. A few visible traits cannot delimit discrete biological races.",
+  "images": [
+    {
+      "slide": 171,
+      "paper": 1,
+      "unit": "9.5",
+      "slide_title": "Where racial typologies fail",
+      "image_id": "171-01",
+      "visual_label": "Distribution of Genetic Variation Among Continental Populations",
+      "file": "assets/images/171/01-distribution-of-genetic-variation-among-continental-po.webp",
+      "image_url": "https://figures.academia-assets.com/33524521/figure_010.jpg",
+      "source_page": "https://www.academia.edu/6828675/Introduction_to_Population_Genetics",
+      "source_title": "(PDF) Introduction to Population Genetics",
+      "width": 1080,
+      "height": 715,
+      "sha256": "3e0dac4ef740fd09ac2d9394334535bbf39ca8f54d989f1432df5ce04b9c0429"
+    },
+    {
+      "slide": 171,
+      "paper": 1,
+      "unit": "9.5",
+      "slide_title": "Where racial typologies fail",
+      "image_id": "171-02",
+      "visual_label": "Global Skin Pigmentation Map",
+      "file": "assets/images/171/02-global-skin-pigmentation-map.webp",
+      "image_url": "https://alabamasolutions.weebly.com/uploads/1/4/0/5/14058933/melanin-map_orig.png",
+      "source_page": "https://alabamasolutions.weebly.com/solutions/equality-justice-solutions",
+      "source_title": "Alabama's Creative Problem Solving Blog - Alabama Solutions, a grassroots movement",
+      "width": 1080,
+      "height": 766,
+      "sha256": "c577de1fc3a35ad642a655a3d6d5b074afe9591f5f1a2a386439beee10ea7595"
+    },
+    {
+      "slide": 171,
+      "paper": 1,
+      "unit": "9.5",
+      "slide_title": "Where racial typologies fail",
+      "image_id": "171-03",
+      "visual_label": "Global Blood Type Distribution",
+      "file": "assets/images/171/03-global-blood-type-distribution.webp",
+      "image_url": "https://thealevelbiologist.co.uk/images/blood_group_distribution_map.jpg",
+      "source_page": "https://thealevelbiologist.co.uk/genetics-control-homestasis/population-genetics-and-epigenetics/",
+      "source_title": "Population genetics and epigenetics | The A Level Biologist - Your Hub",
+      "width": 925,
+      "height": 859,
+      "sha256": "f827e839fc446cef0a694c065fad4cf57d054f77fb3ef4b914b3c32ae2028391"
+    },
+    {
+      "slide": 171,
+      "paper": 1,
+      "unit": "9.5",
+      "slide_title": "Where racial typologies fail",
+      "image_id": "171-04",
+      "visual_label": "PCA of Modern Human Populations",
+      "file": "assets/images/171/04-pca-of-modern-human-populations.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Principal_component_analysis_of_modern_human_populations.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3APrincipal_component_analysis_of_modern_human_populations.jpg",
+      "source_title": "File:Principal component analysis of modern human populations.jpg - Wikimedia Commons",
+      "width": 1027,
+      "height": 1000,
+      "sha256": "b4fa0350d8ad28dd95c4537065ae43c984d9283ce61cafeca4b2a5697c4bd1ce"
+    }
+  ]
+}

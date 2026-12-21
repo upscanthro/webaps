@@ -1,0 +1,71 @@
+{
+  "n": 154,
+  "paper": 1,
+  "unit": "9.1",
+  "topic": "Human genetics methods",
+  "title": "Twins and heritability",
+  "fossil": false,
+  "recap": "Illustrative Falconer estimate = 2 × (0.8 − 0.5). It describes variation in this population and environment.",
+  "images": [
+    {
+      "slide": 154,
+      "paper": 1,
+      "unit": "9.1",
+      "slide_title": "Twins and heritability",
+      "image_id": "154-01",
+      "visual_label": "Zygosity Classifications for Multiple Births",
+      "file": "assets/images/154/01-zygosity-classifications-for-multiple-births.webp",
+      "image_url": "https://cdn.fastpixel.io/fp/ret_img%2Bv_9579%2Bw_499%2Bh_676%2Bq_glossy%2Bto_webp/icombo.org%2Fwp-content%2Fuploads%2F2023%2F10%2Fzygosity-for-HOMs.png",
+      "source_page": "https://icombo.org/zygosity-for-higher-order-multiples/",
+      "source_title": "Zygosity for higher order multiples - International Council of Multiple Birth Organisations",
+      "width": 499,
+      "height": 676,
+      "sha256": "ea4da08d52f5687dba07803842c1b096acafc91590db6fd8197c8aece78b8e99"
+    },
+    {
+      "slide": 154,
+      "paper": 1,
+      "unit": "9.1",
+      "slide_title": "Twins and heritability",
+      "image_id": "154-02",
+      "visual_label": "Genetic Similarity Research Methods",
+      "file": "assets/images/154/02-genetic-similarity-research-methods.webp",
+      "image_url": "https://pub-images.revisiondojo.com/notes/e1395f96-344a-4b55-82a8-0f81b6ecdfd0.jpeg",
+      "source_page": "https://www.revisiondojo.com/ib/ib-psychology/ib-psychology-genetic-similarity/notes",
+      "source_title": "Notes for Genetic similarity - IB | RevisionDojo",
+      "width": 1080,
+      "height": 603,
+      "sha256": "8e1d5b213a68e144736fca925d4a562bab17c5965b5ea311c6c929af96513863"
+    },
+    {
+      "slide": 154,
+      "paper": 1,
+      "unit": "9.1",
+      "slide_title": "Twins and heritability",
+      "image_id": "154-03",
+      "visual_label": "Twin Concordance Rates for Psychiatric Disorders",
+      "file": "assets/images/154/03-twin-concordance-rates-for-psychiatric-disorders.webp",
+      "image_url": "https://static.wixstatic.com/media/197113_e7350909fdd54ce3a433380bf3e97bea~mv2.jpg/v1/fill/w_515%2Ch_399%2Cal_c%2Cq_80%2Cenc_avif%2Cquality_auto/197113_e7350909fdd54ce3a433380bf3e97bea~mv2.jpg",
+      "source_page": "https://www.consejomexicanodeneurociencias.org/post/genes-vs-entorno-o-genes-y-entorno",
+      "source_title": "Genes vs Entorno o Genes y Entorno",
+      "width": 515,
+      "height": 399,
+      "sha256": "28cfe9f4e241e362e573b6abfc5fd10c48d3643c5570a5206e4d7daaae6e6f48"
+    },
+    {
+      "slide": 154,
+      "paper": 1,
+      "unit": "9.1",
+      "slide_title": "Twins and heritability",
+      "image_id": "154-04",
+      "visual_label": "Lung Function Correlations in CF Twin and Sibling Pairs",
+      "file": "assets/images/154/04-lung-function-correlations-in-cf-twin-and-sibling-pair.webp",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/64b8/2948620/b4bd93343a77/nihms-208129-f0002.jpg",
+      "source_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2948620/",
+      "source_title": "Quantification of the Relative Contribution of Environmental and Genetic Factors to Variation in Cystic Fibrosis Lung Function - PMC",
+      "width": 599,
+      "height": 600,
+      "sha256": "87a6128eaf6ce8642bac57a3d480ed46a79353d0dfa8bfb95433288640e02540"
+    }
+  ]
+}

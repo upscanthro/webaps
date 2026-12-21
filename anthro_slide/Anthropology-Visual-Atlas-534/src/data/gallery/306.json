@@ -1,0 +1,71 @@
+{
+  "n": 306,
+  "paper": 2,
+  "unit": "7.1",
+  "topic": "Safeguards and implementation",
+  "title": "Backward classes and recognition",
+  "fossil": false,
+  "recap": "Distinguish the central SEBC list from state lists for state purposes. The 105th Amendment clarified the latter power.",
+  "images": [
+    {
+      "slide": 306,
+      "paper": 2,
+      "unit": "7.1",
+      "slide_title": "Backward classes and recognition",
+      "image_id": "306-01",
+      "visual_label": "Submission of the Mandal Commission Report",
+      "file": "assets/images/306/01-submission-of-the-mandal-commission-report.webp",
+      "image_url": "https://cdn.thewire.in/wp-content/uploads/2018/08/24155349/Mandal-Commission.jpg",
+      "source_page": "https://m.thewire.in/article/caste/remembering-b-p-mandal-the-man-behind-indias-silent-revolution",
+      "source_title": "Remembering B.P. Mandal, the Man Behind India’s Silent Revolution - The Wire",
+      "width": 650,
+      "height": 455,
+      "sha256": "6a736e7925dcb1f2aed517ea0e155a1bdec60c7b4996276b78311b378a6e046a"
+    },
+    {
+      "slide": 306,
+      "paper": 2,
+      "unit": "7.1",
+      "slide_title": "Backward classes and recognition",
+      "image_id": "306-02",
+      "visual_label": "Anti-Mandal Commission Student Protest",
+      "file": "assets/images/306/02-anti-mandal-commission-student-protest.webp",
+      "image_url": "https://i0.wp.com/dibakardutta.in/wp-content/uploads/2024/08/students-protest-mandal-commission.jpg?ssl=1",
+      "source_page": "https://dibakardutta.in/anti-mandal-commission-obc-reservation-student-protests-explained/",
+      "source_title": "Explained: Mandal Commission report and the anti-reservation protests of 1990",
+      "width": 700,
+      "height": 400,
+      "sha256": "5d3cb8e3e896577726d36a63a26f2b9836622e4b155dc000cd1654ca4c4f4e9c"
+    },
+    {
+      "slide": 306,
+      "paper": 2,
+      "unit": "7.1",
+      "slide_title": "Backward classes and recognition",
+      "image_id": "306-03",
+      "visual_label": "National Commission for Backward Classes Office Signboard",
+      "file": "assets/images/306/03-national-commission-for-backward-classes-office-signbo.webp",
+      "image_url": "https://img.etimg.com/thumb/width-1600%2Cheight-900%2Cimgsize-12452%2Cresizemode-75%2Cmsid-107371027/news/india/ncbc-summons-west-bengal-chief-secretary.jpg",
+      "source_page": "https://m.economictimes.com/news/india/ncbc-summons-west-bengal-chief-secretary/articleshow/107371027.cms",
+      "source_title": "NCBC summons West Bengal chief secretary - The Economic Times",
+      "width": 1080,
+      "height": 608,
+      "sha256": "2c27221dda7e5513bf4cca5c092be3b3f84c01a2acbc68b07ab8edf40189bd8f"
+    },
+    {
+      "slide": 306,
+      "paper": 2,
+      "unit": "7.1",
+      "slide_title": "Backward classes and recognition",
+      "image_id": "306-04",
+      "visual_label": "Rajya Sabha Debates OBC Quota Amendment Bill",
+      "file": "assets/images/306/04-rajya-sabha-debates-obc-quota-amendment-bill.webp",
+      "image_url": "https://assets.telegraphindia.com/telegraph/2021/Aug/1628673707_untitled-design-2021-08-11t145048-791.jpg",
+      "source_page": "https://www.telegraphindia.com/india/rajya-sabha-debates-constitution-amendment-bill-on-obc-quota/cid/1826139",
+      "source_title": "Rajya Sabha | Rajya Sabha debates Constitution amendment bill on OBC quota - Telegraph India",
+      "width": 900,
+      "height": 506,
+      "sha256": "4fe0696700c7847fb1a4e17a1e94d08a5cd15b121016891fb2426d2bf71b8715"
+    }
+  ]
+}

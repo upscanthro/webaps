@@ -1,0 +1,71 @@
+{
+  "n": 254,
+  "paper": 2,
+  "unit": "3.2",
+  "topic": "Caste",
+  "title": "Three readings of caste",
+  "fossil": false,
+  "recap": "Purity rankings, economic class and political authority can point in different directions within a single settlement.",
+  "images": [
+    {
+      "slide": 254,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "Three readings of caste",
+      "image_id": "254-01",
+      "visual_label": "Portrait of G.S. Ghurye",
+      "file": "assets/images/254/01-portrait-of-g-s-ghurye.webp",
+      "image_url": "https://hi-static.z-dn.net/files/d44/0b043d308913840192829bd8be9b5abd.jpg",
+      "source_page": "https://brainly.in/question/47910115",
+      "source_title": "drawing of GS ghuryeplease give ma a hand made drawing pleeeaaassseee it's important for me​ - Brainly.in",
+      "width": 399,
+      "height": 619,
+      "sha256": "babd5a4eec3117171c77bd57bd6ce7fec7772c301ea627ba510b86208d570f14"
+    },
+    {
+      "slide": 254,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "Three readings of caste",
+      "image_id": "254-02",
+      "visual_label": "Louis Dumont at a Cultural Exhibition",
+      "file": "assets/images/254/02-louis-dumont-at-a-cultural-exhibition.webp",
+      "image_url": "https://www.abc.com.py/resizer/v2/MDNJS7NVRJGJVHUOO5CXT65LQU.jpg?auth=c1a3ce94689b2603397d4ea899a9973443cb94e9378bcfca8a6e734bc5650ff7&smart=true&width=770",
+      "source_page": "https://www.abc.com.py/edicion-impresa/suplementos/cultural/2023/11/05/todos-somos-calvinistas/",
+      "source_title": "Todos somos calvinistas - Cultural - ABC Color",
+      "width": 770,
+      "height": 541,
+      "sha256": "8be8faaf855463c8e7b9804e245fd0213b99fa81a5dae329df6db775335c3f5d"
+    },
+    {
+      "slide": 254,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "Three readings of caste",
+      "image_id": "254-03",
+      "visual_label": "André Béteille: Scholar in His Study",
+      "file": "assets/images/254/03-andre-beteille-scholar-in-his-study.webp",
+      "image_url": "https://thepolity.co.in/uploads/blog_big_image/25-02-2026_17-22-28.jpg",
+      "source_page": "https://thepolity.co.in/article/279",
+      "source_title": "André Béteille: An unconventional sociologist",
+      "width": 750,
+      "height": 450,
+      "sha256": "0121bb663b714c3c2b6c48e083f5371b5c23eacc42de2ec2cf5dbba47f4a8600"
+    },
+    {
+      "slide": 254,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "Three readings of caste",
+      "image_id": "254-04",
+      "visual_label": "Monsoon Field Labour under MGNREGA",
+      "file": "assets/images/254/04-monsoon-field-labour-under-mgnrega.webp",
+      "image_url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202506/why-a-calcutta-court-ordered-the-centre-to-release-mgnrega-funds-195323909-16x9_0.png?VersionId=c_J6XraBvyb0hsIcB0AM5S1_0IWtuC1D&size=690%3A388",
+      "source_page": "https://www.indiatoday.in/amp/india-today-insight/story/why-a-calcutta-court-ordered-the-centre-to-release-mgnrega-funds-2743240-2025-06-19",
+      "source_title": "Why a Calcutta court ordered the Centre to release MGNREGA funds - India Today",
+      "width": 1080,
+      "height": 608,
+      "sha256": "a4708d03b4c96738be57c88a9b2b32a9483291c6c5839b7de18e830fd4470d4c"
+    }
+  ]
+}

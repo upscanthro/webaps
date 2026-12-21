@@ -1,0 +1,71 @@
+{
+  "n": 82,
+  "paper": 1,
+  "unit": "1.8b",
+  "topic": "World prehistory",
+  "title": "Metals and exchange",
+  "fossil": false,
+  "recap": "Ore, fuel, slag and finished objects trace different stages. A metal object alone cannot establish local production.",
+  "images": [
+    {
+      "slide": 82,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Metals and exchange",
+      "image_id": "082-01",
+      "visual_label": "Copper Bead Assemblage from Havana Habitation Sites",
+      "file": "assets/images/082/01-copper-bead-assemblage-from-havana-habitation-sites.webp",
+      "image_url": "https://figures.academia-assets.com/118624927/figure_006.jpg",
+      "source_page": "https://www.academia.edu/124389940/Recognizing_Copper_Tool_Assemblages_at_Middle_Woodland_Havana_Habitation_Sites_Observations_on_Raw_Material_Sources_Assemblage_Content_and_Tool_Fabrication",
+      "source_title": "(PDF) Recognizing Copper Tool Assemblages at Middle Woodland Havana Habitation Sites: Observations on Raw Material Sources, Assemblage Content, and Tool Fabrication",
+      "width": 1080,
+      "height": 666,
+      "sha256": "ec968462f0de67c49ace7f9d410550563065fba4e14bb7049a9151bdda1f3b31"
+    },
+    {
+      "slide": 82,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Metals and exchange",
+      "image_id": "082-02",
+      "visual_label": "Prehistoric Smelting Furnace Diagram",
+      "file": "assets/images/082/02-prehistoric-smelting-furnace-diagram.webp",
+      "image_url": "https://attachments.academia-assets.com/markdown/115798312/img-20.jpeg",
+      "source_page": "https://www.academia.edu/120744829/Prehistoric_Copper_Mining_and_Smelting_in_Southeast_Asia_the_Evidence_from_Thailand_and_Laos",
+      "source_title": "(PDF) Prehistoric Copper Mining and Smelting in Southeast Asia: the Evidence from Thailand and Laos",
+      "width": 635,
+      "height": 523,
+      "sha256": "5a4a74f3fb6c1b6f8f2e8686962436469b0afed8fedac9fce119b75ba5de0a0e"
+    },
+    {
+      "slide": 82,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Metals and exchange",
+      "image_id": "082-03",
+      "visual_label": "Soapstone Moulds for Bronze Age Socketed Axes",
+      "file": "assets/images/082/03-soapstone-moulds-for-bronze-age-socketed-axes.webp",
+      "image_url": "https://bronser.w.uib.no/files/2022/07/B11924a-830x1024.jpg",
+      "source_page": "https://bronzes.w.uib.no/2022/01/27/stopeformer-b11924-a-og-b/",
+      "source_title": "Mould for socketed axe B11924 a og b – Bronzes",
+      "width": 811,
+      "height": 1000,
+      "sha256": "39c6eefa43b1022d045c9e0b234aac874ef9e600d9c1a01935b8d0f9d6a6d475"
+    },
+    {
+      "slide": 82,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Metals and exchange",
+      "image_id": "082-04",
+      "visual_label": "Siegerland Bloomery Furnace Diagram",
+      "file": "assets/images/082/04-siegerland-bloomery-furnace-diagram.webp",
+      "image_url": "https://figures.academia-assets.com/65680773/figure_014.jpg",
+      "source_page": "https://www.academia.edu/45114072/The_Siegerland_as_a_Mining_District_of_the_Iron_Age_Results_of_a_Long_Term_Project",
+      "source_title": "(PDF) The Siegerland as a Mining District of the Iron Age: Results of a Long-Term Project",
+      "width": 986,
+      "height": 626,
+      "sha256": "c54b0ba03a8a17807aab6678e87f3baf74a7e5782fe9778ebc853154e99937b1"
+    }
+  ]
+}

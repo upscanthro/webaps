@@ -1,0 +1,71 @@
+{
+  "n": 202,
+  "paper": 1,
+  "unit": "12",
+  "topic": "Applications",
+  "title": "Personal identification",
+  "fossil": false,
+  "recap": "A biological profile narrows the search. Comparing records can establish identity.",
+  "images": [
+    {
+      "slide": 202,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Personal identification",
+      "image_id": "202-01",
+      "visual_label": "Ridge endings and bifurcations",
+      "file": "assets/images/202/01-ridge-endings-and-bifurcations.webp",
+      "image_url": "https://slidetodoc.com/presentation_image_h/d86c3725fc4e63d9c2421f9722b6e73d/image-3.jpg",
+      "source_page": "https://slidetodoc.com/ridge-characteristics-minutiae-a-closer-look-at-fingerprints/",
+      "source_title": "RIDGE CHARACTERISTICS MINUTIAE A CLOSER LOOK AT FINGERPRINTS",
+      "width": 720,
+      "height": 540,
+      "sha256": "71472207d1f45d8dd4e4ede54cbc15753983e6a52f966e6b46ce2ae715631225"
+    },
+    {
+      "slide": 202,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Personal identification",
+      "image_id": "202-02",
+      "visual_label": "Compare dental records",
+      "file": "assets/images/202/02-compare-dental-records.webp",
+      "image_url": "https://www.tannlegetidende.no/image/article/2026/01/Forensic-dental-identification/Fig3.jpg",
+      "source_page": "https://www.tannlegetidende.no/article/2026/01/Forensic-dental-identification",
+      "source_title": "Forensic dental identification | Den norske tannlegeforenings Tidende",
+      "width": 1080,
+      "height": 510,
+      "sha256": "ba4dfb79fd1648ffe490829e2ca6f0734cee582fbd02aaf7c9aa7f16b0883689"
+    },
+    {
+      "slide": 202,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Personal identification",
+      "image_id": "202-03",
+      "visual_label": "Identify an implant on a radiograph",
+      "file": "assets/images/202/03-identify-an-implant-on-a-radiograph.webp",
+      "image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-022-16534-3/MediaObjects/41598_2022_16534_Fig1_HTML.png",
+      "source_page": "https://www.nature.com/articles/s41598-022-16534-3",
+      "source_title": "Automated identification of hip arthroplasty implants using artificial intelligence | Scientific Reports",
+      "width": 1046,
+      "height": 1000,
+      "sha256": "a9cd72d4e77c4aeaaaadf6a16bbc6c2a353c280b92e2d3c56449356f725d4ac8"
+    },
+    {
+      "slide": 202,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Personal identification",
+      "image_id": "202-04",
+      "visual_label": "Compare DNA peak patterns",
+      "file": "assets/images/202/04-compare-dna-peak-patterns.webp",
+      "image_url": "https://www.forensicsciencesimplified.org/dna/img/SInglesourcematch.png",
+      "source_page": "https://www.forensicsciencesimplified.org/dna/how.html",
+      "source_title": "DNA Evidence: How It’s Done",
+      "width": 1080,
+      "height": 518,
+      "sha256": "e1e548ea2779b2db216236cef47987f18511f702cbeda82109d629b952ecf469"
+    }
+  ]
+}

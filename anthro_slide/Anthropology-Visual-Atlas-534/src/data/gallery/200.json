@@ -1,0 +1,71 @@
+{
+  "n": 200,
+  "paper": 1,
+  "unit": "12",
+  "topic": "Applications",
+  "title": "Nutritional assessment",
+  "fossil": false,
+  "recap": "A seasonal diet history explains intake. Measurements, biochemical indicators and clinical signs test different consequences.",
+  "images": [
+    {
+      "slide": 200,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Nutritional assessment",
+      "image_id": "200-01",
+      "visual_label": "Child Weighing at Rural Health Clinic",
+      "file": "assets/images/200/01-child-weighing-at-rural-health-clinic.webp",
+      "image_url": "https://www.ambujafoundation.org/-/media/Project/AmbujaFoundation/ngo-rajasthan/highlights/raj-health.jpg",
+      "source_page": "https://www.ambujafoundation.org/ngo-rajasthan",
+      "source_title": "Top NGO in Rajasthan working for water, agriculture and skills",
+      "width": 456,
+      "height": 458,
+      "sha256": "c630154193f80875aaae6e1408d1b1d5e3e0c620b44598d2b0086089f7e8bba8"
+    },
+    {
+      "slide": 200,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Nutritional assessment",
+      "image_id": "200-02",
+      "visual_label": "Anemia Screening with Digital Haemoglobinometer",
+      "file": "assets/images/200/02-anemia-screening-with-digital-haemoglobinometer.webp",
+      "image_url": "https://media.path.org/images/Hero_image_IGqVjMl.max-1200x800.jpg",
+      "source_page": "https://www.path.org/our-impact/articles/reducing-the-burden-of-anemia-through-screening-innovations/",
+      "source_title": "Reducing the burden of anemia through screening innovations | PATH",
+      "width": 1066,
+      "height": 800,
+      "sha256": "2a8c38674e0e90e08c0c854d0a7e012901fc3ccf80ab8dfad00e11a9fd9068e0"
+    },
+    {
+      "slide": 200,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Nutritional assessment",
+      "image_id": "200-03",
+      "visual_label": "Portion Estimation Tools for Home-Based Dietary Recalls",
+      "file": "assets/images/200/03-portion-estimation-tools-for-home-based-dietary-recall.webp",
+      "image_url": "https://rtipress.scholasticahq.com/article/24584-field-interviewer-administered-dietary-recalls-in-participants-homes-a-feasibility-study-using-the-us-department-of-agriculture-s-automated-multiple/attachment/62472.png",
+      "source_page": "https://rtipress.scholasticahq.com/article/24584-field-interviewer-administered-dietary-recalls-in-participants-homes-a-feasibility-study-using-the-us-department-of-agriculture-s-automated-multiple",
+      "source_title": "Field Interviewer–Administered Dietary Recalls in Participants’ Homes: A Feasibility Study Using the US Department of Agriculture's Automated Multiple-Pass Method | Published in RTI Press",
+      "width": 930,
+      "height": 757,
+      "sha256": "06107e82386bc20b6ef7324c56eb715ae9ec929c6eb22ab73bea12f87d822e23"
+    },
+    {
+      "slide": 200,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Nutritional assessment",
+      "image_id": "200-04",
+      "visual_label": "MUAC Band for Nutritional Assessment",
+      "file": "assets/images/200/04-muac-band-for-nutritional-assessment.webp",
+      "image_url": "https://www.tapemeasuring.com/uploads/12383/small/muac-bandc2494.jpg",
+      "source_page": "https://www.tapemeasuring.com/medical-tape-measure/muac-tape/muac-band.html",
+      "source_title": "China MUAC Band Manufacturers - Customized MUAC Band - Wintape Measuring Tape",
+      "width": 400,
+      "height": 400,
+      "sha256": "d7c1cae5e33e7cf1c9bc6a1d7b75872aff2fec21b400fd6039620abad481f338"
+    }
+  ]
+}

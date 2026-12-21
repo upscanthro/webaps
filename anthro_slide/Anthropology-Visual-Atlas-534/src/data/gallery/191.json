@@ -1,0 +1,71 @@
+{
+  "n": 191,
+  "paper": 1,
+  "unit": "10",
+  "topic": "Growth and ageing",
+  "title": "Why organisms age",
+  "fossil": false,
+  "recap": "Compare proximate cellular damage with evolutionary explanations of why selection permits late-life costs.",
+  "images": [
+    {
+      "slide": 191,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Why organisms age",
+      "image_id": "191-01",
+      "visual_label": "Declining Force of Natural Selection with Age",
+      "file": "assets/images/191/01-declining-force-of-natural-selection-with-age.webp",
+      "image_url": "https://www.nature.com/scitable/content/ne0000/ne0000/ne0000/ne0000/25882394/1_2.jpg",
+      "source_page": "https://www.nature.com/scitable/knowledge/library/the-evolution-of-aging-23651151/",
+      "source_title": "The Evolution of Aging | Learn Science at Scitable",
+      "width": 626,
+      "height": 422,
+      "sha256": "3f8e4f1849eacdabd0c867cf4656af6857bda3550bb3676fe7e6092b9d6d0b28"
+    },
+    {
+      "slide": 191,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Why organisms age",
+      "image_id": "191-02",
+      "visual_label": "Aging Resource Allocation Models",
+      "file": "assets/images/191/02-aging-resource-allocation-models.webp",
+      "image_url": "https://www.frontiersin.org/files/Articles/688788/fcell-09-688788-HTML-r1/image_m/fcell-09-688788-g005.jpg",
+      "source_page": "https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2021.688788/full",
+      "source_title": "Frontiers | Reproductive Suicide: Similar Mechanisms of Aging in C. elegans and Pacific Salmon",
+      "width": 1080,
+      "height": 736,
+      "sha256": "297f296423377e35572ee10afe6b0fc897b81107d2a197aca5f1760c92cafb53"
+    },
+    {
+      "slide": 191,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Why organisms age",
+      "image_id": "191-03",
+      "visual_label": "Antagonistic Pleiotropy in Cancer and Ageing",
+      "file": "assets/images/191/03-antagonistic-pleiotropy-in-cancer-and-ageing.webp",
+      "image_url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41568-025-00861-4/MediaObjects/41568_2025_861_Fig1_HTML.png",
+      "source_page": "https://www.nature.com/articles/s41568-025-00861-4",
+      "source_title": "The evolution of cancer and ageing: a history of constraint | Nature Reviews Cancer",
+      "width": 685,
+      "height": 408,
+      "sha256": "d60ecb706e1629c794082ee5682c7b06246f63630b9d493caf01fca141f57e51"
+    },
+    {
+      "slide": 191,
+      "paper": 1,
+      "unit": "10",
+      "slide_title": "Why organisms age",
+      "image_id": "191-04",
+      "visual_label": "Telomere Shortening and Cellular Senescence",
+      "file": "assets/images/191/04-telomere-shortening-and-cellular-senescence.webp",
+      "image_url": "https://www.transformyou.com/hs-fs/hubfs/AdobeStock_723376097.jpeg?height=3800&name=AdobeStock_723376097.jpeg&width=3947",
+      "source_page": "https://www.transformyou.com/blog/what-are-senolytics-everything-you-need-to-know-about-anti-aging-compounds",
+      "source_title": "What are Senolytics: Everything You Need to Know About Anti-Aging Compounds",
+      "width": 987,
+      "height": 950,
+      "sha256": "1ff30e7a785128377e6eed05fc3c773f61d1f129e98b922a6a5a04e7fe32318a"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 250,
+  "paper": 2,
+  "unit": "3.1",
+  "topic": "Traditional social system",
+  "title": "Varna, ashrama and life goals",
+  "fossil": false,
+  "recap": "Ashrama orders stages. Varna assigns normative categories. Dharma, artha, kama and moksha organise aims.",
+  "images": [
+    {
+      "slide": 250,
+      "paper": 2,
+      "unit": "3.1",
+      "slide_title": "Varna, ashrama and life goals",
+      "image_id": "250-01",
+      "visual_label": "The Four Ashrama Stages in Hindu Life",
+      "file": "assets/images/250/01-the-four-ashrama-stages-in-hindu-life.webp",
+      "image_url": "https://www.hinduwebsite.com/hinduism/images/ashrama-dharma.jpg",
+      "source_page": "https://www.hinduwebsite.com/hinduism/essays/the-four-virtues-of-varnashrama-dharma.asp",
+      "source_title": "The Four Virtues of Varnashrama Dharma",
+      "width": 1000,
+      "height": 667,
+      "sha256": "8874161676949ae7eec5378a1640ab37082dd4f79c600edf9c6c054041b3c340"
+    },
+    {
+      "slide": 250,
+      "paper": 2,
+      "unit": "3.1",
+      "slide_title": "Varna, ashrama and life goals",
+      "image_id": "250-02",
+      "visual_label": "Guru–Shishya Tradition in a Gurukul",
+      "file": "assets/images/250/02-gurushishya-tradition-in-a-gurukul.webp",
+      "image_url": "https://bhaktilipi.in/content/images/size/w2000/2026/06/guru-shishya-tradition-history-gurukul-feature-image-web.webp",
+      "source_page": "https://bhaktilipi.in/guru-shishya-tradition-history-gurukul/",
+      "source_title": "Guru-Shishya Tradition History: Gurukuls and Oral Learning",
+      "width": 1080,
+      "height": 720,
+      "sha256": "33cd08c5705ce7f0b11c7c1cfc138910b8c1817603a7fa3427ac5d4324b4931b"
+    },
+    {
+      "slide": 250,
+      "paper": 2,
+      "unit": "3.1",
+      "slide_title": "Varna, ashrama and life goals",
+      "image_id": "250-03",
+      "visual_label": "Traditional Hindu Fire Ritual",
+      "file": "assets/images/250/03-traditional-hindu-fire-ritual.webp",
+      "image_url": "https://images.rawpixel.com/image_social_landscape/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI1LTA0L3NyLWltYWdlLTA3MDQyNS1qaW0tcy0yMDRfMS5qcGc.jpg",
+      "source_page": "https://www.rawpixel.com/image/17398774/traditional-family-performing-hindu-ritual",
+      "source_title": "Traditional family performing Hindu ritual | Premium Photo - rawpixel",
+      "width": 1000,
+      "height": 667,
+      "sha256": "2e037ee393410628c5936ebd6b7700864300990c880a033c2744d48f3324bea4"
+    },
+    {
+      "slide": 250,
+      "paper": 2,
+      "unit": "3.1",
+      "slide_title": "Varna, ashrama and life goals",
+      "image_id": "250-04",
+      "visual_label": "Holy Man at Varanasi Ghats",
+      "file": "assets/images/250/04-holy-man-at-varanasi-ghats.webp",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/56dfd5cc9f7266ed7f04b64d/1585743844408-YI7NEE7IE1H2E1WVHXIB/image-asset.jpeg",
+      "source_page": "https://www.jorishermans.com/blog/photo-essay-the-ghats-of-varanasi",
+      "source_title": "Photographing The Ghats of Varanasi - A Mesmerizing Spectacle — JORIS HERMANS",
+      "width": 750,
+      "height": 1000,
+      "sha256": "184f1cd43207226f5fb1c6baa510d5fb94cb848d36d39405840a223e137e4498"
+    }
+  ]
+}

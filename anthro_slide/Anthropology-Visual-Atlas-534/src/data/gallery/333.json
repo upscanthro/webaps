@@ -1,0 +1,71 @@
+{
+  "n": 333,
+  "paper": 2,
+  "unit": "9.3",
+  "topic": "Regionalism and movements",
+  "title": "How local institutions shape conflict",
+  "fossil": false,
+  "recap": "Paul Brass examines the organisation of riots. Ashutosh Varshney asks whether cross-community civic ties interrupt mobilisation.",
+  "images": [
+    {
+      "slide": 333,
+      "paper": 2,
+      "unit": "9.3",
+      "slide_title": "How local institutions shape conflict",
+      "image_id": "333-01",
+      "visual_label": "Paul Brass",
+      "file": "assets/images/333/01-paul-brass.webp",
+      "image_url": "https://images.hindustantimes.com/img/2022/06/03/960x540/1_1654261859633_1654261872282.jpg",
+      "source_page": "https://www.hindustantimes.com/opinion/obituary-paul-r-brass-s-scholarship-transformed-indian-political-science-101654261674780.html",
+      "source_title": "Obituary: Paul R Brass’s scholarship transformed Indian political science | Hindustan Times",
+      "width": 960,
+      "height": 540,
+      "sha256": "a3995f32002fd3cb4d402c587fc6e932e359f5c09cebe565cb04851efdf4c23b"
+    },
+    {
+      "slide": 333,
+      "paper": 2,
+      "unit": "9.3",
+      "slide_title": "How local institutions shape conflict",
+      "image_id": "333-02",
+      "visual_label": "Ashutosh Varshney",
+      "file": "assets/images/333/02-ashutosh-varshney.webp",
+      "image_url": "https://polisci.brown.edu/sites/default/files/styles/square_xsml/public/2021-09/ashu-feature.jpg?h=74bff4e2&itok=seCg2nMr",
+      "source_page": "https://polisci.brown.edu/publication/ethnic-conflic-civic-life",
+      "source_title": "Ethnic Conflict and Civic Life: Hindus and Muslims in India | Political Science | Brown University",
+      "width": 500,
+      "height": 500,
+      "sha256": "f202a9db0b24a9f002d9d03792ca44fb9217632c47f81c9e7ba652313a9f207e"
+    },
+    {
+      "slide": 333,
+      "paper": 2,
+      "unit": "9.3",
+      "slide_title": "How local institutions shape conflict",
+      "image_id": "333-03",
+      "visual_label": "Varanasi Interfaith Peace Meeting",
+      "file": "assets/images/333/03-varanasi-interfaith-peace-meeting.webp",
+      "image_url": "https://sabrangindia.in/sites/default/files/field/image/ad9423a3-ce0d-4a4a-9c1b-a88715282744.jpg",
+      "source_page": "https://sabrangindia.in/varanasi-peace-activists-begin-campaign-maintain-communal-harmony/",
+      "source_title": "Varanasi peace activists begin campaign to maintain communal harmony | SabrangIndia",
+      "width": 1080,
+      "height": 810,
+      "sha256": "56b9fe1e4a12abd9b6df38c8cfce895ba34181c5173370eb92e6cb1c71a0102f"
+    },
+    {
+      "slide": 333,
+      "paper": 2,
+      "unit": "9.3",
+      "slide_title": "How local institutions shape conflict",
+      "image_id": "333-04",
+      "visual_label": "Hailakandi Peace Rally",
+      "file": "assets/images/333/04-hailakandi-peace-rally.webp",
+      "image_url": "https://assets.telegraphindia.com/telegraph/4eaeab77-925f-416b-bdef-219c55b2bcb9.jpg",
+      "source_page": "https://www.telegraphindia.com/north-east/hailakandi-dc-traders-rally-for-peace/cid/1690800",
+      "source_title": "Hailakandi District Merchants’ Association | Hailakandi DC, traders rally for peace - Telegraph India",
+      "width": 1080,
+      "height": 550,
+      "sha256": "7b8917e05e632fe41e48999bf43443d88b848b2f7d810fe6e62cc0336adbc0a3"
+    }
+  ]
+}

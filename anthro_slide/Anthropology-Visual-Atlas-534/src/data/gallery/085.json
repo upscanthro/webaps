@@ -1,0 +1,71 @@
+{
+  "n": 85,
+  "paper": 1,
+  "unit": "2.1",
+  "topic": "Culture",
+  "title": "Culture across borders",
+  "fossil": false,
+  "recap": "Appadurai’s scapes move at different speeds. Ogburn’s cultural lag appears when expectations outlive the household arrangement.",
+  "images": [
+    {
+      "slide": 85,
+      "paper": 1,
+      "unit": "2.1",
+      "slide_title": "Culture across borders",
+      "image_id": "085-01",
+      "visual_label": "Remittance Lifeline Infographic",
+      "file": "assets/images/085/01-remittance-lifeline-infographic.webp",
+      "image_url": "https://akm-img-a-in.tosshub.com/indiatoday/styles/medium_crop_simple/public/2026-03/india-impact-3.jpg?VersionId=5Bk_VZvNUrITm.4HsECaDHMN1kyg5jK6&size=750%3A%2A",
+      "source_page": "https://www.indiatoday.in/magazine/cover-story/story/20260316-impact-on-india-a-twin-blow-iran-war-middle-east-war-2878691-2026-03-07",
+      "source_title": "Impact on India | A twin blow | Iran war | Middle East war - India Today",
+      "width": 770,
+      "height": 628,
+      "sha256": "4d363760a7acd6b7ad597715df22ac6ec514427092cafc1a2e80f8bed72e4550"
+    },
+    {
+      "slide": 85,
+      "paper": 1,
+      "unit": "2.1",
+      "slide_title": "Culture across borders",
+      "image_id": "085-02",
+      "visual_label": "Migrant Workers Departing Airport",
+      "file": "assets/images/085/02-migrant-workers-departing-airport.webp",
+      "image_url": "https://media.assettype.com/tnm/import/sites/default/files/Rep_MigrantWorkers_NRI_Airport_17092021_PTI_1200-compressed.jpg?ar=40%3A21&auto=format%2Ccompress&enlarge=true&mode=crop&ogImage=true&overlay=false&overlay_position=bottom&overlay_width=100&w=1200",
+      "source_page": "https://www.thenewsminute.com/kerala/kerala-cm-urges-union-govt-reduce-airfares-nris-going-gulf-155384",
+      "source_title": "Kerala CM urges Union govt to reduce airfares for NRIs going to Gulf",
+      "width": 1080,
+      "height": 720,
+      "sha256": "006440291992b216ba5a8f8bddf0dd58b0c68ea558a6a436aae6bfa22a30d2fb"
+    },
+    {
+      "slide": 85,
+      "paper": 1,
+      "unit": "2.1",
+      "slide_title": "Culture across borders",
+      "image_id": "085-03",
+      "visual_label": "Boston India Day Parade 2026",
+      "file": "assets/images/085/03-boston-india-day-parade-2026.webp",
+      "image_url": "https://images.timesnowworld.com/thumb/msid-155647804%2Cthumbsize-891223%2Cwidth-1280%2Cheight-720%2Cresizemode-75/155647804.jpg",
+      "source_page": "https://www.timesnowworld.com/us-news/amit-shah-lauds-diaspora-independence-day-boston-article-155647805",
+      "source_title": "Amit Shah praises Boston's diaspora group for its celebration of Independence Day. | Times Now World",
+      "width": 1080,
+      "height": 606,
+      "sha256": "acd3f87bfc33ed588058c7b38ea2e0f10fb80459deeb8b0a2d8c995d073d6f53"
+    },
+    {
+      "slide": 85,
+      "paper": 1,
+      "unit": "2.1",
+      "slide_title": "Culture across borders",
+      "image_id": "085-04",
+      "visual_label": "Family Video Call in Nepal",
+      "file": "assets/images/085/04-family-video-call-in-nepal.webp",
+      "image_url": "https://newsdeeply-app.s3.amazonaws.com/20180620132647/Migrant-work-Tamang1.jpg?auto=format%2Cenhance&crop=entropy&fit=crop&fm=jpg&h=150&q=50&w=240",
+      "source_page": "https://deeply.thenewhumanitarian.org/womensadvancement/tag/nepal",
+      "source_title": "Tag: Nepal — Women's Advancement Deeply",
+      "width": 800,
+      "height": 533,
+      "sha256": "e75744b435edfaac5b0ff05df7a04613102e5eb0cfeaa1b4488a94932e88124d"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 121,
+  "paper": 1,
+  "unit": "6c",
+  "topic": "Functionalism",
+  "title": "Malinowski and needs",
+  "fossil": false,
+  "recap": "Food sustains the crew. Cooperation, rules and ritual coordinate a voyage that also builds prestige.",
+  "images": [
+    {
+      "slide": 121,
+      "paper": 1,
+      "unit": "6c",
+      "slide_title": "Malinowski and needs",
+      "image_id": "121-01",
+      "visual_label": "Traditional Yam House Ritual",
+      "file": "assets/images/121/01-traditional-yam-house-ritual.webp",
+      "image_url": "https://assets.atlasobscura.com/article_images/66109/image.jpg",
+      "source_page": "https://storage.googleapis.com/djuenazxpogeke/yam-house-meaning.html",
+      "source_title": "Yam House Meaning at Jennifer Johansen blog",
+      "width": 1080,
+      "height": 720,
+      "sha256": "30479048fe15634e0b2d91435af61e68d1294019d5d1885fa8c15fd6b7c4fdd5"
+    },
+    {
+      "slide": 121,
+      "paper": 1,
+      "unit": "6c",
+      "slide_title": "Malinowski and needs",
+      "image_id": "121-02",
+      "visual_label": "Trobriand Garden Magic Ritual",
+      "file": "assets/images/121/02-trobriand-garden-magic-ritual.webp",
+      "image_url": "https://ea.fflch.usp.br/sites/ea.fflch.usp.br/files/inline-images/Malinowski%20A%20Rite%20of%20Garden%20Magic.jpg",
+      "source_page": "https://ea.fflch.usp.br/obra/coral-gardens-and-their-magic",
+      "source_title": "Coral gardens and their magic | Enciclopédia de Antropologia",
+      "width": 720,
+      "height": 404,
+      "sha256": "f95f8df3061a4323911cd1cde0e0a5671540ecbe8d75f5698e5b073957e2c5cd"
+    },
+    {
+      "slide": 121,
+      "paper": 1,
+      "unit": "6c",
+      "slide_title": "Malinowski and needs",
+      "image_id": "121-03",
+      "visual_label": "Malinowski’s Trobriand Encounter",
+      "file": "assets/images/121/03-malinowskis-trobriand-encounter.webp",
+      "image_url": "https://www.ides.org.ar/sites/default/files/styles/news_full/public/imgs/2024/malinowski_and_man_with_a_wig.jpg?itok=MirF9-jP",
+      "source_page": "https://www.ides.org.ar/noticia/homenaje-malinowski-aroma-latinoamericano-nuevo-libro-100-anos-argonautas",
+      "source_title": "Un homenaje a Malinowski con aroma latinoamericano: nuevo libro a 100 años de “Los Argonautas” | IDES",
+      "width": 1080,
+      "height": 681,
+      "sha256": "827cabeab3f251ebdc1a0f4f697e7c8c04b2df2cbe0576786646c8934ecc84ba"
+    },
+    {
+      "slide": 121,
+      "paper": 1,
+      "unit": "6c",
+      "slide_title": "Malinowski and needs",
+      "image_id": "121-04",
+      "visual_label": "Malinowski’s Needs Hierarchy",
+      "file": "assets/images/121/04-malinowskis-needs-hierarchy.webp",
+      "image_url": "https://image1.slideserve.com/2083292/malinowski-s-needs-l.jpg",
+      "source_page": "https://www.slideserve.com/jaafar/structural-functionalism",
+      "source_title": "PPT - Structural-Functionalism PowerPoint Presentation, free download - ID:2083292",
+      "width": 1024,
+      "height": 768,
+      "sha256": "527af965eff16ea5b256190682618f6290d96c99b86331cd1f2c9592fa3d2fb4"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 131,
+  "paper": 1,
+  "unit": "6h",
+  "topic": "Interpretation and symbols",
+  "title": "Turner and Ndembu ritual",
+  "fossil": false,
+  "recap": "Van Gennep supplies the sequence. Turner asks how the threshold can loosen ordinary status divisions.",
+  "images": [
+    {
+      "slide": 131,
+      "paper": 1,
+      "unit": "6h",
+      "slide_title": "Turner and Ndembu ritual",
+      "image_id": "131-01",
+      "visual_label": "Carved Wood Ndembu Mask",
+      "file": "assets/images/131/01-carved-wood-ndembu-mask.webp",
+      "image_url": "https://images2.bonhams.com/image?src=Images%2Flive%2F2025-08%2F13%2F25546666-160-1.jpg&width=580",
+      "source_page": "https://www.bonhams.com/auction/30992/lot/188/carved-wood-ndembu-mask/",
+      "source_title": "Bonhams Skinner : CARVED WOOD NDEMBU MASK",
+      "width": 580,
+      "height": 580,
+      "sha256": "475b6614c9308bcf1db001209e21b3c87d983e68fed2ccd3b5b3788a3c2c4370"
+    },
+    {
+      "slide": 131,
+      "paper": 1,
+      "unit": "6h",
+      "slide_title": "Turner and Ndembu ritual",
+      "image_id": "131-02",
+      "visual_label": "Liminality Features According to Victor Turner",
+      "file": "assets/images/131/02-liminality-features-according-to-victor-turner.webp",
+      "image_url": "https://figures.academia-assets.com/83667838/figure_001.jpg",
+      "source_page": "https://www.academia.edu/figures/26939628/figure-2-role-of-liminal-spaces-in-the-physical-structure-of",
+      "source_title": "Figure 2 - from A Comparative Analysis of Semantic Values in",
+      "width": 1080,
+      "height": 863,
+      "sha256": "42adf0c342a470682b651c16188ec7c07fd45f85cb6c8deefbbc7934de984286"
+    },
+    {
+      "slide": 131,
+      "paper": 1,
+      "unit": "6h",
+      "slide_title": "Turner and Ndembu ritual",
+      "image_id": "131-03",
+      "visual_label": "Comparison • solidarity on pilgrimage",
+      "file": "assets/images/131/03-comparison-solidarity-on-pilgrimage.webp",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/5fd6571809beee0f3b1ff624/1613388504343-FL54IQU7TML0ZTPXED64/L1006173.jpg",
+      "source_page": "https://www.fundacjadomswjakuba.com/aktualnosci/siostra-anna-bachan-zaraz-post-wrzu-grosz-cel-szlachetny",
+      "source_title": "Siostra Anna Bałchan: \"Zaraz post, wrzuć grosz, cel szlachetny!\" — Fundacja Dom św.Jakuba",
+      "width": 1080,
+      "height": 721,
+      "sha256": "a60b141d69932dfb2fc4e06dfd10cd1e4ce3f36b69e8e5bf9b61166ea1a08050"
+    },
+    {
+      "slide": 131,
+      "paper": 1,
+      "unit": "6h",
+      "slide_title": "Turner and Ndembu ritual",
+      "image_id": "131-04",
+      "visual_label": "Comparison • a masquerade procession",
+      "file": "assets/images/131/04-comparison-a-masquerade-procession.webp",
+      "image_url": "https://doorofperception.com/wp-content/uploads/doorofperception.com-makishi-17.-Procession-of-the-Makishi-to-the-village-1-1200x708.jpg",
+      "source_page": "https://doorofperception.com/2016/07/makishi-death-dances-for-living-people/",
+      "source_title": "Makishi Death dances for living people — DOP",
+      "width": 1080,
+      "height": 637,
+      "sha256": "5be9345b11cef449cbd1a4b51d4dc9cf785426dd9a2d99c4a8bab69e002f5508"
+    }
+  ]
+}

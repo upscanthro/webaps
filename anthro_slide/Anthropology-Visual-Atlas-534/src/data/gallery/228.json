@@ -1,0 +1,71 @@
+{
+  "n": 228,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Before Harappan urbanism",
+  "fossil": false,
+  "recap": "Long regional histories supplied crafts and agriculture. Urban integration around 2600 BCE brought wider standardisation.",
+  "images": [
+    {
+      "slide": 228,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Before Harappan urbanism",
+      "image_id": "228-01",
+      "visual_label": "Neolithic Figurines from Mehrgarh",
+      "file": "assets/images/228/01-neolithic-figurines-from-mehrgarh.webp",
+      "image_url": "https://cdn.thecollector.com/wp-content/uploads/2023/10/figurines-from-mehrgarh.jpg?dpr=2&quality=100&width=1200",
+      "source_page": "https://www.thecollector.com/mehrgarh-indus-valley-oldest-cities/",
+      "source_title": "Mehrgarh: One of the Oldest Cities in the Indus Valley | TheCollector",
+      "width": 1080,
+      "height": 553,
+      "sha256": "b4008c6606e67d5f239debce8a607440b239edd743e6a6efa0dfb2571d5642b3"
+    },
+    {
+      "slide": 228,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Before Harappan urbanism",
+      "image_id": "228-02",
+      "visual_label": "Kōt Diji Mount and Fort",
+      "file": "assets/images/228/02-kot-diji-mount-and-fort.webp",
+      "image_url": "https://image.ganref.jp/photos/members/hikarimandara/MDAwMDA1MTIwNg_MC44NjE5MTcwMCAxNzE0NTk1NTg2_NTEyOTYz_4.jpg",
+      "source_page": "https://ganref.jp/m/hikarimandara/portfolios/photo_detail/5381895",
+      "source_title": "計画都市モヘンジョダロが突然出現した「謎」 | GANREF",
+      "width": 1080,
+      "height": 607,
+      "sha256": "e064e23d99a2a46853341208480e18e4ed8d7e4cc768ac23451ab7bb14f48514"
+    },
+    {
+      "slide": 228,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Before Harappan urbanism",
+      "image_id": "228-03",
+      "visual_label": "Kalibangan Period I Settlement Map",
+      "file": "assets/images/228/03-kalibangan-period-i-settlement-map.webp",
+      "image_url": "https://www.penn.museum/sites/expedition/files/2022/06/kal01.jpg",
+      "source_page": "https://www.penn.museum/sites/expedition/kalibangan/",
+      "source_title": "Expedition Magazine | Kalibangan",
+      "width": 698,
+      "height": 1000,
+      "sha256": "f429548c4d1d5bed79af0ede5ef0115294fb3ad9cefd2ee89bfde7ced969e21f"
+    },
+    {
+      "slide": 228,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Before Harappan urbanism",
+      "image_id": "228-04",
+      "visual_label": "Early Harappan Phase Map",
+      "file": "assets/images/228/04-early-harappan-phase-map.webp",
+      "image_url": "https://i0.wp.com/compass.rauias.com/wp-content/uploads/2023/05/image-402.png?ssl=1&w=617",
+      "source_page": "https://compass.rauias.com/current-affairs/history/harappan-civilisation/",
+      "source_title": "Harappan Civilisation - Rau's IAS",
+      "width": 617,
+      "height": 536,
+      "sha256": "5c27108787557b88959a23aa02219b218de1da22b54c447c1651b5110bbd783f"
+    }
+  ]
+}

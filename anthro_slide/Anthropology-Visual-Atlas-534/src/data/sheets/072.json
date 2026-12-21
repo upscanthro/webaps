@@ -1,0 +1,916 @@
+{
+  "n": 72,
+  "title": "Seriation and relative time",
+  "paper": 1,
+  "unit": "1.8a",
+  "topic": "Archaeological inference",
+  "fossil": false,
+  "parts": [
+    {
+      "key": "heading",
+      "type": "header",
+      "box": [
+        0,
+        0,
+        1600,
+        124
+      ],
+      "name": "ANTHROPOLOGY     /     PAPER I     /     1.8a     /     ARCHAEOLOGICAL INFERENCE",
+      "lines": [
+        [
+          36,
+          28.43,
+          17,
+          1,
+          "#9cdad6",
+          "ANTHROPOLOGY     /     PAPER I     /     1.8a     /     ARCHAEOLOGICAL INFERENCE",
+          "subtitle"
+        ],
+        [
+          1453.56,
+          29.22,
+          18,
+          1,
+          "#ffca68",
+          "072    /    534",
+          "subtitle"
+        ],
+        [
+          35,
+          87.08,
+          52,
+          1,
+          "#ffffff",
+          "Seriation and relative time",
+          "title"
+        ],
+        [
+          1055.32,
+          77.58,
+          24,
+          4,
+          "#ffffff",
+          "Early rarity • Decline",
+          "subtitle"
+        ]
+      ],
+      "vectors": "<path d=\"M0 115L1600 115L1600 0L0 0L0 115\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M0 120L1600 120L1600 115L0 115L0 120\" fill=\"#006f64\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "072-heading"
+    },
+    {
+      "key": "visual",
+      "type": "figure",
+      "box": [
+        33,
+        131,
+        466,
+        250
+      ],
+      "name": "Seriation and relative time",
+      "lines": [
+        [
+          79.79,
+          24.69,
+          18.2,
+          1,
+          "#0d2845",
+          "Pottery type A   /   % of each layer",
+          "label"
+        ],
+        [
+          70.8,
+          169.48,
+          17.29,
+          1,
+          "#006f64",
+          "5",
+          "label"
+        ],
+        [
+          46.08,
+          220,
+          15.47,
+          1,
+          "#0d2845",
+          "Level IV",
+          "label"
+        ],
+        [
+          167.28,
+          118.15,
+          17.29,
+          1,
+          "#225698",
+          "25",
+          "label"
+        ],
+        [
+          149.43,
+          220,
+          15.47,
+          1,
+          "#0d2845",
+          "Level III",
+          "label"
+        ],
+        [
+          268.81,
+          54,
+          17.29,
+          1,
+          "#68428f",
+          "50",
+          "label"
+        ],
+        [
+          253.52,
+          220,
+          15.47,
+          1,
+          "#0d2845",
+          "Level II",
+          "label"
+        ],
+        [
+          372.38,
+          156.65,
+          17.29,
+          1,
+          "#97530f",
+          "10",
+          "label"
+        ],
+        [
+          357.61,
+          220,
+          15.47,
+          1,
+          "#0d2845",
+          "Level I",
+          "label"
+        ]
+      ],
+      "vectors": "<path d=\"M84.39 324.23L133.97 324.23C135.48 324.23 136.7 323.01 136.7 321.5L136.7 314.12C136.7 312.61 135.48 311.39 133.97 311.39L84.39 311.39C82.88 311.39 81.66 312.61 81.66 314.12L81.66 321.5C81.66 323.01 82.88 324.23 84.39 324.23\" fill=\"#006f64\" fill-rule=\"evenodd\"/><path d=\"M186.31 324.23L235.89 324.23C237.4 324.23 238.62 323.01 238.62 321.5L238.62 262.79C238.62 261.29 237.4 260.07 235.89 260.07L186.31 260.07C184.8 260.07 183.58 261.29 183.58 262.79L183.58 321.5C183.58 323.01 184.8 324.23 186.31 324.23\" fill=\"#225698\" fill-rule=\"evenodd\"/><path d=\"M288.23 324.23L337.81 324.23C339.32 324.23 340.54 323.01 340.54 321.5L340.54 198.64C340.54 197.13 339.32 195.91 337.81 195.91L288.23 195.91C286.72 195.91 285.5 197.13 285.5 198.64L285.5 321.5C285.5 323.01 286.72 324.23 288.23 324.23\" fill=\"#68428f\" fill-rule=\"evenodd\"/><path d=\"M390.15 324.23L439.73 324.23C441.24 324.23 442.46 323.01 442.46 321.5L442.46 301.29C442.46 299.78 441.24 298.56 439.73 298.56L390.15 298.56C388.64 298.56 387.42 299.78 387.42 301.29L387.42 321.5C387.42 323.01 388.64 324.23 390.15 324.23\" fill=\"#97530f\" fill-rule=\"evenodd\"/><path d=\"M58.22 325.13L465.9 325.13\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"1.82\"/>",
+      "images": [],
+      "id": "072-visual"
+    },
+    {
+      "key": "anchor",
+      "type": "fact",
+      "box": [
+        33,
+        382,
+        466,
+        169
+      ],
+      "name": "Type distributions reflect function and time",
+      "lines": [
+        [
+          16,
+          32.33,
+          27,
+          3,
+          "#006f64",
+          "Type distributions reflect function and time",
+          "heading"
+        ],
+        [
+          16,
+          62.61,
+          18.5,
+          0,
+          "#152c41",
+          "Settlement and burial assemblages may differ",
+          "body"
+        ],
+        [
+          16,
+          85.18,
+          18.5,
+          0,
+          "#152c41",
+          "through activity or selection even when",
+          "body"
+        ],
+        [
+          16,
+          107.76,
+          18.5,
+          0,
+          "#152c41",
+          "contemporary, making uncorrected",
+          "body"
+        ],
+        [
+          16,
+          130.33,
+          18.5,
+          0,
+          "#152c41",
+          "type-frequency comparisons weak chronological",
+          "body"
+        ],
+        [
+          16,
+          152.9,
+          18.5,
+          0,
+          "#152c41",
+          "evidence. · Functional variability in seriation",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M44 549L488 549C493.53 549 498 544.53 498 539L498 392C498 386.47 493.53 382 488 382L44 382C38.47 382 34 386.47 34 392L34 539C34 544.53 38.47 549 44 549\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "072-anchor"
+    },
+    {
+      "key": "fact1",
+      "type": "fact",
+      "box": [
+        516,
+        132,
+        521,
+        207
+      ],
+      "name": "Frequency seriation follows changing popularity",
+      "lines": [
+        [
+          8,
+          25.95,
+          21.46,
+          1,
+          "#225698",
+          "Frequency seriation follows changing popularity",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "Compare proportions of types in sufficiently",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "sampled assemblages, testing whether changes",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "produce coherent sequences that may trace",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "adoption, popularity and decline.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#225698",
+          "Frequency seriation and popularity curves",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M524 171L1031 171\" fill=\"none\" stroke=\"#225698\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "072-fact1"
+    },
+    {
+      "key": "fact2",
+      "type": "fact",
+      "box": [
+        1046,
+        132,
+        521,
+        207
+      ],
+      "name": "Independent age estimates can calibrate relative sequences",
+      "lines": [
+        [
+          8,
+          27.26,
+          23.12,
+          3,
+          "#68428f",
+          "Independent age estimates can calibrate relative sequences",
+          "heading"
+        ],
+        [
+          8,
+          68.59,
+          21,
+          0,
+          "#152c41",
+          "Radiocarbon, luminescence or other age estimates",
+          "body"
+        ],
+        [
+          8,
+          94.21,
+          21,
+          0,
+          "#152c41",
+          "anchor stratigraphic orders numerically, revealing",
+          "body"
+        ],
+        [
+          8,
+          119.83,
+          21,
+          0,
+          "#152c41",
+          "contradictions that may indicate additional field or",
+          "body"
+        ],
+        [
+          8,
+          145.45,
+          21,
+          0,
+          "#152c41",
+          "laboratory interpretation is needed.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#68428f",
+          "Chronological modeling",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 174L1561 174\" fill=\"none\" stroke=\"#68428f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "072-fact2"
+    },
+    {
+      "key": "fact3",
+      "type": "fact",
+      "box": [
+        516,
+        342,
+        521,
+        207
+      ],
+      "name": "Cross-dating aligns securely established reference types",
+      "lines": [
+        [
+          8,
+          28.3,
+          24.44,
+          3,
+          "#97530f",
+          "Cross-dating aligns securely established reference types",
+          "heading"
+        ],
+        [
+          8,
+          68.59,
+          21,
+          0,
+          "#152c41",
+          "A diagnostic item known from an independently",
+          "body"
+        ],
+        [
+          8,
+          94.21,
+          21,
+          0,
+          "#152c41",
+          "ordered assemblage can suggest relative",
+          "body"
+        ],
+        [
+          8,
+          119.83,
+          21,
+          0,
+          "#152c41",
+          "placement, although trade, curation and local",
+          "body"
+        ],
+        [
+          8,
+          145.45,
+          21,
+          0,
+          "#152c41",
+          "variation may broaden the range.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#97530f",
+          "Cross-dating by diagnostic ceramics",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M524 384L1031 384\" fill=\"none\" stroke=\"#97530f\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "072-fact3"
+    },
+    {
+      "key": "fact4",
+      "type": "fact",
+      "box": [
+        1046,
+        342,
+        521,
+        207
+      ],
+      "name": "Decay follows an exponential relationship",
+      "lines": [
+        [
+          8,
+          27.96,
+          24,
+          1,
+          "#006f64",
+          "Decay follows an exponential relationship",
+          "heading"
+        ],
+        [
+          8,
+          65.59,
+          21,
+          0,
+          "#152c41",
+          "The expected carbon-14 abundance is initial",
+          "body"
+        ],
+        [
+          8,
+          91.21,
+          21,
+          0,
+          "#152c41",
+          "abundance multiplied by an exponential decay",
+          "body"
+        ],
+        [
+          8,
+          116.83,
+          21,
+          0,
+          "#152c41",
+          "term, allowing conversion of measured fraction",
+          "body"
+        ],
+        [
+          8,
+          142.45,
+          21,
+          0,
+          "#152c41",
+          "into conventional elapsed time.",
+          "body"
+        ],
+        [
+          8,
+          196.22,
+          18,
+          1,
+          "#006f64",
+          "Radioactive decay law",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M1054 381L1561 381\" fill=\"none\" stroke=\"#006f64\" stroke-width=\"1.7\"/>",
+      "images": [],
+      "id": "072-fact4"
+    },
+    {
+      "key": "step1",
+      "type": "step",
+      "box": [
+        34,
+        561,
+        365,
+        87
+      ],
+      "name": "Early rarity",
+      "lines": [
+        [
+          19.55,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "1",
+          "heading"
+        ],
+        [
+          140.77,
+          32.38,
+          22,
+          1,
+          "#006f64",
+          "Early rarity",
+          "heading"
+        ],
+        [
+          139.04,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Type appears",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M41 646L392 646C395.87 646 399 642.87 399 639L399 569C399 565.13 395.87 562 392 562L41 562C37.13 562 34 565.13 34 569L34 639C34 642.87 37.13 646 41 646\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/><path d=\"M72 603C72 594.72 65.28 588 57 588C48.72 588 42 594.72 42 603C42 611.28 48.72 618 57 618C65.28 618 72 611.28 72 603\" fill=\"#006f64\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M401 603L415.6 603\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "072-step1"
+    },
+    {
+      "key": "step2",
+      "type": "step",
+      "box": [
+        423,
+        561,
+        365,
+        87
+      ],
+      "name": "Rising share",
+      "lines": [
+        [
+          17.96,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "2",
+          "heading"
+        ],
+        [
+          133.32,
+          32.38,
+          22,
+          1,
+          "#225698",
+          "Rising share",
+          "heading"
+        ],
+        [
+          151.5,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "5% → 25%",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M430 646L781 646C784.87 646 788 642.87 788 639L788 569C788 565.13 784.87 562 781 562L430 562C426.13 562 423 565.13 423 569L423 639C423 642.87 426.13 646 430 646\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/><path d=\"M461 603C461 594.72 454.28 588 446 588C437.72 588 431 594.72 431 603C431 611.28 437.72 618 446 618C454.28 618 461 611.28 461 603\" fill=\"#225698\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M421 603L413.06 607.24L413.06 598.76L421 603\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M790 603L804.6 603\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "072-step2"
+    },
+    {
+      "key": "step3",
+      "type": "step",
+      "box": [
+        812,
+        561,
+        365,
+        87
+      ],
+      "name": "Peak",
+      "lines": [
+        [
+          17.84,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "3",
+          "heading"
+        ],
+        [
+          173.05,
+          32.38,
+          22,
+          1,
+          "#68428f",
+          "Peak",
+          "heading"
+        ],
+        [
+          129.83,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "Illustrative 50%",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M819 646L1170 646C1173.87 646 1177 642.87 1177 639L1177 569C1177 565.13 1173.87 562 1170 562L819 562C815.13 562 812 565.13 812 569L812 639C812 642.87 815.13 646 819 646\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/><path d=\"M850 603C850 594.72 843.28 588 835 588C826.72 588 820 594.72 820 603C820 611.28 826.72 618 835 618C843.28 618 850 611.28 850 603\" fill=\"#68428f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M810 603L802.06 607.24L802.06 598.76L810 603\" fill=\"#0d2845\" fill-rule=\"evenodd\"/><path d=\"M1179 603L1193.6 603\" fill=\"none\" stroke=\"#0d2845\" stroke-width=\"2\"/>",
+      "images": [],
+      "id": "072-step3"
+    },
+    {
+      "key": "step4",
+      "type": "step",
+      "box": [
+        1201,
+        561,
+        365,
+        87
+      ],
+      "name": "Decline",
+      "lines": [
+        [
+          17.59,
+          46.32,
+          16,
+          1,
+          "#ffffff",
+          "4",
+          "heading"
+        ],
+        [
+          159.17,
+          32.38,
+          22,
+          1,
+          "#97530f",
+          "Decline",
+          "heading"
+        ],
+        [
+          137.36,
+          64.22,
+          18,
+          1,
+          "#0d2845",
+          "10% → absent",
+          "answer"
+        ]
+      ],
+      "vectors": "<path d=\"M1208 646L1559 646C1562.87 646 1566 642.87 1566 639L1566 569C1566 565.13 1562.87 562 1559 562L1208 562C1204.13 562 1201 565.13 1201 569L1201 639C1201 642.87 1204.13 646 1208 646\" fill=\"#fcf2d9\" fill-rule=\"evenodd\"/><path d=\"M1239 603C1239 594.72 1232.28 588 1224 588C1215.72 588 1209 594.72 1209 603C1209 611.28 1215.72 618 1224 618C1232.28 618 1239 611.28 1239 603\" fill=\"#97530f\" fill-rule=\"evenodd\" stroke=\"#ffffff\" stroke-width=\"2\"/><path d=\"M1199 603L1191.06 607.24L1191.06 598.76L1199 603\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "072-step4"
+    },
+    {
+      "key": "detail1",
+      "type": "fact",
+      "box": [
+        34,
+        654,
+        498,
+        244
+      ],
+      "name": "Occurrence seriation uses distribution across contexts",
+      "lines": [
+        [
+          15,
+          36.45,
+          23.36,
+          3,
+          "#225698",
+          "Occurrence seriation uses distribution across contexts",
+          "heading"
+        ],
+        [
+          15,
+          71.98,
+          21.5,
+          0,
+          "#152c41",
+          "The presence or absence of forms can order",
+          "body"
+        ],
+        [
+          15,
+          98.21,
+          21.5,
+          0,
+          "#152c41",
+          "contexts when types have meaningful",
+          "body"
+        ],
+        [
+          15,
+          124.45,
+          21.5,
+          0,
+          "#152c41",
+          "temporal spans, provided variation in",
+          "body"
+        ],
+        [
+          15,
+          150.67,
+          21.5,
+          0,
+          "#152c41",
+          "preservation is understood.",
+          "body"
+        ],
+        [
+          15,
+          223.22,
+          18,
+          1,
+          "#225698",
+          "Occurrence seriation",
+          "anchor"
+        ]
+      ],
+      "vectors": "<path d=\"M44 892L521 892C526.53 892 531 887.53 531 882L531 671C531 665.47 526.53 661 521 661L44 661C38.47 661 34 665.47 34 671L34 882C34 887.53 38.47 892 44 892\" fill=\"#eaf2fb\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "072-detail1"
+    },
+    {
+      "key": "detail2",
+      "type": "fact",
+      "box": [
+        551,
+        654,
+        498,
+        244
+      ],
+      "name": "James Arnold and Willard Libby",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#006f64",
+          "James Arnold and Willard Libby",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Test against known-age materials · Science",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "(1949) · Early validation of the radiocarbon",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "method",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M561 892L1038 892C1043.53 892 1048 887.53 1048 882L1048 671C1048 665.47 1043.53 661 1038 661L561 661C555.47 661 551 665.47 551 671L551 882C551 887.53 555.47 892 561 892\" fill=\"#e6f5ee\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "072-detail2"
+    },
+    {
+      "key": "detail3",
+      "type": "fact",
+      "box": [
+        1068,
+        654,
+        498,
+        244
+      ],
+      "name": "Pompeii, Campania",
+      "lines": [
+        [
+          15,
+          36.96,
+          24,
+          1,
+          "#68428f",
+          "Pompeii, Campania",
+          "heading"
+        ],
+        [
+          15,
+          68.98,
+          21.5,
+          0,
+          "#152c41",
+          "Archaeological Park of Pompeii · Excavated",
+          "body"
+        ],
+        [
+          15,
+          95.21,
+          21.5,
+          0,
+          "#152c41",
+          "housing, graffiti and goods allow triangulation",
+          "body"
+        ],
+        [
+          15,
+          121.45,
+          21.5,
+          0,
+          "#152c41",
+          "of daily life.",
+          "body"
+        ]
+      ],
+      "vectors": "<path d=\"M1078 892L1555 892C1560.53 892 1565 887.53 1565 882L1565 671C1565 665.47 1560.53 661 1555 661L1078 661C1072.47 661 1068 665.47 1068 671L1068 882C1068 887.53 1072.47 892 1078 892\" fill=\"#f3eff9\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "072-detail3"
+    },
+    {
+      "key": "recap",
+      "type": "recap",
+      "box": [
+        0,
+        908,
+        1600,
+        60
+      ],
+      "name": "Final takeaway",
+      "lines": [
+        [
+          75.16,
+          36.93,
+          25,
+          1,
+          "#ffffff",
+          "Order comparable assemblages by changing style frequencies. Trade and function can imitate a chronological pattern.",
+          "summary"
+        ]
+      ],
+      "vectors": "<path d=\"M0 968L1600 968L1600 909L0 909L0 968\" fill=\"#0d2845\" fill-rule=\"evenodd\"/>",
+      "images": [],
+      "id": "072-recap"
+    },
+    {
+      "key": "sources",
+      "type": "footer",
+      "box": [
+        0,
+        968,
+        1600,
+        32
+      ],
+      "name": "Paper I    /    1.8a     •     Bank entries 201, 274, 5",
+      "lines": [
+        [
+          35,
+          20.06,
+          14,
+          1,
+          "#364f63",
+          "Paper I    /    1.8a     •     Bank entries 201, 274, 5",
+          "source"
+        ],
+        [
+          1210.02,
+          20.06,
+          14,
+          2,
+          "#364f63",
+          "Illustrative scene   •   Paper I dimension bank   /   072",
+          "source"
+        ]
+      ],
+      "vectors": "",
+      "images": [],
+      "id": "072-sources"
+    }
+  ],
+  "decor": "<path d=\"M43 548L489 548C494.53 548 499 543.53 499 538L499 143C499 137.47 494.53 133 489 133L43 133C37.47 133 33 137.47 33 143L33 538C33 543.53 37.47 548 43 548\" fill=\"#ffffff\" fill-rule=\"evenodd\" stroke=\"#ccdad9\" stroke-width=\"1.3\"/>",
+  "links": []
+}

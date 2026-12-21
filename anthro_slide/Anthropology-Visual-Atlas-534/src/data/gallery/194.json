@@ -1,0 +1,71 @@
+{
+  "n": 194,
+  "paper": 1,
+  "unit": "11.1",
+  "topic": "Reproductive life",
+  "title": "Cohorts, education and fertility",
+  "fossil": false,
+  "recap": "Later first births may depress period fertility even when the completed family size changes little.",
+  "images": [
+    {
+      "slide": 194,
+      "paper": 1,
+      "unit": "11.1",
+      "slide_title": "Cohorts, education and fertility",
+      "image_id": "194-01",
+      "visual_label": "Lexis Diagram of Period vs. Cohort Fertility",
+      "file": "assets/images/194/01-lexis-diagram-of-period-vs-cohort-fertility.webp",
+      "image_url": "https://papp.iussp.org/sessions/papp101_s04/images/lexis_diagram1a.png",
+      "source_page": "https://papp.iussp.org/sessions/papp101_s04/PAPP101_s04_080_080.html",
+      "source_title": "PAPP101 - S04: Measuring fertility",
+      "width": 670,
+      "height": 470,
+      "sha256": "289ba71661e00f16180ec1a4eb90aceffb9e9f2416a34815f0fcef981bf4360b"
+    },
+    {
+      "slide": 194,
+      "paper": 1,
+      "unit": "11.1",
+      "slide_title": "Cohorts, education and fertility",
+      "image_id": "194-02",
+      "visual_label": "Women’s Education and Fertility Rates in 2020",
+      "file": "assets/images/194/02-womens-education-and-fertility-rates-in-2020.webp",
+      "image_url": "https://ourworldindata.org/grapher/womens-educational-attainment-vs-fertility.png?imWidth=1700",
+      "source_page": "https://ourworldindata.org/grapher/womens-educational-attainment-vs-fertility",
+      "source_title": "Women's educational attainment vs. fertility rate - Our World in Data",
+      "width": 1080,
+      "height": 762,
+      "sha256": "4ce9575e294ea253e45e0dc69241adbc04cface158165462c55b2427bc03f42a"
+    },
+    {
+      "slide": 194,
+      "paper": 1,
+      "unit": "11.1",
+      "slide_title": "Cohorts, education and fertility",
+      "image_id": "194-03",
+      "visual_label": "Regional Trends in Mean Age at First Birth",
+      "file": "assets/images/194/03-regional-trends-in-mean-age-at-first-birth.webp",
+      "image_url": "https://media.springernature.com/lw685/springer-static/image/chp%3A10.1007%2F978-3-031-29666-6_4/MediaObjects/537292_1_En_4_Fig1_HTML.png",
+      "source_page": "https://link.springer.com/chapter/10.1007/978-3-031-29666-6_4",
+      "source_title": "Delayed Fertility as a Driver of Fertility Decline? | Springer Nature Link",
+      "width": 685,
+      "height": 612,
+      "sha256": "887b54f46b51ba4f0da6064758bd767b605471aefa58b1a0561a1bd41dab397c"
+    },
+    {
+      "slide": 194,
+      "paper": 1,
+      "unit": "11.1",
+      "slide_title": "Cohorts, education and fertility",
+      "image_id": "194-04",
+      "visual_label": "Russia’s Cohort and Period Fertility Trends",
+      "file": "assets/images/194/04-russias-cohort-and-period-fertility-trends.webp",
+      "image_url": "https://idus.unistra.fr/websites/_processed_/6/5/csm_publi_sergei_77630001b9.png",
+      "source_page": "https://idus.unistra.fr/actualites/publications-sur-la-fecondite-et-la-famille-en-russie/",
+      "source_title": "Publications sur la fécondité et la famille en Russie | Institut de démographie de l'Université de Strasbourg | IDUS",
+      "width": 932,
+      "height": 950,
+      "sha256": "883511f998a3fb690b5ad4c634c8503ad82fd41e95e2f43b041743e64d3ae6fc"
+    }
+  ]
+}

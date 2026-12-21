@@ -1,0 +1,71 @@
+{
+  "n": 309,
+  "paper": 2,
+  "unit": "7.2",
+  "topic": "Democracy and welfare",
+  "title": "PESA and the Gram Sabha",
+  "fossil": false,
+  "recap": "Distinguish approval, consultation and prior recommendation. PESA assigns different verbs to different decisions in Scheduled Areas.",
+  "images": [
+    {
+      "slide": 309,
+      "paper": 2,
+      "unit": "7.2",
+      "slide_title": "PESA and the Gram Sabha",
+      "image_id": "309-01",
+      "visual_label": "Gram Sabha Meeting in Udanchapari Phalia",
+      "file": "assets/images/309/01-gram-sabha-meeting-in-udanchapari-phalia.webp",
+      "image_url": "https://images.bhaskarassets.com/web2images/521/2025/05/06/b3ae0bf0-48f9-4904-842d-073877079df5_1746533777036.jpg",
+      "source_page": "https://www.bhaskar.com/local/mp/alirajpur/news/formation-of-new-gram-sabha-in-kattiwada-134976240.html",
+      "source_title": "Formation of new Gram Sabha in Kattiwada | कट्ठीवाड़ा में नई ग्राम सभा का गठन: उडनचापरी फलिया से लौंगसिंह मसानिया अध्यक्ष बने, गांव का नक्शा तैयार किया - alirajpur News | Dainik Bhaskar",
+      "width": 1080,
+      "height": 810,
+      "sha256": "29cc0add4c5625449efd969b1a686a637c76700c4e2cd74646967e057c5e8917"
+    },
+    {
+      "slide": 309,
+      "paper": 2,
+      "unit": "7.2",
+      "slide_title": "PESA and the Gram Sabha",
+      "image_id": "309-02",
+      "visual_label": "Village Development Committee Meeting in Araku Valley",
+      "file": "assets/images/309/02-village-development-committee-meeting-in-araku-valley.webp",
+      "image_url": "https://journals.openedition.org/factsreports/docannexe/image/2424/img-4.jpg",
+      "source_page": "https://journals.openedition.org/factsreports/2424",
+      "source_title": "Forging a Template for Sustainable Rural Development: The Araku Way",
+      "width": 514,
+      "height": 413,
+      "sha256": "b7e2dadbded44997358977e0d47b714638cef98a10c278ba6bf4fb023245e46f"
+    },
+    {
+      "slide": 309,
+      "paper": 2,
+      "unit": "7.2",
+      "slide_title": "PESA and the Gram Sabha",
+      "image_id": "309-03",
+      "visual_label": "Tribal Opposition at Niyamgiri Gram Sabha",
+      "file": "assets/images/309/03-tribal-opposition-at-niyamgiri-gram-sabha.webp",
+      "image_url": "https://img.etimg.com/thumb/width-1200%2Cheight-1200%2Cimgsize-50572%2Cresizemode-75%2Cmsid-21290927/industry/indl-goods/svs/metals-mining/tribals-reject-niyamgiri-hills-mining-proposal-at-3rd-gram-sabha-meeting.jpg",
+      "source_page": "https://m.economictimes.com/industry/indl-goods/svs/metals-mining/tribals-reject-niyamgiri-hills-mining-proposal-at-3rd-gram-sabha-meeting/articleshow/21290927.cms",
+      "source_title": "Tribals reject Niyamgiri hills mining proposal at 3rd Gram Sabha meeting - The Economic Times",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "03a1b4fc994a02a9033c4216488459131531b4ce421ff2d1d5c96e52b44fc47b"
+    },
+    {
+      "slide": 309,
+      "paper": 2,
+      "unit": "7.2",
+      "slide_title": "PESA and the Gram Sabha",
+      "image_id": "309-04",
+      "visual_label": "Tribal Women Sorting Tendu Leaves",
+      "file": "assets/images/309/04-tribal-women-sorting-tendu-leaves.webp",
+      "image_url": "https://gumlet.assettype.com/down-to-earth/import/library/large/2017-07-14/0.23848800_1500041629_tendu-tribals.jpg?auto=format%2Ccompress&fit=max&w=1200",
+      "source_page": "https://www.downtoearth.org.in/economy/gst-of-18-on-tendu-leaves-how-it-impacts-tribals-58286",
+      "source_title": "GST of 18% on tendu leaves: how it will impact tribals",
+      "width": 1080,
+      "height": 810,
+      "sha256": "0859bd832dd55cb73614937b0e48f86cce2ad64780ea26e8e42a7836bb0883bd"
+    }
+  ]
+}

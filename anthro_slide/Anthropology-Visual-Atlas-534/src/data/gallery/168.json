@@ -1,0 +1,71 @@
+{
+  "n": 168,
+  "paper": 1,
+  "unit": "9.4",
+  "topic": "Chromosomes and genomics",
+  "title": "Genomic imprinting",
+  "fossil": false,
+  "recap": "Loss of paternal expression in this region can cause Prader–Willi syndrome. Loss of maternal neuronal UBE3A can cause Angelman syndrome.",
+  "images": [
+    {
+      "slide": 168,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Genomic imprinting",
+      "image_id": "168-01",
+      "visual_label": "Genomic Imprinting Cycle",
+      "file": "assets/images/168/01-genomic-imprinting-cycle.webp",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9fdd/3994769/02cc33b135a2/DEV10142801.jpg",
+      "source_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3994769/",
+      "source_title": "Checking your browser - reCAPTCHA",
+      "width": 655,
+      "height": 519,
+      "sha256": "0ffe228b5375c8b4e3ecacb526f37ace7c6e5771f95c765f3c5fcdbc443f0fa5"
+    },
+    {
+      "slide": 168,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Genomic imprinting",
+      "image_id": "168-02",
+      "visual_label": "Genetic Mechanisms of Prader–Willi Syndrome",
+      "file": "assets/images/168/02-genetic-mechanisms-of-praderwilli-syndrome.webp",
+      "image_url": "https://dermnetnz.org/assets/Uploads/952665PraderWilli-orig__FillWzEyMDAsNjI4XQ.jpg",
+      "source_page": "https://dermnetnz.org/imagedetail/15767-952665praderwilli-orig",
+      "source_title": "952665PraderWilli orig image",
+      "width": 1080,
+      "height": 565,
+      "sha256": "f81522220c2e8d4753b43aea9eaf7f1beabd4badb9b581ca2b2c0f742d13b409"
+    },
+    {
+      "slide": 168,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Genomic imprinting",
+      "image_id": "168-03",
+      "visual_label": "Chromosome 15 Imprinting Defects in Angelman Syndrome",
+      "file": "assets/images/168/03-chromosome-15-imprinting-defects-in-angelman-syndrome.webp",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/665e63c022d39a5a47e27f64/61dad7a4-5e4c-4f74-8205-f83a6aa7e6d5/charts%2Bcombined2.jpg",
+      "source_page": "https://www.courageas.com/approach",
+      "source_title": "About 1 — CourageAS",
+      "width": 1080,
+      "height": 762,
+      "sha256": "adae9003f6b5322cac156d1ba13b886550ed07517c6390b9f00200d0886e032b"
+    },
+    {
+      "slide": 168,
+      "paper": 1,
+      "unit": "9.4",
+      "slide_title": "Genomic imprinting",
+      "image_id": "168-04",
+      "visual_label": "Uniparental Disomy Types",
+      "file": "assets/images/168/04-uniparental-disomy-types.webp",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/62e1470e10f41655794ed210/2ba84a4d-6362-4777-b937-ef551d30610a/parental%2Bunidisomy.png",
+      "source_page": "https://geneticcounselor.org/blog/beckwith-wiedeman-and-prader-willi-syndromes",
+      "source_title": "Beckwith-Wiedeman and Prader-Willi Syndromes — Genetic Counselor.org",
+      "width": 686,
+      "height": 440,
+      "sha256": "06c3d76a8d8e87f8c6a098f62c73e60fea51e558d1748a5c39c32cecff26e97d"
+    }
+  ]
+}

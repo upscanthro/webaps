@@ -1,0 +1,71 @@
+{
+  "n": 63,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Homo sapiens · Jebel Irhoud",
+  "fossil": true,
+  "recap": "Different features of modern anatomy appeared at different times. North Africa matters in models of pan-African origins.",
+  "images": [
+    {
+      "slide": 63,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo sapiens · Jebel Irhoud",
+      "image_id": "063-01",
+      "visual_label": "Ancient Homo sapiens Skull from Jebel Irhoud",
+      "file": "assets/images/063/01-ancient-homo-sapiens-skull-from-jebel-irhoud.webp",
+      "image_url": "https://www.lifo.gr/sites/default/files/styles/max_1920x1920/public/articles/2020-10-22/kranio-arheoteru-homo-sapiens-pigi-philipp-gunz-mpi-eva-leipzig.jpg?itok=frswoCM9",
+      "source_page": "https://www.lifo.gr/now/tech-science/anakalyfthikan-ta-arhaiotera-mehri-simera-apolithomata-toy-homo-sapiens-ilikias",
+      "source_title": "Ανακαλύφθηκαν τα αρχαιότερα μέχρι σήμερα απολιθώματα του Homo sapiens, ηλικίας τουλάχιστον 300.000 ετών | LiFO",
+      "width": 999,
+      "height": 1000,
+      "sha256": "494b4f154f65505aeded4874f66dbe167a62038e0aa9173ca855467148323ecf"
+    },
+    {
+      "slide": 63,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo sapiens · Jebel Irhoud",
+      "image_id": "063-02",
+      "visual_label": "Excavation at Jebel Irhoud",
+      "file": "assets/images/063/02-excavation-at-jebel-irhoud.webp",
+      "image_url": "https://www.mpg.de/11640579/original-1767862246.jpg?t=eyJ3aWR0aCI6OTY2LCJvYmpfaWQiOjExNjQwNTc5fQ%3D%3D--b967d25a7935005413d01584c510960dfb70a382",
+      "source_page": "https://www.mpg.de/11322481/oldest-homo-sapiens-fossils-at-jebel-irhoud-morocco",
+      "source_title": "The first of our kind | Max-Planck-Gesellschaft",
+      "width": 799,
+      "height": 426,
+      "sha256": "814995441d041d85057a4fec96ca0740ea2309e1ccdb36758f4c2faa42c9be69"
+    },
+    {
+      "slide": 63,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo sapiens · Jebel Irhoud",
+      "image_id": "063-03",
+      "visual_label": "Jebel Irhoud Flint Tools",
+      "file": "assets/images/063/03-jebel-irhoud-flint-tools.webp",
+      "image_url": "https://i.natgeofe.com/n/412b83f3-f893-407b-911c-34fd7d80c4db/morocco-early-humans-06.jpg",
+      "source_page": "https://www.nationalgeographic.com/history/article/morocco-early-human-fossils-anthropology-science",
+      "source_title": "These Early Humans Lived 300,000 Years Ago—But Had Modern Faces | National Geographic",
+      "width": 786,
+      "height": 1000,
+      "sha256": "106bff657621579193732adcf497141994d1586f149345f850dba09b8ad531d8"
+    },
+    {
+      "slide": 63,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo sapiens · Jebel Irhoud",
+      "image_id": "063-04",
+      "visual_label": "Evolution of Modern Human Brain Shape",
+      "file": "assets/images/063/04-evolution-of-modern-human-brain-shape.webp",
+      "image_url": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/8eb357ae-81c0-4865-93e9-1583ba2538c1/Rendition/low-res/Content/Public",
+      "source_page": "https://www.eurekalert.org/news-releases/902287",
+      "source_title": "Modern Human Brain Shape Evolved Gradually, Ushering in Modern Behavior (2 of 6) | EurekAlert!",
+      "width": 1080,
+      "height": 427,
+      "sha256": "0e7d45f0d3b619881de4e9d17eb88d108698d18ae55335e7fcafa1748919812b"
+    }
+  ]
+}

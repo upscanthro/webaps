@@ -1,0 +1,71 @@
+{
+  "n": 292,
+  "paper": 2,
+  "unit": "6.2",
+  "topic": "Deprivation",
+  "title": "The debt and migration cycle",
+  "fossil": false,
+  "recap": "An advance can insure a family against hunger while narrowing its choice of employer. Reconstruct the final wage account.",
+  "images": [
+    {
+      "slide": 292,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "The debt and migration cycle",
+      "image_id": "292-01",
+      "visual_label": "Farmer’s Loan from Village Moneylender",
+      "file": "assets/images/292/01-farmers-loan-from-village-moneylender.webp",
+      "image_url": "https://hi-static.z-dn.net/files/d7d/8817240982936d029ff0e867c3d402ad.jpg",
+      "source_page": "https://brainly.in/question/62178391",
+      "source_title": "image of lone from moneylenders small farmers borrow money from the village moneylenders at higher rate of - Brainly.in",
+      "width": 1080,
+      "height": 628,
+      "sha256": "ead2cb7ef1c0415eb28af04797bba83b4833c421011a18d00cb3708cbbdd085b"
+    },
+    {
+      "slide": 292,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "The debt and migration cycle",
+      "image_id": "292-02",
+      "visual_label": "Life in Andhra Pradesh Brick Kilns",
+      "file": "assets/images/292/02-life-in-andhra-pradesh-brick-kilns.webp",
+      "image_url": "https://cdn-i.vtcnews.vn/files/f1/2016/05/10/tan-mat-nhin-cuoc-doi-kho-cuc-o-lo-gach-an-do-3.cache",
+      "source_page": "https://vtcnews.vn/tan-mat-nhin-cuoc-doi-kho-cuc-o-lo-gach-an-do-ar138659.html",
+      "source_title": "Tận mắt nhìn cuộc đời khổ cực ở lò gạch Ấn Độ",
+      "width": 700,
+      "height": 446,
+      "sha256": "0d5ecab6709a001837f184dc080b45de5d2bbcb0e1d9b35c1e1d1666c15b39b0"
+    },
+    {
+      "slide": 292,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "The debt and migration cycle",
+      "image_id": "292-03",
+      "visual_label": "Migrant Exodus During India’s COVID-19 Lockdown",
+      "file": "assets/images/292/03-migrant-exodus-during-indias-covid-19-lockdown.webp",
+      "image_url": "https://thc-i.thgim.com/public/publications/policy-watch/hwqw59/article54443376.ece/alternates/LANDSCAPE_1200/4-224788067jpg",
+      "source_page": "https://www.thehinducentre.com/the-arena/the-migrant-economy-during-the-pandemic-an-exploratory-study-in-baisi-block-bihar/article64931305.ece",
+      "source_title": "The Migrant Economy During the Pandemic: An Exploratory Study in Baisi Block, Bihar - The Hindu Centre",
+      "width": 1080,
+      "height": 608,
+      "sha256": "61d89381eadff4180e6b9f614100e7521dac26eb615b7c2e6cf59d8afa0306b3"
+    },
+    {
+      "slide": 292,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "The debt and migration cycle",
+      "image_id": "292-04",
+      "visual_label": "Rescue Operation at Brick Kiln",
+      "file": "assets/images/292/04-rescue-operation-at-brick-kiln.webp",
+      "image_url": "https://images.yourstory.com/cs/5/98c65090592f11ea9f62339ce853ca75/Imagebuq1-1590578441590.jpg",
+      "source_page": "https://yourstory.com/socialstory/2020/05/internation-justice-mission-rescue-bonded-labourers",
+      "source_title": "This international NGO has been rescuing and rehabilitating bonded labourers in India | YourStory",
+      "width": 800,
+      "height": 400,
+      "sha256": "44f2ce31b1ab052163f3f96045cbee193d9f55cfd4c17eaacd8642cffa0dd4d9"
+    }
+  ]
+}

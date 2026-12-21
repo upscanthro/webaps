@@ -1,0 +1,71 @@
+{
+  "n": 211,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Stone Age India at a glance",
+  "fossil": false,
+  "recap": "These are technological tendencies with regional overlap. Date an assemblage through its context before assigning a period.",
+  "images": [
+    {
+      "slide": 211,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Stone Age India at a glance",
+      "image_id": "211-01",
+      "visual_label": "Prehistoric Sites in India",
+      "file": "assets/images/211/01-prehistoric-sites-in-india.webp",
+      "image_url": "https://pbs.twimg.com/media/GwCA5xUWwAAF8VT.png",
+      "source_page": "https://x.com/pmfias/status/1945697637417779618",
+      "source_title": "PMF IAS (@pmfias) on X",
+      "width": 883,
+      "height": 852,
+      "sha256": "9173f00ea4bd1b6c7e21e450ee61f0a9d7802cc27b7cc65843fd5844f7f52a9c"
+    },
+    {
+      "slide": 211,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Stone Age India at a glance",
+      "image_id": "211-02",
+      "visual_label": "Acheulian Handaxes from Sagileru Basin",
+      "file": "assets/images/211/02-acheulian-handaxes-from-sagileru-basin.webp",
+      "image_url": "https://figures.academia-assets.com/97673967/figure_007.jpg",
+      "source_page": "https://www.academia.edu/95512348/Prehistoric_Investigation_in_Sagileru_River_Basin_Andhra_Pradesh_A_Preliminary_Report",
+      "source_title": "(PDF) Prehistoric Investigation in Sagileru River Basin, Andhra Pradesh: A Preliminary Report",
+      "width": 1080,
+      "height": 924,
+      "sha256": "1e8809306ad2abe8f0bafbcdd4f0ccc9e40864c911eed181d33b4a2739793674"
+    },
+    {
+      "slide": 211,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Stone Age India at a glance",
+      "image_id": "211-03",
+      "visual_label": "Mesolithic Microlith Collection",
+      "file": "assets/images/211/03-mesolithic-microlith-collection.webp",
+      "image_url": "https://vajiram-prod.s3.ap-south-1.amazonaws.com/stone_tools_of_mesolithic_age_3ae6a2d2d9.webp",
+      "source_page": "https://vajiramandravi.com/upsc-exam/mesolithic-age/",
+      "source_title": "Mesolithic Age in India, Tools, Time Period, UPSC Notes",
+      "width": 1080,
+      "height": 647,
+      "sha256": "c6417ea566906c88f506dff09dc258d5feddb2f1297c02467f43c9bdbead469b"
+    },
+    {
+      "slide": 211,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Stone Age India at a glance",
+      "image_id": "211-04",
+      "visual_label": "Neolithic Stone Celt in Kolkata Museum",
+      "file": "assets/images/211/04-neolithic-stone-celt-in-kolkata-museum.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Stone_Celt_-_Neolithic_Culture_-_Banda_-_Human_Evolution_Gallery_-_Indian_Museum_-_Kolkata_2014-04-04_4497.JPG/960px-Stone_Celt_-_Neolithic_Culture_-_Banda_-_Human_Evolution_Gallery_-_Indian_Museum_-_Kolkata_2014-04-04_4497.JPG",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3AStone_Celt_-_Neolithic_Culture_-_Banda_-_Human_Evolution_Gallery_-_Indian_Museum_-_Kolkata_2014-04-04_4497.JPG",
+      "source_title": "File:Stone Celt - Neolithic Culture - Banda - Human Evolution Gallery - Indian Museum - Kolkata 2014-04-04 4497.JPG - Wikimedia Commons",
+      "width": 734,
+      "height": 1000,
+      "sha256": "037a1d2fdbc0450e45d27dc3f78de3ac550d43be0e13b763a84fbc3f856c5be6"
+    }
+  ]
+}

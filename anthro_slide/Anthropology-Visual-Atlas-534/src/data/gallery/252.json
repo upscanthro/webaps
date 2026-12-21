@@ -1,0 +1,71 @@
+{
+  "n": 252,
+  "paper": 2,
+  "unit": "3.2",
+  "topic": "Caste",
+  "title": "Varna and local jati",
+  "fossil": false,
+  "recap": "A fourfold model cannot predict every village ranking. Check occupation, marriage, food exchange and political strength separately.",
+  "images": [
+    {
+      "slide": 252,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "Varna and local jati",
+      "image_id": "252-01",
+      "visual_label": "Caste and Jāti Systems in India",
+      "file": "assets/images/252/01-caste-and-jati-systems-in-india.webp",
+      "image_url": "https://cdn.sanity.io/images/sm40f7fe/production/42623ea9f06167ba2821b5edfd9dfb37171202c6-1200x800.png?fm=webp&w=800",
+      "source_page": "https://igni7e.jp/blog/expanding-into-india/",
+      "source_title": "インド進出の魅力とは！日本企業リストや注意点について | IGNITE",
+      "width": 800,
+      "height": 533,
+      "sha256": "9c46ebd5ddd329697448e76dc5a648aed671cc2848c5b74bab1a42fffdd2bfa8"
+    },
+    {
+      "slide": 252,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "Varna and local jati",
+      "image_id": "252-02",
+      "visual_label": "Caste Locality Map of Bareliyia Village",
+      "file": "assets/images/252/02-caste-locality-map-of-bareliyia-village.webp",
+      "image_url": "https://journals.sagepub.com/cms/10.1177/2455328X251342937/asset/71d64cd9-a148-43bb-945d-9d2e8095ee9e/assets/images/large/10.1177_2455328x251342937-fig2.jpg",
+      "source_page": "https://journals.sagepub.com/doi/10.1177/2455328X251342937",
+      "source_title": "Iron Law of Caste Oligarchy in Panchayati Raj: A Case Study of Barelyia Village, UP - Vinod Kumar, 2025",
+      "width": 1080,
+      "height": 810,
+      "sha256": "35db9fb0ef1d1cc7cdcddc538e0061f6ee1997ca98f69c72945c64b9a6561d36"
+    },
+    {
+      "slide": 252,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "Varna and local jati",
+      "image_id": "252-03",
+      "visual_label": "Caste Endogamy Rates Across Indian States",
+      "file": "assets/images/252/03-caste-endogamy-rates-across-indian-states.webp",
+      "image_url": "https://pbs.twimg.com/media/Gmtv4uBbwAAYPac.jpg",
+      "source_page": "https://x.com/IndianTintin_/status/1903738293495468358",
+      "source_title": "Indian Tintin (@IndianTintin_) on X",
+      "width": 746,
+      "height": 1000,
+      "sha256": "f50a292621cb070f1b8ce266823b37641be399de36060a2d7ea7dba63d795acd"
+    },
+    {
+      "slide": 252,
+      "paper": 2,
+      "unit": "3.2",
+      "slide_title": "Varna and local jati",
+      "image_id": "252-04",
+      "visual_label": "Traditional Village Artisans",
+      "file": "assets/images/252/04-traditional-village-artisans.webp",
+      "image_url": "https://bhaktilipi.in/content/images/size/w2000/2025/12/6c42d0c4-d2c7-41e6-9614-f0a771a2c645.png",
+      "source_page": "https://bhaktilipi.in/the-role-of-bara-balutedar-in-traditional-indian-society-explained/",
+      "source_title": "The Role of Bara Balutedar in Traditional Indian Society- Explained",
+      "width": 1080,
+      "height": 720,
+      "sha256": "64e760b265a4c4d7fbdaf1d5af6caf785d3eb289cebf8cfd2580bb6e458769d2"
+    }
+  ]
+}

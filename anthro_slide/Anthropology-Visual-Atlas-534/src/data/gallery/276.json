@@ -1,0 +1,71 @@
+{
+  "n": 276,
+  "paper": 2,
+  "unit": "5.2",
+  "topic": "Minorities",
+  "title": "Language rights and transmission",
+  "fossil": false,
+  "recap": "A language can have many adult speakers and still be endangered when children cease to acquire it.",
+  "images": [
+    {
+      "slide": 276,
+      "paper": 2,
+      "unit": "5.2",
+      "slide_title": "Language rights and transmission",
+      "image_id": "276-01",
+      "visual_label": "Multilingual Classroom Learning in Chhattisgarh",
+      "file": "assets/images/276/01-multilingual-classroom-learning-in-chhattisgarh.webp",
+      "image_url": "https://www.unicef.org/india/sites/unicef.org.india/files/styles/open_graph_image/public/UNI625976.JPG.jpeg?itok=kRVwdNyT",
+      "source_page": "https://www.unicef.org/india/stories/language-heart-transforming-education-chhattisgarh",
+      "source_title": "Language of the Heart: Transforming Education in Chhattisgarh | UNICEF India",
+      "width": 1080,
+      "height": 720,
+      "sha256": "45ce187093684d509b0bde33c4c5da8ad4ce72483000ad195c84dc2dfb814bc3"
+    },
+    {
+      "slide": 276,
+      "paper": 2,
+      "unit": "5.2",
+      "slide_title": "Language rights and transmission",
+      "image_id": "276-02",
+      "visual_label": "Ol Chiki Revival in Jajpur",
+      "file": "assets/images/276/02-ol-chiki-revival-in-jajpur.webp",
+      "image_url": "https://static.toiimg.com/thumb/resizemode-4%2Cwidth-1280%2Cheight-720%2Cmsid-121709935/121709935.jpg",
+      "source_page": "https://timesofindia.indiatimes.com/city/bhubaneswar/grassroots-push-to-save-santali-script-in-jajpur/articleshow/121709937.cms",
+      "source_title": "Grassroots push to save Santali script in Jajpur | Bhubaneswar News - Times of India",
+      "width": 1080,
+      "height": 608,
+      "sha256": "8f6d52785aa0964a0f5567d59ccf3806eccd7b23210a892bde0ac43e18d66c21"
+    },
+    {
+      "slide": 276,
+      "paper": 2,
+      "unit": "5.2",
+      "slide_title": "Language rights and transmission",
+      "image_id": "276-03",
+      "visual_label": "Pollachi Junction Signboard",
+      "file": "assets/images/276/03-pollachi-junction-signboard.webp",
+      "image_url": "https://www.hindustantimes.com/ht-img/img/2025/02/23/960x540/GkdS0AeW4AAad1W_1740302391660_1740302404363.jpg",
+      "source_page": "https://www.hindustantimes.com/india-news/hindi-words-defaced-in-tamil-nadu-railway-station-amid-tussle-with-centre-over-language-imposition-101740300815255-amp.html",
+      "source_title": "Tamil Nadu railway station's Hindi signboard defaced amid NEP row | India News",
+      "width": 960,
+      "height": 540,
+      "sha256": "8496a4e6cfdef20297da522a209122019f7ca5f421af54a51b1fd8cd3fb93c88"
+    },
+    {
+      "slide": 276,
+      "paper": 2,
+      "unit": "5.2",
+      "slide_title": "Language rights and transmission",
+      "image_id": "276-04",
+      "visual_label": "Recording Indigenous Language in the Andaman Islands",
+      "file": "assets/images/276/04-recording-indigenous-language-in-the-andaman-islands.webp",
+      "image_url": "https://terralingua.org/wp-content/uploads/2015/07/Boa_Sr.jpg",
+      "source_page": "https://terralingua.org/2024/11/27/what-is-linguistic-diversity-and-how-is-it-linked-to-nature-and-culture/",
+      "source_title": "What Is Linguistic Diversity and How Is It Linked to Nature and Culture? - Terralingua",
+      "width": 600,
+      "height": 450,
+      "sha256": "d997b0da30174fe9d6c61f49d4d8f3415c2c7a8adecbb2b64bc3f23609fde081"
+    }
+  ]
+}

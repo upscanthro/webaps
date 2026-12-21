@@ -1,0 +1,71 @@
+{
+  "n": 48,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Homo habilis",
+  "fossil": true,
+  "recap": "“Handy man” recalls Oldowan associations. Several hominin taxa overlapped with early stone industries.",
+  "images": [
+    {
+      "slide": 48,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo habilis",
+      "image_id": "048-01",
+      "visual_label": "OH 7 Homo habilis Fossil Display",
+      "file": "assets/images/048/01-oh-7-homo-habilis-fossil-display.webp",
+      "image_url": "https://nutcrackerman.com/wp-content/uploads/2015/06/oh7.jpg",
+      "source_page": "https://nutcrackerman.com/2015/06/09/the-key-olduvai-hominids/",
+      "source_title": "The key Olduvai Hominids – Nutcracker Man",
+      "width": 461,
+      "height": 640,
+      "sha256": "b94719594d96e191660cef29cf0ce1d6acb4c4a5b30c4324f67d698e5c25c365"
+    },
+    {
+      "slide": 48,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo habilis",
+      "image_id": "048-02",
+      "visual_label": "Homo habilis Skull Side View",
+      "file": "assets/images/048/02-homo-habilis-skull-side-view.webp",
+      "image_url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/human-evolution/homo-habilis/homo-habilis-skull-side-view-two-column.jpg.thumb.960.960.png",
+      "source_page": "https://www.nhm.ac.uk/discover/homo-habilis-early-maker-stone-tools.html",
+      "source_title": "Homo habilis, an early maker of stone tools | Natural History Museum",
+      "width": 753,
+      "height": 500,
+      "sha256": "049b174c4d80bf184610f9e6c809609dc5552fdf1a21946649c033bf3665bd39"
+    },
+    {
+      "slide": 48,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo habilis",
+      "image_id": "048-03",
+      "visual_label": "Olduvai Chopper",
+      "file": "assets/images/048/03-olduvai-chopper.webp",
+      "image_url": "https://humanorigins.si.edu/sites/default/files/styles/full_width/public/images/landscape/3.4.3-28_stone_chopper_olduvai_gorge_cc_l.jpg.webp?itok=pNZjF7lj",
+      "source_page": "https://humanorigins.si.edu/evidence/behavior/stone-tools/early-stone-age-tools/olduvai-chopper",
+      "source_title": "Olduvai Chopper | The Smithsonian Institution's Human Origins Program",
+      "width": 835,
+      "height": 626,
+      "sha256": "198c031da7c7c60783378e9feeb0a3b715df6424e8ca7498f77a53b7302272bd"
+    },
+    {
+      "slide": 48,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Homo habilis",
+      "image_id": "048-04",
+      "visual_label": "Louis Leakey and Early Hominid Skulls",
+      "file": "assets/images/048/04-louis-leakey-and-early-hominid-skulls.webp",
+      "image_url": "https://cdn.agenciasinc.es/var/ezwebin_site/storage/images/_aliases/img_1col/en-exclusiva/embargos/homo-habilis-cumple-50-anos-creando-polemica/3247195-1-esl-MX/Homo-habilis-cumple-50-anos-creando-polemica.jpg",
+      "source_page": "https://www.agenciasinc.es/Visual/Fotografias/Homo-habilis-cumple-50-anos-creando-polemica",
+      "source_title": "Sinc",
+      "width": 1080,
+      "height": 826,
+      "sha256": "0087040517b8e975472fe0e1ef77b524be98f755e2299fe8944280b4f6effd51"
+    }
+  ]
+}

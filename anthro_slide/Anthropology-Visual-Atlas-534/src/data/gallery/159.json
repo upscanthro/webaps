@@ -1,0 +1,71 @@
+{
+  "n": 159,
+  "paper": 1,
+  "unit": "9.3",
+  "topic": "Population genetics",
+  "title": "Hardy–Weinberg worked example",
+  "fossil": false,
+  "recap": "For 100 individuals, expected counts are 49, 42 and 9. Verify p = (98 + 42) ÷ 200.",
+  "images": [
+    {
+      "slide": 159,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "Hardy–Weinberg worked example",
+      "image_id": "159-01",
+      "visual_label": "Hardy–Weinberg Genotype Frequency Curves",
+      "file": "assets/images/159/01-hardyweinberg-genotype-frequency-curves.webp",
+      "image_url": "https://ib.bioninja.com.au/img/hardy%20weinberg2%20mobile.jpg",
+      "source_page": "https://ib.bioninja.com.au/hardy-weinberg/",
+      "source_title": "Hardy-Weinberg",
+      "width": 1080,
+      "height": 983,
+      "sha256": "05a0ffaf610662a4539b7837190afd8b8f286316a34f15b03faeb665a97f3d62"
+    },
+    {
+      "slide": 159,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "Hardy–Weinberg worked example",
+      "image_id": "159-02",
+      "visual_label": "Hardy-Weinberg Equilibrium Punnett Square",
+      "file": "assets/images/159/02-hardy-weinberg-equilibrium-punnett-square.webp",
+      "image_url": "https://o.quizlet.com/CqrznQzIm2cpTmuB9L8wCQ.jpg",
+      "source_page": "https://quizlet.com/863824316/final-exam-tutorial-27-population-genetics-flash-cards/",
+      "source_title": "Final Exam: Tutorial 27 - Population Genetics Flashcards | Quizlet",
+      "width": 500,
+      "height": 403,
+      "sha256": "69041f8dcc60ed4da08b285de1bb0f7bb8a83979ebf11061920860c0aae27be1"
+    },
+    {
+      "slide": 159,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "Hardy–Weinberg worked example",
+      "image_id": "159-03",
+      "visual_label": "Population Bottleneck Illustration",
+      "file": "assets/images/159/03-population-bottleneck-illustration.webp",
+      "image_url": "https://old-ib.bioninja.com.au/_Media/population-bottleneck_med.jpeg",
+      "source_page": "https://old-ib.bioninja.com.au/higher-level/topic-10-genetics-and-evolu/103-gene-pools-and-speciati/allele-distribution.html",
+      "source_title": "Allele Distribution | BioNinja",
+      "width": 760,
+      "height": 490,
+      "sha256": "11ec2c84a3d73d726ce5c2720e5356459696851438d1c19b17bfed31b0577bd9"
+    },
+    {
+      "slide": 159,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "Hardy–Weinberg worked example",
+      "image_id": "159-04",
+      "visual_label": "Hardy–Weinberg Genotype Frequencies",
+      "file": "assets/images/159/04-hardyweinberg-genotype-frequencies.webp",
+      "image_url": "https://groups.google.com/group/stacks-users/attach/5cf9693ec5a81/image001.png?part=0.1&view=1",
+      "source_page": "https://groups.google.com/g/stacks-users/c/kaGOpwuG6zo",
+      "source_title": "Heterozygosity data",
+      "width": 1080,
+      "height": 635,
+      "sha256": "cb67b397617409f6ab0351cc6a552d591286dc46143c457f136ea47295f38499"
+    }
+  ]
+}

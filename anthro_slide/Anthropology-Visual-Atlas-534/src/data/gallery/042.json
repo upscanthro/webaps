@@ -1,0 +1,71 @@
+{
+  "n": 42,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "A. africanus · Mrs Ples",
+  "fossil": true,
+  "recap": "The nickname does not establish sex. Competing chronologies for Member 4 make a single exact age risky.",
+  "images": [
+    {
+      "slide": 42,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "A. africanus · Mrs Ples",
+      "image_id": "042-01",
+      "visual_label": "Mrs. Ples: The STS-5 Australopithecus africanus Skull",
+      "file": "assets/images/042/01-mrs-ples-the-sts-5-australopithecus-africanus-skull.webp",
+      "image_url": "https://humanorigins.si.edu/sites/default/files/styles/full_width/public/images/landscape/africanus_STS5_JDDHJH_3qtr_r_l.jpg.webp?itok=vB4F1rY2",
+      "source_page": "https://humanorigins.si.edu/evidence/human-fossils/fossils/sts-5",
+      "source_title": "STS 5 | The Smithsonian Institution's Human Origins Program",
+      "width": 835,
+      "height": 557,
+      "sha256": "e89d79b83dc830f0494e7b3ad43588d6444d09bcba4df8c3e54210398ebb55df"
+    },
+    {
+      "slide": 42,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "A. africanus · Mrs Ples",
+      "image_id": "042-02",
+      "visual_label": "Archaeologist Robert Broom at Work",
+      "file": "assets/images/042/02-archaeologist-robert-broom-at-work.webp",
+      "image_url": "https://sahistory.org.za/sites/default/files/broom.jpg",
+      "source_page": "https://sahistory.org.za/dated-event/archaeologist-robert-broom-dies",
+      "source_title": "Archaeologist Robert Broom dies | South African History Online",
+      "width": 600,
+      "height": 455,
+      "sha256": "1ecc9c7108b9911fe754604225b494b2a51c067f97f99474fd8d63c77aeb5804"
+    },
+    {
+      "slide": 42,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "A. africanus · Mrs Ples",
+      "image_id": "042-03",
+      "visual_label": "Sterkfontein Excavation Grid Map",
+      "file": "assets/images/042/03-sterkfontein-excavation-grid-map.webp",
+      "image_url": "https://static.cambridge.org/binary/version/id/urn%3Acambridge.org%3Aid%3Abinary%3A20161024131637287-0626%3A9781139096164%3A01995fig7_4.png?pub-status=live",
+      "source_page": "https://www.cambridge.org/core/books/african-genesis/brief-review-of-history-and-results-of-40-years-of-sterkfontein-excavations/6089970204C3FFE9E642D54881428156",
+      "source_title": "A brief review of history and results of 40 years of Sterkfontein excavations (Chapter 7) - African Genesis",
+      "width": 1080,
+      "height": 731,
+      "sha256": "31d67981696e795097d7313bdac0f21ae4768bd45590443f309369b1ebf7cd90"
+    },
+    {
+      "slide": 42,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "A. africanus · Mrs Ples",
+      "image_id": "042-04",
+      "visual_label": "Replica of Mrs. Ples STS 5 Skull",
+      "file": "assets/images/042/04-replica-of-mrs-ples-sts-5-skull.webp",
+      "image_url": "https://cdn.shopify.com/s/files/1/1467/6660/products/Mrs-Ples-STS-5-Skull__EM-10__4_700x700.jpg?v=1534520896",
+      "source_page": "https://www.skullsunlimited.com/products/replica-mrs-ples-sts-5-skull-em-10",
+      "source_title": "Replica Mrs. Ples STS 5 Skull For Sale — Skulls Unlimited International, Inc.",
+      "width": 700,
+      "height": 700,
+      "sha256": "7c06b0ecfc245fdba9931ac4d24d1c8af24d1bd45facec1eb2c41eaf1e15b62b"
+    }
+  ]
+}

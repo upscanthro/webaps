@@ -1,0 +1,71 @@
+{
+  "n": 21,
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and posture",
+  "title": "Kenyapithecus wickeri",
+  "fossil": true,
+  "recap": "Early arguments for human ancestry leaned on dental similarities. Thick enamel evolved in multiple lineages.",
+  "images": [
+    {
+      "slide": 21,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Kenyapithecus wickeri",
+      "image_id": "021-01",
+      "visual_label": "Kenyapithecus wickeri Jaw Fossil",
+      "file": "assets/images/021/01-kenyapithecus-wickeri-jaw-fossil.webp",
+      "image_url": "https://d2g8igdw686xgo.cloudfront.net/101192789_1773539427112355_r.png",
+      "source_page": "https://www.gofundme.com/f/support-fort-ternans-new-interpretation-centre",
+      "source_title": "Inzamelingsactie van Kieran McNulty : Support Fort Ternan's New Interpretation Centre",
+      "width": 849,
+      "height": 480,
+      "sha256": "3004ecd519d681ae28e4f09c79362c158c76ebe777806f353284ebebde9726b4"
+    },
+    {
+      "slide": 21,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Kenyapithecus wickeri",
+      "image_id": "021-02",
+      "visual_label": "Fort Ternan Stratigraphy and Geochronology",
+      "file": "assets/images/021/02-fort-ternan-stratigraphy-and-geochronology.webp",
+      "image_url": "https://comptes-rendus.academie-sciences.fr/geoscience/article/CRGEOS_2006__338_8_545_0/jpg/src/tex/figures/gr002.jpg",
+      "source_page": "https://comptes-rendus.academie-sciences.fr/geoscience/articles/10.1016/j.crte.2006.02.010/",
+      "source_title": "Refinement of the age of the Middle Miocene Fort Ternan Beds, Western Kenya, and its implications for Old World biochronology",
+      "width": 1000,
+      "height": 623,
+      "sha256": "8a2eca18d5bd70e52fcd7d5a335417c792d40c2c2e819ac1df175a3641c8b5fe"
+    },
+    {
+      "slide": 21,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Kenyapithecus wickeri",
+      "image_id": "021-03",
+      "visual_label": "Enamel Thickness and Distribution by Diet",
+      "file": "assets/images/021/03-enamel-thickness-and-distribution-by-diet.webp",
+      "image_url": "https://www.frontiersin.org/files/Articles/282835/fphys-08-00524-HTML/image_m/fphys-08-00524-g001.jpg",
+      "source_page": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2017.00524/full",
+      "source_title": "Frontiers | Beyond the Map: Enamel Distribution Characterized from 3D Dental Topography",
+      "width": 454,
+      "height": 395,
+      "sha256": "966fc2092c6e1a4dcfe30350f874957382d520fbee78eec5020ce91516cdc586"
+    },
+    {
+      "slide": 21,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Kenyapithecus wickeri",
+      "image_id": "021-04",
+      "visual_label": "Louis Leakey Studying Hominid Fossils",
+      "file": "assets/images/021/04-louis-leakey-studying-hominid-fossils.webp",
+      "image_url": "https://pbs.twimg.com/media/Ee1h0NoUcAE9RQi.jpg",
+      "source_page": "https://x.com/TheLeakeyFndtn/status/1291801215664152581",
+      "source_title": "The Leakey Foundation (@TheLeakeyFndtn) on X",
+      "width": 702,
+      "height": 1000,
+      "sha256": "e5df13b3690cb4b10a7605014827694bee600412d7e929c956e0e9f710774adf"
+    }
+  ]
+}

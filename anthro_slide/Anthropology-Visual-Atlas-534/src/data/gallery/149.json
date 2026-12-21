@@ -1,0 +1,71 @@
+{
+  "n": 149,
+  "paper": 1,
+  "unit": "8c",
+  "topic": "Data collection",
+  "title": "Genealogy, lives and memory",
+  "fossil": false,
+  "recap": "Rivers traced kin relations. Adoption, name changes and disputed inheritance require oral testimony as well as records.",
+  "images": [
+    {
+      "slide": 149,
+      "paper": 1,
+      "unit": "8c",
+      "slide_title": "Genealogy, lives and memory",
+      "image_id": "149-01",
+      "visual_label": "W.H. Rivers Portrait",
+      "file": "assets/images/149/01-w-h-rivers-portrait.webp",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/589899324402432d7695a540/1487610634974-FR3DSQ608XBHHZ9HXL1A/Rivers%2Bfor%2Bwebsite.jpg?format=1500w",
+      "source_page": "https://www.cambridgerivers.com/en/history",
+      "source_title": "About us — Cam Rivers Publishing",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "94bfc9fe00f7302f291a2c3ad956ddd5c2689fc3214345363f5a4724af59f6a9"
+    },
+    {
+      "slide": 149,
+      "paper": 1,
+      "unit": "8c",
+      "slide_title": "Genealogy, lives and memory",
+      "image_id": "149-02",
+      "visual_label": "Kinship Chart Diagram",
+      "file": "assets/images/149/02-kinship-chart-diagram.webp",
+      "image_url": "https://openstax.org/apps/image-cdn/v1/f%3Dwebp/apps/archive/20260105.231123/resources/61eb84473663b9cd15f7e42f58dabcbac859312f",
+      "source_page": "https://openstax.org/books/introduction-anthropology/pages/11-2-defining-family-and-household",
+      "source_title": "11.2 Defining Family and Household - Introduction to Anthropology | OpenStax",
+      "width": 1080,
+      "height": 636,
+      "sha256": "debefb3f3bd79354ad5f2970978c8b1b15a993f2e5124078264ff9bff7e631c3"
+    },
+    {
+      "slide": 149,
+      "paper": 1,
+      "unit": "8c",
+      "slide_title": "Genealogy, lives and memory",
+      "image_id": "149-03",
+      "visual_label": "Oral History Recording Session",
+      "file": "assets/images/149/03-oral-history-recording-session.webp",
+      "image_url": "https://blogs.loc.gov/folklife/files/2023/11/Carmen-Rojas-seated.jpg",
+      "source_page": "https://blogs.loc.gov/folklife/2023/11/catching-up-with-community-collections-grant-recipients-celebrating-chamoru-nobenas-with-lola-quan-bautista/",
+      "source_title": "Catching up with Community Collections Grant Recipients: Celebrating CHamoru Nobenas with Lola Quan Bautista | Folklife Today",
+      "width": 842,
+      "height": 561,
+      "sha256": "3a975061ac33db798c2c6126909acf14deaa5a46fd1acda836944b1acc658a8f"
+    },
+    {
+      "slide": 149,
+      "paper": 1,
+      "unit": "8c",
+      "slide_title": "Genealogy, lives and memory",
+      "image_id": "149-04",
+      "visual_label": "Preserving Family Memories Through Oral History",
+      "file": "assets/images/149/04-preserving-family-memories-through-oral-history.webp",
+      "image_url": "https://npr.brightspotcdn.com/dims4/default/aa1e938/2147483647/strip/true/crop/3000x2000%2B0%2B0/resize/880x587%21/quality/90/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F05%2F4f%2Fe0edabec493fb358c9c1fbe40c42%2Foral-history.jpg",
+      "source_page": "https://www.ctpublic.org/show/where-we-live/2026-03-10/preserving-stories-and-languages-one-oral-history-at-a-time",
+      "source_title": "Preserving stories and languages one oral history at a time | Connecticut Public",
+      "width": 880,
+      "height": 587,
+      "sha256": "b25ab0034de1361649bb46c26e50f624f56df2cff41eedf6ba1a94a1b01bb1d3"
+    }
+  ]
+}

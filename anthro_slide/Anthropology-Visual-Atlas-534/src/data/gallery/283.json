@@ -1,0 +1,71 @@
+{
+  "n": 283,
+  "paper": 2,
+  "unit": "6.1",
+  "topic": "Tribal distribution and diversity",
+  "title": "Dravidian languages",
+  "fossil": false,
+  "recap": "Branch names describe linguistic kinship. A language alone cannot establish ancestry or tribal identity.",
+  "images": [
+    {
+      "slide": 283,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Dravidian languages",
+      "image_id": "283-01",
+      "visual_label": "Trace the four main branches",
+      "file": "assets/images/283/01-trace-the-four-main-branches.webp",
+      "image_url": "https://figures.academia-assets.com/53665145/figure_004.jpg",
+      "source_page": "https://www.academia.edu/33656818/Dravidian_in_The_Languages_and_Linguistics_of_South_Asia_A_Comprehensive_Guide_",
+      "source_title": "(PDF) Dravidian in \"The Languages and Linguistics of South Asia: A Comprehensive Guide\"",
+      "width": 1080,
+      "height": 472,
+      "sha256": "f54a81b35778c134824d29c8fb51e92a3ec6bb1a9c2a5a3c4d933b53c75f5db3"
+    },
+    {
+      "slide": 283,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Dravidian languages",
+      "image_id": "283-02",
+      "visual_label": "Locate speech areas across South Asia",
+      "file": "assets/images/283/02-locate-speech-areas-across-south-asia.webp",
+      "image_url": "https://scx2.b-cdn.net/gfx/news/hires/2018/newlinguisti.jpg",
+      "source_page": "https://phys.org/news/2018-03-linguistic-analysis-dravidian-language-family.html",
+      "source_title": "New linguistic analysis finds Dravidian language family is approximately 4,500 years old",
+      "width": 986,
+      "height": 1000,
+      "sha256": "67fd1bd94df5ee32fd174e61106e4e410798f78cf687929450c25d92cab8d7c0"
+    },
+    {
+      "slide": 283,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Dravidian languages",
+      "image_id": "283-03",
+      "visual_label": "Gondi • writing system",
+      "file": "assets/images/283/03-gondi-writing-system.webp",
+      "image_url": "https://www.researchgate.net/profile/Mayank-Vahia/publication/237092103/figure/fig1/AS%3A299353714511872%401448382895383/A-description-of-the-Gondi-script_Q640.jpg",
+      "source_page": "https://www.researchgate.net/figure/A-description-of-the-Gondi-script_fig1_237092103",
+      "source_title": "A description of the Gondi script. | Download Scientific Diagram",
+      "width": 640,
+      "height": 640,
+      "sha256": "d5527ff3cedaab3b890297cb89667c8971a0f37003fa1a33acf0b0961a514457"
+    },
+    {
+      "slide": 283,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Dravidian languages",
+      "image_id": "283-04",
+      "visual_label": "Toda • buffalo and ritual life",
+      "file": "assets/images/283/04-toda-buffalo-and-ritual-life.webp",
+      "image_url": "https://i0.wp.com/vikalpsangam.org/wp-content/uploads/migrate/Environment%20Ecology%202/kwatteindairymanpriestmilkingsacredbuffaloes.jpg?resize=640%2C427&ssl=1",
+      "source_page": "https://vikalpsangam.org/article/todas-the-naturalistic-people/",
+      "source_title": "Todas: The Naturalistic People - Vikalp Sangam",
+      "width": 640,
+      "height": 427,
+      "sha256": "471542a246ac01ac6e69c3e7eb30bedae25a748716f393b14bbd955fedae8424"
+    }
+  ]
+}

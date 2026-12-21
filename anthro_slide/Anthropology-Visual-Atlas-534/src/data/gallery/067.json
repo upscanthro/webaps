@@ -1,0 +1,71 @@
+{
+  "n": 67,
+  "paper": 1,
+  "unit": "1.7",
+  "topic": "Cell and gene",
+  "title": "From cell to base pair",
+  "fossil": false,
+  "recap": "A locus is a genomic address. Alleles are alternative sequences there. Mitochondria carry a separate genome.",
+  "images": [
+    {
+      "slide": 67,
+      "paper": 1,
+      "unit": "1.7",
+      "slide_title": "From cell to base pair",
+      "image_id": "067-01",
+      "visual_label": "Chromosomal and DNA Structure Illustration",
+      "file": "assets/images/067/01-chromosomal-and-dna-structure-illustration.webp",
+      "image_url": "https://clinicalgate.com/wp-content/uploads/2015/03/B9780323091787000044_f004-001-9780323091787.jpg",
+      "source_page": "https://clinicalgate.com/genetics-and-genomics-in-critical-care/",
+      "source_title": "Genetics and Genomics in Critical Care - Clinical GateClinical Gate",
+      "width": 650,
+      "height": 649,
+      "sha256": "21a743884bd9e862cb49412665d4cbc79c3388c88f56d18aacc5e6c2afd0df5d"
+    },
+    {
+      "slide": 67,
+      "paper": 1,
+      "unit": "1.7",
+      "slide_title": "From cell to base pair",
+      "image_id": "067-02",
+      "visual_label": "DNA Macrostructure and Compaction",
+      "file": "assets/images/067/02-dna-macrostructure-and-compaction.webp",
+      "image_url": "https://cdn2.sophia.org/markup_pictures/22436/file/91d554dc7faa46015241292978141884.png",
+      "source_page": "https://app.sophia.org/tutorials/nucleus-and-dna-replication",
+      "source_title": "Nucleus and DNA Replication Tutorial | Sophia Learning",
+      "width": 1080,
+      "height": 849,
+      "sha256": "c75a31d14cbecb84e8d1c55dec0c718ba0084e63b049c0f515e263bd6f89d5b4"
+    },
+    {
+      "slide": 67,
+      "paper": 1,
+      "unit": "1.7",
+      "slide_title": "From cell to base pair",
+      "image_id": "067-03",
+      "visual_label": "Homologous Chromosome Gene Loci",
+      "file": "assets/images/067/03-homologous-chromosome-gene-loci.webp",
+      "image_url": "https://o.quizlet.com/q-R.naWw3-XkGcqT2LWnwQ.png",
+      "source_page": "https://quizlet.com/ca/377661838/topic-6-linkage-recombination-and-gene-mapping-part-2-flash-cards/",
+      "source_title": "Topic 6: Linkage, Recombination and Gene Mapping (Part 2) Flashcards | Quizlet",
+      "width": 384,
+      "height": 500,
+      "sha256": "4f1c8e08da1a324a5360715d30df66218fbfef27643cbde8c20574d8ae96b212"
+    },
+    {
+      "slide": 67,
+      "paper": 1,
+      "unit": "1.7",
+      "slide_title": "From cell to base pair",
+      "image_id": "067-04",
+      "visual_label": "Complementary Base Pairing in DNA",
+      "file": "assets/images/067/04-complementary-base-pairing-in-dna.webp",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/52668d02e4b0f593739ec2b6/ed9e26b8-99c1-41ab-a850-c5f9867c72fc/Complementary%2BBase%2BPairing.png",
+      "source_page": "https://thebiologyprimer.com/chapter-dna-synthesis",
+      "source_title": "Chapter: DNA Synthesis — The Biology Primer",
+      "width": 1080,
+      "height": 588,
+      "sha256": "13638da15516dda203a05764bb2b531f03c0c2acbb5eeb06a578c2f0aab0ecb0"
+    }
+  ]
+}

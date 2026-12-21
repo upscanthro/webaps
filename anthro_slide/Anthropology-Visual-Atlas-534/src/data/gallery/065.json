@@ -1,0 +1,71 @@
+{
+  "n": 65,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Grimaldi double burial",
+  "fossil": true,
+  "recap": "Historical racial assignments extrapolated from a pair of individuals. Interpret these as H. sapiens in a mortuary context.",
+  "images": [
+    {
+      "slide": 65,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Grimaldi double burial",
+      "image_id": "065-01",
+      "visual_label": "Comparison • a second paired burial",
+      "file": "assets/images/065/01-comparison-a-second-paired-burial.webp",
+      "image_url": "https://www.meisterdrucke.de/kunstwerke/1260px/Prehistoric_Prehistoric_-_Prehistory_Skeletons_of_two_children_30000-25000_BC_From_the_Grimaldi_cave_Saint_-_%28MeisterDrucke-948152%29.jpg",
+      "source_page": "https://www.meisterdrucke.de/kunstdrucke/Prehistoric-Prehistoric/948152/Pr%C3%A4historie%3A-Skelette-von-zwei-Kindern.-30000-25000-v.-Chr.-Aus-der-Grimaldi-H%C3%B6hle.html",
+      "source_title": "Vorgeschichte: Skelette zweier Kinder. 30000-25000 v. Chr. Aus der Grimaldi-Höhle. Saint-Germain-en-Laye, Museum für nationale Archäologie",
+      "width": 694,
+      "height": 1000,
+      "sha256": "f0cec8be013a0500bcb0631127d60977763ce90a061e749fd016b3298dc208b2"
+    },
+    {
+      "slide": 65,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Grimaldi double burial",
+      "image_id": "065-02",
+      "visual_label": "The Balzi Rossi cave complex",
+      "file": "assets/images/065/02-the-balzi-rossi-cave-complex.webp",
+      "image_url": "https://www.sanremonews.it/fileadmin/archivio/sanremonews/Scavi_archeologici_Balzi_Rossi_Riparo_Mochi_26Ott2021_52.jpg",
+      "source_page": "https://www.sanremonews.it/2021/12/21/leggi-notizia/argomenti/altre-notizie/articolo/nuove-ricerche-ai-balzi-rossi-per-capire-come-luomo-di-neanderthal-e-homo-sapiens-si-sono-adattat.html",
+      "source_title": "Nuove ricerche ai Balzi Rossi per capire come l’uomo di Neanderthal e Homo sapiens si sono adattati ai cambiamenti climatici e ambientali negli ultimi 400 mila anni - Sanremonews.it",
+      "width": 1024,
+      "height": 576,
+      "sha256": "21d6bb8fdf2407b7b0bbc35dc57846f1228d64fc0cd73e7ef15f1a2fcd308131"
+    },
+    {
+      "slide": 65,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Grimaldi double burial",
+      "image_id": "065-03",
+      "visual_label": "Comparison • the Lady of Cavillon",
+      "file": "assets/images/065/03-comparison-the-lady-of-cavillon.webp",
+      "image_url": "https://nutcrackerman.com/wp-content/uploads/2024/06/cavillon-cuerpo.jpg",
+      "source_page": "https://nutcrackerman.com/2024/06/04/la-dama-de-cavillon/",
+      "source_title": "La Dama de Cavillon – Nutcracker Man",
+      "width": 1080,
+      "height": 486,
+      "sha256": "4dd3044d1c3b43b68e0498ae6591b122e9a4c8f163d5dd677c72a3fcfdf50b39"
+    },
+    {
+      "slide": 65,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Grimaldi double burial",
+      "image_id": "065-04",
+      "visual_label": "Archival illustration of the paired remains",
+      "file": "assets/images/065/04-archival-illustration-of-the-paired-remains.webp",
+      "image_url": "https://assets-us-01.kc-usercontent.com/9dd25524-761a-000d-d79f-86a5086d4774/ca124879-4a4f-448d-bff2-8362a8009ba9/32_Villenueve_skeletonss_Enfants_1906_hum076003.jpg?auto=format&fit=crop&h=720&q=75&w=503",
+      "source_page": "https://www.lindahall.org/experience/digital-exhibitions/blade-and-bone/vii-more-fossil-remains-java-man-and-friends/32-the-caves-of-grimaldi-1906/",
+      "source_title": "32. The Caves of Grimaldi, 1906 - Linda Hall Library",
+      "width": 503,
+      "height": 720,
+      "sha256": "d710fd75df12cc3157432b9a6dede648f6d21ce098524cb9571aa820dfa13e17"
+    }
+  ]
+}

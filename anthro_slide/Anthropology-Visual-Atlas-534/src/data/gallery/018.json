@@ -1,0 +1,71 @@
+{
+  "n": 18,
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and posture",
+  "title": "Aegyptopithecus zeuxis",
+  "fossil": true,
+  "recap": "A stem catarrhine helps reconstruct traits before the Old World monkey–ape split.",
+  "images": [
+    {
+      "slide": 18,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Aegyptopithecus zeuxis",
+      "image_id": "018-01",
+      "visual_label": "Aegyptopithecus zeuxis Cranium Cast",
+      "file": "assets/images/018/01-aegyptopithecus-zeuxis-cranium-cast.webp",
+      "image_url": "https://media.sketchfab.com/models/6dcaf0623b8c4603880e0264ac012872/thumbnails/79449a276c3e4ca29ce7490285b28631/f80b571b66ad4cb2a89091f21069c444.jpeg",
+      "source_page": "https://sketchfab.com/3d-models/aegyptopithecus-zeuxis-2501-1rp65-1-6dcaf0623b8c4603880e0264ac012872",
+      "source_title": "Aegyptopithecus zeuxis (2501-1rp65-1) - 3D model by RLA Archaeology (@rla-archaeology) [6dcaf06] - Sketchfab",
+      "width": 1080,
+      "height": 608,
+      "sha256": "c1e6017e0b3ae9d012e81c5bb6e0e9d4c0c7bddd07040b2d8b5fb643e21680a9"
+    },
+    {
+      "slide": 18,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Aegyptopithecus zeuxis",
+      "image_id": "018-02",
+      "visual_label": "Fossil Primate Skulls in Research Collection",
+      "file": "assets/images/018/02-fossil-primate-skulls-in-research-collection.webp",
+      "image_url": "https://scitechdaily.com/images/Skulls-of-29-Million-Year-Old-Primates-scaled.jpg",
+      "source_page": "https://scitechdaily.com/the-evolution-of-taste-how-early-primates-paved-the-way-for-our-love-of-sugar/",
+      "source_title": "The Evolution of Taste: How Early Primates Paved the Way for Our Love of Sugar",
+      "width": 1080,
+      "height": 810,
+      "sha256": "4dc78a69908df655944bf13e115c7c2f1f5fde4d610cdb7179c804d9fbd5aeb6"
+    },
+    {
+      "slide": 18,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Aegyptopithecus zeuxis",
+      "image_id": "018-03",
+      "visual_label": "Dental Formula Diagram",
+      "file": "assets/images/018/03-dental-formula-diagram.webp",
+      "image_url": "https://image.slidesharecdn.com/presentation1-170209145831/75/Dentition-6-2048.jpg",
+      "source_page": "https://www.slideshare.net/slideshow/dentition/71964132",
+      "source_title": "Dentition | PPTX",
+      "width": 1080,
+      "height": 608,
+      "sha256": "b68709782faeb333df0a9dc10fa322577d7c046cab25a2b647c1437b30f1c0a9"
+    },
+    {
+      "slide": 18,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Aegyptopithecus zeuxis",
+      "image_id": "018-04",
+      "visual_label": "Primate Skull Comparison",
+      "file": "assets/images/018/04-primate-skull-comparison.webp",
+      "image_url": "https://media.cheggcdn.com/media/fa2/fa2a0ecc-57ca-42a7-a569-0cf292d59c40/phpenaiH3.png",
+      "source_page": "https://www.chegg.com/homework-help/questions-and-answers/part-1-learning-traits-postorbital-bar-postorbital-closure-postorbital-bar-bony-ring-forms-q58623681",
+      "source_title": "Part 1. Learning the Traits Postorbital bar and | Chegg.com",
+      "width": 920,
+      "height": 1000,
+      "sha256": "78496fffa8847f3bac6152fdee06906007f602e84f38d8a6f8ab1ce307e46843"
+    }
+  ]
+}

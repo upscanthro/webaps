@@ -1,0 +1,71 @@
+{
+  "n": 35,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Sahelanthropus tchadensis",
+  "fossil": true,
+  "recap": "A possible early hominin in central Africa. Distortion and interpretation of locomotor evidence make exact placement uncertain.",
+  "images": [
+    {
+      "slide": 35,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Sahelanthropus tchadensis",
+      "image_id": "035-01",
+      "visual_label": "Sahelanthropus tchadensis Cranium",
+      "file": "assets/images/035/01-sahelanthropus-tchadensis-cranium.webp",
+      "image_url": "https://www.bradshawfoundation.com/origins/sahelanthropus_tchadensis/sahelanthropus_tchadensis.jpg",
+      "source_page": "https://www.bradshawfoundation.com/origins/sahelanthropus_tchadensis.php",
+      "source_title": "Sahelanthropus tchadensis",
+      "width": 1080,
+      "height": 949,
+      "sha256": "2388706fa11b15f77989707b3ec594c09d959f6cb0b33b055011806d297da7ff"
+    },
+    {
+      "slide": 35,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Sahelanthropus tchadensis",
+      "image_id": "035-02",
+      "visual_label": "Angular Relationship in Sahelanthropus Cranium",
+      "file": "assets/images/035/02-angular-relationship-in-sahelanthropus-cranium.webp",
+      "image_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fnature03397/MediaObjects/41586_2005_Article_BFnature03397_Fig4_HTML.jpg",
+      "source_page": "https://www.nature.com/articles/nature03397",
+      "source_title": "Virtual cranial reconstruction of Sahelanthropus tchadensis | Nature",
+      "width": 590,
+      "height": 483,
+      "sha256": "60826498b0e2a808ead26392a2760c78c963e4c21e18b5d84765fe92db58d9a9"
+    },
+    {
+      "slide": 35,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Sahelanthropus tchadensis",
+      "image_id": "035-03",
+      "visual_label": "Toros Menalla and Surrounding Fossil Sites in Chad",
+      "file": "assets/images/035/03-toros-menalla-and-surrounding-fossil-sites-in-chad.webp",
+      "image_url": "https://www.researchgate.net/publication/229421997/figure/fig1/AS%3A300662547075075%401448694945326/Map-showing-the-location-of-the-Toros-Menalla-fossiliferous-area-TM-East-of-TM-are-the.png",
+      "source_page": "https://www.researchgate.net/figure/Map-showing-the-location-of-the-Toros-Menalla-fossiliferous-area-TM-East-of-TM-are-the_fig1_229421997",
+      "source_title": "Map showing the location of the Toros Menalla fossiliferous area (TM).... | Download Scientific Diagram",
+      "width": 396,
+      "height": 535,
+      "sha256": "003a784e8604c0dce749c1531003cb93303cde5f6590d2e1e707be46040b8ddd"
+    },
+    {
+      "slide": 35,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Sahelanthropus tchadensis",
+      "image_id": "035-04",
+      "visual_label": "Sahelanthropus tchadensis Limb Fossils",
+      "file": "assets/images/035/04-sahelanthropus-tchadensis-limb-fossils.webp",
+      "image_url": "https://scx2.b-cdn.net/gfx/news/hires/2022/our-first-steps-fossil-1.jpg",
+      "source_page": "https://phys.org/news/2022-08-fossil-boost-case-earliest-ancestor.html",
+      "source_title": "Our first steps? Fossil may boost case for earliest ancestor",
+      "width": 1080,
+      "height": 720,
+      "sha256": "2d86404f27c43e45910ddb2b07317c5aab5b900cfeb68ceb5985c547c00553a6"
+    }
+  ]
+}

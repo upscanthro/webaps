@@ -1,0 +1,71 @@
+{
+  "n": 265,
+  "paper": 2,
+  "unit": "4",
+  "topic": "Indian anthropology",
+  "title": "Census categories and colonial power",
+  "fossil": false,
+  "recap": "When a census fixes a label, communities may contest the rank or identity it assigns. Compare lists with local self-names.",
+  "images": [
+    {
+      "slide": 265,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Census categories and colonial power",
+      "image_id": "265-01",
+      "visual_label": "Census Enumeration in Colonial India",
+      "file": "assets/images/265/01-census-enumeration-in-colonial-india.webp",
+      "image_url": "https://static.wixstatic.com/media/a2265c_d75d266feb734e8289c46e386c8b2ef5~mv2.png/v1/fill/w_980%2Ch_693%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/a2265c_d75d266feb734e8289c46e386c8b2ef5~mv2.png",
+      "source_page": "https://www.indiastatestory.in/post/12-making-of-the-1891-census",
+      "source_title": "12 | Making of the 1891 Census",
+      "width": 980,
+      "height": 693,
+      "sha256": "aac2aa557ad48f0c5ac570f63b62f77437244d2d85d9d132cbda108924b41b22"
+    },
+    {
+      "slide": 265,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Census categories and colonial power",
+      "image_id": "265-02",
+      "visual_label": "1901 Bengal and Orissa Caste Census Breakdown",
+      "file": "assets/images/265/02-1901-bengal-and-orissa-caste-census-breakdown.webp",
+      "image_url": "https://pbs.twimg.com/media/GOMdvoqWEAEPu6X.jpg",
+      "source_page": "https://x.com/nethrapal/status/1793312034269905117",
+      "source_title": "Nethrapal (@nethrapal) on X",
+      "width": 1020,
+      "height": 1000,
+      "sha256": "4ed40007237c05a14594cfb98ebd8637b6db07296dd745c9e7dfeabcca414b0f"
+    },
+    {
+      "slide": 265,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Census categories and colonial power",
+      "image_id": "265-03",
+      "visual_label": "Risley’s Foundational Ethnographic Works",
+      "file": "assets/images/265/03-risleys-foundational-ethnographic-works.webp",
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/big_1/public/images/2025/01/27/books.jpg",
+      "source_page": "https://www.thedailystar.net/opinion/focus/news/h-h-risley-and-bengal-1873-1911-3809271",
+      "source_title": "H. H. Risley and Bengal, 1873-1911 | The Daily Star",
+      "width": 857,
+      "height": 482,
+      "sha256": "9cbbcbf6109acccdcbb18c9f75ef3d3c6832305bb88cf8cd89ba980bf8820763"
+    },
+    {
+      "slide": 265,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Census categories and colonial power",
+      "image_id": "265-04",
+      "visual_label": "Population Density of British India, 1901 Census",
+      "file": "assets/images/265/04-population-density-of-british-india-1901-census.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/India_Population_Density_1909.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3AIndia_Population_Density_1909.jpg",
+      "source_title": "File:India Population Density 1909.jpg - Wikimedia Commons",
+      "width": 1080,
+      "height": 866,
+      "sha256": "16f1752617d4d1a84a4c9bf79b0b0e28248f0fbbc983ae0c3bc179c1b2df58bc"
+    }
+  ]
+}

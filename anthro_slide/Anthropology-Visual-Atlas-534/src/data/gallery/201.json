@@ -1,0 +1,71 @@
+{
+  "n": 201,
+  "paper": 1,
+  "unit": "12",
+  "topic": "Applications",
+  "title": "Designing for human variation",
+  "fossil": false,
+  "recap": "Use smaller users to test reach and larger users for clearance. One average body cannot represent all dimensions.",
+  "images": [
+    {
+      "slide": 201,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Designing for human variation",
+      "image_id": "201-01",
+      "visual_label": "Ergonomic Reach Dimensions Reference",
+      "file": "assets/images/201/01-ergonomic-reach-dimensions-reference.webp",
+      "image_url": "https://www.jmcprl.net/ntps/%40datos/ntp_226_archivos/n226_02.jpg",
+      "source_page": "https://www.jmcprl.net/ntps/%40datos/ntp_226.htm",
+      "source_title": "NTP 226: Mandos: ergonom�a de dise�o y accesibilidad",
+      "width": 514,
+      "height": 512,
+      "sha256": "0bc3e6fa72eb9a576b4616c289fe64eb946cac028e609a98d6d1c4f3e9862caa"
+    },
+    {
+      "slide": 201,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Designing for human variation",
+      "image_id": "201-02",
+      "visual_label": "Ergonomic Desk Leg Clearance Diagram",
+      "file": "assets/images/201/02-ergonomic-desk-leg-clearance-diagram.webp",
+      "image_url": "https://static.wixstatic.com/media/2bfb27_a78cbd8222724f5f865e2fe4bd30bd1f~mv2.png/v1/fill/w_650%2Ch_657%2Cal_c%2Cq_90%2Cenc_auto/2bfb27_a78cbd8222724f5f865e2fe4bd30bd1f~mv2.png",
+      "source_page": "https://www.sustema.com/post/ergonomic-control-room-console-design",
+      "source_title": "Ergonomic Control Room Console Design Considerations",
+      "width": 650,
+      "height": 657,
+      "sha256": "f2de9eb97f3364ed5517b40871ab2e4978882a01ee2399c1e786a7ae6007f7c0"
+    },
+    {
+      "slide": 201,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Designing for human variation",
+      "image_id": "201-03",
+      "visual_label": "Correct Car Seat Positioning Guide",
+      "file": "assets/images/201/03-correct-car-seat-positioning-guide.webp",
+      "image_url": "https://www.terminator-cobra.com/images/Correct%20seating%20position.jpg",
+      "source_page": "https://exomzsmzw.blob.core.windows.net/how-to-set-up-car-seat-position.html",
+      "source_title": "How To Set Up Car Seat Position at Thomas Dawes blog",
+      "width": 847,
+      "height": 637,
+      "sha256": "750f67f575d0f42da231353aed7df805f35bdf36c45b1658adbcc82be3e7ee5c"
+    },
+    {
+      "slide": 201,
+      "paper": 1,
+      "unit": "12",
+      "slide_title": "Designing for human variation",
+      "image_id": "201-04",
+      "visual_label": "Ergonomic Workstation Space and Reach Guidelines",
+      "file": "assets/images/201/04-ergonomic-workstation-space-and-reach-guidelines.webp",
+      "image_url": "https://www.buettelundmarx.de/content/3-kompendium/4-handarbeitsplaetze/handarbeitsplatz-ergonomie-de.png",
+      "source_page": "https://www.buettelundmarx.de/kompendium/handarbeitsplaetze",
+      "source_title": "Handarbeitsplätze | Büttel & Marx — Sondermaschinen nach Maß",
+      "width": 1000,
+      "height": 633,
+      "sha256": "f9d4cfca3492910dc9aca5dd1c6f91aac562deb448b503be9f9ab8dfd068e934"
+    }
+  ]
+}

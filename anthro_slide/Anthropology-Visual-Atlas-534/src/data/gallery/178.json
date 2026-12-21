@@ -1,0 +1,71 @@
+{
+  "n": 178,
+  "paper": 1,
+  "unit": "9.7",
+  "topic": "Ecological anthropology",
+  "title": "Heat exchange and body form",
+  "fossil": false,
+  "recap": "Allen’s rule concerns appendages and Bergmann’s body mass. Clothing, shelter and activity change actual heat exchange.",
+  "images": [
+    {
+      "slide": 178,
+      "paper": 1,
+      "unit": "9.7",
+      "slide_title": "Heat exchange and body form",
+      "image_id": "178-01",
+      "visual_label": "Human Body Heat Exchange Mechanisms",
+      "file": "assets/images/178/01-human-body-heat-exchange-mechanisms.webp",
+      "image_url": "https://www.bghm.de/fileadmin/user_upload/Arbeitsschuetzer/Fachthemen/Klima/Waermeabgabe.jpg",
+      "source_page": "https://www.bghm.de/arbeitsschuetzer/fachthemen/klima",
+      "source_title": "BGHM: Klima",
+      "width": 1080,
+      "height": 955,
+      "sha256": "8d505c3c1547d6af0bfd45db15b2e4458baf9f908ca2777ed8ae1bcd45c5f152"
+    },
+    {
+      "slide": 178,
+      "paper": 1,
+      "unit": "9.7",
+      "slide_title": "Heat exchange and body form",
+      "image_id": "178-02",
+      "visual_label": "Complementary Morphological Responses to Temperature in Birds",
+      "file": "assets/images/178/02-complementary-morphological-responses-to-temperature-i.webp",
+      "image_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-023-39954-9/MediaObjects/41467_2023_39954_Fig2_HTML.png",
+      "source_page": "https://www.nature.com/articles/s41467-023-39954-9",
+      "source_title": "Complementarity in Allen’s and Bergmann’s rules among birds | Nature Communications",
+      "width": 750,
+      "height": 705,
+      "sha256": "80f23a799e2089b90472442871ecad60a777f64cca2f577a201aa753aa0e923e"
+    },
+    {
+      "slide": 178,
+      "paper": 1,
+      "unit": "9.7",
+      "slide_title": "Heat exchange and body form",
+      "image_id": "178-03",
+      "visual_label": "Allen’s Rule Illustrated",
+      "file": "assets/images/178/03-allens-rule-illustrated.webp",
+      "image_url": "https://fsd.multiurok.ru/html/2022/01/08/s_61d8b7f20fdb8/phpzifWIF_zakony-ekologii_html_ef7f36de1b29692d.png",
+      "source_page": "https://multiurok.ru/files/zakony-ekologii-ikh-sut.html",
+      "source_title": "Законы экологии, их суть.",
+      "width": 691,
+      "height": 503,
+      "sha256": "615f5d0d0d3e323ff7e63980009869d8e055469fd6170e2c99c2077b1578fe92"
+    },
+    {
+      "slide": 178,
+      "paper": 1,
+      "unit": "9.7",
+      "slide_title": "Heat exchange and body form",
+      "image_id": "178-04",
+      "visual_label": "Skin Cooling by Evaporation",
+      "file": "assets/images/178/04-skin-cooling-by-evaporation.webp",
+      "image_url": "https://cdn.shopify.com/s/files/1/0087/8320/0292/files/Blog_image_How_Do_Fans_Work_The_breeze_helps_the_sweat_evaporate.jpg?v=1696562058",
+      "source_page": "https://smafan.com/blogs/smart-home/lets-review-the-basics-how-do-fans-work",
+      "source_title": "Let's Review the Basics: How Do Fans Work?",
+      "width": 670,
+      "height": 561,
+      "sha256": "bbe3307c1dc001268b4647771a076a37a4766df36f50a79db1a4cbef7a271603"
+    }
+  ]
+}

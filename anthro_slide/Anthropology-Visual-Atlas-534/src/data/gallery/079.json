@@ -1,0 +1,71 @@
+{
+  "n": 79,
+  "paper": 1,
+  "unit": "1.8b",
+  "topic": "World prehistory",
+  "title": "Mesolithic and Natufian adaptations",
+  "fossil": false,
+  "recap": "Natufian settlement could precede domestication. A heavy grinding stone records processing without identifying cultivated grain.",
+  "images": [
+    {
+      "slide": 79,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Mesolithic and Natufian adaptations",
+      "image_id": "079-01",
+      "visual_label": "Mesolithic Shell Midden Exposed on Eroding Cliff",
+      "file": "assets/images/079/01-mesolithic-shell-midden-exposed-on-eroding-cliff.webp",
+      "image_url": "https://journals.openedition.org/mediterranee/docannexe/image/13340/img-2.png",
+      "source_page": "https://journals.openedition.org/mediterranee/13340",
+      "source_title": "Peril of the sea for the Mesolithic sites of Western France",
+      "width": 800,
+      "height": 536,
+      "sha256": "3c4952fe3f2dba02c525eed544b8af2f6e35dfc4978dbb2c69c76a1a014889c9"
+    },
+    {
+      "slide": 79,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Mesolithic and Natufian adaptations",
+      "image_id": "079-02",
+      "visual_label": "Red Deer Skull Headdress from Star Carr",
+      "file": "assets/images/079/02-red-deer-skull-headdress-from-star-carr.webp",
+      "image_url": "https://www.britishmuseum.org/sites/default/files/styles/uncropped_huge/public/2022-05/Red%20deer%20skull%20and%20antler%2C%20Star%20Carr%2C%20North%20Yorkshire.jpg?itok=e_SvfZ32",
+      "source_page": "https://www.britishmuseum.org/exhibitions/world-stonehenge/stonehenge-timeline",
+      "source_title": "A timeline of Stonehenge: from hunter-gatherers to solstice alignment and beyond | British Museum",
+      "width": 1080,
+      "height": 752,
+      "sha256": "9f08086bf2b90d3df805a9a2adb31b53beca7c23157049a7fb51bd6431cfc51f"
+    },
+    {
+      "slide": 79,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Mesolithic and Natufian adaptations",
+      "image_id": "079-03",
+      "visual_label": "Natufian Harvest in the Last Paradise",
+      "file": "assets/images/079/03-natufian-harvest-in-the-last-paradise.webp",
+      "image_url": "https://cdn.unpackedhistory.com/images/prehistory/natufian-last-paradise/00-main.webp",
+      "source_page": "https://unpackedhistory.com/en/prehistory/natufian-last-paradise",
+      "source_title": "Natufians: The Last Paradise Before Agriculture - Unpacked History",
+      "width": 1080,
+      "height": 603,
+      "sha256": "ea978a7f7b2dd119fe2ff379e8e383a0ecb5f5c6987f0c441c1ebd3cb7904bc0"
+    },
+    {
+      "slide": 79,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Mesolithic and Natufian adaptations",
+      "image_id": "079-04",
+      "visual_label": "Excavation Plan of Natufian Site",
+      "file": "assets/images/079/04-excavation-plan-of-natufian-site.webp",
+      "image_url": "https://hadashot.iaa.org.il/Images/6874-2.jpg",
+      "source_page": "https://hadashot.iaa.org.il/report_detail.aspx?id=24927",
+      "source_title": "גיליון 128 לשנת 2016עינות עינן",
+      "width": 640,
+      "height": 689,
+      "sha256": "acb6a8a1da0cdc3523dbf730b50307ca68269fcc2377c8682d5dc057a0011346"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 195,
+  "paper": 1,
+  "unit": "11.2",
+  "topic": "Population theory",
+  "title": "Population theories",
+  "fossil": false,
+  "recap": "Malthus compared growth with subsistence. Spencer linked reproduction to individuation. Transition models track changing birth and death rates.",
+  "images": [
+    {
+      "slide": 195,
+      "paper": 1,
+      "unit": "11.2",
+      "slide_title": "Population theories",
+      "image_id": "195-01",
+      "visual_label": "Malthusian Population vs. Food Supply Graph",
+      "file": "assets/images/195/01-malthusian-population-vs-food-supply-graph.webp",
+      "image_url": "https://www.buddinggeographers.com/wp-content/uploads/2019/03/malthusian.png",
+      "source_page": "https://www.buddinggeographers.com/global-resource-consumption-and-security-2/",
+      "source_title": "Resource stewardship – BuddingGeographers",
+      "width": 756,
+      "height": 700,
+      "sha256": "15c4ad99806e62e50dc51f987415a0039bee8a8484dfa0b0835cf5fe94bd37cf"
+    },
+    {
+      "slide": 195,
+      "paper": 1,
+      "unit": "11.2",
+      "slide_title": "Population theories",
+      "image_id": "195-02",
+      "visual_label": "Demographic Transition Model Chart",
+      "file": "assets/images/195/02-demographic-transition-model-chart.webp",
+      "image_url": "https://geographylaunchpad.weebly.com/uploads/2/5/4/1/25412597/9469720_orig.jpg",
+      "source_page": "https://geographylaunchpad.weebly.com/global-patterns-of-disease.html",
+      "source_title": "Global patterns of disease - PLEASE VISIT MY NEW SITE: HTTPS://GEOGRAPHYCASESTUDYSITE.WORDPRESS.COM/",
+      "width": 700,
+      "height": 483,
+      "sha256": "dd6c66e8957a524d8fcf974a74dddb23b56bf2cd285df4c2de4f05315b1a9a94"
+    },
+    {
+      "slide": 195,
+      "paper": 1,
+      "unit": "11.2",
+      "slide_title": "Population theories",
+      "image_id": "195-03",
+      "visual_label": "Population Pyramid Types and Examples",
+      "file": "assets/images/195/03-population-pyramid-types-and-examples.webp",
+      "image_url": "https://2012books.lardbucket.org/books/regional-geography-of-the-world-globalization-people-and-places/section_04/5728ef29c1b500f3aa4c6b6a4df045f2.jpg",
+      "source_page": "https://2012books.lardbucket.org/books/regional-geography-of-the-world-globalization-people-and-places/s04-03-population-and-culture.html",
+      "source_title": "Population and Culture",
+      "width": 1080,
+      "height": 747,
+      "sha256": "b783150de5a75a7040cc8bee7c51070b85298af15749ae7039576a5a1ddd0c80"
+    },
+    {
+      "slide": 195,
+      "paper": 1,
+      "unit": "11.2",
+      "slide_title": "Population theories",
+      "image_id": "195-04",
+      "visual_label": "Marx’s Industrial Process and Reserve Army of Labor",
+      "file": "assets/images/195/04-marxs-industrial-process-and-reserve-army-of-labor.webp",
+      "image_url": "https://miro.medium.com/1%2AeVytB22zcxjinwOFIij7HA.png",
+      "source_page": "https://medium.com/%40Danimals/heideggerian-technology-and-marxian-economics-fd83d59f7a0c",
+      "source_title": "Heideggerian Technology and Marxian Economics | by Daniel Cheng | Medium",
+      "width": 624,
+      "height": 438,
+      "sha256": "44068f17ddd0f8aca11534ac83f1efb1e5459d38c2c8786bd5dfaa22b1a908ce"
+    }
+  ]
+}

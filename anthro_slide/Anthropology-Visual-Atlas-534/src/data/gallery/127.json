@@ -1,0 +1,71 @@
+{
+  "n": 127,
+  "paper": 1,
+  "unit": "6e",
+  "topic": "Culture and personality",
+  "title": "Kardiner and Du Bois",
+  "fossil": false,
+  "recap": "Du Bois’s Alor research shifts attention from a uniform character to the most frequent patterns in a distribution.",
+  "images": [
+    {
+      "slide": 127,
+      "paper": 1,
+      "unit": "6e",
+      "slide_title": "Kardiner and Du Bois",
+      "image_id": "127-01",
+      "visual_label": "Cora Du Bois",
+      "file": "assets/images/127/01-cora-du-bois.webp",
+      "image_url": "https://radcliffe-harvard-edu.imgix.net/0347442b-647c-4169-94b6-63714ff56cd6/Harvard-University-Archives-HUP-DuBois-Cora_schlesinger-library_olvwork636569.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=24%2C0%2C2100%2C2100&width=1920",
+      "source_page": "https://www.radcliffe.harvard.edu/event/2012-its-complicated-exhibition",
+      "source_title": "It’s Complicated: 375 Years of Women at Harvard | Radcliffe Institute for Advanced Study at Harvard University",
+      "width": 960,
+      "height": 960,
+      "sha256": "f65d5893db9aad34236fa131ef6c567db75aed77d5eb8ac60eec27894d4f9266"
+    },
+    {
+      "slide": 127,
+      "paper": 1,
+      "unit": "6e",
+      "slide_title": "Kardiner and Du Bois",
+      "image_id": "127-02",
+      "visual_label": "House form in Takpala, Alor",
+      "file": "assets/images/127/02-house-form-in-takpala-alor.webp",
+      "image_url": "https://awsimages.detik.net.id/community/media/visual/2021/02/03/dev-takpala-village-alor.jpeg?w=1200",
+      "source_page": "https://travel.detik.com/cerita-perjalanan/d-5408916/takpala-village-alor",
+      "source_title": "Takpala Village-Alor",
+      "width": 1080,
+      "height": 717,
+      "sha256": "69e8ac7d51f4afe397f0643859762747b84e32b264ba0b5643986399183b2aa6"
+    },
+    {
+      "slide": 127,
+      "paper": 1,
+      "unit": "6e",
+      "slide_title": "Kardiner and Du Bois",
+      "image_id": "127-03",
+      "visual_label": "Traditional Ikat Weaving Demonstration",
+      "file": "assets/images/127/03-traditional-ikat-weaving-demonstration.webp",
+      "image_url": "https://assets.zyrosite.com/cdn-cgi/image/format%3Dauto%2Cw%3D768%2Ch%3D425%2Cfit%3Dcrop/m6LbR86VMzTyV0qL/whatsapp-image-2025-01-02-at-11.32.09-YNqPW4e2pbi5PwwR.jpg",
+      "source_page": "https://alorunderwaterexplorers.com/activities",
+      "source_title": "Land Activities in Alor | Cultural Overland Tours & Island Hopping | Alor Underwater Explorers",
+      "width": 768,
+      "height": 425,
+      "sha256": "b3bea430dbebbe4d2471a0d774684657c2303c73f5c0915439cd479fdff1cf21"
+    },
+    {
+      "slide": 127,
+      "paper": 1,
+      "unit": "6e",
+      "slide_title": "Kardiner and Du Bois",
+      "image_id": "127-04",
+      "visual_label": "Water collection and household work",
+      "file": "assets/images/127/04-water-collection-and-household-work.webp",
+      "image_url": "https://rhenndut.files.wordpress.com/2015/08/dsc01631.jpg",
+      "source_page": "https://backpackerjakarta.com/pulau-ternate-alor-pusatnya-kain-tenun-khas-nusa-tenggara-timur/",
+      "source_title": "Pulau Ternate, Alor. Pusatnya Kain Tenun Khas Nusa Tenggara Timur -",
+      "width": 1080,
+      "height": 810,
+      "sha256": "298f616a7c58211edfab559925daa72af39d8354441f7a43c90e5d081bce5fe8"
+    }
+  ]
+}

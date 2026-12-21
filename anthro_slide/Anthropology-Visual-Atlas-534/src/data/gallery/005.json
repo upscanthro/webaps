@@ -1,0 +1,71 @@
+{
+  "n": 5,
+  "paper": 1,
+  "unit": "1.4a",
+  "topic": "Biocultural evolution",
+  "title": "Dairying and lactase persistence",
+  "fossil": false,
+  "recap": "Milk use changes selection. Fermentation also lowers lactose exposure, giving culture a second route.",
+  "images": [
+    {
+      "slide": 5,
+      "paper": 1,
+      "unit": "1.4a",
+      "slide_title": "Dairying and lactase persistence",
+      "image_id": "005-01",
+      "visual_label": "Neolithic Cheese-Strainer Pottery Vessels",
+      "file": "assets/images/005/01-neolithic-cheese-strainer-pottery-vessels.webp",
+      "image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fnature11698/MediaObjects/41586_2013_Article_BFnature11698_Fig1_HTML.jpg",
+      "source_page": "https://www.nature.com/articles/nature11698",
+      "source_title": "Earliest evidence for cheese making in the sixth millennium bc in northern Europe | Nature",
+      "width": 855,
+      "height": 1000,
+      "sha256": "249d499324cf94e21f8098a7357ee1a12e169df26e11c19f7d1e4e7812c5a95e"
+    },
+    {
+      "slide": 5,
+      "paper": 1,
+      "unit": "1.4a",
+      "slide_title": "Dairying and lactase persistence",
+      "image_id": "005-02",
+      "visual_label": "Milking at Nesitu Cattle Camp",
+      "file": "assets/images/005/02-milking-at-nesitu-cattle-camp.webp",
+      "image_url": "https://img.lemde.fr/2022/06/01/0/0/5184/3888/664/0/75/0/4613716_1654095536229-cattle-camp-nesitu-007-yar-ngong-mayen-trayant-une-vache.jpg",
+      "source_page": "https://www.lemonde.fr/en/international/article/2022/06/14/south-sudan-hit-by-rural-conflicts-as-herds-grow-bigger-tension-increases_5986709_4.html",
+      "source_title": "South Sudan hit by rural conflicts: 'As herds grow bigger, tension increases'",
+      "width": 664,
+      "height": 498,
+      "sha256": "5b67a1a72d0d34b4fa9329ff36a531a197a9ea91190cdb81a3d9ce8874c44743"
+    },
+    {
+      "slide": 5,
+      "paper": 1,
+      "unit": "1.4a",
+      "slide_title": "Dairying and lactase persistence",
+      "image_id": "005-03",
+      "visual_label": "Global Lactase Persistence Allele Distribution",
+      "file": "assets/images/005/03-global-lactase-persistence-allele-distribution.webp",
+      "image_url": "https://www.frontiersin.org/files/Articles/1638843/xml-images/fnut-12-1638843-g004.webp",
+      "source_page": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2025.1638843/full",
+      "source_title": "Frontiers | Precision nutrition across climates: decoding diet, tradition, and genomic adaptations from South Asia to the Arctic",
+      "width": 1080,
+      "height": 951,
+      "sha256": "28a4f7068a1eb1b88f386409e932c0a299140cf5172f9d71d7cb5d5941beab1e"
+    },
+    {
+      "slide": 5,
+      "paper": 1,
+      "unit": "1.4a",
+      "slide_title": "Dairying and lactase persistence",
+      "image_id": "005-04",
+      "visual_label": "Lactose Digestion with and without Lactase",
+      "file": "assets/images/005/04-lactose-digestion-with-and-without-lactase.webp",
+      "image_url": "https://pages.am-usercontent.com/images/5fb46c4256556c92668d1cbec976450beefcd87d/image_upload_6f31bebd37ae4ed990864b995e0dc2de.jpeg",
+      "source_page": "https://intoleran.com.au/pages/learn-more-about-lactose",
+      "source_title": "– Intoleran",
+      "width": 1024,
+      "height": 576,
+      "sha256": "835e5e6d69e263e3c685a9b81587c12c590ec89bf0613ec1cda77db4f3b2bb85"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 102,
+  "paper": 1,
+  "unit": "3",
+  "topic": "Economy",
+  "title": "Subsistence and mobility",
+  "fossil": false,
+  "recap": "Add fishing as a specialised aquatic strategy. Track seasonal mobility, labour and resource rights within each economy.",
+  "images": [
+    {
+      "slide": 102,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Subsistence and mobility",
+      "image_id": "102-01",
+      "visual_label": "Raika Camel Herders in Rajasthan",
+      "file": "assets/images/102/01-raika-camel-herders-in-rajasthan.webp",
+      "image_url": "https://pastres.files.wordpress.com/2021/06/the-only-hope-for-these-raika-herders-and-their-ancestral-herds-is-the-development-of-a-camel-dairy-sector.jpg?w=2048",
+      "source_page": "https://pastres.org/2021/06/01/camel-milk-is-going-global-how-can-it-grow-while-benefiting-pastoralists-animals-and-the-environment/",
+      "source_title": "Camel milk is going global. How can it grow while benefiting pastoralists, animals and the environment? – Pastoralism, Uncertainty and Resilience – PASTRES",
+      "width": 1080,
+      "height": 715,
+      "sha256": "148cd68c745a4a5e4ae6d02ef2e854cfacd88931c460683f7c6acf8ed034eb5c"
+    },
+    {
+      "slide": 102,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Subsistence and mobility",
+      "image_id": "102-02",
+      "visual_label": "Jhum Shifting Cultivation in Arunachal Pradesh",
+      "file": "assets/images/102/02-jhum-shifting-cultivation-in-arunachal-pradesh.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Jhum.jpg?_=20090223190138",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3AJhum.jpg",
+      "source_title": "File:Jhum.jpg - Wikimedia Commons",
+      "width": 1024,
+      "height": 768,
+      "sha256": "96b6ffb63946af51d14ed99e1e0ec320bda9e3279418ff0ff770c6587bc2ad12"
+    },
+    {
+      "slide": 102,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Subsistence and mobility",
+      "image_id": "102-03",
+      "visual_label": "Terraced Rice Fields in Thailand",
+      "file": "assets/images/102/03-terraced-rice-fields-in-thailand.webp",
+      "image_url": "https://media.nature.com/w767/magazine-assets/d41586-025-03970-0/d41586-025-03970-0_51793274.jpg",
+      "source_page": "https://www.nature.com/articles/d41586-025-03970-0",
+      "source_title": "Food will be more affordable — if we double funds for agriculture research now | Nature",
+      "width": 767,
+      "height": 508,
+      "sha256": "667f520530c234791fb5fdf537b92ef3815e7b2da941ff3e7ee59263fd53447a"
+    },
+    {
+      "slide": 102,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Subsistence and mobility",
+      "image_id": "102-04",
+      "visual_label": "Hadzabe Honey Harvesting Ritual",
+      "file": "assets/images/102/04-hadzabe-honey-harvesting-ritual.webp",
+      "image_url": "https://static.wixstatic.com/media/774bc3_33e739acf9e142858e12566e16817147~mv2.jpg/v1/fill/w_980%2Ch_735%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/774bc3_33e739acf9e142858e12566e16817147~mv2.jpg",
+      "source_page": "https://www.visitnatives.com/post/the-honey-hunters-of-tanzania-inside-the-hadzabe-tribe-s-way-of-life",
+      "source_title": "The Hadzabe Honey Hunters of Tanzania: Wild Honey, Culture, Diet & Honeyguide Bird Explained",
+      "width": 980,
+      "height": 735,
+      "sha256": "96bae47e2599dfc4846b84896519bc828c4b7daea38a89bf1c2746f1f6e482da"
+    }
+  ]
+}

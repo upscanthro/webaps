@@ -1,0 +1,71 @@
+{
+  "n": 198,
+  "paper": 1,
+  "unit": "11.3",
+  "topic": "Vital rates",
+  "title": "Which denominator belongs here?",
+  "fossil": false,
+  "recap": "Use midyear population for crude rates and live births for infant mortality. Sum age-specific rates with their age intervals.",
+  "images": [
+    {
+      "slide": 198,
+      "paper": 1,
+      "unit": "11.3",
+      "slide_title": "Which denominator belongs here?",
+      "image_id": "198-01",
+      "visual_label": "Average Crude Birth and Death Rates Comparison",
+      "file": "assets/images/198/01-average-crude-birth-and-death-rates-comparison.webp",
+      "image_url": "https://image3.slideserve.com/6602897/average-crude-birth-and-crude-death-rates-l.jpg",
+      "source_page": "https://www.slideserve.com/minerva-english/apes-chapter-12-powerpoint-ppt-presentation",
+      "source_title": "PPT - APES Chapter 12 PowerPoint Presentation, free download - ID:6602897",
+      "width": 1024,
+      "height": 768,
+      "sha256": "e362e3337db30da33a02612c0d678a128bbb9305e09432eea736a5aa6f737e16"
+    },
+    {
+      "slide": 198,
+      "paper": 1,
+      "unit": "11.3",
+      "slide_title": "Which denominator belongs here?",
+      "image_id": "198-02",
+      "visual_label": "Global Crude Death Rate Map 2023",
+      "file": "assets/images/198/02-global-crude-death-rate-map-2023.webp",
+      "image_url": "https://ourworldindata.org/grapher/crude-death-rate.png?imWidth=1700",
+      "source_page": "https://ourworldindata.org/grapher/crude-death-rate",
+      "source_title": "Crude death rate - Our World in Data",
+      "width": 1080,
+      "height": 762,
+      "sha256": "1b70a53039592726ef87cb543f4f47abd414da873b2c4728455af42dd9e3e700"
+    },
+    {
+      "slide": 198,
+      "paper": 1,
+      "unit": "11.3",
+      "slide_title": "Which denominator belongs here?",
+      "image_id": "198-03",
+      "visual_label": "Infant Mortality Rates in Indian States (2023)",
+      "file": "assets/images/198/03-infant-mortality-rates-in-indian-states-2023.webp",
+      "image_url": "https://www.dataforindia.com/assets/images/charts/h2.jpg",
+      "source_page": "https://www.dataforindia.com/topic/health/",
+      "source_title": "Health | Data For India",
+      "width": 1001,
+      "height": 1000,
+      "sha256": "cb20b2af5a19bff40ad5385ab9dc592858dd257044dd6b85b6f0163a984f4600"
+    },
+    {
+      "slide": 198,
+      "paper": 1,
+      "unit": "11.3",
+      "slide_title": "Which denominator belongs here?",
+      "image_id": "198-04",
+      "visual_label": "Age-Specific Mortality Rates Comparison",
+      "file": "assets/images/198/04-age-specific-mortality-rates-comparison.webp",
+      "image_url": "https://grodri.github.io/demography/swkzasmr.png",
+      "source_page": "https://grodri.github.io/demography/std",
+      "source_title": "Statistics and Population",
+      "width": 500,
+      "height": 400,
+      "sha256": "3126e29c09af371ca1db6595f4bf225392e8b429e76a54363142a3797a3432af"
+    }
+  ]
+}

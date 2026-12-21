@@ -1,0 +1,71 @@
+{
+  "n": 126,
+  "paper": 1,
+  "unit": "6e",
+  "topic": "Culture and personality",
+  "title": "Mead, Freeman and Samoa",
+  "fossil": false,
+  "recap": "Compare island, generation, informants and method before treating two descriptions as tests of one population.",
+  "images": [
+    {
+      "slide": 126,
+      "paper": 1,
+      "unit": "6e",
+      "slide_title": "Mead, Freeman and Samoa",
+      "image_id": "126-01",
+      "visual_label": "Margaret Mead’s Samoan Fieldwork",
+      "file": "assets/images/126/01-margaret-meads-samoan-fieldwork.webp",
+      "image_url": "https://www.sapiens.org/app/uploads/2020/02/01_AP_5701010604.jpg",
+      "source_page": "https://www.sapiens.org/culture/mead-freeman/",
+      "source_title": "The Life and Meaning of Margaret Mead – SAPIENS",
+      "width": 1080,
+      "height": 793,
+      "sha256": "a756d0f5a434b8cb487b7fe35ce42fbdaa0d94ff73bb80ea5b6526bdf42969e4"
+    },
+    {
+      "slide": 126,
+      "paper": 1,
+      "unit": "6e",
+      "slide_title": "Mead, Freeman and Samoa",
+      "image_id": "126-02",
+      "visual_label": "Traditional Samoan Fale in Mulinu'u Village",
+      "file": "assets/images/126/02-traditional-samoan-fale-in-mulinu-u-village.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Mulinu%27u_by_Tattersall_Studios_-_Samoa_1893-1949.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3AMulinu%27u_by_Tattersall_Studios_-_Samoa_1893-1949.jpg",
+      "source_title": "File:Mulinu'u by Tattersall Studios - Samoa 1893-1949.jpg - Wikimedia Commons",
+      "width": 1080,
+      "height": 806,
+      "sha256": "a1d464a4783b5a6dec05a8fcef7bb8623ce1a4f4ab9ed2b8646e9703f85c0096"
+    },
+    {
+      "slide": 126,
+      "paper": 1,
+      "unit": "6e",
+      "slide_title": "Mead, Freeman and Samoa",
+      "image_id": "126-03",
+      "visual_label": "Derek Freeman Portrait",
+      "file": "assets/images/126/03-derek-freeman-portrait.webp",
+      "image_url": "https://www.sapiens.org/app/uploads/2023/10/Derek-Freeman-1024x662.jpg",
+      "source_page": "https://www.sapiens.org/teaching-unit/mead-versus-freeman/",
+      "source_title": "Mead Versus Freeman – SAPIENS",
+      "width": 1024,
+      "height": 662,
+      "sha256": "a2fb5c21a2f536c49db0348a92bd312729f83d9de8967049f169e6e8f7b2171c"
+    },
+    {
+      "slide": 126,
+      "paper": 1,
+      "unit": "6e",
+      "slide_title": "Mead, Freeman and Samoa",
+      "image_id": "126-04",
+      "visual_label": "Samoa and Surrounding Pacific Islands Map",
+      "file": "assets/images/126/04-samoa-and-surrounding-pacific-islands-map.webp",
+      "image_url": "https://www.fao.org/fishery/services/storage/fs/fishery/images/irs/repo56673.jpg",
+      "source_page": "https://www.fao.org/fishery/en/facp/wsm",
+      "source_title": "FAO Fisheries & Aquaculture",
+      "width": 886,
+      "height": 756,
+      "sha256": "b9a66aad5b65125af5bbd446a8ce3a9951be56033e6969ab93f2d406f2611d4c"
+    }
+  ]
+}

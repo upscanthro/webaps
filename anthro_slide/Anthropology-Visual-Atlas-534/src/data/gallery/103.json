@@ -1,0 +1,71 @@
+{
+  "n": 103,
+  "paper": 1,
+  "unit": "3",
+  "topic": "Economy",
+  "title": "Reciprocity and social distance",
+  "fossil": false,
+  "recap": "Sahlins contrasts generalised, balanced and negative reciprocity. Timing and obligation matter as much as price.",
+  "images": [
+    {
+      "slide": 103,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Reciprocity and social distance",
+      "image_id": "103-01",
+      "visual_label": "Inukjuak Country Food Feast",
+      "file": "assets/images/103/01-inukjuak-country-food-feast.webp",
+      "image_url": "https://www.inquirer.com/resizer/v2/QJG3HPC3MJCMLIW3ZKXQ4VERT4.jpg?auth=3631bc5d9d85b7ca5bc3a6c043a70c085aa315d639a09c3d97248aafd1417657&height=507&smart=true&width=760",
+      "source_page": "https://www.inquirer.com/food/a/climate-change-arctic-grocery-stores-hunting-foraging-indigenous-communities-20250306.html",
+      "source_title": "How Inuit communities fish, hunt, and prepare ‘country food’ in an era of climate change",
+      "width": 760,
+      "height": 507,
+      "sha256": "ad64b03652cf1a6f7f4af517a47f23aed9a5a628109acaed4840dd9d67689800"
+    },
+    {
+      "slide": 103,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Reciprocity and social distance",
+      "image_id": "103-02",
+      "visual_label": "Ceremonial Gift Exchange in a Pacific Village",
+      "file": "assets/images/103/02-ceremonial-gift-exchange-in-a-pacific-village.webp",
+      "image_url": "https://www.inshs.cnrs.fr/sites/institut_inshs/files/inline-images/Capture%20d%E2%80%99e%CC%81cran%202025-05-12%20a%CC%80%2009.44.05.png",
+      "source_page": "https://www.inshs.cnrs.fr/fr/cnrsinfo/heliceo-un-projet-risque-et-impact-dedie-la-diversite-linguistique-en-oceanie",
+      "source_title": "HéLiCéO, un projet « à risque et à impact » dédié à la diversité linguistique en Océanie | CNRS Sciences humaines & sociales",
+      "width": 1080,
+      "height": 797,
+      "sha256": "5e9f2272bf543c7b5b40f999c20aea49081ec4fb8860c51412d98dfa6755c031"
+    },
+    {
+      "slide": 103,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Reciprocity and social distance",
+      "image_id": "103-03",
+      "visual_label": "Street Market Bargaining",
+      "file": "assets/images/103/03-street-market-bargaining.webp",
+      "image_url": "https://media.licdn.com/dms/image/v2/D5622AQH8n4-fQYPEgQ/feedshare-shrink_800/B56ZzW6HJgIYAg-/0/1773132084060?e=2147483647&t=5yKRW-flMBxr1alGMsYs5njYwALg5G2dnKgfjcPD06s&v=beta",
+      "source_page": "https://www.linkedin.com/posts/akashg_the-first-business-lessons-i-ever-learned-activity-7437054996652806144-SPqM",
+      "source_title": "Growing up, I noticed something interesting every time we went to the market. My mother would… | Akash Gupta | 21 comments",
+      "width": 800,
+      "height": 532,
+      "sha256": "fee101c134753360bb9a1ffeee5b6ec94052e72aa24e5989f1f8b1bdb5e0cece"
+    },
+    {
+      "slide": 103,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "Reciprocity and social distance",
+      "image_id": "103-04",
+      "visual_label": "Reciprocity in Anthropological Exchange",
+      "file": "assets/images/103/04-reciprocity-in-anthropological-exchange.webp",
+      "image_url": "https://image.slideserve.com/1401342/reciprocity-l.jpg",
+      "source_page": "https://www.slideserve.com/ekram/economic-systems",
+      "source_title": "PPT - Chapter 8 PowerPoint Presentation, free download - ID:1401342",
+      "width": 1024,
+      "height": 768,
+      "sha256": "468f7c7e9fbe699d14b9291f75741f0230722dbacc8ab724598341eb9d1af82a"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 267,
+  "paper": 2,
+  "unit": "4",
+  "topic": "Indian anthropology",
+  "title": "Roy and Ananthakrishna Iyer",
+  "fossil": false,
+  "recap": "Roy’s legal encounters led towards tribal monographs. Iyer’s regional surveys documented diverse communities in southern India.",
+  "images": [
+    {
+      "slide": 267,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Roy and Ananthakrishna Iyer",
+      "image_id": "267-01",
+      "visual_label": "The Mundas and Their Country",
+      "file": "assets/images/267/01-the-mundas-and-their-country.webp",
+      "image_url": "https://pictures.abebooks.com/inventory/30748096498.jpg",
+      "source_page": "https://www.abebooks.com/Mundas-Country-Roy-Sarat-Chandra-Asia/30748096498/bd",
+      "source_title": "The Mundas and their Country. by Roy, Sarat Chandra.: Good Hardcover (1970) 2nd Edition | EmJay Books",
+      "width": 1080,
+      "height": 753,
+      "sha256": "a057d177f14135841b2897d4ac860ccc90fa4710f2496ea0c0dcf1c5ef9d3f5d"
+    },
+    {
+      "slide": 267,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Roy and Ananthakrishna Iyer",
+      "image_id": "267-02",
+      "visual_label": "Biridiri Menhirs of the Munda Community",
+      "file": "assets/images/267/02-biridiri-menhirs-of-the-munda-community.webp",
+      "image_url": "https://figures.academia-assets.com/56808887/figure_003.jpg",
+      "source_page": "https://www.academia.edu/figures/22671103/figure-3-biridiri-or-menhirs",
+      "source_title": "Figure 3 - from Living Megalithic Tradition Amongst the",
+      "width": 1080,
+      "height": 681,
+      "sha256": "79f326e8f2cc641ef86805fc65061a6c73ee70e9d313102f66017e953b936f6e"
+    },
+    {
+      "slide": 267,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Roy and Ananthakrishna Iyer",
+      "image_id": "267-03",
+      "visual_label": "The Cochin Tribes and Castes Volumes",
+      "file": "assets/images/267/03-the-cochin-tribes-and-castes-volumes.webp",
+      "image_url": "https://image-hub.reproindialtd.com/9789349032712.jpg",
+      "source_page": "https://bookscape.com/product-details/the-cochin-tribes-and-castes-with-illustrations-vol-1-vol-2-9789349032712",
+      "source_title": "Buy undefined Book Online at Best Price | Bookscape",
+      "width": 1000,
+      "height": 700,
+      "sha256": "8b785e0d2e33ad54c680fa9afd9ef3fa691c4d0d291df9843b875b16f84b98e0"
+    },
+    {
+      "slide": 267,
+      "paper": 2,
+      "unit": "4",
+      "slide_title": "Roy and Ananthakrishna Iyer",
+      "image_id": "267-04",
+      "visual_label": "Kerala Fieldwork Portrait",
+      "file": "assets/images/267/04-kerala-fieldwork-portrait.webp",
+      "image_url": "https://static.toiimg.com/thumb/msid-129692675%2Cwidth-1280%2Cheight-720%2Cimgsize-95884%2Cresizemode-6%2Coverlay-toi_sw%2Cpt-32%2Cy_pad-600/photo.jpg",
+      "source_page": "https://timesofindia.indiatimes.com/city/kochi/the-anthropologist-kerala-forgot/articleshow/129576228.cms",
+      "source_title": "The Anthropologist Kerala Forgot | Kochi News - The Times of India",
+      "width": 1080,
+      "height": 608,
+      "sha256": "73824c8597af1cae7f1cd5608484fbffc078709aa576a56a8a58128f9fb9e016"
+    }
+  ]
+}

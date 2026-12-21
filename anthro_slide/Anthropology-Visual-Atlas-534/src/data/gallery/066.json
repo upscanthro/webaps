@@ -1,0 +1,71 @@
+{
+  "n": 66,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Chancelade",
+  "fossil": true,
+  "recap": "Anatomical analogies to living Arctic peoples were speculative. Chancelade is European H. sapiens. Older syllabi spell it “Chancelede”.",
+  "images": [
+    {
+      "slide": 66,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Chancelade",
+      "image_id": "066-01",
+      "visual_label": "Homo sapiens Chancelade Skull Replica",
+      "file": "assets/images/066/01-homo-sapiens-chancelade-skull-replica.webp",
+      "image_url": "https://www.moulages-fossiles.com/image/chance2.jpg",
+      "source_page": "https://www.moulages-fossiles.com/page11.html",
+      "source_title": "Reproductions et répliques fossiles hominidés suite 5",
+      "width": 615,
+      "height": 1000,
+      "sha256": "34fef3ab72f44e649a3186a92b883c991b3b4467edf4d3abff33342f7037f11f"
+    },
+    {
+      "slide": 66,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Chancelade",
+      "image_id": "066-02",
+      "visual_label": "Chancelade Man Reconstruction",
+      "file": "assets/images/066/02-chancelade-man-reconstruction.webp",
+      "image_url": "https://www.donsmaps.com/images31/img_6714chancelademanb.jpg",
+      "source_page": "https://www.donsmaps.com/raymonden.html",
+      "source_title": "Abri de Raymonden",
+      "width": 666,
+      "height": 1000,
+      "sha256": "351b003bfd486277df8bd2c2fdcf316f11f8948a69bd55e2cd1ad056ea11ce9e"
+    },
+    {
+      "slide": 66,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Chancelade",
+      "image_id": "066-03",
+      "visual_label": "Chancelade Man Skeleton Burial",
+      "file": "assets/images/066/03-chancelade-man-skeleton-burial.webp",
+      "image_url": "https://www.donsmaps.com/images31/img_4340skeleton.jpg",
+      "source_page": "https://www.donsmaps.com/raymonden.html",
+      "source_title": "Abri de Raymonden",
+      "width": 1080,
+      "height": 748,
+      "sha256": "b1fdd744b76267d7d4e56aecd6109192b2b490349a528587869ea30759b60fda"
+    },
+    {
+      "slide": 66,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Chancelade",
+      "image_id": "066-04",
+      "visual_label": "Magdalenian Reindeer Engraving",
+      "file": "assets/images/066/04-magdalenian-reindeer-engraving.webp",
+      "image_url": "https://www.donsmaps.com/images28/reindeermadeleine.jpg",
+      "source_page": "https://donsmaps.com/madeleine.html",
+      "source_title": "La Madeleine - a rock shelter in the Dordogne with exquisite art objects from the Magdalenian",
+      "width": 1073,
+      "height": 609,
+      "sha256": "b62282fdbc4903ece8633e9ac8b248ffb697ce39eb12811e766bbb1304975be5"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 125,
+  "paper": 1,
+  "unit": "6e",
+  "topic": "Culture and personality",
+  "title": "Benedict and cultural patterns",
+  "fossil": false,
+  "recap": "Patterns of Culture appeared in 1934. A dominant configuration can conceal disagreement and variation within a society.",
+  "images": [
+    {
+      "slide": 125,
+      "paper": 1,
+      "unit": "6e",
+      "slide_title": "Benedict and cultural patterns",
+      "image_id": "125-01",
+      "visual_label": "Indian Pueblo, Zuni, N.M. View from the South",
+      "file": "assets/images/125/01-indian-pueblo-zuni-n-m-view-from-the-south.webp",
+      "image_url": "https://api.nga.gov/iiif/f1570d53-c63d-431d-9695-77c11d462bfb/full/full/0/default.jpg?attachment_filename=indian_pueblo_zuni_n.m._view_from_the_south._2014.136.381.48.jpg",
+      "source_page": "https://www.nga.gov/artworks/210673-indian-pueblo-zuni-nm-view-south",
+      "source_title": "Indian Pueblo, Zuni, N.M. View from the South. by Timothy H. O'Sullivan",
+      "width": 1080,
+      "height": 800,
+      "sha256": "2dca141bf9f6e7b4217ab2ede656852b8bf96d902c90dbaea230532a6e105766"
+    },
+    {
+      "slide": 125,
+      "paper": 1,
+      "unit": "6e",
+      "slide_title": "Benedict and cultural patterns",
+      "image_id": "125-02",
+      "visual_label": "Folding Map of the D’Entrecasteaux Islands",
+      "file": "assets/images/125/02-folding-map-of-the-dentrecasteaux-islands.webp",
+      "image_url": "https://pictures.abebooks.com/inventory/31378329367_4.jpg",
+      "source_page": "https://www.abebooks.com/first-edition/Sorcerers-Dobu-R.F-Fortune-Malinowski-intro/31378329367/bd",
+      "source_title": "Sorcerers of Dobu by R.F. Fortune; B. Malinowski [intro]: Very Good Indeed Cloth (1932) First edition. | Rooke Books PBFA",
+      "width": 1080,
+      "height": 825,
+      "sha256": "d2bc26d5f713b47dfa18aa06fb89e8b0f77f90f66123bf09dbc604e66677520d"
+    },
+    {
+      "slide": 125,
+      "paper": 1,
+      "unit": "6e",
+      "slide_title": "Benedict and cultural patterns",
+      "image_id": "125-03",
+      "visual_label": "Kwakwakaʼwakw Potlatch Dance",
+      "file": "assets/images/125/03-kwakwakawakw-potlatch-dance.webp",
+      "image_url": "https://static.wixstatic.com/media/633915_7bb013ee306b4410858433c4f0c6532a~mv2.jpg/v1/fill/w_2500%2Ch_1666%2Cal_c/633915_7bb013ee306b4410858433c4f0c6532a~mv2.jpg",
+      "source_page": "https://www.mosaicearth.ca/post/potlatchceremonies",
+      "source_title": "Potlatch Ceremonies & The First Nations of North Vancouver Island",
+      "width": 1080,
+      "height": 720,
+      "sha256": "974b3b175010a191c5d8b592664c43e4337a963fed53732899458c9116cf4069"
+    },
+    {
+      "slide": 125,
+      "paper": 1,
+      "unit": "6e",
+      "slide_title": "Benedict and cultural patterns",
+      "image_id": "125-04",
+      "visual_label": "Portrait of Ruth Benedict",
+      "file": "assets/images/125/04-portrait-of-ruth-benedict.webp",
+      "image_url": "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c14000/3c14600/3c14649r.jpg",
+      "source_page": "https://www.loc.gov/pictures/resource/cph.3c14649/",
+      "source_title": "[Ruth Benedict, half-length portrait, seated, facing front]",
+      "width": 509,
+      "height": 640,
+      "sha256": "186e37753e15b700b07cfbec54942041a9ee4748bf1c168ed0c3dbb4cf2b7b91"
+    }
+  ]
+}

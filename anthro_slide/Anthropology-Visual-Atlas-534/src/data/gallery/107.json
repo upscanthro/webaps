@@ -1,0 +1,71 @@
+{
+  "n": 107,
+  "paper": 1,
+  "unit": "3",
+  "topic": "Economy",
+  "title": "A commodity across borders",
+  "fossil": false,
+  "recap": "Follow price and risk separately. A rising retail price may leave growers exposed to crop failure and debt.",
+  "images": [
+    {
+      "slide": 107,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "A commodity across borders",
+      "image_id": "107-01",
+      "visual_label": "Coffee Cherry Harvest",
+      "file": "assets/images/107/01-coffee-cherry-harvest.webp",
+      "image_url": "https://cdn.shopify.com/s/files/1/0271/1558/5622/files/sfbc_price_increase_coffee_farm.jpg?v=1747674569",
+      "source_page": "https://sfbaycoffee.com/blogs/articles/navigating-rising-coffee-prices-our-commitment-to-quality-farmers-and-you?srsltid=AfmBOopVj2cmCJQzVDQAamS901Q_CfLz2vCrGg-9NrcIySYcfjJMA2Gz",
+      "source_title": "Rising Coffee Prices: San Francisco Bay Coffee's Commitment",
+      "width": 1080,
+      "height": 810,
+      "sha256": "8face5c6c1a96c6970536ff5da77fd6e68cf32d686b19c7fba54000f550e0fa9"
+    },
+    {
+      "slide": 107,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "A commodity across borders",
+      "image_id": "107-02",
+      "visual_label": "Coffee Bean Drying Process",
+      "file": "assets/images/107/02-coffee-bean-drying-process.webp",
+      "image_url": "https://caminocoffee.nl/cdn/shop/files/camino_coffee_farmer.jpg?v=1773590317",
+      "source_page": "https://caminocoffee.nl/",
+      "source_title": "Specialty Coffee with Full Traceability – Camino Coffee",
+      "width": 1080,
+      "height": 721,
+      "sha256": "65bbaeb182dd7a323f4020ac98597933a8e0bb5be6064dd2b6d08b2e13e5e0a1"
+    },
+    {
+      "slide": 107,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "A commodity across borders",
+      "image_id": "107-03",
+      "visual_label": "Coffee Export Warehouse",
+      "file": "assets/images/107/03-coffee-export-warehouse.webp",
+      "image_url": "https://uploads.folhavitoria.com.br/imagens/2026/05/cafe-exportacao-ii-1.jpg",
+      "source_page": "https://www.folhavitoria.com.br/folha-business/es-tem-exportacao-de-cafe-recorde-mas-recebe-menos-por-saca/",
+      "source_title": "ES tem exportação de café recorde, mas recebe menos por saca - Folha Vitória",
+      "width": 640,
+      "height": 480,
+      "sha256": "0d2c66eaa135782551c248ed72ebe0cd7e95f2d6a98775d7196fbc8d88d9b2b8"
+    },
+    {
+      "slide": 107,
+      "paper": 1,
+      "unit": "3",
+      "slide_title": "A commodity across borders",
+      "image_id": "107-04",
+      "visual_label": "Coffee Value Chain Cost Breakdown",
+      "file": "assets/images/107/04-coffee-value-chain-cost-breakdown.webp",
+      "image_url": "https://cdn.prod.website-files.com/666ffcbabcc30a26aecc31ce/668634b14d668dbd46c408b5_60d055883ed9bd68fc00ba94_Plant%2520to%2520Cup%2520Infographic.png",
+      "source_page": "https://www.agriut.org/post/the-value-chain-is-broken-how-do-we-fix-it",
+      "source_title": "The Value Chain Is Broken: How Do We Fix It? | AgriUT Foundation",
+      "width": 960,
+      "height": 540,
+      "sha256": "9867a13a78c413be095fb472d60823473a75be07af21baeb01b57675a3fe1464"
+    }
+  ]
+}

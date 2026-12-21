@@ -1,0 +1,71 @@
+{
+  "n": 218,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Regional Mesolithic landscapes",
+  "fossil": false,
+  "recap": "Compare a dune, a river camp and a rock shelter by water access, stone supply, fauna and duration of occupation.",
+  "images": [
+    {
+      "slide": 218,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Regional Mesolithic landscapes",
+      "image_id": "218-01",
+      "visual_label": "Bagor Archaeological Site Location Map",
+      "file": "assets/images/218/01-bagor-archaeological-site-location-map.webp",
+      "image_url": "https://rajras.in/wp-content/uploads/2021/03/Google-image-showing-the-location-of-Bagor-and-a-photograph-of-Mahasati-dune-at-Bagor-1.jpg",
+      "source_page": "https://rajras.in/ras/pre/rajasthan/districts/bhilwara/bagor/",
+      "source_title": "Archaeological Site of Bagor in Bhilwara - Connect Civils",
+      "width": 850,
+      "height": 531,
+      "sha256": "bf08cf872ed0bff56228494336549d1cba3215ad36851fa255d43d6918b7e117"
+    },
+    {
+      "slide": 218,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Regional Mesolithic landscapes",
+      "image_id": "218-02",
+      "visual_label": "Langhnaj: Mesolithic Site in Gujarat",
+      "file": "assets/images/218/02-langhnaj-mesolithic-site-in-gujarat.webp",
+      "image_url": "https://imgv2-1-f.scribdassets.com/img/document/619739638/original/6c6cab70f3/1?v=1",
+      "source_page": "https://www.scribd.com/document/619739638/langnaj",
+      "source_title": "Langhnaj: Mesolithic Site in Gujarat | PDF",
+      "width": 750,
+      "height": 1000,
+      "sha256": "bae81bf9fd0d92e381ded304f7a9a17d6542f574dc8f2eb2057cd06338d099c7"
+    },
+    {
+      "slide": 218,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Regional Mesolithic landscapes",
+      "image_id": "218-03",
+      "visual_label": "Bhimbetka Prehistoric Rock Art",
+      "file": "assets/images/218/03-bhimbetka-prehistoric-rock-art.webp",
+      "image_url": "https://cn.edurev.in/ApplicationImages/Temp/9f5a9255-4738-427c-b90c-9d8b2654b54a_lg.jpg",
+      "source_page": "https://edurev.in/t/421255/MPPSC-Monthly-Current-Affairs-May-2025",
+      "source_title": "MPPSC (Madhya Pradesh) MPPSC Monthly Current Affairs May 2025",
+      "width": 1080,
+      "height": 716,
+      "sha256": "2fe52b611ffef5f477382bad8d09c8541f351dce429ab5bc70cf46558056b6a0"
+    },
+    {
+      "slide": 218,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Regional Mesolithic landscapes",
+      "image_id": "218-04",
+      "visual_label": "Mesolithic Sites Map",
+      "file": "assets/images/218/04-mesolithic-sites-map.webp",
+      "image_url": "https://i.pinimg.com/originals/3d/93/24/3d9324c5733379357ec20c77ffbfb4c4.jpg",
+      "source_page": "https://www.artofit.org/image-gallery/738871882628966659/jyotirlinga-shrines-twelve-jyotirlinga-shrines-of-shiva/",
+      "source_title": "Jyotirlinga shrines twelve jyotirlinga shrines of shiva – Artofit",
+      "width": 998,
+      "height": 1000,
+      "sha256": "18e30888d2a8d89b4b5ceaf5081c4c1055321834bdcd5b30233fbdfa1ca069db"
+    }
+  ]
+}

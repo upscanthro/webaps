@@ -1,0 +1,71 @@
+{
+  "n": 141,
+  "paper": 1,
+  "unit": "7",
+  "topic": "Language",
+  "title": "Language and colour perception",
+  "fossil": false,
+  "recap": "Sapir and Whorf motivate a test of habitual attention. Different vocabularies need not impose different sensory limits.",
+  "images": [
+    {
+      "slide": 141,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "Language and colour perception",
+      "image_id": "141-01",
+      "visual_label": "Russian Blues Color Distinction",
+      "file": "assets/images/141/01-russian-blues-color-distinction.webp",
+      "image_url": "https://geneticliteracyproject.org/wp-content/uploads/2019/01/dpfy-fxcayzxgk.jpg",
+      "source_page": "https://geneticliteracyproject.org/2019/02/04/russian-blues-how-language-shapes-the-way-our-brains-perceive-the-world/",
+      "source_title": "'Russian blues': How language shapes the way our brains perceive the world - Genetic Literacy Project",
+      "width": 1024,
+      "height": 768,
+      "sha256": "cd32dfa009dd97c9c9c4cb35433b18cbc41a9c43d9a150c97d495fd4ff5ac1e0"
+    },
+    {
+      "slide": 141,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "Language and colour perception",
+      "image_id": "141-02",
+      "visual_label": "Munsell Color Chart Reference",
+      "file": "assets/images/141/02-munsell-color-chart-reference.webp",
+      "image_url": "https://www.researchgate.net/profile/Carl-Henrik-Ek/publication/260447669/figure/fig4/AS%3A341258636677132%401458373807883/The-Munsell-color-chart-as-used-by-the-World-Color-Survey-All-color-distribution-figures_Q640.jpg",
+      "source_page": "https://www.researchgate.net/figure/The-Munsell-color-chart-as-used-by-the-World-Color-Survey-All-color-distribution-figures_fig1_260447669",
+      "source_title": "The Munsell color chart as used by the World Color Survey. All color... | Download Scientific Diagram",
+      "width": 628,
+      "height": 628,
+      "sha256": "2f7e00f38059d1dcb43e842409f268c7d98ba27858ec457b6b00ffa45b24c7d9"
+    },
+    {
+      "slide": 141,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "Language and colour perception",
+      "image_id": "141-03",
+      "visual_label": "Color Perception Threshold Test",
+      "file": "assets/images/141/03-color-perception-threshold-test.webp",
+      "image_url": "https://s2.elespanol.com/2024/09/24/elandroidelibre/noticias-y-novedades/888421765_249458747_1024x576.jpg",
+      "source_page": "https://www.elespanol.com/elandroidelibre/noticias-y-novedades/20240924/azul-prueba-percepcion-color-simple-rapido-test-no-vemos-igual/888411494_0.html",
+      "source_title": "¿Es tu azul mi azul?: prueba tu percepción del color con este simple test en tu móvil, no todos lo vemos igual",
+      "width": 1080,
+      "height": 608,
+      "sha256": "6ca40ccc8f006d7f10f2720a24b2212599b9b59f11969ae319e86cdfdcfdc918"
+    },
+    {
+      "slide": 141,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "Language and colour perception",
+      "image_id": "141-04",
+      "visual_label": "Stroop Test Color-Word Grid",
+      "file": "assets/images/141/04-stroop-test-color-word-grid.webp",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/68bc8bb2a202972a31cde9de/ada3564f-1e44-45b1-97d1-29dd0fcdb1fc/11-Stroop%2Btest.webp",
+      "source_page": "https://www.ireneau.com/blog/design-and-the-self",
+      "source_title": "Design and the Self — Irene Au",
+      "width": 1080,
+      "height": 810,
+      "sha256": "5690295fb834f6819ae9050a9f980e89867c66791fdfcb82b54ddca3b3776994"
+    }
+  ]
+}

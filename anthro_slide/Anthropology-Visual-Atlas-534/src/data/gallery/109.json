@@ -1,0 +1,71 @@
+{
+  "n": 109,
+  "paper": 1,
+  "unit": "4",
+  "topic": "Politics",
+  "title": "Nuer segments and settlement",
+  "fossil": false,
+  "recap": "Evans-Pritchard traced changing alignments. The leopard-skin chief mediated disputes without a central police force.",
+  "images": [
+    {
+      "slide": 109,
+      "paper": 1,
+      "unit": "4",
+      "slide_title": "Nuer segments and settlement",
+      "image_id": "109-01",
+      "visual_label": "Jikany Nuer Segmentary Lineage Structure",
+      "file": "assets/images/109/01-jikany-nuer-segmentary-lineage-structure.webp",
+      "image_url": "https://www.thetedkarchive.com/library/e-e-e-e-evans-pritchard-the-nuer-70.jpg",
+      "source_page": "https://www.thetedkarchive.com/library/e-e-evans-pritchard-the-nuer",
+      "source_title": "The Nuer | The Ted K Archive",
+      "width": 1080,
+      "height": 574,
+      "sha256": "5f4c57367db6ac165ea363c7a07aa1161bfb388b406df9d2b2c8a0e0a6d0e8bc"
+    },
+    {
+      "slide": 109,
+      "paper": 1,
+      "unit": "4",
+      "slide_title": "Nuer segments and settlement",
+      "image_id": "109-02",
+      "visual_label": "Nuer Leopard-Skin Priest Portrait",
+      "file": "assets/images/109/02-nuer-leopard-skin-priest-portrait.webp",
+      "image_url": "https://southernsudan.prm.ox.ac.uk/images/midsize/1998.346.227_O.jpg",
+      "source_page": "https://southernsudan.prm.ox.ac.uk/details/1998.346.227/index.html",
+      "source_title": "Nuer leopard-skin priest (1998.346.227) from the Southern Sudan Project",
+      "width": 429,
+      "height": 450,
+      "sha256": "d5906abe820f8bbaeca5a53799c62087412f738af67e0e0c301fc33f4f2cb768"
+    },
+    {
+      "slide": 109,
+      "paper": 1,
+      "unit": "4",
+      "slide_title": "Nuer segments and settlement",
+      "image_id": "109-03",
+      "visual_label": "Nuer Homestead in Southern Sudan",
+      "file": "assets/images/109/03-nuer-homestead-in-southern-sudan.webp",
+      "image_url": "https://web.prm.ox.ac.uk/southernsudan/images/midsize/1998.355.595.2_O.jpg",
+      "source_page": "https://web.prm.ox.ac.uk/southernsudan/details/1998.355.595.2/index.html",
+      "source_title": "Nuer homestead (1998.355.595.2) from the Southern Sudan Project",
+      "width": 424,
+      "height": 450,
+      "sha256": "159e7faf3b06b3ad53d028b0665c352b1d536b9d4f3e87fe5a83d345d6ca2a35"
+    },
+    {
+      "slide": 109,
+      "paper": 1,
+      "unit": "4",
+      "slide_title": "Nuer segments and settlement",
+      "image_id": "109-04",
+      "visual_label": "E. E. Evans-Pritchard Among the Nuer",
+      "file": "assets/images/109/04-e-e-evans-pritchard-among-the-nuer.webp",
+      "image_url": "https://nerd.wwnorton.com/ebooks/epub/essculturalanthro4/EPUB/images/Ch03ph05.jpg",
+      "source_page": "https://nerd.wwnorton.com/ebooks/epub/essculturalanthro4/EPUB/content/1.3.2-chapter03.xhtml",
+      "source_title": "How Did the Practice of Fieldwork Develop?",
+      "width": 851,
+      "height": 1000,
+      "sha256": "938a95c8180695bd07a272562358895023ca22d784a8dd383ed61adb2ab84a96"
+    }
+  ]
+}

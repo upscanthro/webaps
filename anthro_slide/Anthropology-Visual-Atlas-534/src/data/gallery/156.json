@@ -1,0 +1,71 @@
+{
+  "n": 156,
+  "paper": 1,
+  "unit": "9.2",
+  "topic": "Inheritance",
+  "title": "Pedigree recognition",
+  "fossil": false,
+  "recap": "An affected father passes his X chromosome to daughters and his Y to sons. Ask whether the observed pattern fits.",
+  "images": [
+    {
+      "slide": 156,
+      "paper": 1,
+      "unit": "9.2",
+      "slide_title": "Pedigree recognition",
+      "image_id": "156-01",
+      "visual_label": "Autosomal Dominant Inheritance Pedigree",
+      "file": "assets/images/156/01-autosomal-dominant-inheritance-pedigree.webp",
+      "image_url": "https://api.www.labxchange.org/api/v1/xblocks/lb%3ALabXchange%3Afb1777bd%3Alx_image%3A1/storage/image3-3485830b071d6718b79251e425e7ce3a.png",
+      "source_page": "https://www.labxchange.org/library/pathway/lx-pathway%3A020835f3-a0fd-4a22-9092-91db798f6a32/items/lb%3ALabXchange%3Afb1777bd%3Alx_image%3A1/211581",
+      "source_title": "LabXchange",
+      "width": 1024,
+      "height": 1000,
+      "sha256": "14cacc0502a3a988673e95b5662fc311e5e71d3cb89eb097e0d2533ea7169925"
+    },
+    {
+      "slide": 156,
+      "paper": 1,
+      "unit": "9.2",
+      "slide_title": "Pedigree recognition",
+      "image_id": "156-02",
+      "visual_label": "Autosomal Recessive Pedigree Chart",
+      "file": "assets/images/156/02-autosomal-recessive-pedigree-chart.webp",
+      "image_url": "https://conceptviz.app/images/tools/pedigree-chart-maker/autosomal-recessive-pedigree.webp",
+      "source_page": "https://conceptviz.app/tools/pedigree-chart-maker",
+      "source_title": "Pedigree Chart Maker | Genetics Inheritance Diagrams",
+      "width": 1080,
+      "height": 603,
+      "sha256": "224cc2607b4ba6f91be7658b5e6de323973190e15f4f5168485a3f1806fd75ae"
+    },
+    {
+      "slide": 156,
+      "paper": 1,
+      "unit": "9.2",
+      "slide_title": "Pedigree recognition",
+      "image_id": "156-03",
+      "visual_label": "X-linked Recessive Pedigree Chart",
+      "file": "assets/images/156/03-x-linked-recessive-pedigree-chart.webp",
+      "image_url": "https://www.cureffi.org/media/2014/11/x-linked-recessive.png",
+      "source_page": "https://www.cureffi.org/2014/11/14/genetics-23/",
+      "source_title": "Genetics 23: 'Genetics in families and the analysis of Mendelian traits'",
+      "width": 678,
+      "height": 467,
+      "sha256": "52356344036c373286b24d41f7d0a862e04a2aa76b45aed0899e63d996729852"
+    },
+    {
+      "slide": 156,
+      "paper": 1,
+      "unit": "9.2",
+      "slide_title": "Pedigree recognition",
+      "image_id": "156-04",
+      "visual_label": "Maternal Inheritance Pedigree",
+      "file": "assets/images/156/04-maternal-inheritance-pedigree.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Maternal_Inheritance_-_mitochondrial_DNA.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3AMaternal_Inheritance_-_mitochondrial_DNA.png",
+      "source_title": "File:Maternal Inheritance - mitochondrial DNA.png - Wikimedia Commons",
+      "width": 1080,
+      "height": 762,
+      "sha256": "26688cb6f537e1cfdc126344f8976283858757034a727f6b9a80c7b08b5fc98c"
+    }
+  ]
+}

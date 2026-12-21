@@ -1,0 +1,71 @@
+{
+  "n": 312,
+  "paper": 2,
+  "unit": "7.3",
+  "topic": "Identity and conflict",
+  "title": "Barth and ethnic boundaries",
+  "fossil": false,
+  "recap": "Trade across a boundary can continue while marriage and political membership remain restricted. Shared traits alone do not define a group.",
+  "images": [
+    {
+      "slide": 312,
+      "paper": 2,
+      "unit": "7.3",
+      "slide_title": "Barth and ethnic boundaries",
+      "image_id": "312-01",
+      "visual_label": "Fredrik Barth Obituary Portrait",
+      "file": "assets/images/312/01-fredrik-barth-obituary-portrait.webp",
+      "image_url": "https://premium.vgc.no/v2/images/464477a3-9fee-4c3c-ba71-edefa28064e7?fit=crop&format=auto&h=1200&s=ce8a6fe2b08daa9a444d883402726957b0b4cf76&w=799",
+      "source_page": "https://www.aftenposten.no/nekrolog/i/XMnn/nekrolog-fredrik-barth",
+      "source_title": "Nekrolog: Fredrik Barth",
+      "width": 666,
+      "height": 1000,
+      "sha256": "7eb7f6ed8c1ba536e76f01ea77361d05eb2a038fbb068d4fd89f280ed3fef6de"
+    },
+    {
+      "slide": 312,
+      "paper": 2,
+      "unit": "7.3",
+      "slide_title": "Barth and ethnic boundaries",
+      "image_id": "312-02",
+      "visual_label": "Border Haat Market on Bangladesh-India Frontier",
+      "file": "assets/images/312/02-border-haat-market-on-bangladesh-india-frontier.webp",
+      "image_url": "https://media.prothomalo.com/prothomalo-english%2F2021-02%2F0345c534-b44b-4b82-8ba3-b6254779c025%2FBorder_Haats_along_Bangladesh_India_border_2.jpg?ar=40%3A21&auto=format%2Ccompress&mode=crop&ogImage=true&overlay=&overlay_position=bottom&overlay_width_pct=1&rect=0%2C115%2C2000%2C1050&w=1200",
+      "source_page": "https://en.prothomalo.com/bangladesh/bangladesh-in-world-media/border-haats-along-bangladesh-india-border-to-boost-peace-security-stability-experts",
+      "source_title": "Border Haats along Bangladesh-India border to boost peace, security, stability: Experts | Prothom Alo",
+      "width": 1080,
+      "height": 567,
+      "sha256": "59733facb96b2b94d9b9c9f95788673c5b7c25d282847a7c048cfee49d2c1bec"
+    },
+    {
+      "slide": 312,
+      "paper": 2,
+      "unit": "7.3",
+      "slide_title": "Barth and ethnic boundaries",
+      "image_id": "312-03",
+      "visual_label": "Inter-Caste Wedding of MLA A Prabhu and S Soundharya",
+      "file": "assets/images/312/03-inter-caste-wedding-of-mla-a-prabhu-and-s-soundharya.webp",
+      "image_url": "https://static.toiimg.com/thumb/imgsize-23456%2Cmsid-78507747%2Cwidth-600%2Cresizemode-4/78507747.jpg",
+      "source_page": "https://timesofindia.indiatimes.com/city/chennai/dalit-tamil-nadu-mla-a-prabhu-weds-brahmin-girl/articleshow/78504917.cms",
+      "source_title": "Kallakurichi MLA Prabhu: Dalit Tamil Nadu MLA weds brahmin girl | Chennai News - Times of India",
+      "width": 600,
+      "height": 450,
+      "sha256": "de95581e0d940880c8c4b753c6c8b47f4c0855cbf7dd2331475931b327e7c9e3"
+    },
+    {
+      "slide": 312,
+      "paper": 2,
+      "unit": "7.3",
+      "slide_title": "Barth and ethnic boundaries",
+      "image_id": "312-04",
+      "visual_label": "Tamabil Land Port Border Crossing",
+      "file": "assets/images/312/04-tamabil-land-port-border-crossing.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Tamabil_land_port_06.jpg/1280px-Tamabil_land_port_06.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3ATamabil_land_port_06.jpg",
+      "source_title": "File:Tamabil land port 06.jpg - Wikimedia Commons",
+      "width": 1080,
+      "height": 608,
+      "sha256": "bd1fa920f3f6dd4c8d55f6e7fb48d264665a0c859250e1a096cc1fd9677d392d"
+    }
+  ]
+}

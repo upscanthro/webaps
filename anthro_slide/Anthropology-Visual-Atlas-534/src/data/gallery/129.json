@@ -1,0 +1,71 @@
+{
+  "n": 129,
+  "paper": 1,
+  "unit": "6f",
+  "topic": "Neo-evolutionism",
+  "title": "Steward and cultural ecology",
+  "fossil": false,
+  "recap": "Shoshone resource gathering illustrates specific adaptation. Sahlins and Service distinguish specific from general evolution.",
+  "images": [
+    {
+      "slide": 129,
+      "paper": 1,
+      "unit": "6f",
+      "slide_title": "Steward and cultural ecology",
+      "image_id": "129-01",
+      "visual_label": "High-Desert Juniper and Sagebrush Landscape",
+      "file": "assets/images/129/01-high-desert-juniper-and-sagebrush-landscape.webp",
+      "image_url": "https://static.wixstatic.com/media/dfee40_e8a3e9ff3f1c496f8d88daac65b74429~mv2.jpg/v1/fill/w_736%2Ch_644%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/dfee40_e8a3e9ff3f1c496f8d88daac65b74429~mv2.jpg",
+      "source_page": "https://www.yombatribe.com/",
+      "source_title": "Home | Yombatribe",
+      "width": 736,
+      "height": 644,
+      "sha256": "a8dd6233704a8b5b611cf7515a361f779a6844eaf781cffd402b0b8348fbdd45"
+    },
+    {
+      "slide": 129,
+      "paper": 1,
+      "unit": "6f",
+      "slide_title": "Steward and cultural ecology",
+      "image_id": "129-02",
+      "visual_label": "Pine Nut Gathering Block Print by Jan Simis",
+      "file": "assets/images/129/02-pine-nut-gathering-block-print-by-jan-simis.webp",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/5eab2fc49b33eb55bdcec4d7/1588776690700-QYT0OZAM4QEFCO96CLF2/PineNutGatheringBlock.jpg",
+      "source_page": "https://www.dechambeaucreek.org/history-of-land-people",
+      "source_title": "The DeChambeau Creek Foundation history of the land and its people. — DeChambeau Creek Foundation",
+      "width": 1080,
+      "height": 829,
+      "sha256": "245d4d90fa1df99a421b78fbf7792ca9e4439c055bc4eff362a6eafee825e6fa"
+    },
+    {
+      "slide": 129,
+      "paper": 1,
+      "unit": "6f",
+      "slide_title": "Steward and cultural ecology",
+      "image_id": "129-03",
+      "visual_label": "Paiute Brush Shelter",
+      "file": "assets/images/129/03-paiute-brush-shelter.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Paiute_brush_shelter.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3APaiute_brush_shelter.jpg",
+      "source_title": "File:Paiute brush shelter.jpg - Wikimedia Commons",
+      "width": 1080,
+      "height": 810,
+      "sha256": "7fd8a361b900c9839efe6fa447c9d8b0f87c5ff658e89be0f40d2860db08c6e8"
+    },
+    {
+      "slide": 129,
+      "paper": 1,
+      "unit": "6f",
+      "slide_title": "Steward and cultural ecology",
+      "image_id": "129-04",
+      "visual_label": "Julian Steward with Native Informant",
+      "file": "assets/images/129/04-julian-steward-with-native-informant.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Julian_Steward.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3AJulian_Steward.jpg",
+      "source_title": "File:Julian Steward.jpg - Wikimedia Commons",
+      "width": 821,
+      "height": 588,
+      "sha256": "b9a5cf556166a6a414cbc82985ab80afb7d7f38723a1d7305510fd2b9447df26"
+    }
+  ]
+}

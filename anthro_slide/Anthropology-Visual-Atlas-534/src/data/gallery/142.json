@@ -1,0 +1,71 @@
+{
+  "n": 142,
+  "paper": 1,
+  "unit": "7",
+  "topic": "Language",
+  "title": "Speech, setting and status",
+  "fossil": false,
+  "recap": "The same speaker may shift pronunciation, posture and distance between friends and customers.",
+  "images": [
+    {
+      "slide": 142,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "Speech, setting and status",
+      "image_id": "142-01",
+      "visual_label": "Social Stratification of /r/ in NYC Department Stores",
+      "file": "assets/images/142/01-social-stratification-of-r-in-nyc-department-stores.webp",
+      "image_url": "https://journals.sagepub.com/cms/10.1177/0075424211431265/asset/54bb3198-c6a5-48f5-a7b4-f25c917d3518/assets/images/large/10.1177_0075424211431265-fig4.jpg",
+      "source_page": "https://journals.sagepub.com/doi/10.1177/0075424211431265",
+      "source_title": "The Social Stratification of /r/ in New York City - Patrick-André Mather, 2012",
+      "width": 1080,
+      "height": 680,
+      "sha256": "ab94575ed70cad26b782606f8f27963f02389e3f85550ba5e0479d056d864494"
+    },
+    {
+      "slide": 142,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "Speech, setting and status",
+      "image_id": "142-02",
+      "visual_label": "Proxemics Distance Zones",
+      "file": "assets/images/142/02-proxemics-distance-zones.webp",
+      "image_url": "https://www.newsspace.kr/data/photos/20250730/art_17534369269551_d84f71.png",
+      "source_page": "https://www.newsspace.kr/news/article.html?no=8212",
+      "source_title": "[공간사회학] 개인 공간과 심리적 거리의 과학…사회적·시간적·공간적·경험적 거리 조절, 조직 내 리더십 성과 좌우",
+      "width": 792,
+      "height": 792,
+      "sha256": "cfa2c35ad11ce01887d3365a8ae809f3da1c563f04d46eceb5c084ada540ce86"
+    },
+    {
+      "slide": 142,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "Speech, setting and status",
+      "image_id": "142-03",
+      "visual_label": "Dell Hymes’s SPEAKING Model",
+      "file": "assets/images/142/03-dell-hymess-speaking-model.webp",
+      "image_url": "https://image.slidesharecdn.com/discourseanalyticapproaches-210219154730/75/Discourse-analytic-approaches-43-2048.jpg",
+      "source_page": "https://www.slideshare.net/slideshow/discourse-analytic-approaches/243057259",
+      "source_title": "Discourse analytic approaches | PPTX",
+      "width": 1080,
+      "height": 608,
+      "sha256": "c501923b3281aad5ec89bdee16a31203ad02ce277476dade75f4149998405a7a"
+    },
+    {
+      "slide": 142,
+      "paper": 1,
+      "unit": "7",
+      "slide_title": "Speech, setting and status",
+      "image_id": "142-04",
+      "visual_label": "Cultural Hand Gestures Explained",
+      "file": "assets/images/142/04-cultural-hand-gestures-explained.webp",
+      "image_url": "https://kenh14cdn.com/2017/photo-7-1509286630169.jpg",
+      "source_page": "https://kenh14.vn/neu-khong-muon-lac-que-khi-di-du-lich-hay-nam-long-y-nghia-cua-nhung-ngon-ngu-co-the-nay-20171029212758883.chn",
+      "source_title": "Nếu không muốn \"lạc quẻ\" khi đi du lịch, hãy nằm lòng ý nghĩa của những ngôn ngữ cơ thể này",
+      "width": 1010,
+      "height": 928,
+      "sha256": "15f83d2fcc024171c8bb7e5fd37b715758d610500805eafbc6d40cbd2025f9d7"
+    }
+  ]
+}

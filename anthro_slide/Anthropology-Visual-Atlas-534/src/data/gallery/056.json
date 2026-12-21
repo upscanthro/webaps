@@ -1,0 +1,71 @@
+{
+  "n": 56,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Neanderthal · La Chapelle",
+  "fossil": true,
+  "recap": "Boule’s stooped reconstruction overgeneralised pathology. Neanderthals walked upright. Healed lesions can inform debates about care.",
+  "images": [
+    {
+      "slide": 56,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Neanderthal · La Chapelle",
+      "image_id": "056-01",
+      "visual_label": "Neanderthal Cranium Cast from La Chapelle-aux-Saints",
+      "file": "assets/images/056/01-neanderthal-cranium-cast-from-la-chapelle-aux-saints.webp",
+      "image_url": "https://ids.si.edu/ids/deliveryService/id/ark%3A/65665/m39a4e0a8b424d411da546cb0805a31973",
+      "source_page": "https://www.si.edu/object/la-chapelle-aux-saints-neanderthal-man-fossil-hominid%3Anmnheducation_11043711",
+      "source_title": "La Chapelle-aux-Saints, Neanderthal Man, Fossil Hominid | Smithsonian Institution",
+      "width": 1080,
+      "height": 717,
+      "sha256": "50f228b28228e385657f8c3988b8c72aad002a393b474b2d6befeec1235c617e"
+    },
+    {
+      "slide": 56,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Neanderthal · La Chapelle",
+      "image_id": "056-02",
+      "visual_label": "Neanderthal Burial Reconstruction",
+      "file": "assets/images/056/02-neanderthal-burial-reconstruction.webp",
+      "image_url": "https://www.worldhistory.org/uploads/images/6853.jpg",
+      "source_page": "https://www.worldhistory.org/image/6853/neanderthal-burial-la-chapelle-aux-saints-reconstr/",
+      "source_title": "Neanderthal Burial, La Chapelle-aux-Saints (reconstruction) - World History Encyclopedia",
+      "width": 1080,
+      "height": 784,
+      "sha256": "615ef076196bcbd53746cce98fd9c9c8e97e63ced1c6b35f87a72be75b39b34f"
+    },
+    {
+      "slide": 56,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Neanderthal · La Chapelle",
+      "image_id": "056-03",
+      "visual_label": "Facial Reconstruction of the La Chapelle Neanderthal",
+      "file": "assets/images/056/03-facial-reconstruction-of-the-la-chapelle-neanderthal.webp",
+      "image_url": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2023/11/23/655f714ccb230.jpeg",
+      "source_page": "https://muyinteresante.okdiario.com/actualidad/62309.html",
+      "source_title": "Reconstruyen el rostro del 'Anciano de La Chapelle', revelando unos detalles fascinantes",
+      "width": 1027,
+      "height": 1000,
+      "sha256": "5d6ac17e37655c31786b67210e2600e9c619d8872184295caa57498dec00e0a9"
+    },
+    {
+      "slide": 56,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Neanderthal · La Chapelle",
+      "image_id": "056-04",
+      "visual_label": "Vertebral and Hip Lesions in La Chapelle-aux-Saints 1 Neanderthal",
+      "file": "assets/images/056/04-vertebral-and-hip-lesions-in-la-chapelle-aux-saints-1.webp",
+      "image_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-021-99289-7/MediaObjects/41598_2021_99289_Fig4_HTML.jpg",
+      "source_page": "https://www.nature.com/articles/s41598-021-99289-7",
+      "source_title": "Possible vertebral brucellosis infection in a Neanderthal | Scientific Reports",
+      "width": 685,
+      "height": 660,
+      "sha256": "8e940a4b224eb9f01b986a9f545925edc09400db63e23492bc645e05e8ffc0b8"
+    }
+  ]
+}

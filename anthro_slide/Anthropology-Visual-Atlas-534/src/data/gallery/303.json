@@ -1,0 +1,71 @@
+{
+  "n": 303,
+  "paper": 2,
+  "unit": "6.3",
+  "topic": "Development and forests",
+  "title": "Urban migration and belonging",
+  "fossil": false,
+  "recap": "Migration can weaken a dormitory or council while strengthening urban associations, kin-based recruitment and festival networks.",
+  "images": [
+    {
+      "slide": 303,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Urban migration and belonging",
+      "image_id": "303-01",
+      "visual_label": "Migrant Workers Boarding Sleeper Train",
+      "file": "assets/images/303/01-migrant-workers-boarding-sleeper-train.webp",
+      "image_url": "https://images.indianexpress.com/2018/10/gujarat-migrantspti-759.jpg?resize=450",
+      "source_page": "https://indianexpress.com/article/india/attacked-over-wages-odisha-man-tells-tale-of-migrant-workers-5505697/",
+      "source_title": "Attacked over wages, Odisha man tells tale of migrant workers | India News - The Indian Express",
+      "width": 759,
+      "height": 422,
+      "sha256": "dace6befd2a97a1f8ce9422c00787dcb3f3e33ed62a08c1c138608e930f17047"
+    },
+    {
+      "slide": 303,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Urban migration and belonging",
+      "image_id": "303-02",
+      "visual_label": "Informal Construction Labor in India’s Heatwaves",
+      "file": "assets/images/303/02-informal-construction-labor-in-indias-heatwaves.webp",
+      "image_url": "https://media.assettype.com/indiawaterportal%2F2025-05-13%2Flyhqlznj%2FHeat-Construction-worker.jpg",
+      "source_page": "https://www.indiawaterportal.org/climate-change/rising-heatwaves-and-falling-incomes-challenge-the-survival-of-informal-workers-in-urban-india",
+      "source_title": "Rising heatwaves challenge the survival of informal workers in urban India",
+      "width": 1080,
+      "height": 719,
+      "sha256": "f9f5be62b44463cf7405b2f09a7294c23daf6823a7072c09c89fa87d26ec2ac9"
+    },
+    {
+      "slide": 303,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Urban migration and belonging",
+      "image_id": "303-03",
+      "visual_label": "Western Union Money Transfer in Rural Outlet",
+      "file": "assets/images/303/03-western-union-money-transfer-in-rural-outlet.webp",
+      "image_url": "https://www.cgap.org/sites/default/files/blogs/images/instantmoney.jpg",
+      "source_page": "https://www.cgap.org/blog/mobile-money-10-things-you-need-to-know",
+      "source_title": "Mobile Money: 10 Things You Need to Know | Blog | CGAP",
+      "width": 800,
+      "height": 600,
+      "sha256": "d70a3cb69cc35a9137e37a2269f940e046e180de71fcf84e2d9e2828c40d01bb"
+    },
+    {
+      "slide": 303,
+      "paper": 2,
+      "unit": "6.3",
+      "slide_title": "Urban migration and belonging",
+      "image_id": "303-04",
+      "visual_label": "Migrant Workers Returning to Bihar",
+      "file": "assets/images/303/04-migrant-workers-returning-to-bihar.webp",
+      "image_url": "https://im.rediff.com/news/2020/may/14bihar1.jpg?h=900&w=670",
+      "source_page": "https://www.rediff.com/news/special/migrants-i-wont-go-back-i-will-stay-in-my-village/20200522.htm",
+      "source_title": "Bihar's migrants: 'I won't go back, I will stay in my village to survive' - Rediff.com India News",
+      "width": 670,
+      "height": 437,
+      "sha256": "fdebee6183fd2d2e67e1ee195fcb9ed11f38891dba6822340355d07221dd73d1"
+    }
+  ]
+}

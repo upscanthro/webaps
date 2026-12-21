@@ -1,0 +1,71 @@
+{
+  "n": 19,
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and posture",
+  "title": "Proconsul",
+  "fossil": true,
+  "recap": "Ape traits preceded specialised suspension. Several Rusinga specimens were reassigned to Ekembo.",
+  "images": [
+    {
+      "slide": 19,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Proconsul",
+      "image_id": "019-01",
+      "visual_label": "Proconsul africanus Hominid Skull",
+      "file": "assets/images/019/01-proconsul-africanus-hominid-skull.webp",
+      "image_url": "https://www.dlt.ncssm.edu/tiger/360views/Hominid_Skull-Proconsul_africanus_1200x900/images/Hominid_Skull-Proconsul_Africanus_032.JPG",
+      "source_page": "https://www.dlt.ncssm.edu/tiger/360views/Hominid_Skull-Proconsul_africanus_1200x900/index.html",
+      "source_title": "360° View Hominid Skull - Proconsul africanus KNM-RU 7920",
+      "width": 1080,
+      "height": 720,
+      "sha256": "edf78189f17fe5b346abe4982b8c65ee8035fa72878c2584f079b781855f85a6"
+    },
+    {
+      "slide": 19,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Proconsul",
+      "image_id": "019-02",
+      "visual_label": "Ekembo Apes in Miocene Forest",
+      "file": "assets/images/019/02-ekembo-apes-in-miocene-forest.webp",
+      "image_url": "https://pbs.twimg.com/media/GO7anlyXAAAn13d.jpg",
+      "source_page": "https://x.com/EnTyranno/status/1796621504085459012",
+      "source_title": "🦖Tyranno🦖 (@EnTyranno) on X",
+      "width": 1080,
+      "height": 611,
+      "sha256": "00568366079c451e74e39f4cd4699340a9ffae22ff7db46aeac1bef6b2a0711d"
+    },
+    {
+      "slide": 19,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Proconsul",
+      "image_id": "019-03",
+      "visual_label": "Rusinga Island in Lake Victoria",
+      "file": "assets/images/019/03-rusinga-island-in-lake-victoria.webp",
+      "image_url": "https://news.scienceafrica.co.ke/wp-content/uploads/2024/05/Rusinga-Island-1024x788.jpg",
+      "source_page": "https://news.scienceafrica.co.ke/kenya-dwindling-fish-populations-causing-conflicts-over-fishing-grounds-in-homa-bay/",
+      "source_title": "Kenya: Dwindling Fish Populations Causing Conflicts over Fishing Grounds in Homa Bay | Science Africa",
+      "width": 1024,
+      "height": 788,
+      "sha256": "30165a284cefac6affb46fa7eb32d3ccb94e815921a4b5969795cd1d6a66ba8a"
+    },
+    {
+      "slide": 19,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Proconsul",
+      "image_id": "019-04",
+      "visual_label": "Squirrel Monkey on a Branch",
+      "file": "assets/images/019/04-squirrel-monkey-on-a-branch.webp",
+      "image_url": "https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dcenter%2Cquality%3D60%2Cwidth%3D400%2Cheight%3D265%2Cdpr%3D2/tour_img/a4b082f9ced379df8aa09ce454dd422fbf9917d69c8379d0656182f2f1c83bef.jpg",
+      "source_page": "https://www.getyourguide.com/es-mx/zoologico-de-phoenix-l92198/",
+      "source_title": "Zoológico de Phoenix, Fénix - Reserva de entradas y tours | GetYourGuide",
+      "width": 800,
+      "height": 530,
+      "sha256": "63ef0bec3bd07bf01a0423240bbc69545e0884a395b00c03d1b745cd1dcea29b"
+    }
+  ]
+}

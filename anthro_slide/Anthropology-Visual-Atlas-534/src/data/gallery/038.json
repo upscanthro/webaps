@@ -1,0 +1,71 @@
+{
+  "n": 38,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Australopithecus anamensis",
+  "fossil": true,
+  "recap": "MRD cranium from Ethiopia, about 3.8 Ma, complicates a simple straight-line transition to A. afarensis.",
+  "images": [
+    {
+      "slide": 38,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Australopithecus anamensis",
+      "image_id": "038-01",
+      "visual_label": "KNM-KP 29285: Australopithecus anamensis Tibia",
+      "file": "assets/images/038/01-knm-kp-29285-australopithecus-anamensis-tibia.webp",
+      "image_url": "https://humanorigins.si.edu/sites/default/files/styles/full_width/public/images/portrait/anamensis_KP29285_tibia_CC_p.jpg.webp?itok=bgpXoCZw",
+      "source_page": "https://humanorigins.si.edu/evidence/human-fossils/fossils/knm-kp-29285",
+      "source_title": "KNM-KP 29285 | The Smithsonian Institution's Human Origins Program",
+      "width": 667,
+      "height": 1000,
+      "sha256": "ced19c69eb7921f2f22be416665fdb263efebb9b311969496c3c1bd765632b64"
+    },
+    {
+      "slide": 38,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Australopithecus anamensis",
+      "image_id": "038-02",
+      "visual_label": "MRD-VP-1/1 Cranium of Australopithecus anamensis",
+      "file": "assets/images/038/02-mrd-vp-1-1-cranium-of-australopithecus-anamensis.webp",
+      "image_url": "https://cdn.grid.id/crop/0x0%3A0x0/filters%3Aformat%28webp%29%3Aquality%28100%29/photo/2019/10/10/2500905780.jpg",
+      "source_page": "https://nationalgeographic.grid.id/read/131880046/penemuan-tengkorak-tanpa-rahang-ini-ubah-pemahaman-evolusi-manusia?page=all",
+      "source_title": "Penemuan Tengkorak Tanpa Rahang Ini Ubah Pemahaman Evolusi Manusia - Semua Halaman - National Geographic",
+      "width": 926,
+      "height": 617,
+      "sha256": "768c40905df1fca7b3b01790c76bc5032c737edf29c05e357c19d0e0572a1b04"
+    },
+    {
+      "slide": 38,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Australopithecus anamensis",
+      "image_id": "038-03",
+      "visual_label": "Geological Map of Allia Bay, Kenya",
+      "file": "assets/images/038/03-geological-map-of-allia-bay-kenya.webp",
+      "image_url": "https://cdn.prod.website-files.com/5cc7bd30669af234434d1dca/5d1519008348e8829bed69f5_Wilkinson_Allia%20Bay.jpg",
+      "source_page": "https://www.turkanastratigraphy.org/geologic-maps/regional-geologic-maps",
+      "source_title": "Regional Geologic Maps",
+      "width": 909,
+      "height": 1000,
+      "sha256": "b6ef0de91fa1d349946db8a39d2c74ef4b325e172ee6aaced7356b2ecbd4f08a"
+    },
+    {
+      "slide": 38,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Australopithecus anamensis",
+      "image_id": "038-04",
+      "visual_label": "Australopithecus anamensis Jaw Fossil",
+      "file": "assets/images/038/04-australopithecus-anamensis-jaw-fossil.webp",
+      "image_url": "https://leakeyjourneys.org/images/fossils/anamensis_copy_7ee74090.jpg",
+      "source_page": "https://leakeyjourneys.org/home.html",
+      "source_title": "Leakey Journeys | Fossil Research & Human Origins",
+      "width": 1080,
+      "height": 720,
+      "sha256": "68b79f5a4ce09e97d8a22e062d9216da6491dc4b89460ffcdc94cb47dbfd449b"
+    }
+  ]
+}

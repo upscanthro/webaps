@@ -1,0 +1,71 @@
+{
+  "n": 328,
+  "paper": 2,
+  "unit": "9.1",
+  "topic": "Administration and planning",
+  "title": "Two tribal development missions",
+  "fossil": false,
+  "recap": "Compare eleven interventions under PM-JANMAN with twenty-five under Dharti Aaba. Sanctioned coverage differs from working services.",
+  "images": [
+    {
+      "slide": 328,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "Two tribal development missions",
+      "image_id": "328-01",
+      "visual_label": "Foundational Features of PM-JANMAN",
+      "file": "assets/images/328/01-foundational-features-of-pm-janman.webp",
+      "image_url": "https://drishtiias.com/images/uploads/1752501804_PM-JANMAN.png",
+      "source_page": "https://www.drishtiias.com/statepcs/14-07-2025/rajasthan/print",
+      "source_title": "PM-JANMAN",
+      "width": 744,
+      "height": 552,
+      "sha256": "86761552f1bce42d5b222ce4fd829ebb9dddd220345d44fff9f57ffeb2569ee1"
+    },
+    {
+      "slide": 328,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "Two tribal development missions",
+      "image_id": "328-02",
+      "visual_label": "Birhor Tribal Housing Colony",
+      "file": "assets/images/328/02-birhor-tribal-housing-colony.webp",
+      "image_url": "https://cgsandesh.com/Content/News/2025610632100001720256106321000007.webp",
+      "source_page": "https://cgsandesh.com/Home/NewsDetails/100881",
+      "source_title": "CG : कच्चे घास फूस की झोपडिय़ां अब पक्के मकानों की कालोनी में हुई तब्दील",
+      "width": 1080,
+      "height": 608,
+      "sha256": "f9ad992fb5bf72d8b793a90c2413d0c353527541df1080200b394508ce7cd9e0"
+    },
+    {
+      "slide": 328,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "Two tribal development missions",
+      "image_id": "328-03",
+      "visual_label": "Dharti Aaba Janjatiya Gram Utkarsh Abhiyan Impact Overview",
+      "file": "assets/images/328/03-dharti-aaba-janjatiya-gram-utkarsh-abhiyan-impact-over.webp",
+      "image_url": "https://static.pib.gov.in/WriteReadData/userfiles/image/image005TQAV.png",
+      "source_page": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=153418",
+      "source_title": "Press Note Details: Press Information Bureau",
+      "width": 622,
+      "height": 438,
+      "sha256": "f55c7b59527deb9889c9d4c09c37f8bc7c301dfaa15b8a9458de4e1cf2b6e209"
+    },
+    {
+      "slide": 328,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "Two tribal development missions",
+      "image_id": "328-04",
+      "visual_label": "Tribal Outreach Camp Registration",
+      "file": "assets/images/328/04-tribal-outreach-camp-registration.webp",
+      "image_url": "https://m.economictimes.com/thumb/msid-123550771%2Cwidth-1600%2Cheight-900%2Cresizemode-4%2Cimgsize-89976/tribal-villages-in-india.jpg",
+      "source_page": "https://m.economictimes.com/news/india/100000-tribal-villages-to-develop-5-yr-plan-by-oct-2-adi-karmayogi-abhiyan/articleshow/123550671.cms",
+      "source_title": "100,000 tribal villages to develop 5-yr plan by Oct 2 - The Economic Times",
+      "width": 1080,
+      "height": 608,
+      "sha256": "6577d4b39ecb76041c2132308208cb03ad250f3187fcf447efde4f9477b9ff45"
+    }
+  ]
+}

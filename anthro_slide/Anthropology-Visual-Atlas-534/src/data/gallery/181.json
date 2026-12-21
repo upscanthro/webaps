@@ -1,0 +1,71 @@
+{
+  "n": 181,
+  "paper": 1,
+  "unit": "9.8",
+  "topic": "Health",
+  "title": "Disease, illness and sickness",
+  "fossil": false,
+  "recap": "A test result, the patient’s suffering and permission to miss work are three distinct observations.",
+  "images": [
+    {
+      "slide": 181,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "Disease, illness and sickness",
+      "image_id": "181-01",
+      "visual_label": "Tripartite Model of Pathology",
+      "file": "assets/images/181/01-tripartite-model-of-pathology.webp",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/20c9/12961375/bcbd9d16dd61/JRE-61-30-g001.jpg",
+      "source_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12961375/",
+      "source_title": "From Disease to Illness: Reframing Periodontitis Through an Anthropological Lens - PMC",
+      "width": 661,
+      "height": 668,
+      "sha256": "feb3c75b4e802d0ae2a6006240562f817e546f9221c1c3458f63152a782dc2fd"
+    },
+    {
+      "slide": 181,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "Disease, illness and sickness",
+      "image_id": "181-02",
+      "visual_label": "Doctor and Patient Reviewing X-ray",
+      "file": "assets/images/181/02-doctor-and-patient-reviewing-x-ray.webp",
+      "image_url": "https://dceg.cancer.gov/sites/dceg/files/styles/ncids_featured_16x9/public/cgov_image/ncids_promo_art_16x9/2025-04/dceg-doctor-patient-examine-x-ray-16x9.jpg?itok=CEXEIMPE",
+      "source_page": "https://dceg.cancer.gov/news-events/news/2025/hormuzd-katki-retirement",
+      "source_title": "Hormuzd Katki Departs After 26 Years of Service - NCI",
+      "width": 1080,
+      "height": 608,
+      "sha256": "5b558ea2cfb260b8196568bffc381f8763c399c0190de70c5b00c7b88a10b92f"
+    },
+    {
+      "slide": 181,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "Disease, illness and sickness",
+      "image_id": "181-03",
+      "visual_label": "Patient–Provider Conversation in Hospital",
+      "file": "assets/images/181/03-patientprovider-conversation-in-hospital.webp",
+      "image_url": "https://about.kaiserpermanente.org/content/dam/kp/mykp/images/photos/people/scal-woman-sitting-in-hospital-bed-with-physician-nearby.jpg",
+      "source_page": "https://about.kaiserpermanente.org/news/better-way-to-measure-care-quality",
+      "source_title": "A Better Way To Measure Care Quality | Kaiser Permanente",
+      "width": 650,
+      "height": 488,
+      "sha256": "47a4ef34626c1612c574b5f7ee04031bd3df8f4d4abe017d10198638dbba69ed"
+    },
+    {
+      "slide": 181,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "Disease, illness and sickness",
+      "image_id": "181-04",
+      "visual_label": "Sick Role and Illness Behaviour",
+      "file": "assets/images/181/04-sick-role-and-illness-behaviour.webp",
+      "image_url": "https://image1.slideserve.com/2219522/sick-role-illness-behaviour-l.jpg",
+      "source_page": "https://www.slideserve.com/jolene/sociology-culture-and-psychiatry-powerpoint-ppt-presentation",
+      "source_title": "PPT - Sociology, Culture and Psychiatry PowerPoint Presentation, free download - ID:2219522",
+      "width": 1024,
+      "height": 768,
+      "sha256": "a9586d92c0bf325b6bd2db3ed1a583a205a2de25b92fa17813a776432ac433c1"
+    }
+  ]
+}

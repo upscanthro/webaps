@@ -1,0 +1,71 @@
+{
+  "n": 233,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Megaliths and living memorials",
+  "fossil": false,
+  "recap": "A standing stone need not cover a body. Compare excavated deposits with living commemorative practices without assuming continuity.",
+  "images": [
+    {
+      "slide": 233,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Megaliths and living memorials",
+      "image_id": "233-01",
+      "visual_label": "Hirebenakal Megalithic Dolmens",
+      "file": "assets/images/233/01-hirebenakal-megalithic-dolmens.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/HIREBENAKAL_PREHISTORIC_SITE_1.JPG/960px-HIREBENAKAL_PREHISTORIC_SITE_1.JPG",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3AHIREBENAKAL_PREHISTORIC_SITE_1.JPG",
+      "source_title": "File:HIREBENAKAL PREHISTORIC SITE 1.JPG - Wikimedia Commons",
+      "width": 960,
+      "height": 640,
+      "sha256": "8f7d2ea011824271c92ca12f38dabf2acbafa7f54ad407d3fab9c21051c5dd34"
+    },
+    {
+      "slide": 233,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Megaliths and living memorials",
+      "image_id": "233-02",
+      "visual_label": "Dolmenoid Cist at Hire Benakal",
+      "file": "assets/images/233/02-dolmenoid-cist-at-hire-benakal.webp",
+      "image_url": "https://smarthistory.org/wp-content/uploads/2022/07/dolmenoid-cyst-scaled.jpg",
+      "source_page": "https://smarthistory.org/deccan-megaliths/",
+      "source_title": "Smarthistory – Deccan Megaliths",
+      "width": 1080,
+      "height": 641,
+      "sha256": "1d4dc8921f8c0f53d869690edfebe9a6a9c83f810267722009c658a453d23c14"
+    },
+    {
+      "slide": 233,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Megaliths and living memorials",
+      "image_id": "233-03",
+      "visual_label": "Megalithic Burial Circle near Malampuzha Dam",
+      "file": "assets/images/233/03-megalithic-burial-circle-near-malampuzha-dam.webp",
+      "image_url": "https://media.newindianexpress.com/newindianexpress%2F2025-03-22%2F3vr888n6%2FNew-Project-2025-03-22T235844.664.jpg?ar=40%3A21&auto=format%2Ccompress&enlarge=true&mode=crop&ogImage=true&overlay=false&overlay_position=bottom&overlay_width=100&w=1200",
+      "source_page": "https://www.newindianexpress.com/states/kerala/2025/Mar/22/over-110-megaliths-discovered-at-malampuzha-dam-in-kerala",
+      "source_title": "ASI discovers over 110 megaliths near Malampuzha dam in Kerala",
+      "width": 1080,
+      "height": 630,
+      "sha256": "4a812252d5474970a9ce3e0c316ec7dd93de7e58c13530703bc1f362e03e2e23"
+    },
+    {
+      "slide": 233,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Megaliths and living memorials",
+      "image_id": "233-04",
+      "visual_label": "Nartiang Megalith Garden",
+      "file": "assets/images/233/04-nartiang-megalith-garden.webp",
+      "image_url": "https://media.assettype.com/outlooktraveller/2025-03-03/nf5fedzy/Nartiang-Monolith-5.JPG?auto=format%2Ccompress&dpr=1.0&fit=max&format=webp&w=801",
+      "source_page": "https://www.outlooktraveller.com/destinations/india/deciphering-the-mystery-of-meghalayas-nartiang-monoliths-an-ancient-relic-of-the-jaintia-kingdom",
+      "source_title": "Deciphering The Mystery Of Meghalaya's Nartiang Monoliths",
+      "width": 801,
+      "height": 534,
+      "sha256": "7cf74efa77769cab51d76aed6c38c2f4b73c8dfd3c6cb100d44735bc6ffb0346"
+    }
+  ]
+}

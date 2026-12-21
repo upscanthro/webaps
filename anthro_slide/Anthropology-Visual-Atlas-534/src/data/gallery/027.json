@@ -1,0 +1,71 @@
+{
+  "n": 27,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Lake basins and limestone caves",
+  "fossil": false,
+  "recap": "Volcanic markers help date East African strata. In cave fills, test how fossils entered and whether sediments moved.",
+  "images": [
+    {
+      "slide": 27,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Lake basins and limestone caves",
+      "image_id": "027-01",
+      "visual_label": "Hadar Field Expedition",
+      "file": "assets/images/027/01-hadar-field-expedition.webp",
+      "image_url": "https://askanexpert.asu.edu/sites/default/files/anthropology/2024-12/10_hadar2009_158.jpg",
+      "source_page": "https://askanexpert.asu.edu/anthropology/gallery/discover-hadar-ethiopia",
+      "source_title": "Hadar, Ethiopia | Ask An Expert",
+      "width": 1080,
+      "height": 720,
+      "sha256": "6a34b9a684b24004eb5a256cbe0cc5c02b968b995b0463d259f15909e0c03990"
+    },
+    {
+      "slide": 27,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Lake basins and limestone caves",
+      "image_id": "027-02",
+      "visual_label": "Olduvai Gorge Stratigraphy Panorama",
+      "file": "assets/images/027/02-olduvai-gorge-stratigraphy-panorama.webp",
+      "image_url": "https://www.ucl.ac.uk/human-evolution/sites/human-evolution/files/olduvai-gorge.jpg",
+      "source_page": "https://www.ucl.ac.uk/human-evolution/news/2018/apr/stratigraphy-olduvai-gorge-undergoes-reassessment",
+      "source_title": "The Stratigraphy of the Olduvai Gorge undergoes a reassessment | Human Evolution @ UCL - UCL – University College London",
+      "width": 1080,
+      "height": 776,
+      "sha256": "02468f88080e746e2186abdcf437408f68b4671d245690379e218e6c1592e86c"
+    },
+    {
+      "slide": 27,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Lake basins and limestone caves",
+      "image_id": "027-03",
+      "visual_label": "Little Foot: Australopithecus Skeleton Unearthed",
+      "file": "assets/images/027/03-little-foot-australopithecus-skeleton-unearthed.webp",
+      "image_url": "https://scx2.b-cdn.net/gfx/news/2018/6-southafrican.jpg",
+      "source_page": "https://phys.org/news/2018-12-south-african-skeleton-humans-upright.html",
+      "source_title": "South African skeleton shows humans learned to walk upright in the trees",
+      "width": 585,
+      "height": 394,
+      "sha256": "67f45d2af2a5c412490ac40eb51d853246b1680a0cf91d4d63aba172c24b9523"
+    },
+    {
+      "slide": 27,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Lake basins and limestone caves",
+      "image_id": "027-04",
+      "visual_label": "Malapa Australopithecus sediba Specimens",
+      "file": "assets/images/027/04-malapa-australopithecus-sediba-specimens.webp",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/68514c81437a5a3a6c11153b/1751031226517-EGQNA3CZ4XMJLW4KARDX/MalapaFinds_032.jpg",
+      "source_page": "https://www.brentstirton.com/the-sediba-discovery-south-africa",
+      "source_title": "The Sediba Discovery, South Africa — Brent Stirton",
+      "width": 1080,
+      "height": 975,
+      "sha256": "e79e88ee92ed28f95f26b6a6c376a2d276892e2cf6108f2392e8494810bcfb8f"
+    }
+  ]
+}

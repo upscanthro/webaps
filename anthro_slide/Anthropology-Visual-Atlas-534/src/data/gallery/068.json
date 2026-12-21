@@ -1,0 +1,71 @@
+{
+  "n": 68,
+  "paper": 1,
+  "unit": "1.7",
+  "topic": "Cell and gene",
+  "title": "Copying DNA and expressing genes",
+  "fossil": false,
+  "recap": "Replication copies genetic material. Transcription selects a template and the ribosome reads messenger RNA in triplets.",
+  "images": [
+    {
+      "slide": 68,
+      "paper": 1,
+      "unit": "1.7",
+      "slide_title": "Copying DNA and expressing genes",
+      "image_id": "068-01",
+      "visual_label": "DNA Replication Fork Diagram",
+      "file": "assets/images/068/01-dna-replication-fork-diagram.webp",
+      "image_url": "https://humanbiology.pressbooks.tru.ca/wp-content/uploads/sites/6/2020/01/Leading-and-lagging-strand.jpg",
+      "source_page": "https://humanbiology.pressbooks.tru.ca/chapter/dna-replication/",
+      "source_title": "5.4 DNA Replication – Human Biology",
+      "width": 800,
+      "height": 492,
+      "sha256": "32c2b8449a679fb5f297cb6ab67cb48f4fbcc2e1b016f2708f3138ec6287224f"
+    },
+    {
+      "slide": 68,
+      "paper": 1,
+      "unit": "1.7",
+      "slide_title": "Copying DNA and expressing genes",
+      "image_id": "068-02",
+      "visual_label": "Transcription by RNA Polymerase",
+      "file": "assets/images/068/02-transcription-by-rna-polymerase.webp",
+      "image_url": "https://static.wixstatic.com/media/e72563_a1b22325771a41aca74e412dcc16fb58~mv2.png/v1/fill/w_980%2Ch_718%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/e72563_a1b22325771a41aca74e412dcc16fb58~mv2.png",
+      "source_page": "https://sspsyonetim.wixsite.com/ssps-1/post/protein-sentezi",
+      "source_title": "Protein Sentezi",
+      "width": 980,
+      "height": 718,
+      "sha256": "6b41c88163844528a15ccfca7a058e253f649c995e93b7d6ca8a1f3ac50230ac"
+    },
+    {
+      "slide": 68,
+      "paper": 1,
+      "unit": "1.7",
+      "slide_title": "Copying DNA and expressing genes",
+      "image_id": "068-03",
+      "visual_label": "Translation at the Ribosome",
+      "file": "assets/images/068/03-translation-at-the-ribosome.webp",
+      "image_url": "https://conceptviz.app/images/tools/transcription-translation-diagram-generator/translation-ribosome.webp",
+      "source_page": "https://conceptviz.app/tools/transcription-translation-diagram-generator",
+      "source_title": "Transcription and Translation Diagram Generator | DNA to Protein",
+      "width": 1080,
+      "height": 720,
+      "sha256": "53dda4f966d98d5ccbb3c8c45b9b34cf6c2ac9afc5328909113a0d009440f932"
+    },
+    {
+      "slide": 68,
+      "paper": 1,
+      "unit": "1.7",
+      "slide_title": "Copying DNA and expressing genes",
+      "image_id": "068-04",
+      "visual_label": "Central Dogma Diagram",
+      "file": "assets/images/068/04-central-dogma-diagram.webp",
+      "image_url": "https://cdn2.sophia.org/markup_pictures/38187/file/aa40635877c968f468fc1aea2a82f76f.png",
+      "source_page": "https://app.sophia.org/tutorials/genetics-dna-to-protein",
+      "source_title": "Genetics: DNA to Protein Tutorial | Sophia Learning",
+      "width": 1080,
+      "height": 703,
+      "sha256": "0dd34b3d1c4ee06c9c791db53b4d43e524f3173f2102ebed328d6b24336ae308"
+    }
+  ]
+}

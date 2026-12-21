@@ -1,0 +1,71 @@
+{
+  "n": 215,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Upper Palaeolithic India",
+  "fossil": false,
+  "recap": "Compare organic preservation in caves with open-air stone industries. Engraved eggshell adds evidence of deliberate marking.",
+  "images": [
+    {
+      "slide": 215,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Upper Palaeolithic India",
+      "image_id": "215-01",
+      "visual_label": "Jwalapuram Locality 9 Bone Artefacts",
+      "file": "assets/images/215/01-jwalapuram-locality-9-bone-artefacts.webp",
+      "image_url": "https://figures.academia-assets.com/33927832/figure_005.jpg",
+      "source_page": "https://www.academia.edu/7321751/Jwalapuram9_rock_shelters",
+      "source_title": "(PDF) Jwalapuram9 rock shelters",
+      "width": 1080,
+      "height": 949,
+      "sha256": "030867cd0798191223f646cdd88b110ee3b217edc906347d05d367a4fe5f21f9"
+    },
+    {
+      "slide": 215,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Upper Palaeolithic India",
+      "image_id": "215-02",
+      "visual_label": "Palaeolithic Engraved Ornaments",
+      "file": "assets/images/215/02-palaeolithic-engraved-ornaments.webp",
+      "image_url": "https://www.researchgate.net/profile/Pavel-Nikolskiy/publication/257650637/figure/fig5/AS%3A305798640095234%401449919485330/Decorated-objects-A-D-ivory-diadems-hair-or-head-band-ornaments-E-fragment-of-a_Q640.jpg",
+      "source_page": "https://www.researchgate.net/figure/Engravings-on-ostrich-eggshell-fragment-Patne-western-India-early-Upper-Palaeolithic_fig2_247847297",
+      "source_title": "Engravings on ostrich eggshell fragment, Patne, western India, early... | Download Scientific Diagram",
+      "width": 640,
+      "height": 640,
+      "sha256": "b12f5a3d0ac32a0478cbd8bc56e1c8b050ccb3049ea328456b6b4065508ff1ef"
+    },
+    {
+      "slide": 215,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Upper Palaeolithic India",
+      "image_id": "215-03",
+      "visual_label": "Renigunta Upper Palaeolithic Blade-and-Burin Industry",
+      "file": "assets/images/215/03-renigunta-upper-palaeolithic-blade-and-burin-industry.webp",
+      "image_url": "https://figures.academia-assets.com/44116230/figure_013.jpg",
+      "source_page": "https://www.academia.edu/23704278/MLK_Renigunta_Text_1_",
+      "source_title": "(PDF) MLK Renigunta Text (1)",
+      "width": 853,
+      "height": 1000,
+      "sha256": "a9700918ac70dc57375fe0e594a67eeb94d8705a1a818a39959f60986d2034cb"
+    },
+    {
+      "slide": 215,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Upper Palaeolithic India",
+      "image_id": "215-04",
+      "visual_label": "Bhimbetka Rock Shelter Exploration",
+      "file": "assets/images/215/04-bhimbetka-rock-shelter-exploration.webp",
+      "image_url": "https://brewminate.com/wp-content/uploads/2019/04/040419-24-Ancient-History-Prehistoric-India-Bhimbetka-Art-Architecture.jpg",
+      "source_page": "https://brewminate.com/the-bhimbetka-rock-shelters-and-art-of-prehistoric-india/",
+      "source_title": "The Bhimbetka Rock Shelters and Art of Prehistoric India Brewminate: A Bold Blend of News and Ideas",
+      "width": 800,
+      "height": 533,
+      "sha256": "d619401197ceee0175e755eace7e24a994f644d69c0996754dfbe6b31c51f22d"
+    }
+  ]
+}

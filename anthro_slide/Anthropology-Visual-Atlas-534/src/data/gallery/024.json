@@ -1,0 +1,71 @@
+{
+  "n": 24,
+  "paper": 1,
+  "unit": "1.5",
+  "topic": "Primates and posture",
+  "title": "Oreopithecus bambolii",
+  "fossil": true,
+  "recap": "Claims about bipedality are contested. Island specialisation offers an alternative to placing it on the human line.",
+  "images": [
+    {
+      "slide": 24,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Oreopithecus bambolii",
+      "image_id": "024-01",
+      "visual_label": "Oreopithecus bambolii Locomotion Study",
+      "file": "assets/images/024/01-oreopithecus-bambolii-locomotion-study.webp",
+      "image_url": "https://scx2.b-cdn.net/gfx/news/hires/2019/5e01fe99c3af7.jpg",
+      "source_page": "https://phys.org/news/2019-12-enigmatic-hominoid-upright-tree-climber.html",
+      "source_title": "New study suggests 'enigmatic hominoid' did not walk upright and was not a tree climber",
+      "width": 1080,
+      "height": 825,
+      "sha256": "32b84994b317a2757228ee519c47601a0f888301c5e5d1caffe7571faae50cb1"
+    },
+    {
+      "slide": 24,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Oreopithecus bambolii",
+      "image_id": "024-02",
+      "visual_label": "Oreopithecus Exhibit at Montebamboli",
+      "file": "assets/images/024/02-oreopithecus-exhibit-at-montebamboli.webp",
+      "image_url": "https://maremmanews.it/media/images/MUSEO-ARCHEOLOGICO-MASSA-MARITTIMA.jpg",
+      "source_page": "https://maremmanews.it/cultura/2025-03-01/festa-dei-musei-a-massa-marittima-conferenza-pittore-rutilio-manetti-a-cura-professor-bagnoli",
+      "source_title": "Festa dei Musei: a Massa Marittima conferenza pittore Rutilio Manetti, a cura professor Bagnoli - Maremma News",
+      "width": 1071,
+      "height": 720,
+      "sha256": "838865008141d69e73fad4fedda2ba0f2dc143726313128cff75dc7b60094be8"
+    },
+    {
+      "slide": 24,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Oreopithecus bambolii",
+      "image_id": "024-03",
+      "visual_label": "Baccinello’s Hilltop Heritage",
+      "file": "assets/images/024/03-baccinellos-hilltop-heritage.webp",
+      "image_url": "https://fai-platform.imgix.net/uploads/6d1479da-dd8a-4701-b361-638bae6fac91.jpg?auto=format&fit=crop&h=617&w=1000",
+      "source_page": "https://fondoambiente.it/luoghi/baccinello-i-luoghi-della-miniera-e-dell-ominide?ldc",
+      "source_title": "BACCINELLO: I LUOGHI DELLA MINIERA E DELL'OMINIDE | Luogo FAI",
+      "width": 1000,
+      "height": 617,
+      "sha256": "2bc8d90ae97851cd085e53ec38dbb2a0c0d44d26f49e56f7e1a17133ffaf9733"
+    },
+    {
+      "slide": 24,
+      "paper": 1,
+      "unit": "1.5",
+      "slide_title": "Oreopithecus bambolii",
+      "image_id": "024-04",
+      "visual_label": "Oreopithecus bambolii Diorama",
+      "file": "assets/images/024/04-oreopithecus-bambolii-diorama.webp",
+      "image_url": "https://evolution-involution.org/oreopithecus_diorama.jpg",
+      "source_page": "https://evolution-involution.org/hominoid_radiation.html",
+      "source_title": "Oreopithecus bambolii - Sardinia - Source: Museo di Storia Naturale della Maremma - http://www.museonaturalemaremma.it",
+      "width": 900,
+      "height": 598,
+      "sha256": "51733c45d8fcdd2f6f5c3e24d2d40f0e5926b117cd152105f7976f018ae4623d"
+    }
+  ]
+}

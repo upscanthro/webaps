@@ -1,0 +1,71 @@
+{
+  "n": 26,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Hominins overlapped in time",
+  "fossil": false,
+  "recap": "At roughly 1.8 Ma, robust australopiths and several forms of Homo shared African landscapes. Overlap challenges a simple succession.",
+  "images": [
+    {
+      "slide": 26,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Hominins overlapped in time",
+      "image_id": "026-01",
+      "visual_label": "Hominin Species Timeline",
+      "file": "assets/images/026/01-hominin-species-timeline.webp",
+      "image_url": "https://humanorigins.si.edu/sites/default/files/styles/hero_banner/public/2022-02/2.3.2-7_survival_ch%20April%202019.jpg.webp?itok=ETJKZoMr",
+      "source_page": "https://humanorigins.si.edu/evidence/human-fossils/species",
+      "source_title": "Species | The Smithsonian Institution's Human Origins Program",
+      "width": 946,
+      "height": 823,
+      "sha256": "a0398b33fd6f76e9c3308dd5ebe899aeaad491a25f77eb1f97c78b42935d2f73"
+    },
+    {
+      "slide": 26,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Hominins overlapped in time",
+      "image_id": "026-02",
+      "visual_label": "Paranthropus aethiopicus \"Black Skull\"",
+      "file": "assets/images/026/02-paranthropus-aethiopicus-black-skull.webp",
+      "image_url": "https://www.dlt.ncssm.edu/tiger/360views/Hominid_Skull-A_Aethiopicus_KNM-WT-17000_1200x900/images/Hominid_Skull-Australopithecus_Aethiopicus_KNM-WT-17000_005.JPG",
+      "source_page": "https://www.dlt.ncssm.edu/tiger/360views/Hominid_Skull-A_Aethiopicus_KNM-WT-17000_1200x900/index.html",
+      "source_title": "360° View Hominid Skull - Paranthropus aethiopicus KNM-WT 17000",
+      "width": 1080,
+      "height": 720,
+      "sha256": "d18ea874bb75b96ca11ffd2e5873154d43b82849485b1b0c795b17a96110cf7b"
+    },
+    {
+      "slide": 26,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Hominins overlapped in time",
+      "image_id": "026-03",
+      "visual_label": "Virtual Reconstruction of the OH 7 Mandible",
+      "file": "assets/images/026/03-virtual-reconstruction-of-the-oh-7-mandible.webp",
+      "image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fnature14224/MediaObjects/41586_2015_BFnature14224_Fig1_HTML.jpg",
+      "source_page": "https://www.nature.com/articles/nature14224",
+      "source_title": "Reconstructed Homo habilis type OH 7 suggests deep-rooted species diversity in early Homo | Nature",
+      "width": 1080,
+      "height": 589,
+      "sha256": "6427dbaf3f90714260f7abb9b706c93e22268dacf9b15499790d2568906d35a1"
+    },
+    {
+      "slide": 26,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Hominins overlapped in time",
+      "image_id": "026-04",
+      "visual_label": "Dmanisi Hominin Skulls",
+      "file": "assets/images/026/04-dmanisi-hominin-skulls.webp",
+      "image_url": "https://iugs-geoheritage.org/wp-content/uploads/2024/08/Georgia-4.jpg",
+      "source_page": "https://iugs-geoheritage.org/geo-collections/dmanisi-collection/",
+      "source_title": "Dmanisi Collection - IUGS",
+      "width": 1080,
+      "height": 675,
+      "sha256": "bd98c4786b2a42d7b35cf72b12c19b5f5a622e5a08ddf6de6d19520a7610c8bf"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 89,
+  "paper": 1,
+  "unit": "2.3",
+  "topic": "Marriage",
+  "title": "Marriage boundaries",
+  "fossil": false,
+  "recap": "Marriage may stay inside a jati and cross a gotra. The two rules operate at different levels.",
+  "images": [
+    {
+      "slide": 89,
+      "paper": 1,
+      "unit": "2.3",
+      "slide_title": "Marriage boundaries",
+      "image_id": "089-01",
+      "visual_label": "Exogamy and Endogamy Diagram",
+      "file": "assets/images/089/01-exogamy-and-endogamy-diagram.webp",
+      "image_url": "https://twu-fhss.github.io/anth101/assets/unit4/image_Page_19.jpg",
+      "source_page": "https://twu-fhss.github.io/anth101/understanding-social-structures-of-family.html",
+      "source_title": "Unit 4 Understanding Social Structures of Family | Anthropology 101",
+      "width": 1080,
+      "height": 810,
+      "sha256": "44df838dc11e364a8147cf4989f6bdc632b9893934d78ac646ad8f57bcb57c47"
+    },
+    {
+      "slide": 89,
+      "paper": 1,
+      "unit": "2.3",
+      "slide_title": "Marriage boundaries",
+      "image_id": "089-02",
+      "visual_label": "Gotra Exogamy Benefits",
+      "file": "assets/images/089/02-gotra-exogamy-benefits.webp",
+      "image_url": "https://imgroot.matrimonialsindia.com/blog_images/20260512162706_social.jpg",
+      "source_page": "https://www.matrimonialsindia.com/blog/why-some-communities-follow-gotra-exogamy-rules.htm",
+      "source_title": "Why Some Communities Follow Gotra Exogamy Rules",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "596df69279b3e789b0a0523644f6df274e16c5c0f85fa1c0f3ee6cb3ddab4eb3"
+    },
+    {
+      "slide": 89,
+      "paper": 1,
+      "unit": "2.3",
+      "slide_title": "Marriage boundaries",
+      "image_id": "089-03",
+      "visual_label": "Inter-Caste Wedding Ceremony",
+      "file": "assets/images/089/03-inter-caste-wedding-ceremony.webp",
+      "image_url": "https://img-cdn.publive.online/fit-in/1200x675/shethepeople/media/post_banners/4n1Dg0WSf4HDQ4dJkiid.jpg",
+      "source_page": "https://www.shethepeople.tv/personal-stories/inter-caste-marriage-aditi-narayani/",
+      "source_title": "I am a Dalit, Here Is My Story Of An Inter Caste Marriage With A Happy Ending",
+      "width": 1080,
+      "height": 630,
+      "sha256": "fb528eaf46f0e83c4a77669697d8d3e62dadfb6142ea7fa1f9faba138b4addcb"
+    },
+    {
+      "slide": 89,
+      "paper": 1,
+      "unit": "2.3",
+      "slide_title": "Marriage boundaries",
+      "image_id": "089-04",
+      "visual_label": "Ideal Marriage in Minangkabau Kinship",
+      "file": "assets/images/089/04-ideal-marriage-in-minangkabau-kinship.webp",
+      "image_url": "https://figures.academia-assets.com/79956058/figure_002.jpg",
+      "source_page": "https://www.academia.edu/70084942/The_Paternal_Side_of_the_Family_within_a_Matrilineal_Society_An_Example_of_the_Minangkabau_in_Indonesia",
+      "source_title": "(PDF) The Paternal Side of the Family within a Matrilineal Society: An Example of the Minangkabau in Indonesia",
+      "width": 674,
+      "height": 547,
+      "sha256": "8baa00f64f5a7a234808c5f594e46c652ea4b0b2db549c4c6167fb8104e33b49"
+    }
+  ]
+}

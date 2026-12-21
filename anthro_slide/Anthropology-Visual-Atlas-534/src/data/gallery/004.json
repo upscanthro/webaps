@@ -1,0 +1,71 @@
+{
+  "n": 4,
+  "paper": 1,
+  "unit": "1.3",
+  "topic": "Four branches",
+  "title": "How do we know people moved?",
+  "fossil": false,
+  "recap": "A pottery style can travel without its makers. Triangulate settlement, kinship, speech and biological evidence.",
+  "images": [
+    {
+      "slide": 4,
+      "paper": 1,
+      "unit": "1.3",
+      "slide_title": "How do we know people moved?",
+      "image_id": "004-01",
+      "visual_label": "Expansion of Neolithic Practices (10,500–3,900 BCE)",
+      "file": "assets/images/004/01-expansion-of-neolithic-practices-10-5003-900-bce.webp",
+      "image_url": "https://hls-dhs-dss.ch/download/Articles/008012/2025-06-12/med008012-020/1751_Mittelmeer_F_Tavola%20disegno%201.jpg?rev=1.4",
+      "source_page": "https://hls-dhs-dss.ch/fr/articles/008012/",
+      "source_title": "Néolithique",
+      "width": 1080,
+      "height": 776,
+      "sha256": "9e50872a56f33929c8891dc0220818df8970b1263756b9633c518c07460ef2e9"
+    },
+    {
+      "slide": 4,
+      "paper": 1,
+      "unit": "1.3",
+      "slide_title": "How do we know people moved?",
+      "image_id": "004-02",
+      "visual_label": "Homo sapiens Dispersal and Admixture Map",
+      "file": "assets/images/004/02-homo-sapiens-dispersal-and-admixture-map.webp",
+      "image_url": "https://static.archaeologie-online.de/fileadmin/_processed_/9/d/csm_ausbreitung_mensch_043e2786f7.jpg",
+      "source_page": "https://www.archaeologie-online.de/nachrichten/neue-erkenntnisse-zur-ausbreitung-des-modernen-menschen-in-eurasien-3735/",
+      "source_title": "Neue Erkenntnisse zur Ausbreitung des modernen Menschen in Eurasien | Nachricht @ Archäologie Online",
+      "width": 1080,
+      "height": 562,
+      "sha256": "27cba45b7575809dba995ea9d028323662ebbeca9fbc985f2d4c8dd894bccabc"
+    },
+    {
+      "slide": 4,
+      "paper": 1,
+      "unit": "1.3",
+      "slide_title": "How do we know people moved?",
+      "image_id": "004-03",
+      "visual_label": "Language Families of the Old World",
+      "file": "assets/images/004/03-language-families-of-the-old-world.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Language_families_of_the_Old_World_and_their_suggested_expansions.jpg/1280px-Language_families_of_the_Old_World_and_their_suggested_expansions.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3ALanguage_families_of_the_Old_World_and_their_suggested_expansions.jpg",
+      "source_title": "File:Language families of the Old World and their suggested expansions.jpg - Wikimedia Commons",
+      "width": 1080,
+      "height": 861,
+      "sha256": "488eed0e964f6a0053ae0490c0cd792a3e60e09646f171e0a64fb8e0c1c04df6"
+    },
+    {
+      "slide": 4,
+      "paper": 1,
+      "unit": "1.3",
+      "slide_title": "How do we know people moved?",
+      "image_id": "004-04",
+      "visual_label": "Migrant Exodus",
+      "file": "assets/images/004/04-migrant-exodus.webp",
+      "image_url": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTNiYzQ0YWYwLWE1ODgtMTFlZi1hNjI2LWQ5ZDRhZTViZWQ1Ni5qcGc%3D",
+      "source_page": "https://www.tribuneindia.com/news/comment/reverse-migration-is-here-to-stay/",
+      "source_title": "Reverse migration is here to stay - The Tribune",
+      "width": 800,
+      "height": 574,
+      "sha256": "632515d1f03efd7f7fa8d44b25710d123fc9d18d54e3e51b83245460179f21fd"
+    }
+  ]
+}

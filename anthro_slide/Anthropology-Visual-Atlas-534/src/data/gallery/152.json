@@ -1,0 +1,71 @@
+{
+  "n": 152,
+  "paper": 1,
+  "unit": "8d",
+  "topic": "Analysis",
+  "title": "From survey to feedback",
+  "fossil": false,
+  "recap": "Illustration. Twelve of 20 households is 60%. Eighteen of 40 is 45%. The larger count has lower coverage.",
+  "images": [
+    {
+      "slide": 152,
+      "paper": 1,
+      "unit": "8d",
+      "slide_title": "From survey to feedback",
+      "image_id": "152-01",
+      "visual_label": "Campus Climate Satisfaction by Race/Ethnicity",
+      "file": "assets/images/152/01-campus-climate-satisfaction-by-race-ethnicity.webp",
+      "image_url": "https://datadigest.psu.edu/files/2020/05/CommunitySurvey-1.png",
+      "source_page": "https://datadigest.psu.edu/",
+      "source_title": "Data Digest | Dashboards that provide key measures and trends",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "14f8cd3641797d5cdd0b02fd6ae50a4878aa42e6b51af2ab65f78dc0304a0d45"
+    },
+    {
+      "slide": 152,
+      "paper": 1,
+      "unit": "8d",
+      "slide_title": "From survey to feedback",
+      "image_id": "152-02",
+      "visual_label": "SAQ Completion Flow in Belgian Health Interview Survey",
+      "file": "assets/images/152/02-saq-completion-flow-in-belgian-health-interview-survey.webp",
+      "image_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs12874-019-0860-3/MediaObjects/12874_2019_860_Fig1_HTML.png",
+      "source_page": "https://link.springer.com/article/10.1186/s12874-019-0860-3",
+      "source_title": "Mixing mixed-mode designs in a national health interview survey: a pilot study to assess the impact on the self-administered questionnaire non-response | BMC Medical Research Methodology | Springer Nature Link",
+      "width": 685,
+      "height": 491,
+      "sha256": "a707207c0629b51619a082b43db1bd115345d50da0b2eb5dda71ff2d34f0489a"
+    },
+    {
+      "slide": 152,
+      "paper": 1,
+      "unit": "8d",
+      "slide_title": "From survey to feedback",
+      "image_id": "152-03",
+      "visual_label": "Village Water Conservation Workshop",
+      "file": "assets/images/152/03-village-water-conservation-workshop.webp",
+      "image_url": "https://www.akrspindia.org.in/akrsp/akrsp_new/assets/custom/images/final_images/What_We_Do/Rural_Governance/Drinking_Water/4.jpg",
+      "source_page": "https://www.akrspindia.org.in/web/whatwedo/drinkingwater",
+      "source_title": "Aga Khan Rural Support Programme (India) - Drinking Water",
+      "width": 1080,
+      "height": 627,
+      "sha256": "5b524f059a02b80a8863efa280a8f96b7d455d33586927ecbc67b735b6864c9d"
+    },
+    {
+      "slide": 152,
+      "paper": 1,
+      "unit": "8d",
+      "slide_title": "From survey to feedback",
+      "image_id": "152-04",
+      "visual_label": "Suppression Rules for Public Student Data",
+      "file": "assets/images/152/04-suppression-rules-for-public-student-data.webp",
+      "image_url": "https://www.edanalytics.org/assets/large-images/_1110x832_crop_center-center_82_line_ns/blog_2022_04_public_data_suppression.png",
+      "source_page": "https://www.edanalytics.org/blog/turning-public-data-into-custom-insights-how-ea-has-built-a-public-data-platform-for-our-partners",
+      "source_title": "Education Analytics | Turning public data into custom insights: How…",
+      "width": 960,
+      "height": 720,
+      "sha256": "fd40d00300c7af6c29ed3b11459a658b813606b67aa1da617e115b56661dfa26"
+    }
+  ]
+}

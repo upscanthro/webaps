@@ -1,0 +1,71 @@
+{
+  "n": 115,
+  "paper": 1,
+  "unit": "5",
+  "topic": "Religion",
+  "title": "A granary and a dangerous sea",
+  "fossil": false,
+  "recap": "Azande explanations address misfortune at a particular moment. Trobriand magic accompanies technical skill under risk.",
+  "images": [
+    {
+      "slide": 115,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "A granary and a dangerous sea",
+      "image_id": "115-01",
+      "visual_label": "Zande Granaries in Homestead Courtyard",
+      "file": "assets/images/115/01-zande-granaries-in-homestead-courtyard.webp",
+      "image_url": "https://web.prm.ox.ac.uk/southernsudan/images/midsize/1998.353.59.2_O.jpg",
+      "source_page": "https://web.prm.ox.ac.uk/southernsudan/details/1998.353.59.2/index.html",
+      "source_title": "?Zande granaries (1998.353.59.2) from the Southern Sudan Project",
+      "width": 409,
+      "height": 450,
+      "sha256": "76a293062e95e2798f0922abce19a8e27ca482d8f7aa88a977fe1ac0e8d1e57a"
+    },
+    {
+      "slide": 115,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "A granary and a dangerous sea",
+      "image_id": "115-02",
+      "visual_label": "Termite-Damaged Fence Post",
+      "file": "assets/images/115/02-termite-damaged-fence-post.webp",
+      "image_url": "https://cdn.prod.website-files.com/577717ef3dcedd7133bc0ac5/5cd175c850040a52deeed8ec_termites-in-fence-damage.jpg",
+      "source_page": "https://www.cobrapest.com/picture-pages/termite-pictures",
+      "source_title": "Termite Pictures",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "9af7a04470de1badd2adab68581c0eb81d46218623eb966ace61ac551b26c022"
+    },
+    {
+      "slide": 115,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "A granary and a dangerous sea",
+      "image_id": "115-03",
+      "visual_label": "Trobriand Fisherman on Decorated Canoe",
+      "file": "assets/images/115/03-trobriand-fisherman-on-decorated-canoe.webp",
+      "image_url": "https://static.wixstatic.com/media/d71ea0_4a72a87deac84f54a72dd482f7e39f09~mv2.jpg/v1/fill/w_870%2Ch_500%2Cal_c%2Cq_85/d71ea0_4a72a87deac84f54a72dd482f7e39f09~mv2.jpg",
+      "source_page": "https://www.museuexea.org/post/100-anos-dos-argonautas-do-pac%C3%ADfico-ocidental",
+      "source_title": "100 anos dos Argonautas do Pacífico Ocidental",
+      "width": 870,
+      "height": 500,
+      "sha256": "bde2088414ffa24a3ff6afc82be9eaeb099a5f9fb5bb3b2d92c73244c725835d"
+    },
+    {
+      "slide": 115,
+      "paper": 1,
+      "unit": "5",
+      "slide_title": "A granary and a dangerous sea",
+      "image_id": "115-04",
+      "visual_label": "E.E. Evans-Pritchard Among the Azande",
+      "file": "assets/images/115/04-e-e-evans-pritchard-among-the-azande.webp",
+      "image_url": "https://images.wsj.net/im-166204/?size=1.5",
+      "source_page": "https://www.wsj.com/articles/the-anthropological-lens-review-a-dandy-among-the-azande-11584742524",
+      "source_title": "‘The Anthropological Lens’ Review: A Dandy Among the Azande - WSJ",
+      "width": 1080,
+      "height": 721,
+      "sha256": "13a99ef0f2557343ca17bd5fb4b61be438a007b59895f0bfde8ca277869b205b"
+    }
+  ]
+}

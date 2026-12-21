@@ -1,0 +1,71 @@
+{
+  "n": 158,
+  "paper": 1,
+  "unit": "9.2",
+  "topic": "Inheritance",
+  "title": "Penetrance and expressivity",
+  "fossil": false,
+  "recap": "Penetrance counts how many carriers express a trait. Expressivity describes variation among those who do.",
+  "images": [
+    {
+      "slide": 158,
+      "paper": 1,
+      "unit": "9.2",
+      "slide_title": "Penetrance and expressivity",
+      "image_id": "158-01",
+      "visual_label": "Autosomal Dominant Inheritance with Incomplete Penetrance",
+      "file": "assets/images/158/01-autosomal-dominant-inheritance-with-incomplete-penetra.webp",
+      "image_url": "https://www.qmul.ac.uk/fipa-patients/media/fipa-patients/fipa-patients-images/images/fipa_tree.jpg",
+      "source_page": "https://www.qmul.ac.uk/fipa-patients/pituitary-disorders/familial-isolated-pituitary-adenomas/",
+      "source_title": "Familial Isolated Pituitary Adenomas (FIPA) - Familial Isolated Pituitary Adenoma (FIPA)",
+      "width": 400,
+      "height": 406,
+      "sha256": "3baf945e654c2c4c9fa57a648d682e5b1a87364f10808f7905a5ba6b2518bd8a"
+    },
+    {
+      "slide": 158,
+      "paper": 1,
+      "unit": "9.2",
+      "slide_title": "Penetrance and expressivity",
+      "image_id": "158-02",
+      "visual_label": "Dominant Polydactyly Pedigree Chart",
+      "file": "assets/images/158/02-dominant-polydactyly-pedigree-chart.webp",
+      "image_url": "https://image.slidesharecdn.com/penetranciaexpresividadciber-130116181351-phpapp02/75/Penetrancia-y-expresividad-9-2048.jpg",
+      "source_page": "https://es.slideshare.net/slideshow/penetrancia-y-expresividad/16029039",
+      "source_title": "Penetrancia y expresividad | PDF",
+      "width": 1080,
+      "height": 810,
+      "sha256": "b847e498bf16b8ae5f7645c65349a23a6c3ff43fd28f198f4c9d1a9f90728a54"
+    },
+    {
+      "slide": 158,
+      "paper": 1,
+      "unit": "9.2",
+      "slide_title": "Penetrance and expressivity",
+      "image_id": "158-03",
+      "visual_label": "Penetrance and Expressivity Infographic",
+      "file": "assets/images/158/03-penetrance-and-expressivity-infographic.webp",
+      "image_url": "https://media.labxchange.org/xblocks/lb-LabXchange-3b1a7927-html-1/lxc_p1913-_-penetrance-and-expressivity_text-image_october20241728898635846-35eee93e109144544c52eccbe5fc979a.png",
+      "source_page": "https://www.labxchange.org/library/items/lb%3ALabXchange%3A3b1a7927%3Ahtml%3A1",
+      "source_title": "LabXchange",
+      "width": 1080,
+      "height": 526,
+      "sha256": "6a44d5fa11503a4109133e7caea2e068aa75b78befb8ed1d2cc664271a086a9b"
+    },
+    {
+      "slide": 158,
+      "paper": 1,
+      "unit": "9.2",
+      "slide_title": "Penetrance and expressivity",
+      "image_id": "158-04",
+      "visual_label": "Epigenetic and Genetic Regulation of Phenotype",
+      "file": "assets/images/158/04-epigenetic-and-genetic-regulation-of-phenotype.webp",
+      "image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41440-019-0248-0/MediaObjects/41440_2019_248_Fig1_HTML.png",
+      "source_page": "https://www.nature.com/articles/s41440-019-0248-0",
+      "source_title": "Epigenetic modification: a regulatory mechanism in essential hypertension | Hypertension Research",
+      "width": 947,
+      "height": 696,
+      "sha256": "b585d228e7c107a66447494d3c4c2b58ae2d6e3e60748410b6b0a8470b379dbf"
+    }
+  ]
+}

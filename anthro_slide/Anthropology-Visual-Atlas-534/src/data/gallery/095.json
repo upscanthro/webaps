@@ -1,0 +1,71 @@
+{
+  "n": 95,
+  "paper": 1,
+  "unit": "2.5",
+  "topic": "Kinship",
+  "title": "Descent and membership",
+  "fossil": false,
+  "recap": "Yako double descent allocates distinct rights through two lines. Bilateral kindreds overlap around each person.",
+  "images": [
+    {
+      "slide": 95,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Descent and membership",
+      "image_id": "095-01",
+      "visual_label": "Patrilineal Descent Diagram",
+      "file": "assets/images/095/01-patrilineal-descent-diagram.webp",
+      "image_url": "https://slidetodoc.com/presentation_image/431e3027b7d41a0b8ddf266bc5033539/image-6.jpg",
+      "source_page": "https://slidetodoc.com/chapter-8-kinship-and-marriage-objectives-l-l/",
+      "source_title": "Chapter 8 Kinship and Marriage Objectives l l",
+      "width": 720,
+      "height": 540,
+      "sha256": "c240091ec778e574904606b6ec7407530f303f997c82a6df67dd20f356962e9e"
+    },
+    {
+      "slide": 95,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Descent and membership",
+      "image_id": "095-02",
+      "visual_label": "Matrilineal Descent Diagram",
+      "file": "assets/images/095/02-matrilineal-descent-diagram.webp",
+      "image_url": "https://slidetodoc.com/presentation_image/87ee83047b96cf25eff36ad5e8d6236b/image-8.jpg",
+      "source_page": "https://slidetodoc.com/chapter-8-kinship-and-marriage-objectives-l-l-2/",
+      "source_title": "Chapter 8 Kinship and Marriage Objectives l l",
+      "width": 720,
+      "height": 540,
+      "sha256": "e7e35d1db835b504e57a6b538032ddc912c45aead6a8d82f456fb33a2e45da34"
+    },
+    {
+      "slide": 95,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Descent and membership",
+      "image_id": "095-03",
+      "visual_label": "Bilateral Kinship Diagram",
+      "file": "assets/images/095/03-bilateral-kinship-diagram.webp",
+      "image_url": "https://twu-fhss.github.io/anth101/assets/unit4/image_Page_09.jpg",
+      "source_page": "https://twu-fhss.github.io/anth101/understanding-social-structures-of-family.html",
+      "source_title": "Unit 4 Understanding Social Structures of Family | Anthropology 101",
+      "width": 870,
+      "height": 653,
+      "sha256": "4409386810c0369462ea76ad4cee9a07a607f8b8636c676e47a86e3079ac7e41"
+    },
+    {
+      "slide": 95,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Descent and membership",
+      "image_id": "095-04",
+      "visual_label": "Dual Descent Kinship Chart",
+      "file": "assets/images/095/04-dual-descent-kinship-chart.webp",
+      "image_url": "https://image.slideserve.com/1031945/slide29-l.jpg",
+      "source_page": "https://www.slideserve.com/ayasha/kinship-dynamics",
+      "source_title": "PPT - Kinship Dynamics PowerPoint Presentation, free download - ID:1031945",
+      "width": 1024,
+      "height": 768,
+      "sha256": "21ff470e969f79e9326d71e3cc47007d6375ced194c0396b650e70b353b87081"
+    }
+  ]
+}

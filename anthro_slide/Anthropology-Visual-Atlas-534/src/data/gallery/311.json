@@ -1,0 +1,71 @@
+{
+  "n": 311,
+  "paper": 2,
+  "unit": "7.2",
+  "topic": "Democracy and welfare",
+  "title": "Does a welfare programme reach people?",
+  "fossil": false,
+  "recap": "A completed building is an output. Attendance and learning measure whether the service works for intended households.",
+  "images": [
+    {
+      "slide": 311,
+      "paper": 2,
+      "unit": "7.2",
+      "slide_title": "Does a welfare programme reach people?",
+      "image_id": "311-01",
+      "visual_label": "Village Census Enumeration",
+      "file": "assets/images/311/01-village-census-enumeration.webp",
+      "image_url": "https://im.rediff.com/news/2023/jan/30census.jpg",
+      "source_page": "https://m.rediff.com/news/report/census-to-begin-next-year-no-decision-on-caste-data/20241028.htm",
+      "source_title": "Census to begin next year, no decision on caste data - Rediff.com India News",
+      "width": 1080,
+      "height": 720,
+      "sha256": "abe488176d7bb560a7ef97e651e30775f474329adece8d30366f59a1b945854c"
+    },
+    {
+      "slide": 311,
+      "paper": 2,
+      "unit": "7.2",
+      "slide_title": "Does a welfare programme reach people?",
+      "image_id": "311-02",
+      "visual_label": "Tribal Welfare Outreach Camp",
+      "file": "assets/images/311/02-tribal-welfare-outreach-camp.webp",
+      "image_url": "https://images.indianexpress.com/2025/06/tribal.jpg",
+      "source_page": "https://indianexpress.com/article/india/centres-mega-outreach-campaign-aims-to-push-flagship-tribal-welfare-schemes-pm-janman-dharti-aaba-10072410/",
+      "source_title": "Centre’s mega outreach campaign aims to push flagship tribal welfare schemes PM JANMAN, Dharti Aaba | India News - The Indian Express",
+      "width": 1080,
+      "height": 608,
+      "sha256": "131f70fe7c693ab7736e052dcebe268051f21705e9c58b68b9e6908d290b5de4"
+    },
+    {
+      "slide": 311,
+      "paper": 2,
+      "unit": "7.2",
+      "slide_title": "Does a welfare programme reach people?",
+      "image_id": "311-03",
+      "visual_label": "Ration Distribution via PoS in Delhi",
+      "file": "assets/images/311/03-ration-distribution-via-pos-in-delhi.webp",
+      "image_url": "https://images.financialexpressdigital.com/2018/01/Ration-Reu.jpg?w=1200",
+      "source_page": "https://www.financialexpress.com/india-news/delhi-minister-imran-hussain-inspects-shops-to-check-new-ration-distribution-system/1000717/",
+      "source_title": "Delhi minister Imran Hussain inspects shops to check new ration distribution system - India News | The Financial Express",
+      "width": 660,
+      "height": 440,
+      "sha256": "7c7b29af00612fa56eb66f150ab65ab32cc24b98fac0ebbac3fe6a836f1638ea"
+    },
+    {
+      "slide": 311,
+      "paper": 2,
+      "unit": "7.2",
+      "slide_title": "Does a welfare programme reach people?",
+      "image_id": "311-04",
+      "visual_label": "Gram Sabha Social Audit Meeting",
+      "file": "assets/images/311/04-gram-sabha-social-audit-meeting.webp",
+      "image_url": "https://images.bhaskarassets.com/thumb/1200x900/web2images/521/2023/12/30/dbcl_1703856169658ec82955e6d_whatsappimage20231229at13148pm.jpeg",
+      "source_page": "https://www.bhaskar.com/local/rajasthan/pali/sumerpur/news/gram-sabha-under-social-audit-held-in-gram-panchayat-132364416.html",
+      "source_title": "Gram Sabha under social audit held in Gram Panchayat | ग्राम पंचायत में ​हुई सामाजिक अंकेक्षण के तहत ग्राम सभा - Sumerpur News | Dainik Bhaskar",
+      "width": 1080,
+      "height": 810,
+      "sha256": "29d733e478e0aa3835f8efec0938fdfb497b24edd9e8a4c53c961e597c54c253"
+    }
+  ]
+}

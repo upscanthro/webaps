@@ -1,0 +1,71 @@
+{
+  "n": 179,
+  "paper": 1,
+  "unit": "9.7",
+  "topic": "Ecological anthropology",
+  "title": "Altitude across time scales",
+  "fossil": false,
+  "recap": "Ventilation changes quickly. Acclimatisation within a lifetime differs from developmental adjustment and inherited adaptation.",
+  "images": [
+    {
+      "slide": 179,
+      "paper": 1,
+      "unit": "9.7",
+      "slide_title": "Altitude across time scales",
+      "image_id": "179-01",
+      "visual_label": "Altitude, Oxygen Pressure, and Human Performance",
+      "file": "assets/images/179/01-altitude-oxygen-pressure-and-human-performance.webp",
+      "image_url": "https://www.altitudehimalaya.com/media/files/Blog/Adventures/EDZone/Everest_Oxyzen_Level.jpeg",
+      "source_page": "https://www.altitudehimalaya.com/blog/everest-death-zone",
+      "source_title": "Everest Death Zone : Causes, Perils, Survival Strategies",
+      "width": 929,
+      "height": 661,
+      "sha256": "c0655bdcbcdc5aa1fd413e1961ed33d93bdf029491b3ca427f53f198ce0f0901"
+    },
+    {
+      "slide": 179,
+      "paper": 1,
+      "unit": "9.7",
+      "slide_title": "Altitude across time scales",
+      "image_id": "179-02",
+      "visual_label": "Ventilatory Acclimatization at High Altitude",
+      "file": "assets/images/179/02-ventilatory-acclimatization-at-high-altitude.webp",
+      "image_url": "https://med.libretexts.org/%40api/deki/files/59668/fig20-4.jpg?revision=1",
+      "source_page": "https://med.libretexts.org/Bookshelves/Sports_and_Exercise/Open_Textbook_of_Exercise_Physiology_%28MacIntosh%29/03%3A_Integration_of_Exercise_Physiology/3.09%3A_Chapter_20_-_High_Altitude_Physiology-_Climbing_Earths_Highest_Peak",
+      "source_title": "3.9: Chapter 20 - High Altitude Physiology- Climbing Earth’s Highest Peak - Medicine LibreTexts",
+      "width": 854,
+      "height": 500,
+      "sha256": "6e3c9da21bf97c43b075d925d3e0e693d5ae9e697f757ad8338618ac94a49204"
+    },
+    {
+      "slide": 179,
+      "paper": 1,
+      "unit": "9.7",
+      "slide_title": "Altitude across time scales",
+      "image_id": "179-03",
+      "visual_label": "EPO and Red Blood Cell Volume Over Time",
+      "file": "assets/images/179/03-epo-and-red-blood-cell-volume-over-time.webp",
+      "image_url": "https://assets.lls.fr/pages/55472284/svt.21.inf16.webp",
+      "source_page": "https://www.lelivrescolaire.fr/page/16121103",
+      "source_title": "S'entrainer | Lelivrescolaire.fr",
+      "width": 1080,
+      "height": 691,
+      "sha256": "b86fc1ffc5896c2e518c55cab388926fa0b8374f9a6d2722059de3df9502d6aa"
+    },
+    {
+      "slide": 179,
+      "paper": 1,
+      "unit": "9.7",
+      "slide_title": "Altitude across time scales",
+      "image_id": "179-04",
+      "visual_label": "Thoracic Ventilation Measurement Across Altitudes",
+      "file": "assets/images/179/04-thoracic-ventilation-measurement-across-altitudes.webp",
+      "image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-022-13263-5/MediaObjects/41598_2022_13263_Fig1_HTML.png",
+      "source_page": "https://www.nature.com/articles/s41598-022-13263-5",
+      "source_title": "Comparing high versus low-altitude populations to test human adaptations for increased ventilation during sustained aerobic activity | Scientific Reports",
+      "width": 1080,
+      "height": 590,
+      "sha256": "fd7f629c48769416144ae08eb8ae287ea6b34772a9972fa0e6dddc5ddc2753f7"
+    }
+  ]
+}

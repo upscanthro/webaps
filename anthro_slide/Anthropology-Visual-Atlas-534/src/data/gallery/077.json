@@ -1,0 +1,71 @@
+{
+  "n": 77,
+  "paper": 1,
+  "unit": "1.8b",
+  "topic": "World prehistory",
+  "title": "Upper Palaeolithic sequences",
+  "fossil": false,
+  "recap": "A European sequence provides comparison. Date local blades, points and ornaments independently in other regions.",
+  "images": [
+    {
+      "slide": 77,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Upper Palaeolithic sequences",
+      "image_id": "077-01",
+      "visual_label": "Typology of Aurignacian Split-Based Points",
+      "file": "assets/images/077/01-typology-of-aurignacian-split-based-points.webp",
+      "image_url": "https://figures.academia-assets.com/31301145/figure_004.jpg",
+      "source_page": "https://www.academia.edu/figures/51576524/figure-17-typology-of-incision-and-flexion-modifications-on",
+      "source_title": "Figure 17 - from The manufacture of Aurignacian split-based",
+      "width": 1058,
+      "height": 1000,
+      "sha256": "c421d69f42e9fac13201e44359ad94c0d4c05fc2382cc3b564e884655421e510"
+    },
+    {
+      "slide": 77,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Upper Palaeolithic sequences",
+      "image_id": "077-02",
+      "visual_label": "Gravettian Flint Points",
+      "file": "assets/images/077/02-gravettian-flint-points.webp",
+      "image_url": "https://donsmaps.com/images33/img_6950no9retouchedflints.jpg",
+      "source_page": "https://donsmaps.com/lagravette.html",
+      "source_title": "La Gravette, the type site for the Gravettian",
+      "width": 1080,
+      "height": 910,
+      "sha256": "7d131b7c0369b030cd1cead68af3d23125c93bda4c29743d487a80c3937a3c30"
+    },
+    {
+      "slide": 77,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Upper Palaeolithic sequences",
+      "image_id": "077-03",
+      "visual_label": "Solutrean Flint Laurel Leaf Biface",
+      "file": "assets/images/077/03-solutrean-flint-laurel-leaf-biface.webp",
+      "image_url": "https://stonetoolsmuseum.com/wp-content/uploads/Solutrean-biface-Volgu.jpg",
+      "source_page": "https://stonetoolsmuseum.com/artefact/europe/solutrean-volgu-biface/2056/",
+      "source_title": "Laurel Leaf Biface - Museum of Stone Tools",
+      "width": 512,
+      "height": 512,
+      "sha256": "aad1d6951d25adaab70337c70fa132d85a01236c8ea892e15734f555fcd59eaa"
+    },
+    {
+      "slide": 77,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "Upper Palaeolithic sequences",
+      "image_id": "077-04",
+      "visual_label": "Magdalenian Reindeer Antler Harpoons",
+      "file": "assets/images/077/04-magdalenian-reindeer-antler-harpoons.webp",
+      "image_url": "https://content-historia.nationalgeographic.com.es/medio/2021/09/20/arpones-en-asta-de-reno-tallados-hace-unos-13000-anos-en-tiempos-de-la-cultura-magdaleniense_c5ed634d_800x907.jpg",
+      "source_page": "https://historia.nationalgeographic.com.es/edicion-impresa/articulos/ocaso-neandertales_17222",
+      "source_title": "La extinción de los neandertales",
+      "width": 800,
+      "height": 907,
+      "sha256": "da7e5bd0f792119f694386b4780791bccdda8172579fa1d727f99d38316ce173"
+    }
+  ]
+}

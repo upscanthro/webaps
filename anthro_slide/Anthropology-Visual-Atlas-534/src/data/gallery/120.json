@@ -1,0 +1,71 @@
+{
+  "n": 120,
+  "paper": 1,
+  "unit": "6b",
+  "topic": "Particularism and diffusion",
+  "title": "Three schools of diffusion",
+  "fossil": false,
+  "recap": "Elliot Smith stressed a single source, Graebner trait complexes and Wissler regional distributions.",
+  "images": [
+    {
+      "slide": 120,
+      "paper": 1,
+      "unit": "6b",
+      "slide_title": "Three schools of diffusion",
+      "image_id": "120-01",
+      "visual_label": "Grafton Elliot Smith’s Heliolithic Diffusion Map",
+      "file": "assets/images/120/01-grafton-elliot-smiths-heliolithic-diffusion-map.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Grafton_Elliot_Smith_Cultural_Diffusion_Map_from_Egypt.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3AGrafton_Elliot_Smith_Cultural_Diffusion_Map_from_Egypt.jpg",
+      "source_title": "File:Grafton Elliot Smith Cultural Diffusion Map from Egypt.jpg - Wikimedia Commons",
+      "width": 1080,
+      "height": 723,
+      "sha256": "a13905b322f2be4bb696f47fec073784c939c6b0e01bc550109cfa99c80efb9e"
+    },
+    {
+      "slide": 120,
+      "paper": 1,
+      "unit": "6b",
+      "slide_title": "Three schools of diffusion",
+      "image_id": "120-02",
+      "visual_label": "Schmidt’s Culture Circles Model",
+      "file": "assets/images/120/02-schmidts-culture-circles-model.webp",
+      "image_url": "https://figures.academia-assets.com/117954843/figure_004.jpg",
+      "source_page": "https://www.academia.edu/123474082/Wilhelm_Schmidt_and_his_East_Asian_Legacy",
+      "source_title": "(PDF) Wilhelm Schmidt and his East Asian Legacy",
+      "width": 1080,
+      "height": 550,
+      "sha256": "be596024f35951ef7d2a17c6038273ff75b78aa2735f06f76244802d807a296f"
+    },
+    {
+      "slide": 120,
+      "paper": 1,
+      "unit": "6b",
+      "slide_title": "Three schools of diffusion",
+      "image_id": "120-03",
+      "visual_label": "North American Cultural Areas Map",
+      "file": "assets/images/120/03-north-american-cultural-areas-map.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/North_American_cultural_areas.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3ANorth_American_cultural_areas.png",
+      "source_title": "File:North American cultural areas.png - Wikimedia Commons",
+      "width": 876,
+      "height": 1000,
+      "sha256": "0052e673446939af399171e80bc13fc5714364eda869c8a74cf7ba1703994027"
+    },
+    {
+      "slide": 120,
+      "paper": 1,
+      "unit": "6b",
+      "slide_title": "Three schools of diffusion",
+      "image_id": "120-04",
+      "visual_label": "Cultural and Natural Areas of Native North America",
+      "file": "assets/images/120/04-cultural-and-natural-areas-of-native-north-america.webp",
+      "image_url": "https://cdn.kobo.com/book-images/b7cdb6b7-86eb-46e2-bff9-ea5eda3b169c/1200/1200/False/cultural-and-natural-areas-of-native-north-america-1.jpg",
+      "source_page": "https://www.kobo.com/pl/pl/ebook/cultural-and-natural-areas-of-native-north-america-1",
+      "source_title": "E-book Cultural and Natural Areas of Native North America autorstwa Alfred Louis Kroeber – EPUB | Rakuten Kobo Polsce",
+      "width": 666,
+      "height": 1000,
+      "sha256": "5eece7c66f1c1a4874b05630923b86bc3dd65d7156e8b68fc8f2a5b9d39cd687"
+    }
+  ]
+}

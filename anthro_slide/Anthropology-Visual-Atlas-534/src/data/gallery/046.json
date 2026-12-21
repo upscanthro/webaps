@@ -1,0 +1,71 @@
+{
+  "n": 46,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Paranthropus boisei",
+  "fossil": true,
+  "recap": "“Nutcracker” reflects anatomy. Isotopes indicate substantial C4 resources. Paranthropus is distinct from Homo erectus.",
+  "images": [
+    {
+      "slide": 46,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Paranthropus boisei",
+      "image_id": "046-01",
+      "visual_label": "OH 5 • skull",
+      "file": "assets/images/046/01-oh-5-skull.webp",
+      "image_url": "https://www.dlt.ncssm.edu/tiger/360views/Hominid_Skull-Australopithecus_boisei_OH5-without_jaw_1200x900/images/Hominid_Skull-Australopithecus%20boisei_KNM-OH5-without_jaw_001.JPG",
+      "source_page": "https://www.dlt.ncssm.edu/tiger/360views/Hominid_Skull-Australopithecus_boisei_OH5-without_jaw_1200x900/index.html",
+      "source_title": "360° View Hominid Skull - Paranthropus boisei OH 5 (without jaw)",
+      "width": 1080,
+      "height": 720,
+      "sha256": "869e5f4775f513520a3a985d51a806db5d9ed566299f86f91e8b470c68e415ee"
+    },
+    {
+      "slide": 46,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Paranthropus boisei",
+      "image_id": "046-02",
+      "visual_label": "Mary Leakey at Olduvai",
+      "file": "assets/images/046/02-mary-leakey-at-olduvai.webp",
+      "image_url": "https://assets-us-01.kc-usercontent.com/9dd25524-761a-000d-d79f-86a5086d4774/6c9df9e0-e75a-4224-8468-6ddbb1282c5a/zinj2.jpg?auto=format&fit=crop&h=600&q=75&w=761",
+      "source_page": "https://www.lindahall.org/about/news/scientist-of-the-day/zinj/",
+      "source_title": "Zinj - The Linda Hall",
+      "width": 761,
+      "height": 600,
+      "sha256": "8632e045ccb8f83052c6313ede694a99a9113da886aa7cccca5a8fbe482cc8dd"
+    },
+    {
+      "slide": 46,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Paranthropus boisei",
+      "image_id": "046-03",
+      "visual_label": "Heavy chewing • jaw cast",
+      "file": "assets/images/046/03-heavy-chewing-jaw-cast.webp",
+      "image_url": "https://donsmaps.com/images36/img_6691boisei.jpg",
+      "source_page": "https://donsmaps.com/boisei.html",
+      "source_title": "Paranthropus boisei - Nutcracker man",
+      "width": 1080,
+      "height": 996,
+      "sha256": "43cf04b8de748347b7dee46ad4efb9c44fc478b85cb48474d418047d4d17afce"
+    },
+    {
+      "slide": 46,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Paranthropus boisei",
+      "image_id": "046-04",
+      "visual_label": "Compare isotope evidence for diet",
+      "file": "assets/images/046/04-compare-isotope-evidence-for-diet.webp",
+      "image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-021-86642-z/MediaObjects/41598_2021_86642_Fig1_HTML.png",
+      "source_page": "https://www.nature.com/articles/s41598-021-86642-z",
+      "source_title": "Contracting eastern African C4 grasslands during the extinction of Paranthropus boisei | Scientific Reports",
+      "width": 1080,
+      "height": 565,
+      "sha256": "b17a787536ad0caabe2290771f6f659db329e0ee149f2060dcdf8699c7741afc"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 161,
+  "paper": 1,
+  "unit": "9.3",
+  "topic": "Population genetics",
+  "title": "Forces changing allele frequencies",
+  "fossil": false,
+  "recap": "A founder group samples only part of the source diversity. Small effective size amplifies subsequent drift.",
+  "images": [
+    {
+      "slide": 161,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "Forces changing allele frequencies",
+      "image_id": "161-01",
+      "visual_label": "Genetic Drift: Founder Effect and Bottleneck",
+      "file": "assets/images/161/01-genetic-drift-founder-effect-and-bottleneck.webp",
+      "image_url": "https://pub-images.revisiondojo.com/notes/81ae6aa8-58ad-4da8-9f8e-17b0f48cf4f4.jpeg",
+      "source_page": "https://www.revisiondojo.com/myp/myp-biology/myp-biology-unity-and-diversity/notes",
+      "source_title": "Notes for Unity and diversity - MYP",
+      "width": 1080,
+      "height": 603,
+      "sha256": "a84ffbe4843b4065c990ee0dbe4d27fdaade13390c668bee996e57f9be9c0ccf"
+    },
+    {
+      "slide": 161,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "Forces changing allele frequencies",
+      "image_id": "161-02",
+      "visual_label": "Gene Flow in Evolutionary Forces",
+      "file": "assets/images/161/02-gene-flow-in-evolutionary-forces.webp",
+      "image_url": "https://d1j63owfs0b5j3.cloudfront.net/term/images/evolutionary-forces-gene-flow-3303.png",
+      "source_page": "https://ditki.com/course/general-biology/glossary/cellular-anatomy-physiology/evolutionary-forces",
+      "source_title": "General Biology Glossary: Evolutionary Forces | ditki medical & biological sciences",
+      "width": 800,
+      "height": 800,
+      "sha256": "979fdd3f9789857bcd80c3c2bbc323e4db777b9ec4df93535907cf2720804bdb"
+    },
+    {
+      "slide": 161,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "Forces changing allele frequencies",
+      "image_id": "161-03",
+      "visual_label": "Genetic Drift and Population Size",
+      "file": "assets/images/161/03-genetic-drift-and-population-size.webp",
+      "image_url": "https://www.frozenevolution.com/sites/default/files/imce/formulae/snimek1_0.jpg",
+      "source_page": "https://www.frozenevolution.com/v1-changes-frequency-alleles-genetic-pool-can-be-produced-random-processes-genetic-drift",
+      "source_title": "V.1 Changes in the frequency of alleles in the genetic pool can be produced by random processes, by genetic drift. | Frozen Evolution. Or, that’s not the way it is, Mr. Darwin. A Farewell to Selfish Gene.",
+      "width": 800,
+      "height": 535,
+      "sha256": "caca2c1233da6817164d76d4b75bef942f63fc24bdc4ba018f3d0dda8a2f09be"
+    },
+    {
+      "slide": 161,
+      "paper": 1,
+      "unit": "9.3",
+      "slide_title": "Forces changing allele frequencies",
+      "image_id": "161-04",
+      "visual_label": "Three Primary Mechanisms of Natural Selection",
+      "file": "assets/images/161/04-three-primary-mechanisms-of-natural-selection.webp",
+      "image_url": "https://cache.careers360.mobi/media/articles/uploads/froala_editor/images/2026/5/14/Mechanisms%20of%20Natural%20Selection.png",
+      "source_page": "https://www.careers360.com/biology/natural-selection-evolution-topic-pge",
+      "source_title": "Natural Selection: Definition, Types, Examples and Process",
+      "width": 1080,
+      "height": 583,
+      "sha256": "67045cdc4023031b1d33c6acbd71e54c2925fe835748f701cc8c72c2cc3a1a9f"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 97,
+  "paper": 1,
+  "unit": "2.5",
+  "topic": "Kinship",
+  "title": "Lineage, clan and kindred",
+  "fossil": false,
+  "recap": "A lineage traces descent, a clan may presume it. A kindred changes when the focal person changes.",
+  "images": [
+    {
+      "slide": 97,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Lineage, clan and kindred",
+      "image_id": "097-01",
+      "visual_label": "Turkana Kinship Chart",
+      "file": "assets/images/097/01-turkana-kinship-chart.webp",
+      "image_url": "https://attachments.academia-assets.com/markdown/74137224/img-4.jpeg",
+      "source_page": "https://www.academia.edu/60889919/Turkana_Kinship_System_and_Social_Structure_an_Analysis_of_the_Family_Patrilineage_Patriclan_and_Phratric_Organization_By",
+      "source_title": "(PDF) Turkana Kinship System and Social Structure: an Analysis of the Family, Patrilineage, Patriclan, and Phratric Organization By",
+      "width": 1022,
+      "height": 1000,
+      "sha256": "cf8107a63f18d0969f5d46ddfe4da4a836878734817fe3c8a94e18bb2344a9c0"
+    },
+    {
+      "slide": 97,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Lineage, clan and kindred",
+      "image_id": "097-02",
+      "visual_label": "Moiety and Clan Structure Diagram",
+      "file": "assets/images/097/02-moiety-and-clan-structure-diagram.webp",
+      "image_url": "https://laulima.hawaii.edu/access/content/user/millerg/anth_200/Images/A200Unit2images/Moiety.jpg",
+      "source_page": "https://laulima.hawaii.edu/access/content/user/millerg/anth_200/A200Unit2/Clans.html",
+      "source_title": "Anthropology 215",
+      "width": 432,
+      "height": 498,
+      "sha256": "d6570377c452e0ba88cc3796388da977dd99bb1d4c213b70f6f4896a4d38c110"
+    },
+    {
+      "slide": 97,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Lineage, clan and kindred",
+      "image_id": "097-03",
+      "visual_label": "Bifurcate Merging Kinship Chart",
+      "file": "assets/images/097/03-bifurcate-merging-kinship-chart.webp",
+      "image_url": "https://openstax.org/apps/image-cdn/v1/f%3Dwebp/apps/archive/20260209.222123/resources/d4d5b50929c314bde10fb38b2a649b23831eb962",
+      "source_page": "https://openstax.org/books/introduction-anthropology/pages/11-3-reckoning-kinship-across-cultures",
+      "source_title": "11.3 Reckoning Kinship across Cultures - Introduction to Anthropology | OpenStax",
+      "width": 1080,
+      "height": 696,
+      "sha256": "ff9c895373a23460d97614c2a6251113e287f32d6b2101cbe3f60d274518fecc"
+    },
+    {
+      "slide": 97,
+      "paper": 1,
+      "unit": "2.5",
+      "slide_title": "Lineage, clan and kindred",
+      "image_id": "097-04",
+      "visual_label": "Segmentary Lineage Structure Diagram",
+      "file": "assets/images/097/04-segmentary-lineage-structure-diagram.webp",
+      "image_url": "https://voxdev.org/sites/default/files/image/FromMay2014/mosconafig1.png",
+      "source_page": "https://voxdev.org/topic/institutions-political-economy/social-structure-and-conflict-sub-saharan-africa",
+      "source_title": "Social structure and conflict in sub-Saharan Africa | VoxDev",
+      "width": 529,
+      "height": 419,
+      "sha256": "8a31d29de2171c2588a2b59d0a71f9137f5129a4917c2d95438fa90730f3f866"
+    }
+  ]
+}

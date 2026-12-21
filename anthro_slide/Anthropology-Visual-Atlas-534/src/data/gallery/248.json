@@ -1,0 +1,71 @@
+{
+  "n": 248,
+  "paper": 2,
+  "unit": "2",
+  "topic": "Indian population",
+  "title": "India’s language families",
+  "fossil": false,
+  "recap": "Indo-Aryan belongs to Indo-European. A family map records linguistic relationships while multilingual speakers cross boundaries.",
+  "images": [
+    {
+      "slide": 248,
+      "paper": 2,
+      "unit": "2",
+      "slide_title": "India’s language families",
+      "image_id": "248-01",
+      "visual_label": "Language Families of the Indian Subcontinent",
+      "file": "assets/images/248/01-language-families-of-the-indian-subcontinent.webp",
+      "image_url": "https://www.super-duper.fr/img/asia/india/lfamily.png",
+      "source_page": "https://www.super-duper.fr/country/india.php",
+      "source_title": "Inde",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "d7326310bbc8ef8b8b2dffa4c1044418151377bf712c050ee0eb8ff2ac2818c7"
+    },
+    {
+      "slide": 248,
+      "paper": 2,
+      "unit": "2",
+      "slide_title": "India’s language families",
+      "image_id": "248-02",
+      "visual_label": "Kamathipura 12th Lane Street Signs",
+      "file": "assets/images/248/02-kamathipura-12th-lane-street-signs.webp",
+      "image_url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202203/kamathipura-mumbai-ANI.jpg?size=1200%3A675",
+      "source_page": "https://www.indiatoday.in/amp/india/story/mumbai-kamathipura-redevelopment-maharashtra-government-1929318-2022-03-25",
+      "source_title": "Kamathipura redevelopment to start in 3 months, says Maharashtra minister - India Today",
+      "width": 1080,
+      "height": 608,
+      "sha256": "8f4e44539eaf9965693a06b9daf97bea71e507704394a565605dac0fba95a9fa"
+    },
+    {
+      "slide": 248,
+      "paper": 2,
+      "unit": "2",
+      "slide_title": "India’s language families",
+      "image_id": "248-03",
+      "visual_label": "Tolong Siki Typeface Glyph Grid",
+      "file": "assets/images/248/03-tolong-siki-typeface-glyph-grid.webp",
+      "image_url": "https://dsource.in/sites/default/files/case-study/body-typeface-design-tolong-siki/links/images/links.jpg",
+      "source_page": "https://www.dsource.in/case-study/body-typeface-design-tolong-siki/links",
+      "source_title": "D'source Links | Body Typeface Design for Tolong Siki | D'Source Digital Online Learning Environment for Design: Courses, Resources, Case Studies, Galleries, Videos",
+      "width": 800,
+      "height": 483,
+      "sha256": "e7881259972053512b1ae3251ab5710653b47ec3b96fb38bfc7ec1367cf2eee5"
+    },
+    {
+      "slide": 248,
+      "paper": 2,
+      "unit": "2",
+      "slide_title": "India’s language families",
+      "image_id": "248-04",
+      "visual_label": "Khasi Language Signboard",
+      "file": "assets/images/248/04-khasi-language-signboard.webp",
+      "image_url": "https://media.assettype.com/nationalherald%2F2017-08%2F5e17491f-71ba-499f-9680-ff2b455dd002%2Fshekhar.jpg?rect=0%2C0%2C1024%2C576",
+      "source_page": "https://www.nationalheraldindia.com/protests/writers-rally-round-award-winning-writer-from-jharkhand-condemn-hounding-on-social-media",
+      "source_title": "Writers rally round award-winning writer from Jharkhand, condemn hounding on social media",
+      "width": 1024,
+      "height": 576,
+      "sha256": "6a42301ee889360fb4ebb0829fdf0be99415d4f298118e5ffbede6b2127c8a28"
+    }
+  ]
+}

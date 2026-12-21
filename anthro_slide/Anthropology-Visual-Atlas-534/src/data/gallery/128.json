@@ -1,0 +1,71 @@
+{
+  "n": 128,
+  "paper": 1,
+  "unit": "6f",
+  "topic": "Neo-evolutionism",
+  "title": "Childe and White",
+  "fossil": false,
+  "recap": "Childe marks institutional transformations. White’s C = E × T links cultural development to energy use and efficiency.",
+  "images": [
+    {
+      "slide": 128,
+      "paper": 1,
+      "unit": "6f",
+      "slide_title": "Childe and White",
+      "image_id": "128-01",
+      "visual_label": "Skara Brae Excavation Photography",
+      "file": "assets/images/128/01-skara-brae-excavation-photography.webp",
+      "image_url": "https://static.wixstatic.com/media/56c63b_fe8f0f36eec943c98ab913d6e03b2200~mv2_d_1503_1938_s_2.jpg/v1/fill/w_980%2Ch_1264%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/56c63b_fe8f0f36eec943c98ab913d6e03b2200~mv2_d_1503_1938_s_2.jpg",
+      "source_page": "https://www.swandro.co.uk/post/v-gordon-childe-at-skara-brae-flappers-cloche-hats-cloth-caps",
+      "source_title": "V Gordon Childe at Skara Brae: flappers, cloche hats & cloth caps!",
+      "width": 775,
+      "height": 1000,
+      "sha256": "6b3d0b3af4744ece81e792f394aa761be7f395122d5bc347f43a1fc99982be6a"
+    },
+    {
+      "slide": 128,
+      "paper": 1,
+      "unit": "6f",
+      "slide_title": "Childe and White",
+      "image_id": "128-02",
+      "visual_label": "Neolithic Agricultural Village",
+      "file": "assets/images/128/02-neolithic-agricultural-village.webp",
+      "image_url": "https://c02.purpledshub.com/uploads/sites/41/2025/09/what-our-ancestors-really-ate-agriculture.jpg?w=1200&webp=1",
+      "source_page": "https://www.sciencefocus.com/science/no-our-ancestors-werent-carnivores-heres-what-they-really-ate-and-why-it-matters",
+      "source_title": "No, our ancestors weren't carnivores. Here's what they really ate and why it matters | BBC Science Focus Magazine",
+      "width": 1024,
+      "height": 746,
+      "sha256": "b1c197f05b2a51cfa920974612d5f9630c63c2f21cd77aff9bfa91e396830b76"
+    },
+    {
+      "slide": 128,
+      "paper": 1,
+      "unit": "6f",
+      "slide_title": "Childe and White",
+      "image_id": "128-03",
+      "visual_label": "Reconstruction of Uruk’s Ziggurat",
+      "file": "assets/images/128/03-reconstruction-of-uruks-ziggurat.webp",
+      "image_url": "https://assets.lls.fr/pages/16858904/h6.3.dos.la-ziggourat-duruk.jpg",
+      "source_page": "https://www.lelivrescolaire.fr/page/16858904",
+      "source_title": "La cité-État d’Uruk | Lelivrescolaire.fr",
+      "width": 1080,
+      "height": 607,
+      "sha256": "106cfbda17d89eddf3836fe08df0dd8b6606716d938a2701cccc2767cd4df25a"
+    },
+    {
+      "slide": 128,
+      "paper": 1,
+      "unit": "6f",
+      "slide_title": "Childe and White",
+      "image_id": "128-04",
+      "visual_label": "Leslie White • energy and technology",
+      "file": "assets/images/128/04-leslie-white-energy-and-technology.webp",
+      "image_url": "https://image1.slideserve.com/1987721/leslie-white-1900-1975-l.jpg",
+      "source_page": "https://www.slideserve.com/kiral/theories-methods-of-anthropology",
+      "source_title": "PPT - Theories & Methods of Anthropology PowerPoint Presentation, free download - ID:1987721",
+      "width": 1024,
+      "height": 768,
+      "sha256": "9b27c9fcea94ccd1a49c24a6f526aac92faf5dc64bf635027a8eadcec52bec54"
+    }
+  ]
+}

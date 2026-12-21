@@ -1,0 +1,71 @@
+{
+  "n": 80,
+  "paper": 1,
+  "unit": "1.8b",
+  "topic": "World prehistory",
+  "title": "How food production began",
+  "fossil": false,
+  "recap": "Repeated harvesting can favour non-shattering cereals. Compare Childe’s oasis argument with Braidwood’s hilly flanks.",
+  "images": [
+    {
+      "slide": 80,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "How food production began",
+      "image_id": "080-01",
+      "visual_label": "Wheat Domestication: Wild vs. Domesticated Varieties",
+      "file": "assets/images/080/01-wheat-domestication-wild-vs-domesticated-varieties.webp",
+      "image_url": "https://html5.ens-lyon.fr/Acces/FormaVie/20130304/Avraham_Levy/Images/Diapositive015.jpg",
+      "source_page": "https://html5.ens-lyon.fr/Acces/FormaVie/20130304/Avraham_Levy/video.html",
+      "source_title": "Wheat domestication. Where, When and How ? The insight from modern genetics",
+      "width": 640,
+      "height": 480,
+      "sha256": "10414acb44b9db3a5455d47073e9cc270c694c3fea84fa22a3afd43eb25a00df"
+    },
+    {
+      "slide": 80,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "How food production began",
+      "image_id": "080-02",
+      "visual_label": "Gilbjerg Hoved Flint Tool Deposit",
+      "file": "assets/images/080/02-gilbjerg-hoved-flint-tool-deposit.webp",
+      "image_url": "https://media.lex.dk/media/196436/standard_Fig._28._Gilbjerghoved._Photo_by_the_author.png",
+      "source_page": "https://lex.dk/Gilbjerg_Hoved-depotet",
+      "source_title": "Gilbjerg Hoved-depotet – Lex",
+      "width": 1080,
+      "height": 824,
+      "sha256": "aa53fee8f22e458d3d25cdee4502c4ae72033a5bded2c6cd119fd32cd5f74bd8"
+    },
+    {
+      "slide": 80,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "How food production began",
+      "image_id": "080-03",
+      "visual_label": "Chap II Charred Cereal Assemblage",
+      "file": "assets/images/080/03-chap-ii-charred-cereal-assemblage.webp",
+      "image_url": "https://www.frontiersin.org/files/Articles/934340/xml-images/fevo-10-934340-g0003.webp",
+      "source_page": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2022.934340/full",
+      "source_title": "Frontiers | The resilience of pioneer crops in the highlands of Central Asia: Archaeobotanical investigation at the Chap II site in Kyrgyzstan",
+      "width": 1080,
+      "height": 878,
+      "sha256": "13471414aa8b4028e7920ea04f9c43dad3b551838a7435632e055c00547540fe"
+    },
+    {
+      "slide": 80,
+      "paper": 1,
+      "unit": "1.8b",
+      "slide_title": "How food production began",
+      "image_id": "080-04",
+      "visual_label": "Teosinte and Maize Comparison",
+      "file": "assets/images/080/04-teosinte-and-maize-comparison.webp",
+      "image_url": "https://scx2.b-cdn.net/gfx/news/2017/maizefromelg.jpg",
+      "source_page": "https://phys.org/news/2017-08-maize-el-gigante-early-transition.html",
+      "source_title": "Maize from El Gigante Rock Shelter shows early transition to staple crop",
+      "width": 730,
+      "height": 584,
+      "sha256": "87d5e2c3d33d26a1cb2de219599726310e6b9a790098309f90538237d8f53c87"
+    }
+  ]
+}

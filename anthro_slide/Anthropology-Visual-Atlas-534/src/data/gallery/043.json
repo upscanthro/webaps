@@ -1,0 +1,71 @@
+{
+  "n": 43,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Australopithecus garhi",
+  "fossil": true,
+  "recap": "Nearby cut-marked animal bones raise questions about early butchery. Association cannot identify the tool user.",
+  "images": [
+    {
+      "slide": 43,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Australopithecus garhi",
+      "image_id": "043-01",
+      "visual_label": "Australopithecus garhi Cranium Specimen",
+      "file": "assets/images/043/01-australopithecus-garhi-cranium-specimen.webp",
+      "image_url": "https://media.australian.museum/media/dd/images/garhi1.233bed2.width-1600.8d26216.jpg",
+      "source_page": "https://australian.museum/learn/science/human-evolution/australopithecus-garhi/",
+      "source_title": "Australopithecus garhi - The Australian Museum",
+      "width": 798,
+      "height": 1000,
+      "sha256": "12edd253ac89e061c516ad261fcae83328a78ff7be29f007df36e942cc673a23"
+    },
+    {
+      "slide": 43,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Australopithecus garhi",
+      "image_id": "043-02",
+      "visual_label": "Stratigraphic and Geographic Context of Herto Bouri Fossils",
+      "file": "assets/images/043/02-stratigraphic-and-geographic-context-of-herto-bouri-fo.webp",
+      "image_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fnature01670/MediaObjects/41586_2003_Article_BFnature01670_Fig1_HTML.jpg",
+      "source_page": "https://www.nature.com/articles/nature01670",
+      "source_title": "Stratigraphic, chronological and behavioural contexts of Pleistocene Homo sapiens from Middle Awash, Ethiopia | Nature",
+      "width": 600,
+      "height": 538,
+      "sha256": "d3fe531aaa1ff6ae3046ff38749a9a8be0422bf09d6d40891a946a20e958cbbb"
+    },
+    {
+      "slide": 43,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Australopithecus garhi",
+      "image_id": "043-03",
+      "visual_label": "Comparison • traces of possible butchery",
+      "file": "assets/images/043/03-comparison-traces-of-possible-butchery.webp",
+      "image_url": "https://i.natgeofe.com/n/de0924c1-a38e-4edf-bdd6-381c6f355aef/11-cut-marks.jpg",
+      "source_page": "https://www.nationalgeographic.com/magazine/article/middle-awash",
+      "source_title": "The Evolutionary Road | National Geographic",
+      "width": 1080,
+      "height": 690,
+      "sha256": "8c2e809d7693d9b89b6a98f36c403b02b727b8039e4b650697aa26b8e41d8e6e"
+    },
+    {
+      "slide": 43,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Australopithecus garhi",
+      "image_id": "043-04",
+      "visual_label": "Comparative Palatal Morphology in Australopithecus Species",
+      "file": "assets/images/043/04-comparative-palatal-morphology-in-australopithecus-spe.webp",
+      "image_url": "https://www.researchgate.net/profile/Scott-Simpson-6/publication/13084048/figure/fig3/AS%3A340908265492481%401458290272274/The-most-complete-palates-of-A-afarensis-AL-200-1a-canine-reset-A-and-A-boisei_Q640.jpg",
+      "source_page": "https://www.researchgate.net/publication/13084048_Australopithecus_garhi_A_New_Species_of_Early_Hominid_from_Ethiopia",
+      "source_title": "(PDF) Australopithecus garhi: A New Species of Early Hominid from Ethiopia",
+      "width": 640,
+      "height": 640,
+      "sha256": "8e773d483022b3769ccf1ef07927aad991d887cf9163ad0c7f971e70eb9b66b6"
+    }
+  ]
+}

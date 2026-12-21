@@ -1,0 +1,71 @@
+{
+  "n": 242,
+  "paper": 2,
+  "unit": "1.2",
+  "topic": "Siwaliks and Narmada",
+  "title": "Narmada hominin",
+  "fossil": true,
+  "recap": "H. erectus narmadensis vs archaic H. sapiens vs other Middle Pleistocene Homo. Reworked sediments complicate age and tool association.",
+  "images": [
+    {
+      "slide": 242,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Narmada hominin",
+      "image_id": "242-01",
+      "visual_label": "Hathnora • surviving skullcap",
+      "file": "assets/images/242/01-hathnora-surviving-skullcap.webp",
+      "image_url": "https://pbs.twimg.com/media/F-ZZcmWa4AA3oIh.jpg",
+      "source_page": "https://x.com/EpicChannelIn/status/1722162282841735337",
+      "source_title": "Epic Channel India (@EpicChannelIn) on X",
+      "width": 1000,
+      "height": 1000,
+      "sha256": "57336f1dd5adf2d736f08c21ab0d3dfedfeaeb68f7e0bb206a5aed79bb286d16"
+    },
+    {
+      "slide": 242,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Narmada hominin",
+      "image_id": "242-02",
+      "visual_label": "Locate sites along the Narmada",
+      "file": "assets/images/242/02-locate-sites-along-the-narmada.webp",
+      "image_url": "https://antiquity.ac.uk/sites/default/files/projgall/chauhan317/images/figure1big.jpg",
+      "source_page": "https://www.antiquity.ac.uk/projgall/chauhan317/",
+      "source_title": "The Narmada Basin Palaeoanthropology Project in central India | Antiquity Journal",
+      "width": 600,
+      "height": 469,
+      "sha256": "e0d30459629ecb6dce5ebd57c078e53573009978569f5d0596f89ebd88dc261e"
+    },
+    {
+      "slide": 242,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Narmada hominin",
+      "image_id": "242-03",
+      "visual_label": "Comparison • Java Homo erectus profile",
+      "file": "assets/images/242/03-comparison-java-homo-erectus-profile.webp",
+      "image_url": "https://figures.academia-assets.com/32228231/figure_004.jpg",
+      "source_page": "https://www.academia.edu/4981691/Facial_prognathism_in_the_hominid_and_human_species",
+      "source_title": "(PDF) Facial prognathism in the hominid and human species",
+      "width": 898,
+      "height": 759,
+      "sha256": "23a8305d053beb0ce6ac2736c51a77d2829d364d3c108c394630c4b09e975a21"
+    },
+    {
+      "slide": 242,
+      "paper": 2,
+      "unit": "1.2",
+      "slide_title": "Narmada hominin",
+      "image_id": "242-04",
+      "visual_label": "River channels and deposits downstream",
+      "file": "assets/images/242/04-river-channels-and-deposits-downstream.webp",
+      "image_url": "https://cdn.serc.carleton.edu/images/NAGTWorkshops/geomorph/vignettes/fig._2._geomorphic_map.webp",
+      "source_page": "https://serc.carleton.edu/details/images/14997.html",
+      "source_title": "Geomorphic map of the lower Narmada valley.",
+      "width": 1080,
+      "height": 586,
+      "sha256": "69fc5f9b09f5b719ead9542b2d44163074cb230865dddd1513691cf0a377cb3b"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 279,
+  "paper": 2,
+  "unit": "5.3",
+  "topic": "Social change",
+  "title": "Little and great traditions",
+  "fossil": false,
+  "recap": "Marriott’s universalisation carries a local form outward. Parochialisation adapts a wider tradition to local practice.",
+  "images": [
+    {
+      "slide": 279,
+      "paper": 2,
+      "unit": "5.3",
+      "slide_title": "Little and great traditions",
+      "image_id": "279-01",
+      "visual_label": "Portrait of Scholar McKim Marriott",
+      "file": "assets/images/279/01-portrait-of-scholar-mckim-marriott.webp",
+      "image_url": "https://news.uchicago.edu/sites/default/files/styles/square_feature/public/images/2024-10/James-A-Robinson-4380-B-Nobel-Prize.jpg?h=944f5cba&itok=iAzlaVQd",
+      "source_page": "https://news.uchicago.edu/story/mckim-marriott-world-renowned-scholar-india-and-caste-1924-2024",
+      "source_title": "McKim Marriott, world-renowned scholar of India and caste, 1924-2024 | University of Chicago News",
+      "width": 690,
+      "height": 690,
+      "sha256": "e5414130e85f303ca1710615b1d9496a92188cfa92a6fb55f8376164d9c68b14"
+    },
+    {
+      "slide": 279,
+      "paper": 2,
+      "unit": "5.3",
+      "slide_title": "Little and great traditions",
+      "image_id": "279-02",
+      "visual_label": "Ayyanar and His Terracotta Retinue",
+      "file": "assets/images/279/02-ayyanar-and-his-terracotta-retinue.webp",
+      "image_url": "https://a4.pbase.com/g3/75/648575/3/121939122.qWpqS1y8.jpg",
+      "source_page": "https://pbase.com/neuenhofer/ayyanar_a_powerful_village_god",
+      "source_title": "Ayyanar, a Powerful Village God in Tamil Nadu, India. Photo Gallery by Christa Neuenhofer at pbase.com",
+      "width": 400,
+      "height": 397,
+      "sha256": "e43ce4115208a4a1f82786eb1f89d241f4aae1d47b08c270db30faa4ffb14aaa"
+    },
+    {
+      "slide": 279,
+      "paper": 2,
+      "unit": "5.3",
+      "slide_title": "Little and great traditions",
+      "image_id": "279-03",
+      "visual_label": "Puri Rath Yatra Chariot Procession",
+      "file": "assets/images/279/03-puri-rath-yatra-chariot-procession.webp",
+      "image_url": "https://photos.mytemplemypride.com/f7c207bc-b13a-42d0-a085-0aa847a4d05b/12c6d938-ca9a-4786-85a2-761680d4f9a9.jpeg",
+      "source_page": "https://mytemplemypride.com/temples/shree-jagannath-temple-puri-f7c207bc-b13a-42d0-a085-0aa847a4d05b",
+      "source_title": "Shree Jagannath Temple, Puri - History, Timings & How to Reach | MyTemple MyPride",
+      "width": 836,
+      "height": 1000,
+      "sha256": "5dfc30b45a77a4b7c8277182d0acbbc6e5428f78a425abe5233e8dabc34f4d23"
+    },
+    {
+      "slide": 279,
+      "paper": 2,
+      "unit": "5.3",
+      "slide_title": "Little and great traditions",
+      "image_id": "279-04",
+      "visual_label": "Ramleela Performance in Achhalda",
+      "file": "assets/images/279/04-ramleela-performance-in-achhalda.webp",
+      "image_url": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2025/10/15/19f22972-dd6c-4863-8b79-65334f0b330d_1760533723532.jpg",
+      "source_page": "https://www.bhaskar.com/local/uttar-pradesh/auraiya/achalda/news/the-audience-became-emotional-after-watching-the-ram-vanvas-leela-in-achhalda-136180268.html",
+      "source_title": "The audience became emotional after watching the Ram Vanvas Leela in Achhalda | रामलीला मंचन में दशरथ-कैकई संवाद: अछल्दा में राम वनवास लीला देख भावुक हुए दर्शक - Achalda(Auraiya) News | Dainik Bhaskar",
+      "width": 730,
+      "height": 548,
+      "sha256": "8fb2c194af81fbee0798e770f90ff4abae2cbab0492b085f1bf2a18c7e3786a9"
+    }
+  ]
+}

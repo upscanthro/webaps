@@ -1,0 +1,71 @@
+{
+  "n": 184,
+  "paper": 1,
+  "unit": "9.8",
+  "topic": "Health",
+  "title": "Transition and syndemics",
+  "fossil": false,
+  "recap": "A syndemic requires interacting health problems shaped by adverse social conditions. Co-occurrence alone is insufficient.",
+  "images": [
+    {
+      "slide": 184,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "Transition and syndemics",
+      "image_id": "184-01",
+      "visual_label": "Epidemiological Transition Charts",
+      "file": "assets/images/184/01-epidemiological-transition-charts.webp",
+      "image_url": "https://ugc.futurelearn.com/uploads/assets/9c/1c/9c1cfc9e-6103-411d-9d19-2b73bcd33e43.png",
+      "source_page": "https://www.futurelearn.com/info/courses/public-health-history/0/steps/30337",
+      "source_title": "The epidemiological transition",
+      "width": 881,
+      "height": 799,
+      "sha256": "7cdb16c0b1dbac8de9ddebe2900589b377a7497485ac3457fad86ed94bb7ccad"
+    },
+    {
+      "slide": 184,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "Transition and syndemics",
+      "image_id": "184-02",
+      "visual_label": "Five-Stage Demographic Transition Model",
+      "file": "assets/images/184/02-five-stage-demographic-transition-model.webp",
+      "image_url": "https://ibrecap.com/images/user_images/Demographic-TransitionOWID1571643799.png",
+      "source_page": "https://ibrecap.com/DP/Changing%20Population",
+      "source_title": "Changing Population | DP Geography - IB Recap",
+      "width": 1080,
+      "height": 816,
+      "sha256": "3991c84a4bdb878c8fd5b0d85b7000b9206b1630531566a2e15c1b4ec1bb52c5"
+    },
+    {
+      "slide": 184,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "Transition and syndemics",
+      "image_id": "184-03",
+      "visual_label": "Syndemic Model of Disease Clustering",
+      "file": "assets/images/184/03-syndemic-model-of-disease-clustering.webp",
+      "image_url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41572-023-00437-2/MediaObjects/41572_2023_437_Fig1_HTML.png",
+      "source_page": "https://www.nature.com/articles/s41572-023-00437-2",
+      "source_title": "Syndemic thinking to address multimorbidity and its structural determinants | Nature Reviews Disease Primers",
+      "width": 633,
+      "height": 685,
+      "sha256": "9bc75b2228b789339abedcbab6023495fa2b432dc019323a04c6b9e8fdbc455b"
+    },
+    {
+      "slide": 184,
+      "paper": 1,
+      "unit": "9.8",
+      "slide_title": "Transition and syndemics",
+      "image_id": "184-04",
+      "visual_label": "Causes of Death in India Over Time",
+      "file": "assets/images/184/04-causes-of-death-in-india-over-time.webp",
+      "image_url": "https://ourworldindata.org/grapher/total-number-of-deaths-by-cause.png?country=IND",
+      "source_page": "https://ourworldindata.org/profile/health/india",
+      "source_title": "India - Health Country Profile | Our World in Data",
+      "width": 850,
+      "height": 600,
+      "sha256": "0e36c0cf79f2883e22cfa0b419e4bbad40879d58c014edfb44b4f1a9dc1c0082"
+    }
+  ]
+}

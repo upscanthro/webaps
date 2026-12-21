@@ -1,0 +1,71 @@
+{
+  "n": 84,
+  "paper": 1,
+  "unit": "2.1",
+  "topic": "Culture",
+  "title": "Relativism and competing rights",
+  "fossil": false,
+  "recap": "A community is rarely unanimous. Seek the views of people who bear a custom’s costs.",
+  "images": [
+    {
+      "slide": 84,
+      "paper": 1,
+      "unit": "2.1",
+      "slide_title": "Relativism and competing rights",
+      "image_id": "084-01",
+      "visual_label": "Tribal Women’s Grievances at Dahod Public Hearing",
+      "file": "assets/images/084/01-tribal-womens-grievances-at-dahod-public-hearing.webp",
+      "image_url": "https://images.indianexpress.com/2019/12/Gujarat-4.jpg",
+      "source_page": "https://indianexpress.com/article/india/human-rights-day-tribal-women-in-gujarats-dahod-fight-for-rozi-roti-rights-6161196/",
+      "source_title": "Human Rights Day: Tribal women in Gujarat’s Dahod fight for ‘rozi-roti’ rights | India News - The Indian Express",
+      "width": 759,
+      "height": 422,
+      "sha256": "a0aebabf2ffb0387deb0fdaebb115159e10567d7745a331d0827aea68228cafc"
+    },
+    {
+      "slide": 84,
+      "paper": 1,
+      "unit": "2.1",
+      "slide_title": "Relativism and competing rights",
+      "image_id": "084-02",
+      "visual_label": "Franz Boas at Work",
+      "file": "assets/images/084/02-franz-boas-at-work.webp",
+      "image_url": "https://static.scientificamerican.com/sciam/cache/file/EFA548A8-EC26-4814-B43733EA1ACCA226_source.jpg?crop=4%3A3%2Csmart&w=1200",
+      "source_page": "https://www.scientificamerican.com/article/why-anthropology-matters/",
+      "source_title": "Why Anthropology Matters | Scientific American",
+      "width": 1080,
+      "height": 720,
+      "sha256": "6d5eaa6470ef1b03865236242c9f029c55e21b9076d3061daab565bad7099caf"
+    },
+    {
+      "slide": 84,
+      "paper": 1,
+      "unit": "2.1",
+      "slide_title": "Relativism and competing rights",
+      "image_id": "084-03",
+      "visual_label": "Yaku Warmikuna: Women of the River Council Meeting",
+      "file": "assets/images/084/03-yaku-warmikuna-women-of-the-river-council-meeting.webp",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/579745bd15d5dbda8ada061d/1555016610169-3K81VKFSWLI4HDW1IOIV/coica8.jpeg?format=750w",
+      "source_page": "https://www.fundacionaldea.org/noticias-aldea/6k58pl8sr6tzzz8xtj7gfamtlj7w7m",
+      "source_title": "Las Mujeres del Río Amazonas unen sus horizontes de equidad — ALDEA",
+      "width": 750,
+      "height": 563,
+      "sha256": "fd4c1a24dc7ddab2fb1d71cbd5fa55f1164ab8b2299e3c4955ebb2d952a34194"
+    },
+    {
+      "slide": 84,
+      "paper": 1,
+      "unit": "2.1",
+      "slide_title": "Relativism and competing rights",
+      "image_id": "084-04",
+      "visual_label": "Assam Rally for Child Marriage-Free India",
+      "file": "assets/images/084/04-assam-rally-for-child-marriage-free-india.webp",
+      "image_url": "https://www.acrdghy.org/images/cr5.jpg",
+      "source_page": "https://www.acrdghy.org/child-rights.php",
+      "source_title": "Child Rights | Assam Centre for Rural Development (ACRD)",
+      "width": 640,
+      "height": 480,
+      "sha256": "dec5e0580c6735edebe2e17ace707163948710836e5453e171f760af9a9687e8"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "n": 287,
+  "paper": 2,
+  "unit": "6.1",
+  "topic": "Tribal distribution and diversity",
+  "title": "Shifting cultivation as a cycle",
+  "fossil": false,
+  "recap": "The fallow is part of production. Shortening it can change fertility, weeds and labour even if the tools stay similar.",
+  "images": [
+    {
+      "slide": 287,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Shifting cultivation as a cycle",
+      "image_id": "287-01",
+      "visual_label": "Jhum Cycle Stages in Mizoram",
+      "file": "assets/images/287/01-jhum-cycle-stages-in-mizoram.webp",
+      "image_url": "https://www.researchgate.net/profile/Vishwambhar-Sati/publication/335621421/figure/fig1/AS%3A799956302589952%401567735853331/Jhum-cycle-A-clearing-forests-from-Jhum-plot-B-burning-of-Jhum-plot-C-Jhumia-sowing.png",
+      "source_page": "https://www.researchgate.net/figure/Jhum-cycle-A-clearing-forests-from-Jhum-plot-B-burning-of-Jhum-plot-C-Jhumia-sowing_fig1_335621421",
+      "source_title": "Jhum cycle [A] clearing forests from Jhum plot [B] burning of Jhum plot... | Download Scientific Diagram",
+      "width": 850,
+      "height": 638,
+      "sha256": "3ec8407fbbd68f91053be2c1433530ea4cc5b82ba3023318619559dabcc5c892"
+    },
+    {
+      "slide": 287,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Shifting cultivation as a cycle",
+      "image_id": "287-02",
+      "visual_label": "Jhum Fire in Mizoram’s Dampa Landscape",
+      "file": "assets/images/287/02-jhum-fire-in-mizorams-dampa-landscape.webp",
+      "image_url": "https://media.assettype.com/ncfindia%2F2019-08%2F046b9e54-16e5-46d6-ad49-94c4935b36cf%2FJhum_20fire.JPG?auto=format&bg=000000&fit=fill&q=35&w=1200",
+      "source_page": "https://www.ncf-india.org/other-initiatives/wildlife-in-shifting-cultivation",
+      "source_title": "Wildlife and shifting cultivation",
+      "width": 1080,
+      "height": 810,
+      "sha256": "c6d41642afc3041e8ce616bb65da366dde523a12c2711d6ac0bbfeb71d816e11"
+    },
+    {
+      "slide": 287,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Shifting cultivation as a cycle",
+      "image_id": "287-03",
+      "visual_label": "Traditional Jhum Cultivation in Nagaland",
+      "file": "assets/images/287/03-traditional-jhum-cultivation-in-nagaland.webp",
+      "image_url": "https://i0.wp.com/vikalpsangam.org/wp-content/uploads/2022/02/Jhum-field-in-Chizami-photo-Arpita-Lulla-Kalpavriksh-scaled.jpg?resize=2048%2C1365&ssl=1",
+      "source_page": "https://vikalpsangam.org/article/reviving-the-traditional-millet-based-bio-diverse-agricultural-system-in-phek-district-nagaland-2/",
+      "source_title": "Reviving the Traditional Millet Based Bio-Diverse Agricultural System in Phek District, Nagaland - Vikalp Sangam",
+      "width": 1080,
+      "height": 720,
+      "sha256": "db7628a7f3bc8bf6aec8d72c3abfec03f841422788f113f1bb497c3cdc93e88d"
+    },
+    {
+      "slide": 287,
+      "paper": 2,
+      "unit": "6.1",
+      "slide_title": "Shifting cultivation as a cycle",
+      "image_id": "287-04",
+      "visual_label": "Himalayan Shifting Cultivation Landscape",
+      "file": "assets/images/287/04-himalayan-shifting-cultivation-landscape.webp",
+      "image_url": "https://media.assettype.com/ncfindia/import/projects/000/000/038/1406788827/original/good_20sc_20pic1.jpg?h=750&w=1200",
+      "source_page": "https://www.ncf-india.org/eastern-himalaya/forests-weeds-and-farms",
+      "source_title": "Forests, weeds and farms",
+      "width": 1000,
+      "height": 750,
+      "sha256": "51685d73ca49599a7ba2cce346db322150fbeced2ab95621ed97f1c4884e6b90"
+    }
+  ]
+}

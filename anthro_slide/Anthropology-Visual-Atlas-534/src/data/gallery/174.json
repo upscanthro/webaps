@@ -1,0 +1,71 @@
+{
+  "n": 174,
+  "paper": 1,
+  "unit": "9.6",
+  "topic": "Markers and physiology",
+  "title": "Blood and protein markers",
+  "fossil": false,
+  "recap": "Match marker to function. HLA presents peptides, haptoglobin binds free haemoglobin and transferrin carries iron.",
+  "images": [
+    {
+      "slide": 174,
+      "paper": 1,
+      "unit": "9.6",
+      "slide_title": "Blood and protein markers",
+      "image_id": "174-01",
+      "visual_label": "Antigen Processing Pathways for HLA Class I and II",
+      "file": "assets/images/174/01-antigen-processing-pathways-for-hla-class-i-and-ii.webp",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e199/4654883/1219dc547c5d/13073_2015_245_Fig2_HTML.jpg",
+      "source_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4654883/",
+      "source_title": "Immunoinformatics and epitope prediction in the age of genomic medicine - PMC",
+      "width": 778,
+      "height": 554,
+      "sha256": "6a098b8e50015941b6951c97717ce17ae155ac85ba3b568b6cda3d02d0b330ee"
+    },
+    {
+      "slide": 174,
+      "paper": 1,
+      "unit": "9.6",
+      "slide_title": "Blood and protein markers",
+      "image_id": "174-02",
+      "visual_label": "Hemoglobin and Heme Clearance Pathways",
+      "file": "assets/images/174/02-hemoglobin-and-heme-clearance-pathways.webp",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d122/12168094/6c1861f02cd3/nihms-2084965-f0001.jpg",
+      "source_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12168094/",
+      "source_title": "Checking your browser - reCAPTCHA",
+      "width": 1080,
+      "height": 699,
+      "sha256": "ced18119aba4f7767ff5aee75f8b1a1e75b4ca23664659233769f58edeb943eb"
+    },
+    {
+      "slide": 174,
+      "paper": 1,
+      "unit": "9.6",
+      "slide_title": "Blood and protein markers",
+      "image_id": "174-03",
+      "visual_label": "Transferrin-Mediated Iron Uptake and Intracellular Trafficking",
+      "file": "assets/images/174/03-transferrin-mediated-iron-uptake-and-intracellular-tra.webp",
+      "image_url": "https://www.frontiersin.org/files/Articles/1342181/xml-images/fphar-15-1342181-g001.webp",
+      "source_page": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2024.1342181/full",
+      "source_title": "Frontiers | Pathophysiological aspects of transferrin-A potential nano-based drug delivery signaling molecule in therapeutic target for varied diseases",
+      "width": 1080,
+      "height": 769,
+      "sha256": "607c325b3c05a3b9066cb5dbe82cf567b85be95f849d582595bd494b994931d1"
+    },
+    {
+      "slide": 174,
+      "paper": 1,
+      "unit": "9.6",
+      "slide_title": "Blood and protein markers",
+      "image_id": "174-04",
+      "visual_label": "G6PD Deficiency and Hemolysis",
+      "file": "assets/images/174/04-g6pd-deficiency-and-hemolysis.webp",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b2dc/11762794/fd23d3987085/antioxidants-14-00036-g002.jpg",
+      "source_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11762794/",
+      "source_title": "Checking your browser - reCAPTCHA",
+      "width": 729,
+      "height": 717,
+      "sha256": "0e142f16244b2638e8e1244742d9af991845a53fce29410973a6e1ac70154091"
+    }
+  ]
+}

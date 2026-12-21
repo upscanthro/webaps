@@ -1,0 +1,71 @@
+{
+  "n": 296,
+  "paper": 2,
+  "unit": "6.2",
+  "topic": "Deprivation",
+  "title": "Community health and referrals",
+  "fossil": false,
+  "recap": "An available clinic may remain inaccessible. Trace each delay between initial contact and completed care.",
+  "images": [
+    {
+      "slide": 296,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "Community health and referrals",
+      "image_id": "296-01",
+      "visual_label": "ASHA Health Worker Home Visit",
+      "file": "assets/images/296/01-asha-health-worker-home-visit.webp",
+      "image_url": "https://swarajya.gumlet.io/swarajya/2022-04/8bc4171c-685c-4f56-994e-92533e0befb4/ASHA_worker.png?compress=true&format=auto&q=100&w=1220",
+      "source_page": "https://swarajyamag.com/tech/ai-the-new-asha-how-artificial-intelligence-can-benefit-the-rural-healthcare-system",
+      "source_title": "AI, The New ‘ASHA’: How Artificial Intelligence Can Benefit The Rural Healthcare System",
+      "width": 1080,
+      "height": 720,
+      "sha256": "7004ffe06db79731d4abc012b5f34de9e5f1ebe05d721743ae62415dda553806"
+    },
+    {
+      "slide": 296,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "Community health and referrals",
+      "image_id": "296-02",
+      "visual_label": "Rural Community Health Checkup",
+      "file": "assets/images/296/02-rural-community-health-checkup.webp",
+      "image_url": "https://www.georgeinstitute.org/sites/default/files/styles/image_ratio_2_1_large/public/2024-07/primary-health-community-innovation.jpg.webp?itok=Z3Rf7Prf",
+      "source_page": "https://www.georgeinstitute.org/our-research/research-projects/cohesion-i-implementation-of-the-community-health-system-innovation-project-in-low-and-middle-income",
+      "source_title": "COHESION-I: Implementation of the COmmunity HEalth System InnovatiON project in low- and middle-income countries | The George Institute for Global Health",
+      "width": 1000,
+      "height": 500,
+      "sha256": "4f445cd5161c50fdc0979caef7c9b8297509c1efba5f6071f8d53116b12f8b7b"
+    },
+    {
+      "slide": 296,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "Community health and referrals",
+      "image_id": "296-03",
+      "visual_label": "Bike Ambulance Service in Rural Chhattisgarh",
+      "file": "assets/images/296/03-bike-ambulance-service-in-rural-chhattisgarh.webp",
+      "image_url": "https://images.indianexpress.com/2020/02/IMG_20200223_104954.jpg",
+      "source_page": "https://indianexpress.com/article/facebook-stories-of-strength-2019/bike-ambulances-in-the-red-corridor-driving-tribal-women-to-safer-deliveries-6290656/lite/",
+      "source_title": "Bike ambulances in the red corridor, driving tribal women to safer deliveries | facebook stories of strength 2019 News - The Indian Express",
+      "width": 759,
+      "height": 407,
+      "sha256": "373e54a7d742a20aecd4637b1b5df6b8116d39049157d4889497e7cca7fc9b17"
+    },
+    {
+      "slide": 296,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "Community health and referrals",
+      "image_id": "296-04",
+      "visual_label": "India’s Healthcare Referral Pyramid",
+      "file": "assets/images/296/04-indias-healthcare-referral-pyramid.webp",
+      "image_url": "https://image.slidesharecdn.com/referralsysteminindia-180430180717/75/Referral-system-in-india-6-2048.jpg",
+      "source_page": "https://www.slideshare.net/slideshow/referral-system-in-india/95523111",
+      "source_title": "Referral system in india | PPTX",
+      "width": 1080,
+      "height": 810,
+      "sha256": "74b5baffa47d72f6718493c1ec58bae53459082173d41d27a04c2757887ea201"
+    }
+  ]
+}

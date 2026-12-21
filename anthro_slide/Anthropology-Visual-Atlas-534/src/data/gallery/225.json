@@ -1,0 +1,71 @@
+{
+  "n": 225,
+  "paper": 2,
+  "unit": "1.1",
+  "topic": "Indian archaeology",
+  "title": "Deccan Chalcolithic",
+  "fossil": false,
+  "recap": "Pots help date a layer. Houses and burials reveal practices. Rank and drought need further evidence.",
+  "images": [
+    {
+      "slide": 225,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Deccan Chalcolithic",
+      "image_id": "225-01",
+      "visual_label": "Chalcolithic Cultures of Prehistoric India",
+      "file": "assets/images/225/01-chalcolithic-cultures-of-prehistoric-india.webp",
+      "image_url": "https://edukemyprodstorage.blob.core.windows.net/edukemy-v2-assets-public/blog-images/1686208655image.png/zfTzreUkeJV2JPyu1SrwZXqkOn2DscJC63dN5fvZ.png",
+      "source_page": "https://edukemy.com/free-resources-for-upsc/prelims-notes/prehistoric-period/chalcolithic-period/86193",
+      "source_title": "Prehistoric period - Chalcolithic Period",
+      "width": 762,
+      "height": 466,
+      "sha256": "7e856b130f18f830e0ad595c83955c6f6d2d207f99ed44077b65d4df0a37a9be"
+    },
+    {
+      "slide": 225,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Deccan Chalcolithic",
+      "image_id": "225-02",
+      "visual_label": "Late Jorwe Ware Graffiti Sherds",
+      "file": "assets/images/225/02-late-jorwe-ware-graffiti-sherds.webp",
+      "image_url": "https://cdn.exoticindia.com/images/products/original/books-2019-002/bab255p.jpg",
+      "source_page": "https://www.exoticindiaart.com/book/details/excavations-at-inamgaon-volume-1-part-1-bab255/",
+      "source_title": "Excavations At Inamgaon: Volume- 1 (Part- 1) | Exotic India Art",
+      "width": 912,
+      "height": 600,
+      "sha256": "21d25a34c8426d3214f12915d887b994a58445b940439addfaa627b11892a97b"
+    },
+    {
+      "slide": 225,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Deccan Chalcolithic",
+      "image_id": "225-03",
+      "visual_label": "Inamgaon’s Unique Urn Burial",
+      "file": "assets/images/225/03-inamgaons-unique-urn-burial.webp",
+      "image_url": "https://cdn.sanity.io/images/nlpqts3z/production/972e4ab90146a87e093a418063cf4009ca470548-1024x576.jpg?auto=format",
+      "source_page": "https://www.livehistoryindia.com/story/eras/inamgaons-mysterious-burial",
+      "source_title": "Inamgaon’s Mysterious 2500-year-old Burial Practices",
+      "width": 1024,
+      "height": 576,
+      "sha256": "d0a01122043e52d7b36cb9df7af8e1bd7b322edd3aed0a7e8376bd2b7dd0a0ee"
+    },
+    {
+      "slide": 225,
+      "paper": 2,
+      "unit": "1.1",
+      "slide_title": "Deccan Chalcolithic",
+      "image_id": "225-04",
+      "visual_label": "Daimabad Bronze Chariot and Animal Sculptures",
+      "file": "assets/images/225/04-daimabad-bronze-chariot-and-animal-sculptures.webp",
+      "image_url": "https://i0.wp.com/studyandupdates.in/wp-content/uploads/2022/01/Daimabad-.jpg?resize=1024%2C899&ssl=1",
+      "source_page": "https://studyandupdates.in/which-site-of-harappan-civilization-has-yielded-a-beautiful-bronze-image-of-a-chariot/",
+      "source_title": "Which site of Harappan civilization has yielded a beautiful bronze image of a chariot ? / हड़प्पा सभ्यता के किस स्थल से रथ की सुंदर कांस्य प्रतिमा प्राप्त हुई है? - GK MCQ",
+      "width": 1024,
+      "height": 899,
+      "sha256": "14e350243555d23f10271fae45b103a43b01bba5c00f7b5cf143b9eb3d3bf9de"
+    }
+  ]
+}

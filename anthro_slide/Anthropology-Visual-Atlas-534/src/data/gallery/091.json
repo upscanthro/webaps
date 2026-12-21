@@ -1,0 +1,71 @@
+{
+  "n": 91,
+  "paper": 1,
+  "unit": "2.3",
+  "topic": "Marriage",
+  "title": "Marriage transfers and control",
+  "fossil": false,
+  "recap": "Trace giver, recipient and control. Nuer cattle can establish rights in children and link lineages over time.",
+  "images": [
+    {
+      "slide": 91,
+      "paper": 1,
+      "unit": "2.3",
+      "slide_title": "Marriage transfers and control",
+      "image_id": "091-01",
+      "visual_label": "Bride Price Symbolism in South Sudan",
+      "file": "assets/images/091/01-bride-price-symbolism-in-south-sudan.webp",
+      "image_url": "https://tasteofsouthsudan.com/wp-content/uploads/2023/06/Catwalk-to-Freedom-820x1024.png",
+      "source_page": "https://tasteofsouthsudan.com/uncategorized/south-sudanese-marriage-customs-and-traditions-the-case-of-arranged-and-love-marriages/",
+      "source_title": "South Sudanese Marriage Customs and Traditions – the case of Arranged and Love Marriages - Taste of South Sudan",
+      "width": 801,
+      "height": 1000,
+      "sha256": "59015e74e7895594d2efaaeb48c14242e0546f739683f2a0a203bb39d56d1ad5"
+    },
+    {
+      "slide": 91,
+      "paper": 1,
+      "unit": "2.3",
+      "slide_title": "Marriage transfers and control",
+      "image_id": "091-02",
+      "visual_label": "Wedding Gift Display",
+      "file": "assets/images/091/02-wedding-gift-display.webp",
+      "image_url": "https://miro.medium.com/1%2AUZlHHTrHL41xnZ4UtPGJVw.jpeg",
+      "source_page": "https://medium.com/%40ilaasthana/what-are-they-gifts-or-dowry-f22d38ec192f",
+      "source_title": "What are they — gifts or dowry?. ‘What are you giving her for the… | by Ila Asthana | Medium",
+      "width": 600,
+      "height": 450,
+      "sha256": "0ff01a8609570b7471f58b2e66e36b8a50644b52689a57c71e925f471513bd52"
+    },
+    {
+      "slide": 91,
+      "paper": 1,
+      "unit": "2.3",
+      "slide_title": "Marriage transfers and control",
+      "image_id": "091-03",
+      "visual_label": "Signing the Nikkah Contract",
+      "file": "assets/images/091/03-signing-the-nikkah-contract.webp",
+      "image_url": "https://nikkahfied.org/cdn/shop/files/c040f0ee-65cb-416a-9544-7862fd026a4c.jpg?v=1754863458&width=3840",
+      "source_page": "https://nikkahfied.org/",
+      "source_title": "Nikkahfied",
+      "width": 562,
+      "height": 1000,
+      "sha256": "026b450fedb027004ff3b72d34086b650e47297de81f8e9404ca2391d9a6a0c6"
+    },
+    {
+      "slide": 91,
+      "paper": 1,
+      "unit": "2.3",
+      "slide_title": "Marriage transfers and control",
+      "image_id": "091-04",
+      "visual_label": "Bridewealth and Kinship Obligations",
+      "file": "assets/images/091/04-bridewealth-and-kinship-obligations.webp",
+      "image_url": "https://image.slidesharecdn.com/marriage-as-alliance-1200464752309209-5/75/Marriage-as-Alliance-3-2048.jpg",
+      "source_page": "https://www.slideshare.net/slideshow/marriage-as-alliance-229630/229630",
+      "source_title": "Marriage as Alliance | PPT",
+      "width": 1080,
+      "height": 810,
+      "sha256": "cc60920c8ad83002930dc8e18861e941ad879deb94ab1a5f9bd6906d44ba6d74"
+    }
+  ]
+}

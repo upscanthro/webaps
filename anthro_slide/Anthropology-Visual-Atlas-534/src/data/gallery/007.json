@@ -1,0 +1,71 @@
+{
+  "n": 7,
+  "paper": 1,
+  "unit": "1.4b",
+  "topic": "Evolutionary thought",
+  "title": "Three explanations of inheritance",
+  "fossil": false,
+  "recap": "A stretched neck illustrates use and disuse. Selection requires heritable differences. Mendel explains transmission.",
+  "images": [
+    {
+      "slide": 7,
+      "paper": 1,
+      "unit": "1.4b",
+      "slide_title": "Three explanations of inheritance",
+      "image_id": "007-01",
+      "visual_label": "Lamarck’s Giraffe Evolution Cartoon",
+      "file": "assets/images/007/01-lamarcks-giraffe-evolution-cartoon.webp",
+      "image_url": "https://www.scienceprofonline.com/images/giraffe_lamark.jpg",
+      "source_page": "https://www.scienceprofonline.com/evolution/pre-darwinian-evolutionary-theory-lamark-cuvier-hutton-lyell.html",
+      "source_title": "Pre-Darwinian Evolutionary Theory",
+      "width": 710,
+      "height": 508,
+      "sha256": "569d94b5da44e8fd1694856d020c808dca8c115d0a73fe9c7e3e6e513d730cf9"
+    },
+    {
+      "slide": 7,
+      "paper": 1,
+      "unit": "1.4b",
+      "slide_title": "Three explanations of inheritance",
+      "image_id": "007-02",
+      "visual_label": "Darwin’s Finches Speciation Diagram",
+      "file": "assets/images/007/02-darwins-finches-speciation-diagram.webp",
+      "image_url": "https://image5.slideserve.com/9474106/from-1-species-to-14-species-l.jpg",
+      "source_page": "https://www.slideserve.com/rornelas/theories-on-the-origin-of-life-powerpoint-ppt-presentation",
+      "source_title": "PPT - Theories on the Origin of Life PowerPoint Presentation, free download - ID:9474106",
+      "width": 1024,
+      "height": 768,
+      "sha256": "2d7471a46dd87159da775cde11361858148d1f9364a5ad3d76561095bd7afd59"
+    },
+    {
+      "slide": 7,
+      "paper": 1,
+      "unit": "1.4b",
+      "slide_title": "Three explanations of inheritance",
+      "image_id": "007-03",
+      "visual_label": "Mendel’s Seven Contrasting Pea Plant Traits",
+      "file": "assets/images/007/03-mendels-seven-contrasting-pea-plant-traits.webp",
+      "image_url": "https://www.merrittbiology.com/uploads/1/2/0/1/120168965/slide-7_orig.jpg",
+      "source_page": "https://www.merrittbiology.com/genetics.html",
+      "source_title": "Genetics - MRS. MERRITT'S BIOLOGY CLASS",
+      "width": 960,
+      "height": 720,
+      "sha256": "3f02cc00115ef37c92e1d04b0c4d7298321560f503302e1b4ff4a70eed0a089f"
+    },
+    {
+      "slide": 7,
+      "paper": 1,
+      "unit": "1.4b",
+      "slide_title": "Three explanations of inheritance",
+      "image_id": "007-04",
+      "visual_label": "Weismann’s Mouse Tail Experiment",
+      "file": "assets/images/007/04-weismanns-mouse-tail-experiment.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Weismann_experiment.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3AWeismann_experiment.png",
+      "source_title": "File:Weismann experiment.png - Wikimedia Commons",
+      "width": 1079,
+      "height": 876,
+      "sha256": "38447af95c605a685f0bd938018447d029d328702c4b167421e0bf4bf0a137d4"
+    }
+  ]
+}

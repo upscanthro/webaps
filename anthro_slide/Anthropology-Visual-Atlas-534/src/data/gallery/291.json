@@ -1,0 +1,71 @@
+{
+  "n": 291,
+  "paper": 2,
+  "unit": "6.2",
+  "topic": "Deprivation",
+  "title": "How land changes hands",
+  "fossil": false,
+  "recap": "A ban on alienation may miss disguised transfers. Trace actual possession as well as the registered title.",
+  "images": [
+    {
+      "slide": 291,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "How land changes hands",
+      "image_id": "291-01",
+      "visual_label": "Jharkhand Tribal Land Protest",
+      "file": "assets/images/291/01-jharkhand-tribal-land-protest.webp",
+      "image_url": "https://i.ucanews.com/ucanews/uploads/2018/06/1530006446.jpg",
+      "source_page": "https://www.ucanews.com/news/church-decries-jharkhand-move-to-cut-indigenous-benefits/82666",
+      "source_title": "Church decries Jharkhand move to cut indigenous benefits - UCA News",
+      "width": 1050,
+      "height": 700,
+      "sha256": "a31eae5c96e032a9fc5ba33d20a3d4b35a6a47276cc16f89eac0d8d82da92283"
+    },
+    {
+      "slide": 291,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "How land changes hands",
+      "image_id": "291-02",
+      "visual_label": "Farmer Reviews Loan Notices",
+      "file": "assets/images/291/02-farmer-reviews-loan-notices.webp",
+      "image_url": "https://images.loksattaimg.com/2026/03/Farmer-Loan-Waiver-1-1.jpg",
+      "source_page": "https://www.loksatta.com/maharashtra/maharashtra-shetkari-karjmafi-pravinsinh-pardeshi-committee-debt-restructuring-criteria-babasaheb-patil-rds-00-5778755/",
+      "source_title": "Maharashtra Farmer Loan Waiver: Will Debt Restructuring Farmers Benefit? | कर्ज पुनर्गठन केलेल्या शेतकऱ्यांना कर्जमाफी मिळणार?",
+      "width": 1080,
+      "height": 608,
+      "sha256": "d9a96c562b8f2736f7b2bf0ffe52aed3e6f19dbf62a3607aedf4c76b47d4e127"
+    },
+    {
+      "slide": 291,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "How land changes hands",
+      "image_id": "291-03",
+      "visual_label": "Tribal Rally Against CNT and SPT Amendments",
+      "file": "assets/images/291/03-tribal-rally-against-cnt-and-spt-amendments.webp",
+      "image_url": "https://images.hindustantimes.com/rf/image_size_960x540/HT/p2/2017/06/26/Pictures/cnt-spt-protest_e845df40-5a1e-11e7-a7a5-fdf01393e65b.JPG",
+      "source_page": "https://www.hindustantimes.com/ranchi/jharkhand-governor-returns-cnt-spt-amendment-bills/story-HHcv6TmIQ4WC31hXHBsugJ.html",
+      "source_title": "Jharkhand governor ‘returns’ CNT/SPT amendment bills | Hindustan Times",
+      "width": 960,
+      "height": 540,
+      "sha256": "9db52f040182772683f78f669ac00c3d51af266f61f31d7ecaf0f584688b3bea"
+    },
+    {
+      "slide": 291,
+      "paper": 2,
+      "unit": "6.2",
+      "slide_title": "How land changes hands",
+      "image_id": "291-04",
+      "visual_label": "Rural Land Survey Inspection",
+      "file": "assets/images/291/04-rural-land-survey-inspection.webp",
+      "image_url": "https://www.jagranimages.com/images/newimg/15092024/15_09_2024-bihar_land_survey_3_23797587_m.webp",
+      "source_page": "https://www.jagran.com/bihar/jamui-bihar-bhumi-jankari-what-will-government-do-with-gairmajarua-jamin-read-details-of-bihar-bhumi-survey-23797587.html",
+      "source_title": "Bihar Bhumi Survey: गैरमजरूआ जमीन का क्या करेगी सरकार? बंदोबस्त पदाधिकारी ने सबकुछ किया क्लीयर; पढ़ें डिटेल - bihar bhumi jankari What will government do with gairmajarua jamin Read details of Bihar Bhumi Survey",
+      "width": 700,
+      "height": 394,
+      "sha256": "aa8e855d6066e2b57991774a8fd74d479091b4e160535acf4a5a4d1135d46234"
+    }
+  ]
+}

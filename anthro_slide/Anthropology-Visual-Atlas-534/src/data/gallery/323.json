@@ -1,0 +1,71 @@
+{
+  "n": 323,
+  "paper": 2,
+  "unit": "9.1",
+  "topic": "Administration and planning",
+  "title": "From colonial districts to safeguards",
+  "fossil": false,
+  "recap": "Compare who exercised discretion under colonial rule with the representative and protective institutions introduced after independence.",
+  "images": [
+    {
+      "slide": 323,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "From colonial districts to safeguards",
+      "image_id": "323-01",
+      "visual_label": "1935 Political Map of British India",
+      "file": "assets/images/323/01-1935-political-map-of-british-india.webp",
+      "image_url": "https://www.alhakam.org/_next/image?q=75&url=https%3A%2F%2Fwww.alhakam.org%2Fwp-content%2Fuploads%2F2022%2F07%2FMap-1935-India.jpg&w=1200",
+      "source_page": "https://www.alhakam.org/letter-viceroy-india-1930",
+      "source_title": "A letter to the Viceroy, 1930: Hazrat Musleh-e-Maud’s efforts in preventing Indian Muslims from indulging in agitation and violence | Al Hakam",
+      "width": 505,
+      "height": 653,
+      "sha256": "72be467af863369d77616948fad8aed5817cf8cfce4eb3f2df3cbeb5212a72ce"
+    },
+    {
+      "slide": 323,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "From colonial districts to safeguards",
+      "image_id": "323-02",
+      "visual_label": "Jaipal Singh Munda: A Voice for Adivasi Rights",
+      "file": "assets/images/323/02-jaipal-singh-munda-a-voice-for-adivasi-rights.webp",
+      "image_url": "https://indianhistorycollective.com/wp-content/uploads/2021/06/Leadimage.png",
+      "source_page": "https://indianhistorycollective.com/jaipal-singh-munda-historyofindia-constituent-assembly-adivasirights/",
+      "source_title": "INDIAN HISTORY COLLECTIVE",
+      "width": 850,
+      "height": 500,
+      "sha256": "78dc4e247c1b79c71d721b754c0edcfdbc5a333dbc2da7d4ac07fff76c4d4e09"
+    },
+    {
+      "slide": 323,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "From colonial districts to safeguards",
+      "image_id": "323-03",
+      "visual_label": "Fifth vs Sixth Schedule of Indian Constitution",
+      "file": "assets/images/323/03-fifth-vs-sixth-schedule-of-indian-constitution.webp",
+      "image_url": "https://www.upscprep.com/content/images/2024/04/5-1.png",
+      "source_page": "https://www.upscprep.com/important-articles-in-constitution-upsc-current-affairs/",
+      "source_title": "UPSCprep.com",
+      "width": 749,
+      "height": 965,
+      "sha256": "7bfcc0869ff22f625e8fb424dc420cfd872fd9bfde620a42b5f0219d85062747"
+    },
+    {
+      "slide": 323,
+      "paper": 2,
+      "unit": "9.1",
+      "slide_title": "From colonial districts to safeguards",
+      "image_id": "323-04",
+      "visual_label": "Salient Features of the PESA Act",
+      "file": "assets/images/323/04-salient-features-of-the-pesa-act.webp",
+      "image_url": "https://static.pib.gov.in/WriteReadData/userfiles/image/image0048SHN.jpg",
+      "source_page": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207293&lang=1&reg=3",
+      "source_title": "Press Release Page | Press Information Bureau",
+      "width": 491,
+      "height": 526,
+      "sha256": "d8842eb143beab17f4ff16c67114189a41f502d71f72411c6e2a04b742363711"
+    }
+  ]
+}

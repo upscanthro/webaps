@@ -1,0 +1,71 @@
+{
+  "n": 40,
+  "paper": 1,
+  "unit": "1.6",
+  "topic": "Hominins and dispersals",
+  "title": "Laetoli footprints",
+  "fossil": true,
+  "recap": "A trace fossil records behaviour directly. A. afarensis is a likely maker, though tracks alone cannot establish species.",
+  "images": [
+    {
+      "slide": 40,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Laetoli footprints",
+      "image_id": "040-01",
+      "visual_label": "Laetoli’s Dual Hominin Trackways",
+      "file": "assets/images/040/01-laetolis-dual-hominin-trackways.webp",
+      "image_url": "https://static.scientificamerican.com/sciam/assets/Image/2022/sa1122DeSi04%20144.jpg",
+      "source_page": "https://washingtonweeklytimes.com/science-2/fossils-upend-conventional-wisdom-about-evolution-of-human-bipedalism/",
+      "source_title": "Fossils Upend Conventional Wisdom about Evolution of Human Bipedalism – WashingtonWeeklyTimes.com",
+      "width": 426,
+      "height": 614,
+      "sha256": "eb011986d5f7b444282439a08f15c3b91e2401d409c8d02a594ca9305894cd65"
+    },
+    {
+      "slide": 40,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Laetoli footprints",
+      "image_id": "040-02",
+      "visual_label": "Rediscovered Laetoli Footprint",
+      "file": "assets/images/040/02-rediscovered-laetoli-footprint.webp",
+      "image_url": "https://static.scientificamerican.com/sciam/assets/Image/2022/sa1122DeSi05%20144.jpg?w=1200",
+      "source_page": "https://www.scientificamerican.com/article/fossils-upend-conventional-wisdom-about-evolution-of-human-bipedalism/",
+      "source_title": "Fossils Upend Conventional Wisdom about Evolution of Human Bipedalism | Scientific American",
+      "width": 692,
+      "height": 1000,
+      "sha256": "9b7459d1b8dfdb504ef654527d1be901da8b89d8d689bccefedacfdfba80e5ad"
+    },
+    {
+      "slide": 40,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Laetoli footprints",
+      "image_id": "040-03",
+      "visual_label": "Laetoli Footprint Excavation",
+      "file": "assets/images/040/03-laetoli-footprint-excavation.webp",
+      "image_url": "https://media.mstdn.social/media_attachments/files/111/062/701/680/755/896/original/c3e9bc0a3e677e9c.jpg",
+      "source_page": "https://mstdn.social/%40History_of_Geology/111062705834329756",
+      "source_title": "History_of_Geology: \"September 14, 1976, the Laetoli footprints were f…\" - Mastodon 🐘",
+      "width": 694,
+      "height": 1000,
+      "sha256": "9a3d3e00ffef69a2161dea8cdc1b58444d6a36c1903ff491aeee4ff436dea847"
+    },
+    {
+      "slide": 40,
+      "paper": 1,
+      "unit": "1.6",
+      "slide_title": "Laetoli footprints",
+      "image_id": "040-04",
+      "visual_label": "Comparative Footprint Contours",
+      "file": "assets/images/040/04-comparative-footprint-contours.webp",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Laetoli_footprints.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File%3ALaetoli_footprints.png",
+      "source_title": "File:Laetoli footprints.png - Wikimedia Commons",
+      "width": 802,
+      "height": 1000,
+      "sha256": "9c4ba0e38592b01f849610d5b1ddf6371a0cc799e2d28a1e562a76360d3b8bcf"
+    }
+  ]
+}

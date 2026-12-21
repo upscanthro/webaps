@@ -8,6 +8,12 @@ Default source: private-input/Folio-Final.html (git-ignored; never publish it
 or any workspace export). Default output: folio/data/. The shell assets
 (index.html, assets/) are maintained by hand; this script only (re)builds the
 data files and writes a private report to private-input/BUILD-REPORT.md.
+
+Additional approved subjects are read from private-input/subjects/ (see
+EXTRA_SUBJECTS below). Their exact subjectTitle is preserved as the catalog
+title/key; "label" is only the friendlier selector display text. The
+antro_mergedall.json and gs3_mains450_ques.json exports are duplicates of the
+embedded Anthropology/GS3 subjects and are intentionally not added again.
 """
 from pathlib import Path
 import argparse, json, re, sys
@@ -28,7 +34,15 @@ def write(path, value):
     return len(body)
 
 
-def build_subject(out, slug, doc):
+# (slug, file under private-input/subjects/, selector label)
+EXTRA_SUBJECTS = [
+    ("anthropology-pyq", "anthropology_pyq_mains.json", "Anthropology PYQ Mains"),
+    ("gs1", "gs1mains500ques.json", "GS1 Mains Practice"),
+    ("gs2", "gs2_477qcopymains.json", "GS2 Mains Questions"),
+]
+
+
+def build_subject(out, slug, doc, label=None):
     folder = out / slug
     folder.mkdir(parents=True, exist_ok=True)
     for stale in folder.glob("part-*.json"):
@@ -79,7 +93,7 @@ def build_subject(out, slug, doc):
     return {
         "id": slug,
         "title": doc["subjectTitle"],
-        "label": doc["subjectTitle"],
+        "label": label or doc["subjectTitle"],
         "descriptor": f"{slug}/subject.json",
         "sections": len(doc["sections"]),
         "topics": sum(len(s["topics"]) for s in doc["sections"]),
@@ -98,16 +112,34 @@ def main():
     src = src_path.read_text(encoding="utf-8")
     out.mkdir(parents=True, exist_ok=True)
 
-    manifest = {"version": 1, "subjects": []}
+    embedded = {}
     for tag, slug in [("seed", "anthropology"), ("gs", "gs3")]:
         match = re.search(
             r'<script type="application/json" id=' + tag + r'>(.*?)</script>', src, re.S
         )
         if not match:
             raise ValueError(f"Missing embedded subject {tag}")
-        manifest["subjects"].append(build_subject(out, slug, json.loads(match.group(1))))
+        embedded[slug] = json.loads(match.group(1))
 
-    # Insert approved additional subjects here: build_subject(out, "slug", doc).
+    extras = {}
+    for slug, filename, label in EXTRA_SUBJECTS:
+        path = ROOT / "private-input" / "subjects" / filename
+        if not path.is_file():
+            sys.exit(f"Extra subject source not found: {path} (see docstring)")
+        extras[slug] = (json.loads(path.read_text(encoding="utf-8-sig")), label)
+
+    # Selector order: Anthropology, its PYQ, then GS1/GS2/GS3. Anthropology
+    # stays first so the default startup subject is unchanged.
+    ordered = [
+        ("anthropology", embedded["anthropology"], None),
+        ("anthropology-pyq", extras["anthropology-pyq"][0], extras["anthropology-pyq"][1]),
+        ("gs1", extras["gs1"][0], extras["gs1"][1]),
+        ("gs2", extras["gs2"][0], extras["gs2"][1]),
+        ("gs3", embedded["gs3"], None),
+    ]
+    manifest = {"version": 1, "subjects": []}
+    for slug, doc, label in ordered:
+        manifest["subjects"].append(build_subject(out, slug, doc, label))
 
     assert len({s["title"] for s in manifest["subjects"]}) == len(
         manifest["subjects"]

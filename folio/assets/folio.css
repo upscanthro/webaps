@@ -1266,25 +1266,3 @@ h1 {
     max-width: 117px;
   }
 }
-#reader .folioSwipeCue {
-  position: absolute;
-  top: 50%;
-  z-index: 4;
-  transform: translateY(-50%);
-  max-width: 75%;
-  padding: 9px 13px;
-  border-radius: 20px;
-  font: 600 13px/1.35 system-ui, sans-serif;
-  color: var(--card, white);
-  background: var(--ink, #1f302d);
-  box-shadow: 0 3px 16px #0002;
-  pointer-events: none;
-  transition: background-color 100ms ease;
-}
-#reader .folioSwipeCue[data-side="next"] { right: 12px; }
-#reader .folioSwipeCue[data-side="prev"] { left: 12px; }
-#reader .folioSwipeCue.ready { background: var(--a, #116552); }
-#reader .folioSwipeCue[hidden] { display: none; }
-@media (prefers-reduced-motion: reduce) {
-  #reader .folioSwipeCue { transition: none; }
-}

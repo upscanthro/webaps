@@ -1868,11 +1868,6 @@ function installReaderSwipe(el) {
   el.dataset.swipeBound = "1";
   const reader = el.closest("#reader");
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
-  const cue = document.createElement("div");
-  cue.className = "folioSwipeCue";
-  cue.hidden = true;
-  reader.querySelector(".folioSwipeCue")?.remove();
-  reader.append(cue);
 
   let drag = null;
   let motion;
@@ -1899,7 +1894,6 @@ function installReaderSwipe(el) {
   function cancel() {
     const d = drag;
     drag = null;
-    cue.hidden = true;
     if (!d?.locked) return;
     el.style.transform = "";
     motion = slide(el, d.offset);
@@ -1938,17 +1932,9 @@ function installReaderSwipe(el) {
     e.preventDefault();
     const dir = dx < 0 ? "next" : "prev";
     const allowed = canGo(dir);
-    const ready = allowed && Math.abs(dx) >= d.threshold &&
-      Math.abs(dx) > 1.4 * Math.abs(dy);
     d.offset = Math.sign(dx) * Math.min(allowed ? 76 : 16,
       Math.abs(dx) * (allowed ? 0.42 : 0.12));
     if (!reduced.matches) el.style.transform = "translateX(" + d.offset + "px)";
-    cue.hidden = false;
-    cue.dataset.side = dir;
-    cue.classList.toggle("ready", ready);
-    const label = dir === "next" ? "← Next topic" : "Previous topic →";
-    cue.textContent = !allowed ? (dir === "next" ? "Last topic" : "First topic")
-      : ready ? "Release · " + label : label;
   }, {passive: false});
 
   el.addEventListener("touchend", e => {
@@ -1961,13 +1947,11 @@ function installReaderSwipe(el) {
         !canGo(dir)) return cancel();
 
     drag = null;
-    cue.hidden = true;
     el.style.transform = "";
     act(dir); // Same single action as the desktop arrow.
     if (cur === d.topic) return;
     const incoming = reader.querySelector(".scroll");
     slide(incoming, dir === "next" ? 64 : -64, 0.65);
-    notify(dir === "next" ? "← Next topic" : "Previous topic →");
   }, {passive: true});
 
   el.addEventListener("touchcancel", cancel, {passive: true});

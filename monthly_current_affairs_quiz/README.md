@@ -51,20 +51,19 @@ Both cover **2026 only** — there are no 2025 (or earlier) questions in these f
 | Nov 2026 | 290 |
 | Dec 2026 | 90 |
 
-## Source JSON files
+## Embedded data
 
-The original JSON stays in [`../jsonquzes/`](../jsonquzes/) and is embedded above:
+The questions are embedded in the HTML files above (from the Vajiram & Ravi and InsightsIAS daily-quiz JSON exports for 2026), so no separate JSON files are needed to use the quizzes. Each HTML file covers one coaching only, so there is no source selector — just pick a month, date or topic.
 
-| Coaching | Source file | Questions | Range |
+| Coaching | Period embedded | Questions | Range |
 |---|---|---:|---|
-| InsightsIAS | `insights_upsc_quiz_2026-01-01_to_2026-07-07.json` | 1,540 | 1 Jan 2026 – 7 Jul 2026 (154 quiz days) |
-| InsightsIAS | `insightsias_7_7__15_11_2026.json` | 1,091 | 7 Jul 2026 – 20 Nov 2026 (109 quiz days) |
-| InsightsIAS | `insightsias_16_11__10_12_2026.json` | 220 | 16 Nov 2026 – 10 Dec 2026 (22 quiz days) |
-| Vajiram | `vajiram_upsc_quiz_2026.json` | 2,512 | 2 Jan 2026 – 10 Dec 2026 (253 quiz days) |
+| InsightsIAS | Jan–Jul 2026 export | 1,540 | 1 Jan 2026 – 7 Jul 2026 (154 quiz days) |
+| InsightsIAS | Jul–Nov 2026 export | 1,091 | 7 Jul 2026 – 20 Nov 2026 (109 quiz days) |
+| InsightsIAS | Nov–Dec 2026 export | 220 | 16 Nov 2026 – 10 Dec 2026 (22 quiz days) |
+| Vajiram | 2026 export | 2,512 | 2 Jan 2026 – 10 Dec 2026 (253 quiz days) |
 
-Note: the InsightsIAS files overlap on 7 Jul 2026 and on 16–20 Nov 2026 (the file named `..._7_7__15_11_2026` actually runs to 20 Nov), so a few questions from those days appear twice in the source data and in the embedded quiz. Month totals above are the counts as embedded.
+Note: the InsightsIAS exports overlap on 7 Jul 2026 and on 16–20 Nov 2026, so a few questions from those days appear twice in the embedded quiz. Month totals above are the counts as embedded.
 
 ## Notes
 
-- The generic loader at [`../upsc_monthly_quiz_local_file.html`](../upsc_monthly_quiz_local_file.html) is unchanged and can still import any JSON files/URLs and mix sources in one bank.
-- To update coverage later, re-embed the new JSON from `../jsonquzes/` into these HTML files (or just load the new JSON in the generic loader).
+- To extend coverage later, embed newer quiz JSON exports into these HTML files (the embedded-data block just before the main script).

@@ -542,11 +542,6 @@
             <label class="setup-label" for="chapterSelector" style="margin:0; min-width:140px;">📘 Chapter</label>
             <select id="chapterSelector" style="flex:1; min-width:260px;"></select>
           </div>
-          <div class="flex-row" style="margin-bottom:12px; gap:12px; align-items:center;">
-            <label class="setup-label" for="rangeSelector" style="margin:0; min-width:140px;">❓ Questions</label>
-            <select id="rangeSelector" style="flex:1; min-width:260px;"></select>
-            <span id="rangeHint" style="font-size:0.8rem;color:#64748b;"></span>
-          </div>
         </div>
 
         <label class="practice-label"><input type="checkbox" id="practiceToggle"> Practice mode — answers can be changed after submitting (timer still runs)</label>
@@ -2911,12 +2906,10 @@
 </script>
 <script>
     
-// ---------- Chapter picker + smart question ranges (prelim subjects) ----------
+// ---------- Chapter picker (prelim subjects) ----------
 function initChapterPicker(){
   const metaEl = document.getElementById('chapter-meta');
   const chSel = document.getElementById('chapterSelector');
-  const rgSel = document.getElementById('rangeSelector');
-  const rhEl = document.getElementById('rangeHint');
   if(!metaEl || !chSel) return; // not a chaptered page
   let chaptersMeta = [];
   try { chaptersMeta = JSON.parse(metaEl.textContent) || []; } catch(e){ chaptersMeta = []; }
@@ -2929,41 +2922,19 @@ function initChapterPicker(){
     o.textContent = c.name + ' (' + c.count + ' Qs)';
     chSel.appendChild(o);
   });
-  function rebuildRanges(){
-    if(!rgSel) return;
-    rgSel.innerHTML = '';
-    const c = chaptersMeta[chSel.selectedIndex];
-    const add = function(label, val){ const o = document.createElement('option'); o.value = val; o.textContent = label; rgSel.appendChild(o); };
-    add('All questions in this chapter (' + c.count + ')', 'all');
-    [150, 200, 300].forEach(function(n){ if(c.count >= n) add('First ' + n + ' questions', String(n)); });
-    rgSel.value = 'all';
-    if(rhEl){
-      rhEl.textContent = c.count >= 300 ? 'Smart ranges: 150 / 200 / 300 (capped at chapter size)'
-        : 'Chapter too small for capped ranges — use "All questions in this chapter".';
-    }
-  }
-  chSel.addEventListener('change', rebuildRanges);
-  rebuildRanges();
   window.__chaptersMeta = chaptersMeta;
   window.__chapterSourceQuestions = chapterSourceQuestions;
 }
 
 function selectedChapterQuestions(){
   const chSel = document.getElementById('chapterSelector');
-  const rgSel = document.getElementById('rangeSelector');
   const chaptersMeta = window.__chaptersMeta || [];
   if(!chaptersMeta.length || !chSel) return null;
   const ci = parseInt(chSel.value, 10);
   if(isNaN(ci)) return null;
   const c = chaptersMeta[ci];
   const src = window.__chapterSourceQuestions || (allTests[Object.keys(allTests)[0]] || []);
-  let slice = src.slice(c.start, c.start + c.count);
-  const val = rgSel ? rgSel.value : 'all';
-  if(val !== 'all'){
-    const n = parseInt(val, 10);
-    if(!isNaN(n) && slice.length > n) slice = slice.slice(0, n);
-  }
-  return slice;
+  return src.slice(c.start, c.start + c.count);
 }
 
 

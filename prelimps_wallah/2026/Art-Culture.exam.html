@@ -536,16 +536,6 @@
         <h2>⚡ Exam Setup</h2>
         <label class="setup-label" for="testSelector">Choose a loaded test</label>
         <select id="testSelector" style="width:100%; margin-bottom: 12px;"></select>
-        <!-- Chapter / smart-range picker for this subject (added) -->
-        <div class="chapter-picker" id="chapterPicker" style="margin-top:10px;padding-top:10px;border-top:1px solid #e2e8f0;">
-          <div class="flex-row" style="margin-bottom:12px; gap:12px; align-items:center;">
-            <label class="setup-label" for="chapterSelector" style="margin:0; min-width:140px;">📘 Chapter</label>
-            <select id="chapterSelector" style="flex:1; min-width:260px;"></select>
-          </div>
-        </div>
-
-        <label class="practice-label"><input type="checkbox" id="practiceToggle"> Practice mode — answers can be changed after submitting (timer still runs)</label>
-        <label class="practice-label"><input type="checkbox" id="cleanLinesToggle" checked> Clean up broken/clumped text (rejoins PDF wraps, splits inline statement lists)</label>
         <div class="flex-row" style="margin-bottom: 12px;">
             <label for="fullDurationSelector">Full Test Duration:</label>
             <select id="fullDurationSelector">
@@ -554,8 +544,18 @@
                 <option value="120">2 hr</option><option value="150">2.5 hr</option>
             </select>
             <button type="button" id="startFullTestBtn">▶ Full Test (All Questions)</button>
-            <button type="button" id="startChapterTestBtn" style="background:#8b5cf6;">▶ Chapter Test</button>
         </div>
+        <!-- Chapter picker for this subject -->
+        <div class="chapter-picker" id="chapterPicker" style="margin-top:10px;padding-top:10px;border-top:1px solid #e2e8f0;">
+          <div class="flex-row" style="margin-bottom:12px; gap:12px; align-items:center;">
+            <label class="setup-label" for="chapterSelector" style="margin:0; min-width:140px;">📘 Chapter</label>
+            <select id="chapterSelector" style="flex:1; min-width:260px;"></select>
+            <button type="button" id="startChapterTestBtn" style="background:#8b5cf6;">▶ Chapter Test</button>
+          </div>
+        </div>
+
+        <label class="practice-label"><input type="checkbox" id="practiceToggle"> Practice mode — answers can be changed after submitting (timer still runs)</label>
+        <label class="practice-label"><input type="checkbox" id="cleanLinesToggle" checked> Clean up broken/clumped text (rejoins PDF wraps, splits inline statement lists)</label>
         <div style="margin-top: 24px; border-top: 1px solid #e2e8f0; padding-top: 20px;">
             <h3>✂️ Split into Parts</h3>
             <div id="partsEditor"></div>

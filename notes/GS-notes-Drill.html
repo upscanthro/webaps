@@ -444,7 +444,7 @@ $("settings").onclick=()=>{
  const size=create("span","num",state.font+" px");
  function change(n){state.font=Math.max(14,Math.min(24,state.font+n));prefs();save();txt(size,state.font+" px")}
  row.append(button("A−",()=>change(-1)),size,button("A+",()=>change(1)),button("Light / dark",()=>{state.dark=!state.dark;prefs();save()}));
- p.append(row,create("h3","","How to practise"),create("p","","Read the block, then choose A–D and check your answer. Hide notes for a closed-book attempt. Checking reveals the explanation; the next block can be opened at any time, answered or not. The index lets you revisit any step."),create("h3","","Exam Mode"),create("p","","Exam Mode keeps the original reading text visible and delays all answer feedback until submission. The timer continues away from this tab and saved sessions/history stay in this browser. Block time counts visible time only. This client-side timer supports self-assessment; it is not tamper-proof proctoring."),create("h3","","Keyboard"),create("p","","Practice: A–D select · Enter checks or advances · ← and → navigate · H hides notes · M marks a block. Exam: A–D or 1–4 answer · ←/→ navigate · R marks for review."),create("h3","","Coverage"),create("p","","All blocks follows the page from the first condensed summary. From Economy begins after the 37 summaries and includes short standalone topics. Pipe blocks only selects the 690 passages with a | separator. Each selection keeps the original order."),create("h3","","Progress"),create("p","","Your answers, marks and reading time stay in this browser when local storage is available. Reopening the file resumes your last block. Retry replaces earlier attempts for the selected blocks."),create("hr"),button("Clear all progress",()=>{if(confirm("Remove all answers, time records and marks across all subjects?")){state=init();closeDialog();render();save();scrollTo(0,0)}}))
+ p.append(row,create("h3","","How to practise"),create("p","","Read the block, then choose A–D and check your answer. Hide notes for a closed-book attempt. Checking reveals the explanation; the next block can be opened at any time, answered or not. The index lets you revisit any step."),create("h3","","Exam Mode"),create("p","","Exam Mode keeps the original reading text visible and delays all answer feedback until submission. The timer continues away from this tab and saved sessions/history stay in this browser. Block time counts visible time only. This client-side timer supports self-assessment; it is not tamper-proof proctoring."),create("h3","","Keyboard"),create("p","","Practice: A–D select · Enter checks or advances · ←/→ or swipe left/right navigate · H hides notes · M marks a block. Exam: A–D or 1–4 answer · ←/→ or swipe left/right navigate · R marks for review."),create("h3","","Coverage"),create("p","","All blocks follows the page from the first condensed summary. From Economy begins after the 37 summaries and includes short standalone topics. Pipe blocks only selects the 690 passages with a | separator. Each selection keeps the original order."),create("h3","","Progress"),create("p","","Your answers, marks and reading time stay in this browser when local storage is available. Reopening the file resumes your last block. Retry replaces earlier attempts for the selected blocks."),create("hr"),button("Clear all progress",()=>{if(confirm("Remove all answers, time records and marks across all subjects?")){state=init();closeDialog();render();save();scrollTo(0,0)}}))
 };
 document.addEventListener("keydown",e=>{
  if($("dialog").open||e.altKey||e.ctrlKey||e.metaKey||e.repeat)return;
@@ -471,5 +471,23 @@ document.addEventListener("keydown",e=>{
  else if(k==="h")$("cover").click();
  else return;e.preventDefault()
 });
+let touchStart=null;
+document.addEventListener("touchstart",e=>{const t=e.touches.length===1?e.changedTouches[0]:null;touchStart=t?{x:t.clientX,y:t.clientY,target:e.target}:null},{passive:true});
+document.addEventListener("touchcancel",()=>touchStart=null,{passive:true});
+document.addEventListener("touchend",e=>{
+ if(!touchStart||!e.changedTouches[0]||$("dialog").open)return;
+ const t=e.changedTouches[0],dx=t.clientX-touchStart.x,dy=t.clientY-touchStart.y,target=touchStart.target;touchStart=null;
+ const typing=target?.isContentEditable||["TEXTAREA","SELECT"].includes(target?.tagName)||(target?.tagName==="INPUT"&&!["radio","checkbox","button"].includes(target.type));
+ if(typing||Math.abs(dx)<60||Math.abs(dx)<=Math.abs(dy))return;
+ e.preventDefault();
+ if(activeExam?.status==="active"&&document.body.classList.contains("exam-running")){
+  const i=activeExam.questionIds.indexOf(activeExam.currentQuestionId);
+  if(dx<0&&i<activeExam.questionIds.length-1)moveExam(activeExam.questionIds[i+1]);
+  else if(dx>0&&i>0)moveExam(activeExam.questionIds[i-1]);
+  return
+ }
+ if(document.body.classList.contains("exam-running"))return;
+ if(dx<0)goToNextQuestion();else $("prev").click()
+},{passive:false});
 render();save();if(activeExam)showRecoveryDialog();
 </script></body></html>

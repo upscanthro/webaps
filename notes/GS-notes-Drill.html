@@ -187,7 +187,7 @@ function test(q){
   l.append(radio,create("b","letter",letters[j]),create("span","",o+(checked?j===q.answer?" ✓":j===pick?" ✕":"":"")));$("options").append(l)
  });
  $("submit").disabled=!Number.isInteger(pick);$("clear").disabled=!Number.isInteger(pick);
- show("feedback",checked);show("submit",!checked);show("clear",!checked);show("next",checked);
+ show("feedback",checked);show("submit",!checked);show("clear",!checked);show("next",true);
  $("feedback").replaceChildren();
  if(checked){
   const hit=pick===q.answer,box=$("feedback");box.className=hit?"good":"bad";
@@ -205,7 +205,8 @@ $("submit").onclick=()=>{
 };
 $("clear").onclick=()=>{delete state.draft[state.id];test(current());save()};
 $("prev").onclick=()=>go(state.ids[state.ids.indexOf(state.id)-1]);
-$("next").onclick=()=>{if(!answered(state.id))return;const n=state.ids.indexOf(state.id)+1;if(n<state.ids.length)go(state.ids[n]);else results()};
+function goToNextQuestion(){const n=state.ids.indexOf(state.id)+1;if(n<state.ids.length)go(state.ids[n]);else results()}
+$("next").onclick=goToNextQuestion;
 $("mark").onclick=()=>{state.marked[state.id]=!state.marked[state.id];status();save()};
 function openIndex(){
  const panel=dialog("Block index"),input=create("input");input.id="find";input.type="search";input.placeholder="Search topics, chapters or notes";input.setAttribute("aria-label",input.placeholder);
@@ -443,7 +444,7 @@ $("settings").onclick=()=>{
  const size=create("span","num",state.font+" px");
  function change(n){state.font=Math.max(14,Math.min(24,state.font+n));prefs();save();txt(size,state.font+" px")}
  row.append(button("A−",()=>change(-1)),size,button("A+",()=>change(1)),button("Light / dark",()=>{state.dark=!state.dark;prefs();save()}));
- p.append(row,create("h3","","How to practise"),create("p","","Read the block, then choose A–D and check your answer. Hide notes for a closed-book attempt. Each check unlocks one explanation and the next block. The index lets you revisit any step."),create("h3","","Exam Mode"),create("p","","Exam Mode keeps the original reading text visible and delays all answer feedback until submission. The timer continues away from this tab and saved sessions/history stay in this browser. Block time counts visible time only. This client-side timer supports self-assessment; it is not tamper-proof proctoring."),create("h3","","Keyboard"),create("p","","Practice: A–D select · Enter checks or advances · ← and → navigate · H hides notes · M marks a block. Exam: A–D or 1–4 answer · ←/→ navigate · R marks for review."),create("h3","","Coverage"),create("p","","All blocks follows the page from the first condensed summary. From Economy begins after the 37 summaries and includes short standalone topics. Pipe blocks only selects the 690 passages with a | separator. Each selection keeps the original order."),create("h3","","Progress"),create("p","","Your answers, marks and reading time stay in this browser when local storage is available. Reopening the file resumes your last block. Retry replaces earlier attempts for the selected blocks."),create("hr"),button("Clear all progress",()=>{if(confirm("Remove all answers, time records and marks across all subjects?")){state=init();closeDialog();render();save();scrollTo(0,0)}}))
+ p.append(row,create("h3","","How to practise"),create("p","","Read the block, then choose A–D and check your answer. Hide notes for a closed-book attempt. Checking reveals the explanation; the next block can be opened at any time, answered or not. The index lets you revisit any step."),create("h3","","Exam Mode"),create("p","","Exam Mode keeps the original reading text visible and delays all answer feedback until submission. The timer continues away from this tab and saved sessions/history stay in this browser. Block time counts visible time only. This client-side timer supports self-assessment; it is not tamper-proof proctoring."),create("h3","","Keyboard"),create("p","","Practice: A–D select · Enter checks or advances · ← and → navigate · H hides notes · M marks a block. Exam: A–D or 1–4 answer · ←/→ navigate · R marks for review."),create("h3","","Coverage"),create("p","","All blocks follows the page from the first condensed summary. From Economy begins after the 37 summaries and includes short standalone topics. Pipe blocks only selects the 690 passages with a | separator. Each selection keeps the original order."),create("h3","","Progress"),create("p","","Your answers, marks and reading time stay in this browser when local storage is available. Reopening the file resumes your last block. Retry replaces earlier attempts for the selected blocks."),create("hr"),button("Clear all progress",()=>{if(confirm("Remove all answers, time records and marks across all subjects?")){state=init();closeDialog();render();save();scrollTo(0,0)}}))
 };
 document.addEventListener("keydown",e=>{
  if($("dialog").open||e.altKey||e.ctrlKey||e.metaKey||e.repeat)return;
@@ -465,7 +466,7 @@ document.addEventListener("keydown",e=>{
  if(/^[a-d]$/.test(k)){$("options").querySelectorAll("input")[letters.indexOf(k.toUpperCase())].click();$("options").scrollIntoView({block:"nearest"})}
  else if(k==="enter")$(answered(state.id)?"next":"submit").click();
  else if(k==="arrowleft")$("prev").click();
- else if(k==="arrowright"&&answered(state.id))$("next").click();
+ else if(k==="arrowright")goToNextQuestion();
  else if(k==="m")$("mark").click();
  else if(k==="h")$("cover").click();
  else return;e.preventDefault()
